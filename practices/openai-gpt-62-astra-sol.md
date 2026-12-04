@@ -4,7 +4,7 @@ title: GPT-6.2 Astra and Sol — Work, Codex, and the API
 kind: knowledge
 tags: [openai, models, codex, tools]
 status: active
-updated: 2026-11-20
+updated: 2026-12-04
 when_to_use: Pinning gpt-6.2-astra or gpt-6.2-sol, or moving a tool-calling app onto GPT-6.2
 ---
 
@@ -21,11 +21,12 @@ when_to_use: Pinning gpt-6.2-astra or gpt-6.2-sol, or moving a tool-calling app 
 - **Background windows.** Astra and Sol have no Flex tier. Public-beta completion windows on Astra, Sol, Terra, and Luna are `2h` (30% below Standard model-token rates) and `8h` (40% below), with `background` true and Standard processing. The default `soonest` window has no discount.
 - **Regions and cyber.** Standard, Fast, and Batch support US and EU residency. Ultrafast is US only. Both models meet OpenAI’s Critical cybersecurity threshold and the High biological and chemical threshold; Astra also meets High for AI self-improvement. Safeguards are tighter than on the previous generation. Daybreak still serves GPT-6 Sol (Blue), a GPT-6 Astra alpha, and GPT-6 Cyber (Red). The announcement says GPT-6.2 is not on Daybreak yet (`openai-codex-daybreak`).
 - **Choosing.** Astra when the task is a long codebase change, a document that must follow a template, or computer use. Sol when the same paid plan must finish more ordinary agent turns. Older Terra vs Sol guidance stays in `openai-gpt-61-terra-agents`.
+- **GPT-5.6 picker (2026-12-02).** Codex removed GPT-5.6 Sol and GPT-5.6 Terra from the model picker for most users. Existing threads keep working. Starting 23 December 2026, the next message in an affected thread switches GPT-5.6 Sol to GPT-6.2 Sol and GPT-5.6 Terra to GPT-6.1 Terra (`codex-174-exec-approval-and-symlink`).
 
 ## Sources
 
 - [Introducing GPT-6.2 Astra and Sol](https://openai.com/index/introducing-gpt-6-2-astra-sol) — accessed 2026-11-17
-- [ChatGPT and Codex changelog](https://learn.chatgpt.com/docs/changelog) — accessed 2026-11-20
+- [ChatGPT and Codex changelog](https://learn.chatgpt.com/docs/changelog) — accessed 2026-12-04
 - [Codex CLI 0.171.0](https://github.com/openai/codex/releases/tag/rust-v0.171.0) — accessed 2026-11-20
 - [Using GPT-6.2](https://developers.openai.com/api/docs/guides/latest-model) — accessed 2026-11-17
 - [GPT-6.2 Astra](https://developers.openai.com/api/docs/models/gpt-6.2-astra) — accessed 2026-11-17

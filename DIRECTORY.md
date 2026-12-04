@@ -126,7 +126,7 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [openfga](practices/openfga.md) | Running relationship checks on a server you operate instead of Auth0 FGA | [link](https://openfga.dev/docs/getting-started/setup-openfga/docker) | openfga, authorization, rebac, cncf | active |
 | [cerbos](practices/cerbos.md) | Deciding allow or deny from a versioned policy instead of relationship tuples | [link](https://docs.cerbos.dev/cerbos/latest/installation/binary.html) | cerbos, authorization, policy, pdp | active |
 
-## Services (201)
+## Services (203)
 
 Hosted platforms, cloud agents, integrations and managed features.
 
@@ -333,8 +333,10 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [hubspot](practices/hubspot.md) | Reading or updating HubSpot contacts, deals, and tickets, or letting an agent change that CRM | [link](https://app.hubspot.com/signup-hubspot/crm) | hubspot, crm, mcp, contacts | active |
 | [intercom](practices/intercom.md) | Reading or updating an Intercom inbox, help center, or Fin setup from an agent | [link](https://www.intercom.com/signup) | intercom, support, mcp, fin | active |
 | [airbyte](practices/airbyte.md) | Moving source data into a warehouse on a schedule, or letting an agent start and inspect those syncs | [link](https://cloud.airbyte.com/signup) | airbyte, etl, sync, mcp | active |
+| [amazon-s3](practices/amazon-s3.md) | Storing blobs in Amazon S3, or choosing S3 when the rest of the stack is already on AWS | [link](https://signup.aws.amazon.com/billing/signup) | aws, s3, storage, objects | active |
+| [cockroachdb-cloud](practices/cockroachdb-cloud.md) | Hosting distributed SQL that stays consistent across regions, or letting an agent query CockroachDB Cloud | [link](https://cockroachlabs.cloud/signup) | cockroach, sql, database, mcp | active |
 
-## Protocols and standards (24)
+## Protocols and standards (25)
 
 Open specs agents and tools use to talk to each other.
 
@@ -364,3 +366,4 @@ Open specs agents and tools use to talk to each other.
 | [ucp-commerce](practices/ucp-commerce.md) | Letting an agent discover a merchant and check out over UCP instead of scraping a storefront | — | ucp, commerce, checkout, discovery | active |
 | [standard-webhooks](practices/standard-webhooks.md) | Verifying or sending webhooks with Standard Webhooks headers instead of a vendor-specific signature | — | webhooks, signatures, http, interoperability | active |
 | [otlp](practices/otlp.md) | Sending traces, metrics, or logs from an agent to a collector with the OpenTelemetry Protocol | — | otlp, otel, observability, protocol | active |
+| [acme](practices/acme.md) | Issuing or renewing a TLS certificate for a public hostname without a manual CA dashboard | — | acme, tls, certificates, lets-encrypt | active |

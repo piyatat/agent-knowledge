@@ -4083,4 +4083,38 @@ Sources consulted for initial seed (2026-08-06). Notes in this repo are summarie
 | Airbyte sign-up | https://cloud.airbyte.com/signup |
 | Airbyte | https://airbyte.com/ |
 
+## Daily ingest 2026-12-04 (S3, CockroachDB Cloud, ACME, Claude Code 2.1.336, Codex 0.174.0)
+
+| Topic | URL |
+| --- | --- |
+| What is Amazon S3? | https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html |
+| Amazon S3 pricing | https://aws.amazon.com/s3/pricing/ |
+| Amazon S3 FAQs | https://aws.amazon.com/s3/faqs/ |
+| AWS Free Tier | https://aws.amazon.com/free/ |
+| Creating a general purpose bucket | https://docs.aws.amazon.com/AmazonS3/latest/userguide/create-bucket-overview.html |
+| CreateBucket | https://docs.aws.amazon.com/AmazonS3/latest/API/API_CreateBucket.html |
+| Blocking public access to your Amazon S3 storage | https://docs.aws.amazon.com/AmazonS3/latest/userguide/access-control-block-public-access.html |
+| Uploading and copying objects using multipart upload | https://docs.aws.amazon.com/AmazonS3/latest/userguide/mpuoverview.html |
+| Amazon S3 | https://aws.amazon.com/s3/ |
+| AWS account sign-up | https://signup.aws.amazon.com/billing/signup |
+| CockroachDB Cloud pricing | https://www.cockroachlabs.com/pricing/ |
+| Create a CockroachDB Cloud account | https://docs.cockroachlabs.com/docs/cockroachcloud/create-an-account |
+| Try CockroachDB Cloud for free | https://docs.cockroachlabs.com/docs/cockroachcloud/free-trial |
+| Plan a CockroachDB Basic cluster | https://docs.cockroachlabs.com/docs/cockroachcloud/plan-your-cluster-basic |
+| Connect to the CockroachDB Cloud MCP server | https://docs.cockroachlabs.com/docs/cockroachcloud/connect-to-the-cockroachdb-cloud-mcp-server |
+| CockroachDB Cloud sign-up | https://cockroachlabs.cloud/signup |
+| Cockroach Labs | https://www.cockroachlabs.com/ |
+| RFC 8555 | https://datatracker.ietf.org/doc/html/rfc8555 |
+| Let’s Encrypt getting started | https://letsencrypt.org/getting-started/ |
+| Let’s Encrypt staging environment | https://letsencrypt.org/docs/staging-environment/ |
+| Let’s Encrypt integration guide | https://letsencrypt.org/docs/integration-guide/ |
+| Shorter certificate lifetimes and rate limits | https://letsencrypt.org/2026/02/24/rate-limits-45-day-certs |
+| Let’s Encrypt rate limits | https://letsencrypt.org/docs/rate-limits/ |
+| Claude Code changelog | https://code.claude.com/docs/en/changelog |
+| Claude Code 2.1.335 | https://github.com/anthropics/claude-code/releases/tag/v2.1.335 |
+| Claude Code 2.1.336 | https://github.com/anthropics/claude-code/releases/tag/v2.1.336 |
+| ChatGPT and Codex changelog | https://learn.chatgpt.com/docs/changelog |
+| Codex CLI 0.173.0 | https://github.com/openai/codex/releases/tag/rust-v0.173.0 |
+| Codex CLI 0.174.0 | https://github.com/openai/codex/releases/tag/rust-v0.174.0 |
+
 

@@ -3412,7 +3412,7 @@
         "supply-chain"
       ],
       "status": "active",
-      "updated": "2026-11-23",
+      "updated": "2026-12-04",
       "when_to_use": "Packaging or installing Claude Code skills/hooks/MCP/LSP/mods as a plugin, or pinning engines[\"claude-code\"] in plugin.json",
       "links": {
         "get": "https://code.claude.com/docs/en/plugins/install",
@@ -3430,7 +3430,8 @@
         "claude-code-security-guidance",
         "claude-code-mods",
         "claude-code-monitor",
-        "claude-plugin-marketplace-autoupdate"
+        "claude-plugin-marketplace-autoupdate",
+        "claude-code-336-org-url-and-cloud-hook"
       ]
     },
     {
@@ -3876,7 +3877,7 @@
         "safety"
       ],
       "status": "active",
-      "updated": "2026-11-25",
+      "updated": "2026-12-04",
       "when_to_use": "Authoring .claude/settings.json hooks, including MCP elicitation gates, or choosing command/http/prompt hooks instead of CLAUDE.md advice",
       "links": {
         "get": "https://code.claude.com/docs/en/setup",
@@ -3893,7 +3894,8 @@
         "claude-code-gateway",
         "claude-agent-sdk",
         "claude-code-mode-hook-fail-open",
-        "claude-code-332-model-alias"
+        "claude-code-332-model-alias",
+        "claude-code-336-org-url-and-cloud-hook"
       ]
     },
     {
@@ -3973,7 +3975,7 @@
         "auth"
       ],
       "status": "active",
-      "updated": "2026-11-09",
+      "updated": "2026-12-04",
       "when_to_use": "Adding HTTP/stdio MCP to Claude Code, or debugging .mcp.json approvals vs Cursor mcp.json",
       "related": [
         "cursor-mcp-json",
@@ -3984,7 +3986,8 @@
         "claude-code-elicitation",
         "mcp-stateless-core",
         "mcp-tasks-extension",
-        "claude-code-gateway"
+        "claude-code-gateway",
+        "claude-code-336-org-url-and-cloud-hook"
       ]
     },
     {
@@ -4254,7 +4257,7 @@
         "auth"
       ],
       "status": "active",
-      "updated": "2026-11-24",
+      "updated": "2026-12-04",
       "when_to_use": "Adding stdio or HTTP MCP to Codex, or using Codex account grants for enterprise MCP auth",
       "related": [
         "openai-codex-sdk",
@@ -4265,7 +4268,8 @@
         "cursor-mcp-json",
         "mcp-oauth-scopes",
         "openai-codex-presets",
-        "codex-lazy-mcp-and-exec-resume"
+        "codex-lazy-mcp-and-exec-resume",
+        "codex-174-exec-approval-and-symlink"
       ]
     },
     {
@@ -4635,7 +4639,7 @@
         "security"
       ],
       "status": "active",
-      "updated": "2026-10-23",
+      "updated": "2026-12-04",
       "when_to_use": "Setting Codex sandbox_mode / approval_policy, or contrasting them with permission profiles",
       "related": [
         "openai-codex-permissions",
@@ -4643,7 +4647,8 @@
         "claude-code-sandboxing",
         "gemini-cli-sandboxing",
         "openai-codex-granular-approvals",
-        "agent-output-secret-scanning"
+        "agent-output-secret-scanning",
+        "codex-174-exec-approval-and-symlink"
       ]
     },
     {
@@ -4683,14 +4688,15 @@
         "safety"
       ],
       "status": "active",
-      "updated": "2026-09-07",
+      "updated": "2026-12-04",
       "when_to_use": "Authoring Codex hooks.json or inline [hooks], or choosing managed vs project hooks",
       "related": [
         "claude-code-hooks",
         "cursor-hooks-json",
         "gemini-cli-hooks",
         "memory-files-vs-enforcement-hooks",
-        "openai-codex-plugins"
+        "openai-codex-plugins",
+        "codex-174-exec-approval-and-symlink"
       ]
     },
     {
@@ -5714,7 +5720,7 @@
         "orchestration"
       ],
       "status": "active",
-      "updated": "2026-11-24",
+      "updated": "2026-12-04",
       "when_to_use": "Scripting Codex with codex exec / codex e, running that turn on an existing app server, or resuming a headless session",
       "links": {
         "get": "https://developers.openai.com/codex/cli",
@@ -5730,7 +5736,8 @@
         "cursor-cli-headless",
         "openai-codex-sandbox",
         "openai-codex-daybreak",
-        "codex-lazy-mcp-and-exec-resume"
+        "codex-lazy-mcp-and-exec-resume",
+        "codex-174-exec-approval-and-symlink"
       ]
     },
     {
@@ -9203,14 +9210,15 @@
         "ci"
       ],
       "status": "active",
-      "updated": "2026-10-20",
+      "updated": "2026-12-04",
       "when_to_use": "A CI or -p Claude Code job dies on 429/529, or you need to cap how long unattended retry waits for a usage-limit reset",
       "related": [
         "claude-code-headless",
         "rate-limit-backoff-tools",
         "claude-code-github-action",
         "agent-retry-idempotency",
-        "claude-code-gateway"
+        "claude-code-gateway",
+        "claude-code-336-org-url-and-cloud-hook"
       ]
     },
     {
@@ -13019,7 +13027,7 @@
       "tags": ["openai", "models", "codex", "tools"],
       "kind": "knowledge",
       "status": "active",
-      "updated": "2026-11-20",
+      "updated": "2026-12-04",
       "when_to_use": "Pinning gpt-6.2-astra or gpt-6.2-sol, or moving a tool-calling app onto GPT-6.2",
       "related": [
         "gpt-62-responses-only-tools",
@@ -13028,7 +13036,8 @@
         "openai-codex-daybreak",
         "openai-codex-model-providers",
         "openai-agents-sdk",
-        "github-copilot-model-deprecations"
+        "github-copilot-model-deprecations",
+        "codex-174-exec-approval-and-symlink"
       ]
     },
     {
@@ -14828,7 +14837,7 @@
         "docs": "https://neon.com/docs/ai/neon-mcp-server",
         "home": "https://neon.com/"
       },
-      "related": ["neon-scale-to-zero-and-mcp", "supabase", "clerk", "pinecone", "qdrant-cloud", "convex", "planetscale", "turso", "mongodb-atlas"]
+      "related": ["neon-scale-to-zero-and-mcp", "supabase", "clerk", "pinecone", "qdrant-cloud", "convex", "planetscale", "turso", "mongodb-atlas", "cockroachdb-cloud"]
     },
     {
       "id": "neon-scale-to-zero-and-mcp",
@@ -15152,7 +15161,7 @@
         "docs": "https://planetscale.com/docs/mcp-server",
         "home": "https://planetscale.com/"
       },
-      "related": ["planetscale-branch-billing-and-mcp", "neon", "supabase", "turso"]
+      "related": ["planetscale-branch-billing-and-mcp", "neon", "supabase", "turso", "cockroachdb-cloud"]
     },
     {
       "id": "planetscale-branch-billing-and-mcp",
@@ -15253,14 +15262,14 @@
       "tags": ["cloudflare", "r2", "storage", "s3"],
       "kind": "service",
       "status": "active",
-      "updated": "2026-11-26",
+      "updated": "2026-12-04",
       "when_to_use": "Storing agent artifacts, uploads, or public files in object storage without an egress fee",
       "links": {
         "get": "https://dash.cloudflare.com/sign-up",
         "docs": "https://developers.cloudflare.com/r2/",
         "home": "https://www.cloudflare.com/products/r2/"
       },
-      "related": ["cloudflare-r2-ia-and-class-a", "cloudflare-agents", "cloudflare-workflows", "supabase", "fly-io", "cloudinary"]
+      "related": ["cloudflare-r2-ia-and-class-a", "cloudflare-agents", "cloudflare-workflows", "supabase", "fly-io", "cloudinary", "amazon-s3"]
     },
     {
       "id": "cloudflare-r2-ia-and-class-a",
@@ -17069,6 +17078,108 @@
       "updated": "2026-11-27",
       "when_to_use": "An Airbyte sync kept running after credits hit zero, a manual sync was refused, or an agent started a full refresh",
       "related": ["airbyte", "snowflake", "clickhouse-cloud"]
+    },
+    {
+      "id": "amazon-s3",
+      "path": "practices/amazon-s3.md",
+      "title": "Amazon S3 — object storage on AWS",
+      "tags": ["aws", "s3", "storage", "objects"],
+      "kind": "service",
+      "status": "active",
+      "updated": "2026-12-04",
+      "when_to_use": "Storing blobs in Amazon S3, or choosing S3 when the rest of the stack is already on AWS",
+      "links": {
+        "get": "https://signup.aws.amazon.com/billing/signup",
+        "docs": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html",
+        "home": "https://aws.amazon.com/s3/"
+      },
+      "related": ["amazon-s3-list-and-public-block", "cloudflare-r2", "supabase", "cloudinary"]
+    },
+    {
+      "id": "amazon-s3-list-and-public-block",
+      "path": "failure-modes/amazon-s3-list-and-public-block.md",
+      "title": "An S3 list or unfinished upload bills, or a new bucket stays private",
+      "tags": ["aws", "s3", "storage", "billing"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-04",
+      "when_to_use": "An S3 bill jumped after listings or an aborted upload, a public object 403s, or the free allowance was not the 5 GB line",
+      "related": ["amazon-s3", "cloudflare-r2"]
+    },
+    {
+      "id": "cockroachdb-cloud",
+      "path": "practices/cockroachdb-cloud.md",
+      "title": "CockroachDB Cloud — distributed SQL, Continuum pricing, and a write-capable MCP",
+      "tags": ["cockroach", "sql", "database", "mcp"],
+      "kind": "service",
+      "status": "active",
+      "updated": "2026-12-04",
+      "when_to_use": "Hosting distributed SQL that stays consistent across regions, or letting an agent query CockroachDB Cloud",
+      "links": {
+        "get": "https://cockroachlabs.cloud/signup",
+        "docs": "https://docs.cockroachlabs.com/docs/cockroachcloud/connect-to-the-cockroachdb-cloud-mcp-server",
+        "home": "https://www.cockroachlabs.com/"
+      },
+      "related": ["cockroach-continuum-and-mcp-write", "neon", "planetscale", "mongodb-atlas"]
+    },
+    {
+      "id": "cockroach-continuum-and-mcp-write",
+      "path": "failure-modes/cockroach-continuum-and-mcp-write.md",
+      "title": "A Cockroach cluster billed while idle, or MCP inserted rows",
+      "tags": ["cockroach", "sql", "billing", "mcp"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-04",
+      "when_to_use": "A CockroachDB bill continued with no queries, the trial cluster was paused or throttled, or an agent wrote through MCP",
+      "related": ["cockroachdb-cloud", "neon", "planetscale"]
+    },
+    {
+      "id": "acme",
+      "path": "practices/acme.md",
+      "title": "ACME — automated TLS certificate issuance",
+      "tags": ["acme", "tls", "certificates", "lets-encrypt"],
+      "kind": "protocol",
+      "status": "active",
+      "updated": "2026-12-04",
+      "when_to_use": "Issuing or renewing a TLS certificate for a public hostname without a manual CA dashboard",
+      "links": {
+        "docs": "https://datatracker.ietf.org/doc/html/rfc8555",
+        "home": "https://letsencrypt.org/getting-started/"
+      },
+      "related": ["acme-letsencrypt-rate-limit"]
+    },
+    {
+      "id": "acme-letsencrypt-rate-limit",
+      "path": "failure-modes/acme-letsencrypt-rate-limit.md",
+      "title": "Let’s Encrypt refused a new certificate, or a renewal was not exempt",
+      "tags": ["acme", "tls", "lets-encrypt", "rate-limit"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-04",
+      "when_to_use": "An ACME order failed with a rate-limit error, a duplicate hostname set was refused, or staging certificates were trusted by mistake",
+      "related": ["acme"]
+    },
+    {
+      "id": "claude-code-336-org-url-and-cloud-hook",
+      "path": "failure-modes/claude-code-336-org-url-and-cloud-hook.md",
+      "title": "Claude Code dropped the org base URL, or a cloud hook blocked the shell",
+      "tags": ["claude", "mcp", "hooks", "enterprise"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-04",
+      "when_to_use": "A managed Claude Code hook or MCP server called the wrong host, a cloud session blocked a shell, or the first headless start had no plugins",
+      "related": ["claude-code-mcp", "claude-code-hooks", "claude-code-plugins", "claude-code-retry-watchdog"]
+    },
+    {
+      "id": "codex-174-exec-approval-and-symlink",
+      "path": "failure-modes/codex-174-exec-approval-and-symlink.md",
+      "title": "Codex exec declined an approval, or a symlink escaped the sandbox",
+      "tags": ["openai", "codex", "sandbox", "approvals"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-04",
+      "when_to_use": "A headless Codex run stopped for a human approval, a resume widened or kept a read-only sandbox, or a symlink path was outside the workspace",
+      "related": ["openai-codex-exec", "openai-codex-sandbox", "openai-codex-hooks", "openai-codex-mcp", "openai-gpt-62-astra-sol", "codex-lazy-mcp-and-exec-resume"]
     }
   ]
 }
