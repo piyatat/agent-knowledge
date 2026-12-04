@@ -4,13 +4,13 @@ title: QStash — serverless HTTP queue and scheduler
 kind: service
 tags: [qstash, upstash, queues, webhooks]
 status: active
-updated: 2026-11-23
+updated: 2026-12-04
 when_to_use: Scheduling or retrying an HTTP call without operating a queue, or pacing deliveries to an agent endpoint
 ---
 
 ## Summary
 
-**QStash** is Upstash’s serverless HTTP queue. You publish a message to QStash; it calls a public URL, retries failures, and can delay, schedule, fan out, or pace those calls. It uses the same Upstash account as Redis (`upstash-redis`) and Vector (`upstash-vector`). The account MCP can enable Prod Pack for a QStash region. Use QStash when the work is “call this URL later and retry.” Use Inngest (`inngest`), Trigger.dev (`trigger-dev`), or Temporal (`temporal`) when the agent loop itself must pause and resume. Use Svix (`svix`) when customers receive webhooks through their own portal.
+**QStash** is Upstash’s serverless HTTP queue. You publish a message to QStash; it calls a public URL, retries failures, and can delay, schedule, fan out, or pace those calls. It uses the same Upstash account as Redis (`upstash-redis`) and Vector (`upstash-vector`). The account MCP can enable Prod Pack for a QStash region. Use QStash when the work is “call this URL later and retry.” Use Amazon SQS (`amazon-sqs`) when AWS workers pull a queue instead of receiving an HTTP call. Use Inngest (`inngest`), Trigger.dev (`trigger-dev`), or Temporal (`temporal`) when the agent loop itself must pause and resume. Use Svix (`svix`) when customers receive webhooks through their own portal.
 
 ## Notes
 

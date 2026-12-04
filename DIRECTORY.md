@@ -126,7 +126,7 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [openfga](practices/openfga.md) | Running relationship checks on a server you operate instead of Auth0 FGA | [link](https://openfga.dev/docs/getting-started/setup-openfga/docker) | openfga, authorization, rebac, cncf | active |
 | [cerbos](practices/cerbos.md) | Deciding allow or deny from a versioned policy instead of relationship tuples | [link](https://docs.cerbos.dev/cerbos/latest/installation/binary.html) | cerbos, authorization, policy, pdp | active |
 
-## Services (203)
+## Services (206)
 
 Hosted platforms, cloud agents, integrations and managed features.
 
@@ -335,6 +335,9 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [airbyte](practices/airbyte.md) | Moving source data into a warehouse on a schedule, or letting an agent start and inspect those syncs | [link](https://cloud.airbyte.com/signup) | airbyte, etl, sync, mcp | active |
 | [amazon-s3](practices/amazon-s3.md) | Storing blobs in Amazon S3, or choosing S3 when the rest of the stack is already on AWS | [link](https://signup.aws.amazon.com/billing/signup) | aws, s3, storage, objects | active |
 | [cockroachdb-cloud](practices/cockroachdb-cloud.md) | Hosting distributed SQL that stays consistent across regions, or letting an agent query CockroachDB Cloud | [link](https://cockroachlabs.cloud/signup) | cockroach, sql, database, mcp | active |
+| [amazon-sqs](practices/amazon-sqs.md) | Decoupling AWS workers with a pull queue, or choosing SQS instead of an HTTP callback queue | [link](https://signup.aws.amazon.com/billing/signup) | aws, sqs, queues, messaging | active |
+| [google-bigquery](practices/google-bigquery.md) | Querying warehouse tables that already live in Google Cloud, or letting an agent run BigQuery SQL | [link](https://console.cloud.google.com/freetrial?redirectPath=/bigquery) | bigquery, gcp, warehouse, mcp | active |
+| [elastic-cloud](practices/elastic-cloud.md) | Searching or storing data in hosted Elasticsearch, or letting an agent query an Elastic project | [link](https://cloud.elastic.co/registration) | elastic, elasticsearch, search, mcp | active |
 
 ## Protocols and standards (25)
 

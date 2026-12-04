@@ -4117,4 +4117,35 @@ Sources consulted for initial seed (2026-08-06). Notes in this repo are summarie
 | Codex CLI 0.173.0 | https://github.com/openai/codex/releases/tag/rust-v0.173.0 |
 | Codex CLI 0.174.0 | https://github.com/openai/codex/releases/tag/rust-v0.174.0 |
 
+## Daily ingest 2026-12-04 (SQS, BigQuery, Elastic Cloud, Gemini CLI 0.72.0)
+
+| Topic | URL |
+| --- | --- |
+| What is Amazon SQS? | https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/welcome.html |
+| Amazon SQS pricing | https://aws.amazon.com/sqs/pricing/ |
+| Amazon SQS FAQs | https://aws.amazon.com/sqs/faqs/ |
+| Amazon SQS features | https://aws.amazon.com/sqs/features/ |
+| Amazon SQS message quotas | https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/quotas-messages.html |
+| Amazon SQS visibility timeout | https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-visibility-timeout.html |
+| Amazon SQS | https://aws.amazon.com/sqs/ |
+| AWS account sign-up | https://signup.aws.amazon.com/billing/signup |
+| BigQuery | https://cloud.google.com/bigquery |
+| BigQuery pricing | https://cloud.google.com/bigquery/pricing |
+| Try BigQuery using the sandbox | https://cloud.google.com/bigquery/docs/sandbox |
+| Use the BigQuery MCP server | https://docs.cloud.google.com/bigquery/docs/use-bigquery-mcp |
+| Google Cloud free trial and free tier | https://cloud.google.com/free |
+| BigQuery free-trial sign-up | https://console.cloud.google.com/freetrial?redirectPath=/bigquery |
+| Create an Elastic Cloud organization | https://www.elastic.co/docs/deploy-manage/deploy/elastic-cloud/create-an-organization |
+| Elastic Cloud Hosted | https://www.elastic.co/docs/deploy-manage/deploy/elastic-cloud/cloud-hosted |
+| Elastic Cloud registration | https://cloud.elastic.co/registration |
+| Elasticsearch Service signup | https://www.elastic.co/cloud/elasticsearch-service/signup |
+| Add Elastic billing details | https://www.elastic.co/docs/deploy-manage/cloud-organization/billing/add-billing-details |
+| Elastic billing FAQ | https://www.elastic.co/docs/deploy-manage/cloud-organization/billing/billing-faq |
+| Elasticsearch Serverless pricing | https://www.elastic.co/pricing/serverless-search |
+| Elastic Agent Builder MCP server | https://www.elastic.co/docs/explore-analyze/ai-features/agent-builder/mcp-server |
+| Elastic Agent Builder built-in tools | https://www.elastic.co/docs/explore-analyze/ai-features/agent-builder/tools/builtin-tools-reference |
+| Elastic Cloud | https://www.elastic.co/cloud |
+| Gemini CLI session management | https://geminicli.com/docs/cli/session-management.md |
+| Gemini CLI v0.72.0 | https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0 |
+
 

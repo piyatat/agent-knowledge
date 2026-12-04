@@ -5492,7 +5492,7 @@
         "memory"
       ],
       "status": "active",
-      "updated": "2026-09-11",
+      "updated": "2026-12-04",
       "when_to_use": "Resuming a Gemini CLI chat, setting retention, or contrasting /resume with checkpointing",
       "related": [
         "gemini-cli-checkpointing",
@@ -15396,14 +15396,14 @@
       "tags": ["algolia", "search", "catalog", "mcp"],
       "kind": "service",
       "status": "active",
-      "updated": "2026-11-24",
+      "updated": "2026-12-04",
       "when_to_use": "Searching a product or content catalog, or letting an agent query an Algolia index through MCP",
       "links": {
         "get": "https://dashboard.algolia.com/users/sign_up",
         "docs": "https://www.algolia.com/doc/guides/model-context-protocol",
         "home": "https://www.algolia.com/"
       },
-      "related": ["algolia-public-mcp-and-replicas", "exa", "tavily", "parallel-search", "pinecone", "typesense-cloud", "meilisearch-cloud"]
+      "related": ["algolia-public-mcp-and-replicas", "exa", "tavily", "parallel-search", "pinecone", "typesense-cloud", "meilisearch-cloud", "elastic-cloud"]
     },
     {
       "id": "algolia-public-mcp-and-replicas",
@@ -15450,14 +15450,14 @@
       "tags": ["qstash", "upstash", "queues", "webhooks"],
       "kind": "service",
       "status": "active",
-      "updated": "2026-11-23",
+      "updated": "2026-12-04",
       "when_to_use": "Scheduling or retrying an HTTP call without operating a queue, or pacing deliveries to an agent endpoint",
       "links": {
         "get": "https://console.upstash.com/",
         "docs": "https://upstash.com/docs/qstash/overall/getstarted",
         "home": "https://upstash.com/qstash"
       },
-      "related": ["qstash-retry-bill-and-signature", "upstash-redis", "upstash-vector", "svix", "inngest", "trigger-dev"]
+      "related": ["qstash-retry-bill-and-signature", "upstash-redis", "upstash-vector", "svix", "inngest", "trigger-dev", "amazon-sqs"]
     },
     {
       "id": "qstash-retry-bill-and-signature",
@@ -15504,14 +15504,14 @@
       "tags": ["clickhouse", "analytics", "database", "mcp"],
       "kind": "service",
       "status": "active",
-      "updated": "2026-11-27",
+      "updated": "2026-12-04",
       "when_to_use": "Querying a large event or log table with SQL, or letting an agent run read-only analytics against ClickHouse Cloud",
       "links": {
         "get": "https://console.clickhouse.cloud/signUp",
         "docs": "https://clickhouse.com/docs/products/cloud/features/ai-ml/remote-mcp",
         "home": "https://clickhouse.com/"
       },
-      "related": ["clickhouse-idle-and-mcp", "motherduck", "neon", "supabase", "datadog", "tinybird", "snowflake", "airbyte"]
+      "related": ["clickhouse-idle-and-mcp", "motherduck", "neon", "supabase", "datadog", "tinybird", "snowflake", "airbyte", "google-bigquery"]
     },
     {
       "id": "clickhouse-idle-and-mcp",
@@ -16924,14 +16924,14 @@
       "tags": ["snowflake", "warehouse", "mcp", "analytics"],
       "kind": "service",
       "status": "active",
-      "updated": "2026-11-27",
+      "updated": "2026-12-04",
       "when_to_use": "Querying a warehouse that already holds the data, or exposing Cortex tools to an external agent",
       "links": {
         "get": "https://signup.snowflake.com/",
         "docs": "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-mcp",
         "home": "https://www.snowflake.com/"
       },
-      "related": ["snowflake-trial-ai-and-mcp-sql", "clickhouse-cloud", "motherduck", "tinybird", "airbyte"]
+      "related": ["snowflake-trial-ai-and-mcp-sql", "clickhouse-cloud", "motherduck", "tinybird", "airbyte", "google-bigquery"]
     },
     {
       "id": "snowflake-trial-ai-and-mcp-sql",
@@ -17180,6 +17180,87 @@
       "updated": "2026-12-04",
       "when_to_use": "A headless Codex run stopped for a human approval, a resume widened or kept a read-only sandbox, or a symlink path was outside the workspace",
       "related": ["openai-codex-exec", "openai-codex-sandbox", "openai-codex-hooks", "openai-codex-mcp", "openai-gpt-62-astra-sol", "codex-lazy-mcp-and-exec-resume"]
+    },
+    {
+      "id": "amazon-sqs",
+      "path": "practices/amazon-sqs.md",
+      "title": "Amazon SQS — pull queues for AWS workers",
+      "tags": ["aws", "sqs", "queues", "messaging"],
+      "kind": "service",
+      "status": "active",
+      "updated": "2026-12-04",
+      "when_to_use": "Decoupling AWS workers with a pull queue, or choosing SQS instead of an HTTP callback queue",
+      "links": {
+        "get": "https://signup.aws.amazon.com/billing/signup",
+        "docs": "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/welcome.html",
+        "home": "https://aws.amazon.com/sqs/"
+      },
+      "related": ["amazon-sqs-request-and-redelivery", "qstash", "inngest", "trigger-dev", "svix"]
+    },
+    {
+      "id": "amazon-sqs-request-and-redelivery",
+      "path": "failure-modes/amazon-sqs-request-and-redelivery.md",
+      "title": "An SQS bill grew from polls or payload size, or a message came back",
+      "tags": ["aws", "sqs", "queues", "billing"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-04",
+      "when_to_use": "An SQS bill grew from empty receives or large payloads, a message came back, or a FIFO send failed",
+      "related": ["amazon-sqs", "qstash", "agent-retry-idempotency"]
+    },
+    {
+      "id": "google-bigquery",
+      "path": "practices/google-bigquery.md",
+      "title": "Google BigQuery — warehouse SQL, with a remote MCP server that can write",
+      "tags": ["bigquery", "gcp", "warehouse", "mcp"],
+      "kind": "service",
+      "status": "active",
+      "updated": "2026-12-04",
+      "when_to_use": "Querying warehouse tables that already live in Google Cloud, or letting an agent run BigQuery SQL",
+      "links": {
+        "get": "https://console.cloud.google.com/freetrial?redirectPath=/bigquery",
+        "docs": "https://docs.cloud.google.com/bigquery/docs/use-bigquery-mcp",
+        "home": "https://cloud.google.com/bigquery"
+      },
+      "related": ["bigquery-scan-and-mcp-write", "snowflake", "clickhouse-cloud", "tinybird", "airbyte"]
+    },
+    {
+      "id": "bigquery-scan-and-mcp-write",
+      "path": "failure-modes/bigquery-scan-and-mcp-write.md",
+      "title": "A small BigQuery query scanned a full column, or MCP changed the table",
+      "tags": ["bigquery", "gcp", "billing", "mcp"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-04",
+      "when_to_use": "A small BigQuery query scanned far more than the rows returned, the sandbox rejected DML, or MCP changed a table",
+      "related": ["google-bigquery", "snowflake", "clickhouse-cloud"]
+    },
+    {
+      "id": "elastic-cloud",
+      "path": "practices/elastic-cloud.md",
+      "title": "Elastic Cloud — hosted Elasticsearch, with an Agent Builder MCP server",
+      "tags": ["elastic", "elasticsearch", "search", "mcp"],
+      "kind": "service",
+      "status": "active",
+      "updated": "2026-12-04",
+      "when_to_use": "Searching or storing data in hosted Elasticsearch, or letting an agent query an Elastic project",
+      "links": {
+        "get": "https://cloud.elastic.co/registration",
+        "docs": "https://www.elastic.co/docs/explore-analyze/ai-features/agent-builder/mcp-server",
+        "home": "https://www.elastic.co/cloud"
+      },
+      "related": ["elastic-trial-and-mcp-write", "algolia", "typesense-cloud", "meilisearch-cloud"]
+    },
+    {
+      "id": "elastic-trial-and-mcp-write",
+      "path": "failure-modes/elastic-trial-and-mcp-write.md",
+      "title": "An Elastic trial suspended the project, or MCP called a mutating API",
+      "tags": ["elastic", "elasticsearch", "billing", "mcp"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-04",
+      "when_to_use": "An Elastic Cloud trial stopped the project, search billed while idle, or an agent called a write API",
+      "related": ["elastic-cloud", "algolia", "typesense-cloud", "meilisearch-cloud"]
     }
   ]
 }
