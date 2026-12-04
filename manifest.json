@@ -15181,14 +15181,14 @@
       "tags": ["mongodb", "atlas", "database", "mcp"],
       "kind": "service",
       "status": "active",
-      "updated": "2026-11-22",
+      "updated": "2026-12-04",
       "when_to_use": "Hosting MongoDB for an app, or letting an agent query Atlas through the managed MCP server",
       "links": {
         "get": "https://www.mongodb.com/cloud/atlas/register",
         "docs": "https://www.mongodb.com/docs/mcp-server/overview/",
         "home": "https://www.mongodb.com/products/platform/atlas-database"
       },
-      "related": ["mongodb-atlas-mcp-and-free-tier", "neon", "convex", "turso"]
+      "related": ["mongodb-atlas-mcp-and-free-tier", "neon", "convex", "turso", "amazon-dynamodb"]
     },
     {
       "id": "mongodb-atlas-mcp-and-free-tier",
@@ -17195,7 +17195,7 @@
         "docs": "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/welcome.html",
         "home": "https://aws.amazon.com/sqs/"
       },
-      "related": ["amazon-sqs-request-and-redelivery", "qstash", "inngest", "trigger-dev", "svix"]
+      "related": ["amazon-sqs-request-and-redelivery", "qstash", "inngest", "trigger-dev", "svix", "google-cloud-pubsub"]
     },
     {
       "id": "amazon-sqs-request-and-redelivery",
@@ -17222,7 +17222,7 @@
         "docs": "https://docs.cloud.google.com/bigquery/docs/use-bigquery-mcp",
         "home": "https://cloud.google.com/bigquery"
       },
-      "related": ["bigquery-scan-and-mcp-write", "snowflake", "clickhouse-cloud", "tinybird", "airbyte"]
+      "related": ["bigquery-scan-and-mcp-write", "snowflake", "clickhouse-cloud", "tinybird", "airbyte", "google-cloud-pubsub"]
     },
     {
       "id": "bigquery-scan-and-mcp-write",
@@ -17261,6 +17261,86 @@
       "updated": "2026-12-04",
       "when_to_use": "An Elastic Cloud trial stopped the project, search billed while idle, or an agent called a write API",
       "related": ["elastic-cloud", "algolia", "typesense-cloud", "meilisearch-cloud"]
+    },
+    {
+      "id": "amazon-dynamodb",
+      "path": "practices/amazon-dynamodb.md",
+      "title": "Amazon DynamoDB — key-value tables on AWS",
+      "tags": ["aws", "dynamodb", "database", "nosql"],
+      "kind": "service",
+      "status": "active",
+      "updated": "2026-12-04",
+      "when_to_use": "Storing key-value or document items on AWS, or choosing DynamoDB instead of a hosted document API",
+      "links": {
+        "get": "https://signup.aws.amazon.com/billing/signup",
+        "docs": "https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Introduction.html",
+        "home": "https://aws.amazon.com/dynamodb/"
+      },
+      "related": ["dynamodb-ondemand-free-tier-and-size", "mongodb-atlas", "firebase", "neon"]
+    },
+    {
+      "id": "dynamodb-ondemand-free-tier-and-size",
+      "path": "failure-modes/dynamodb-ondemand-free-tier-and-size.md",
+      "title": "A DynamoDB table missed the free units, or a write was rejected or stale",
+      "tags": ["aws", "dynamodb", "billing", "limits"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-04",
+      "when_to_use": "A new DynamoDB table was billed immediately, a put was rejected, or a read missed a write that just succeeded",
+      "related": ["amazon-dynamodb", "mongodb-atlas", "firebase"]
+    },
+    {
+      "id": "google-cloud-pubsub",
+      "path": "practices/google-cloud-pubsub.md",
+      "title": "Google Cloud Pub/Sub — topics, subscriptions, and a remote MCP",
+      "tags": ["gcp", "pubsub", "messaging", "mcp"],
+      "kind": "service",
+      "status": "active",
+      "updated": "2026-12-04",
+      "when_to_use": "Fanning messages out to Google Cloud workers, or letting an agent publish and manage Pub/Sub topics",
+      "links": {
+        "get": "https://console.cloud.google.com/freetrial",
+        "docs": "https://docs.cloud.google.com/pubsub/docs/use-pubsub-mcp",
+        "home": "https://cloud.google.com/pubsub"
+      },
+      "related": ["pubsub-redelivery-and-mcp-publish", "amazon-sqs", "qstash", "google-bigquery", "cloudevents"]
+    },
+    {
+      "id": "pubsub-redelivery-and-mcp-publish",
+      "path": "failure-modes/pubsub-redelivery-and-mcp-publish.md",
+      "title": "A Pub/Sub message came back, or MCP published or deleted the backlog",
+      "tags": ["gcp", "pubsub", "messaging", "mcp", "billing"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-04",
+      "when_to_use": "A Pub/Sub consumer saw the same message twice, a small-message bill spiked, or an agent deleted a subscription",
+      "related": ["google-cloud-pubsub", "amazon-sqs", "cloudevents"]
+    },
+    {
+      "id": "cloudevents",
+      "path": "practices/cloudevents.md",
+      "title": "CloudEvents — a common envelope for events",
+      "tags": ["cloudevents", "events", "cncf", "http"],
+      "kind": "protocol",
+      "status": "active",
+      "updated": "2026-12-04",
+      "when_to_use": "Describing an event so a broker, webhook, or another protocol can carry the same envelope",
+      "links": {
+        "docs": "https://github.com/cloudevents/spec/blob/v1.0.2/cloudevents/spec.md",
+        "home": "https://cloudevents.io/"
+      },
+      "related": ["cloudevents-binary-body-and-size", "google-cloud-pubsub", "standard-webhooks", "amazon-sqs"]
+    },
+    {
+      "id": "cloudevents-binary-body-and-size",
+      "path": "failure-modes/cloudevents-binary-body-and-size.md",
+      "title": "A CloudEvent body had no id, or a broker dropped it as too large",
+      "tags": ["cloudevents", "events", "http", "webhooks"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-04",
+      "when_to_use": "An HTTP body parsed as a CloudEvent had no id or type, a duplicate was processed twice, or a large event was dropped",
+      "related": ["cloudevents", "google-cloud-pubsub", "standard-webhooks"]
     }
   ]
 }

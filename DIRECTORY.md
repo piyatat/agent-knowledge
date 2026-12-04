@@ -126,7 +126,7 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [openfga](practices/openfga.md) | Running relationship checks on a server you operate instead of Auth0 FGA | [link](https://openfga.dev/docs/getting-started/setup-openfga/docker) | openfga, authorization, rebac, cncf | active |
 | [cerbos](practices/cerbos.md) | Deciding allow or deny from a versioned policy instead of relationship tuples | [link](https://docs.cerbos.dev/cerbos/latest/installation/binary.html) | cerbos, authorization, policy, pdp | active |
 
-## Services (206)
+## Services (208)
 
 Hosted platforms, cloud agents, integrations and managed features.
 
@@ -338,8 +338,10 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [amazon-sqs](practices/amazon-sqs.md) | Decoupling AWS workers with a pull queue, or choosing SQS instead of an HTTP callback queue | [link](https://signup.aws.amazon.com/billing/signup) | aws, sqs, queues, messaging | active |
 | [google-bigquery](practices/google-bigquery.md) | Querying warehouse tables that already live in Google Cloud, or letting an agent run BigQuery SQL | [link](https://console.cloud.google.com/freetrial?redirectPath=/bigquery) | bigquery, gcp, warehouse, mcp | active |
 | [elastic-cloud](practices/elastic-cloud.md) | Searching or storing data in hosted Elasticsearch, or letting an agent query an Elastic project | [link](https://cloud.elastic.co/registration) | elastic, elasticsearch, search, mcp | active |
+| [amazon-dynamodb](practices/amazon-dynamodb.md) | Storing key-value or document items on AWS, or choosing DynamoDB instead of a hosted document API | [link](https://signup.aws.amazon.com/billing/signup) | aws, dynamodb, database, nosql | active |
+| [google-cloud-pubsub](practices/google-cloud-pubsub.md) | Fanning messages out to Google Cloud workers, or letting an agent publish and manage Pub/Sub topics | [link](https://console.cloud.google.com/freetrial) | gcp, pubsub, messaging, mcp | active |
 
-## Protocols and standards (25)
+## Protocols and standards (26)
 
 Open specs agents and tools use to talk to each other.
 
@@ -370,3 +372,4 @@ Open specs agents and tools use to talk to each other.
 | [standard-webhooks](practices/standard-webhooks.md) | Verifying or sending webhooks with Standard Webhooks headers instead of a vendor-specific signature | — | webhooks, signatures, http, interoperability | active |
 | [otlp](practices/otlp.md) | Sending traces, metrics, or logs from an agent to a collector with the OpenTelemetry Protocol | — | otlp, otel, observability, protocol | active |
 | [acme](practices/acme.md) | Issuing or renewing a TLS certificate for a public hostname without a manual CA dashboard | — | acme, tls, certificates, lets-encrypt | active |
+| [cloudevents](practices/cloudevents.md) | Describing an event so a broker, webhook, or another protocol can carry the same envelope | — | cloudevents, events, cncf, http | active |

@@ -4148,4 +4148,36 @@ Sources consulted for initial seed (2026-08-06). Notes in this repo are summarie
 | Gemini CLI session management | https://geminicli.com/docs/cli/session-management.md |
 | Gemini CLI v0.72.0 | https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0 |
 
+## Daily ingest 2026-12-04 (DynamoDB, Pub/Sub, CloudEvents)
+
+| Topic | URL |
+| --- | --- |
+| What is Amazon DynamoDB? | https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Introduction.html |
+| Amazon DynamoDB pricing | https://aws.amazon.com/dynamodb/pricing/ |
+| DynamoDB on-demand capacity mode | https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/on-demand-capacity-mode.html |
+| Quotas in Amazon DynamoDB | https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/ServiceQuotas.html |
+| Constraints in Amazon DynamoDB | https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Constraints.html |
+| DynamoDB read consistency | https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/HowItWorks.ReadConsistency.html |
+| Local secondary indexes | https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/LSI.html |
+| DynamoDB Scan | https://docs.aws.amazon.com/amazondynamodb/latest/APIReference/API_Scan.html |
+| Amazon DynamoDB MCP server | https://awslabs.github.io/mcp/servers/dynamodb-mcp-server |
+| Amazon DynamoDB | https://aws.amazon.com/dynamodb/ |
+| AWS account sign-up | https://signup.aws.amazon.com/billing/signup |
+| Pub/Sub | https://cloud.google.com/pubsub |
+| Pub/Sub pricing | https://cloud.google.com/pubsub/pricing |
+| Pub/Sub subscription properties | https://docs.cloud.google.com/pubsub/docs/subscription-properties |
+| Pub/Sub exactly-once delivery | https://docs.cloud.google.com/pubsub/docs/exactly-once-delivery |
+| Pub/Sub lease management | https://docs.cloud.google.com/pubsub/docs/lease-management |
+| Pub/Sub quotas | https://docs.cloud.google.com/pubsub/quotas |
+| Pub/Sub subscription message retention | https://docs.cloud.google.com/pubsub/docs/subscription-message-retention |
+| Choose Pub/Sub or Cloud Tasks | https://docs.cloud.google.com/pubsub/docs/choosing-pubsub-or-cloud-tasks |
+| Use the Pub/Sub remote MCP server | https://docs.cloud.google.com/pubsub/docs/use-pubsub-mcp |
+| Pub/Sub MCP reference | https://docs.cloud.google.com/pubsub/docs/reference/mcp |
+| Pub/Sub release notes | https://docs.cloud.google.com/pubsub/docs/release-notes |
+| Google Cloud free trial | https://console.cloud.google.com/freetrial |
+| CloudEvents | https://cloudevents.io/ |
+| CloudEvents 1.0.2 | https://github.com/cloudevents/spec/blob/v1.0.2/cloudevents/spec.md |
+| CloudEvents HTTP protocol binding 1.0.2 | https://github.com/cloudevents/spec/blob/v1.0.2/cloudevents/bindings/http-protocol-binding.md |
+| CloudEvents releases | https://github.com/cloudevents/spec/blob/main/docs/RELEASES.md |
+
 
