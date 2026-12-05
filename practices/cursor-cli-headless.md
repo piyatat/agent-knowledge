@@ -13,7 +13,7 @@ The Cursor CLI binary is `agent`. Headless **print mode** (`-p` / `--print`) is 
 
 ## Notes
 
-- Install: `curl https://cursor.com/install -fsS | bash` (Windows: PowerShell install script). Put `$HOME/.cursor/bin` on `PATH` in Actions.
+- Install: the official install script from Cursor's CLI docs (shell on macOS/Linux, PowerShell on Windows). Put `$HOME/.cursor/bin` on `PATH` in Actions.
 - Output: default `text` (final answer only); `--output-format json` for scripts; `stream-json` plus `--stream-partial-output` for per-message progress. Same agent as the editor minus Tab/diff UI. Headless `--model` variants that require Max Mode now keep Max Mode (no silent clamp).
 - Modes: `--mode=plan` / `--plan`, `--mode=ask`. Interactive: Shift+Tab rotates Agent / Plan / Ask. Custom Mode: Option/Alt+Enter on a skill from `/` (`skills-invocation-modes`). `/goal` is durable across idle/headless and pauses on Ctrl+C (`cursor-cloud-always-on`). Cloud handoff: prepend `&` (`cursor-cli-cloud-handoff`). Stay-local detach: `agent persist` (`cursor-cli-persist`). ACP: `agent acp` over stdio.
 - Rules: `.cursor/rules`, plus project-root `AGENTS.md` and `CLAUDE.md`. MCP from `mcp.json`. `--trust` now works in **interactive** sessions as well as headless (skips the trust dialog and records the same saved decision). Untrusted workspaces in headless still fail unless `--trust` or `--force`.
