@@ -12,6 +12,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 - [promptfoo](../practices/promptfoo.md) (tool) · Regression-testing prompts and agents in CI, or red-teaming an agent endpoint with promptfoo · updated 2026-11-16
 - [braintrust](../practices/braintrust.md) (service) · Tracing agent runs and scoring experiments in Braintrust instead of a self-hosted collector · get: https://www.braintrust.dev/signup · docs: https://docs.braintrust.dev/ · updated 2026-11-24
 - [langfuse](../practices/langfuse.md) (service) · Tracing agent runs or scoring them in Langfuse Cloud or a self-hosted Langfuse instead of a raw collector · get: https://cloud.langfuse.com/auth/sign-up · docs: https://langfuse.com/docs/observability/get-started · updated 2026-11-24
+- [langsmith](../practices/langsmith.md) (service) · Tracing LangSmith runs, where a Developer org with no card returns 429 after 5,000 traces in a month · get: https://smith.langchain.com/ · docs: https://docs.langchain.com/langsmith/usage-and-billing · pitfalls: [langsmith-trace-tier-and-cap](../failure-modes/langsmith-trace-tier-and-cap.md) · updated 2026-12-05
 - [logfire](../practices/logfire.md) (service) · Tracing an agent or service in Pydantic Logfire, or letting an agent query that project over MCP · get: https://pydantic.dev/signup · docs: https://pydantic.dev/docs/logfire/guides/mcp-server/ · pitfalls: [logfire-mcp-budget-and-ingest](../failure-modes/logfire-mcp-budget-and-ingest.md) · updated 2026-11-24
 - [opik](../practices/opik.md) (service) · Tracing an agent’s model and tool calls in Opik Cloud or on a server you run · get: https://www.comet.com/signup?from=opik · docs: https://www.comet.com/docs/opik/quickstart · pitfalls: [opik-unflushed-traces](../failure-modes/opik-unflushed-traces.md) · updated 2026-11-24
 
@@ -21,6 +22,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 - [cursor-agent-sdk-evals](../practices/cursor-agent-sdk-evals.md) · Authoring evals/*.eval.ts, asserting tools/replies/judges, or running agent-sdk eval in CI
 - [opik-unflushed-traces](../failure-modes/opik-unflushed-traces.md) · An Opik trace never shows up after a short script, or cloud and self-hosted settings are mixed
 - [agent-eval-harness](../practices/agent-eval-harness.md) · Designing offline evals, replay suites, or CI gates for tool-using agents
+- [langsmith-trace-tier-and-cap](../failure-modes/langsmith-trace-tier-and-cap.md) · A LangSmith trace disappeared after 14 days, feedback made the bill jump, or ingest returned 429 at 5,000 traces
 - [llm-judge-bias](../practices/llm-judge-bias.md) · Scoring agents with an LLM judge or shipping eval numbers from preference tests
 - [logfire-mcp-budget-and-ingest](../failure-modes/logfire-mcp-budget-and-ingest.md) · Logfire MCP returns no rows or 429, new spans stop arriving on the free plan, or an agent deleted a dashboard
 - [otlp-partial-success-and-profiles-path](../failure-modes/otlp-partial-success-and-profiles-path.md) · An OTLP export returned HTTP 200 while dropping spans, or profiles went to the wrong path

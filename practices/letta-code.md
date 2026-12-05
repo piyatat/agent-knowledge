@@ -10,7 +10,7 @@ when_to_use: Running a terminal coding agent that keeps memory across machines, 
 
 ## Summary
 
-**Letta Code** (`letta`) is Letta’s terminal coding agent. A local agent is created on first run and stores state on the machine with no Letta login. Sign in when the same agent should be reachable from `chat.letta.com`, other computers, or another MCP client. It is not Claude Code, Codex, or a stateless one-shot script unless you pass `--ephemeral`.
+**Letta Code** is Letta’s terminal coding agent. The command name is letta. A local agent is created on first run and stores state on the machine with no Letta login. The hosted API is a separate product ([`letta`](../practices/letta.md)). Sign in when the same agent should be reachable from `chat.letta.com`, other computers, or another MCP client. It is not Claude Code, Codex, or a stateless one-shot script unless you pass `--ephemeral`.
 
 ## Notes
 

@@ -3,13 +3,13 @@ id: nlweb-site-mcp
 title: NLWeb — site /ask and /mcp for agents
 tags: [nlweb, mcp, web, discovery]
 status: active
-updated: 2026-08-31
+updated: 2026-12-05
 when_to_use: Exposing a website’s catalog to agents via natural language instead of scraping HTML
 ---
 
 ## Summary
 
-**NLWeb** (Microsoft, MIT) is an open toolkit so a site can answer natural-language questions from markup it already publishes (Schema.org, RSS). Every instance is also an **MCP server**. It is **not** WebMCP (in-page browser tools) and **not** a ratified W3C/IETF spec — the GitHub tree is the implementation.
+**NLWeb** (MIT) is an open toolkit so a site can answer natural-language questions from markup it already publishes (Schema.org, RSS). Every instance is also an **MCP server**, with a core method `ask`. It is **not** WebMCP (in-page browser tools). The reference tree moved from `microsoft/NLWeb` to `nlweb-ai/NLWeb`; the old URLs redirect. The README links a spec on nlweb.ai, but this runner could not verify that host (the certificate name did not match), so plan against the GitHub REST doc.
 
 ## Notes
 
@@ -21,5 +21,5 @@ when_to_use: Exposing a website’s catalog to agents via natural language inste
 
 ## Sources
 
-- [NLWeb README](https://github.com/microsoft/NLWeb) — accessed 2026-08-31
-- [NLWeb REST API](https://github.com/microsoft/NLWeb/blob/main/docs/nlweb-rest-api.md) — accessed 2026-08-31
+- [NLWeb repository](https://github.com/nlweb-ai/NLWeb) — accessed 2026-12-05
+- [NLWeb REST API](https://github.com/nlweb-ai/NLWeb/blob/main/docs/nlweb-rest-api.md) — accessed 2026-12-05

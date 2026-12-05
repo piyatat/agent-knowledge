@@ -21,7 +21,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 - [composio](../practices/composio.md) (service) · Giving an agent authenticated GitHub, Gmail, Slack, or other app tools without writing each OAuth flow · updated 2026-11-26
 - [github-mcp-server](../practices/github-mcp-server.md) (service) · Giving a coding agent GitHub issues, pull requests, and repository tools through GitHub's hosted MCP server · updated 2026-11-16
 - [nango](../practices/nango.md) (service) · Giving an agent a user's SaaS tools through a scoped session, without handing it provider credentials · get: https://app.nango.dev/signup · docs: https://nango.dev/docs/guides/agent-sessions · pitfalls: [nango-session-cap-and-timeout](../failure-modes/nango-session-cap-and-timeout.md) · updated 2026-11-26
-- [nlweb-site-mcp](../practices/nlweb-site-mcp.md) (service) · Exposing a website’s catalog to agents via natural language instead of scraping HTML · updated 2026-08-31
+- [nlweb-site-mcp](../practices/nlweb-site-mcp.md) (service) · Exposing a website’s catalog to agents via natural language instead of scraping HTML · get: https://github.com/nlweb-ai/NLWeb · docs: https://github.com/nlweb-ai/NLWeb/blob/main/docs/nlweb-rest-api.md · updated 2026-12-05
 
 ## Related practices
 

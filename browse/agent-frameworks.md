@@ -9,13 +9,13 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 ## Cursor
 
 - [cursor-agent-sdk](../practices/cursor-agent-sdk.md) (tool) · Defining a Cursor agent as a bot/ TypeScript project with evals, or choosing it instead of Automations or @cursor/sdk · updated 2026-11-09
-- [cursor-sdk](../practices/cursor-sdk.md) (tool) · Scripting the same Cursor agent from Python (local cwd or Cloud VM) instead of the CLI or editor · updated 2026-09-21
+- [cursor-sdk](../practices/cursor-sdk.md) (tool) · Scripting the same Cursor agent from Python (local cwd or Cloud VM) instead of the CLI or editor · updated 2026-12-05
 - [cursor-sdk-typescript](../practices/cursor-sdk-typescript.md) (tool) · Scripting Cursor from Node/Bun with @cursor/sdk, or replacing the local agent system prompt · updated 2026-10-28
 
 ## OpenAI Codex
 
 - [openai-codex-app-server](../practices/openai-codex-app-server.md) (tool) · Embedding Codex (auth, history, approvals, streamed events) in a custom client instead of the Codex SDK or a deprecated MCP server · updated 2026-09-29
-- [openai-codex-sdk](../practices/openai-codex-sdk.md) (tool) · Driving Codex CLI/app-server from TypeScript or Python instead of openai-agents or a raw Responses loop · updated 2026-09-02
+- [openai-codex-sdk](../practices/openai-codex-sdk.md) (tool) · Driving Codex CLI/app-server from TypeScript or Python instead of openai-agents or a raw Responses loop · get: https://learn.chatgpt.com/docs/codex-sdk · docs: https://learn.chatgpt.com/docs/codex-sdk · updated 2026-12-05
 
 ## Other products
 
@@ -26,12 +26,12 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 - [github-copilot-sdk](../practices/github-copilot-sdk.md) (tool) · Embedding the Copilot harness in an app, including one runtime for many sessions, instead of spawning the CLI · get: https://github.com/microsoft/copilot-sdk · docs: https://docs.github.com/en/copilot/how-tos/copilot-sdk/setup/multi-tenancy · updated 2026-11-19
 - [google-adk](../practices/google-adk.md) (tool) · Building a production Gemini or Google Cloud agent in code instead of Gemini CLI or Jules · updated 2026-11-16
 - [haystack](../practices/haystack.md) (tool) · Building a Python tool-calling agent as a Haystack component instead of a graph framework · get: https://docs.haystack.deepset.ai/docs/installation · docs: https://docs.haystack.deepset.ai/docs/agent · pitfalls: [haystack-text-always-exits](../failure-modes/haystack-text-always-exits.md) · updated 2026-11-21
-- [langgraph](../practices/langgraph.md) (tool) · Building a Python or TypeScript agent as an explicit graph that can pause, resume, and survive a crash · updated 2026-11-16
+- [langgraph](../practices/langgraph.md) (tool) · Building a Python or TypeScript agent as an explicit graph that can pause, resume, and survive a crash · updated 2026-12-05
 - [llamaindex-workflows](../practices/llamaindex-workflows.md) (tool) · Building a Python agent as typed events and steps instead of a LangGraph or a hand-rolled loop · updated 2026-11-16
 - [mastra](../practices/mastra.md) (tool) · Building a TypeScript agent with tools, approval gates, and workflows in one framework · updated 2026-11-15
 - [microsoft-agent-framework](../practices/microsoft-agent-framework.md) (tool) · Building a .NET or Python agent after Semantic Kernel or AutoGen, or hosting one on Foundry · updated 2026-11-14
 - [mistral-agents-sdk](../practices/mistral-agents-sdk.md) (tool) · Building a Python agent that runs locally, on your servers, or hosted by Mistral, with sessions that survive a crash · get: https://docs.mistral.ai/studio/agents/getting-started/quickstart · docs: https://docs.mistral.ai/studio/agents/overview · updated 2026-11-17
-- [openai-agents-sdk](../practices/openai-agents-sdk.md) (tool) · Choosing openai-agents (Python/JS) instead of owning the Responses API loop yourself · updated 2026-09-18
+- [openai-agents-sdk](../practices/openai-agents-sdk.md) (tool) · Choosing openai-agents (Python/JS) instead of owning the Responses API loop yourself · updated 2026-12-05
 - [pydantic-ai](../practices/pydantic-ai.md) (tool) · Building a typed Python agent with Pydantic AI, including MCP tools and approval gates · get: https://pydantic.dev/docs/ai/overview/install/ · docs: https://pydantic.dev/docs/ai/overview/ · updated 2026-11-24
 - [smolagents](../practices/smolagents.md) (tool) · Running a small Python agent that acts by writing code, or sandboxing that code off the host · updated 2026-11-15
 - [strands-agents](../practices/strands-agents.md) (tool) · Building a Python or TypeScript agent loop with Strands instead of Google ADK or a hand-rolled Bedrock loop · updated 2026-11-15

@@ -2227,7 +2227,7 @@
         "security"
       ],
       "status": "active",
-      "updated": "2026-08-25",
+      "updated": "2026-12-05",
       "when_to_use": "Choosing A2A message/stream vs webhook push for long tasks, or threat-modeling Agent Card pushNotifications",
       "related": [
         "a2a-agent-card-discovery",
@@ -2405,7 +2405,7 @@
         "reliability"
       ],
       "status": "active",
-      "updated": "2026-08-26",
+      "updated": "2026-12-05",
       "when_to_use": "Implementing or debugging a local MCP subprocess (npx/python/docker) whose stdout must stay JSON-RPC",
       "related": [
         "mcp-streamable-http-transport",
@@ -2710,7 +2710,7 @@
         "ux"
       ],
       "status": "active",
-      "updated": "2026-08-27",
+      "updated": "2026-12-05",
       "when_to_use": "Implementing A2A SendMessage results (Message vs Task) or continuing work after a terminal task",
       "related": [
         "a2a-streaming-async",
@@ -3119,7 +3119,7 @@
         "orchestration"
       ],
       "status": "active",
-      "updated": "2026-09-21",
+      "updated": "2026-12-05",
       "when_to_use": "Scripting the same Cursor agent from Python (local cwd or Cloud VM) instead of the CLI or editor",
       "related": [
         "cursor-cli-headless",
@@ -3189,14 +3189,19 @@
         "orchestration"
       ],
       "status": "active",
-      "updated": "2026-08-30",
+      "updated": "2026-12-05",
       "when_to_use": "Loading Skills on the Claude Messages API (/v1/skills, container) instead of SKILL.md on disk",
       "related": [
         "agent-skills-open-standard",
         "claude-agent-sdk",
         "malicious-skills-supply-chain",
         "skills-invocation-modes"
-      ]
+      ],
+      "links": {
+        "get": "https://platform.claude.com/login",
+        "docs": "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview",
+        "home": "https://platform.claude.com/"
+      }
     },
     {
       "id": "openai-computer-tool",
@@ -3324,7 +3329,7 @@
         "tools"
       ],
       "status": "active",
-      "updated": "2026-09-18",
+      "updated": "2026-12-05",
       "when_to_use": "Choosing openai-agents (Python/JS) instead of owning the Responses API loop yourself",
       "related": [
         "claude-agent-sdk",
@@ -3396,14 +3401,19 @@
         "discovery"
       ],
       "status": "active",
-      "updated": "2026-08-31",
+      "updated": "2026-12-05",
       "when_to_use": "Exposing a website’s catalog to agents via natural language instead of scraping HTML",
       "related": [
         "webmcp-browser-tools",
         "mcp-resources-vs-tools",
         "agent-to-agent-a2a-protocol",
         "a2a-vs-mcp"
-      ]
+      ],
+      "links": {
+        "get": "https://github.com/nlweb-ai/NLWeb",
+        "docs": "https://github.com/nlweb-ai/NLWeb/blob/main/docs/nlweb-rest-api.md",
+        "home": "https://github.com/nlweb-ai/NLWeb"
+      }
     },
     {
       "id": "openai-codex-sdk",
@@ -3419,7 +3429,7 @@
         "sandbox"
       ],
       "status": "active",
-      "updated": "2026-09-02",
+      "updated": "2026-12-05",
       "when_to_use": "Driving Codex CLI/app-server from TypeScript or Python instead of openai-agents or a raw Responses loop",
       "related": [
         "openai-agents-sdk",
@@ -3427,7 +3437,12 @@
         "cursor-sdk",
         "agent-code-sandboxing",
         "openai-codex-app-server"
-      ]
+      ],
+      "links": {
+        "get": "https://learn.chatgpt.com/docs/codex-sdk",
+        "docs": "https://learn.chatgpt.com/docs/codex-sdk",
+        "home": "https://learn.chatgpt.com/docs/codex-sdk"
+      }
     },
     {
       "id": "gemini-cli-acp",
@@ -3879,7 +3894,7 @@
         "orchestration"
       ],
       "status": "active",
-      "updated": "2026-09-03",
+      "updated": "2026-12-05",
       "when_to_use": "Connecting the Cursor GitHub App, or starting a Cloud Agent with @cursor / @cursoragent on an issue or PR",
       "related": [
         "cursor-slack-cloud-agents",
@@ -3888,7 +3903,11 @@
         "cursor-cloud-always-on",
         "prompt-injection-agent-defense",
         "cursor-gitlab-cloud-agents"
-      ]
+      ],
+      "links": {
+        "get": "https://docs.grok.com/build/agents-window/integrations/github",
+        "docs": "https://docs.grok.com/build/agents-window/integrations/github"
+      }
     },
     {
       "id": "cursor-cloud-agents-api",
@@ -3990,14 +4009,18 @@
         "orchestration"
       ],
       "status": "active",
-      "updated": "2026-09-03",
+      "updated": "2026-12-05",
       "when_to_use": "Wiring anthropics/claude-code-action so @claude (or a prompt) runs Claude Code inside GitHub Actions",
       "related": [
         "claude-code-hooks",
         "claude-agent-sdk",
         "cursor-github-cloud-agents",
         "cursor-automations"
-      ]
+      ],
+      "links": {
+        "get": "https://code.claude.com/docs/en/github-actions",
+        "docs": "https://code.claude.com/docs/en/github-actions"
+      }
     },
     {
       "id": "claude-code-subagents",
@@ -12089,7 +12112,7 @@
       "kind": "tool",
       "category": "agent-frameworks",
       "status": "active",
-      "updated": "2026-11-16",
+      "updated": "2026-12-05",
       "when_to_use": "Building a Python or TypeScript agent as an explicit graph that can pause, resume, and survive a crash",
       "related": [
         "haystack",
@@ -12101,7 +12124,8 @@
         "durable-agent-workflows",
         "langsmith-agent-server",
         "llamaindex-workflows",
-        "gemini-agent-runtime"
+        "gemini-agent-runtime",
+        "langsmith"
       ]
     },
     {
@@ -12218,7 +12242,8 @@
         "google-adk",
         "strands-agents",
         "claude-agent-sdk",
-        "agent-observability-otel"
+        "agent-observability-otel",
+        "langsmith"
       ]
     },
     {
@@ -12311,7 +12336,8 @@
         "malicious-skills-supply-chain",
         "hermes-agent",
         "openclaw-agent",
-        "pydantic-ai"
+        "pydantic-ai",
+        "letta"
       ]
     },
     {
@@ -12689,7 +12715,8 @@
         "agent-observability-otel",
         "langsmith-agent-server",
         "promptfoo",
-        "telemetry-redaction-genai"
+        "telemetry-redaction-genai",
+        "langsmith"
       ]
     },
     {
@@ -13430,7 +13457,8 @@
         "agent-memory-poisoning",
         "memory-wiki-vs-rag",
         "ollama",
-        "openrouter"
+        "openrouter",
+        "letta"
       ]
     },
     {
@@ -15634,7 +15662,8 @@
         "llamaparse-credit-tier-and-cache",
         "docling",
         "reducto",
-        "firecrawl"
+        "firecrawl",
+        "unstructured"
       ]
     },
     {
@@ -21130,6 +21159,152 @@
         "resend",
         "sendgrid",
         "postmark"
+      ]
+    },
+    {
+      "id": "unstructured",
+      "path": "practices/unstructured.md",
+      "title": "Unstructured Transform — prepaid document parsing",
+      "tags": [
+        "unstructured",
+        "documents",
+        "parse",
+        "mcp"
+      ],
+      "kind": "service",
+      "category": "documents",
+      "status": "active",
+      "updated": "2026-12-05",
+      "when_to_use": "Parsing local files on Unstructured Transform, where prepaid balance must cover the job estimate or the call fails",
+      "links": {
+        "get": "https://transform.unstructured.io/",
+        "docs": "https://docs.unstructured.io/transform/billing",
+        "home": "https://unstructured.io/pricing"
+      },
+      "related": [
+        "unstructured-balance-and-page",
+        "llamaparse",
+        "reducto",
+        "docling",
+        "mistral-ocr"
+      ]
+    },
+    {
+      "id": "unstructured-balance-and-page",
+      "path": "failure-modes/unstructured-balance-and-page.md",
+      "title": "Unstructured refused the job, or a small file billed as many pages",
+      "tags": [
+        "unstructured",
+        "documents",
+        "billing",
+        "mcp"
+      ],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-05",
+      "when_to_use": "A Transform call failed before a job existed, or a non-PDF file cost more pages than it has sheets",
+      "related": [
+        "unstructured",
+        "llamaparse",
+        "reducto",
+        "docling"
+      ]
+    },
+    {
+      "id": "letta",
+      "path": "practices/letta.md",
+      "title": "Letta — hosted stateful agents and memory",
+      "tags": [
+        "letta",
+        "memory",
+        "mcp",
+        "sandbox"
+      ],
+      "kind": "service",
+      "category": "agent-memory",
+      "status": "active",
+      "updated": "2026-12-05",
+      "when_to_use": "Hosting stateful Letta agents with a cloud sandbox and in-context memory, separate from the Letta Code CLI",
+      "links": {
+        "get": "https://app.letta.com/signup",
+        "docs": "https://docs.letta.com/pricing",
+        "home": "https://docs.letta.com/platform/hosted-mcp"
+      },
+      "related": [
+        "letta-agent-cap-and-mcp",
+        "letta-code",
+        "mem0",
+        "zep"
+      ]
+    },
+    {
+      "id": "letta-agent-cap-and-mcp",
+      "path": "failure-modes/letta-agent-cap-and-mcp.md",
+      "title": "Letta hit the agent cap, kept billing a sandbox, or ran tools with no approval",
+      "tags": [
+        "letta",
+        "memory",
+        "billing",
+        "mcp"
+      ],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-05",
+      "when_to_use": "Letta refused another agent, a cloud sandbox kept spending credits, or a hosted MCP message ran tools without a prompt",
+      "related": [
+        "letta",
+        "letta-code",
+        "mem0",
+        "zep"
+      ]
+    },
+    {
+      "id": "langsmith",
+      "path": "practices/langsmith.md",
+      "title": "LangSmith — traces, retention, and evals",
+      "tags": [
+        "langsmith",
+        "observability",
+        "tracing",
+        "evals"
+      ],
+      "kind": "service",
+      "category": "llm-observability-evals",
+      "status": "active",
+      "updated": "2026-12-05",
+      "when_to_use": "Tracing LangSmith runs, where a Developer org with no card returns 429 after 5,000 traces in a month",
+      "links": {
+        "get": "https://smith.langchain.com/",
+        "docs": "https://docs.langchain.com/langsmith/usage-and-billing",
+        "home": "https://www.langchain.com/pricing"
+      },
+      "related": [
+        "langsmith-trace-tier-and-cap",
+        "langsmith-agent-server",
+        "langfuse",
+        "langgraph",
+        "logfire"
+      ]
+    },
+    {
+      "id": "langsmith-trace-tier-and-cap",
+      "path": "failure-modes/langsmith-trace-tier-and-cap.md",
+      "title": "LangSmith traces vanished after two weeks, or ingest returned 429",
+      "tags": [
+        "langsmith",
+        "tracing",
+        "billing",
+        "retention"
+      ],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-05",
+      "when_to_use": "A LangSmith trace disappeared after 14 days, feedback made the bill jump, or ingest returned 429 at 5,000 traces",
+      "related": [
+        "langsmith",
+        "langsmith-agent-server",
+        "langfuse",
+        "langgraph"
       ]
     }
   ]

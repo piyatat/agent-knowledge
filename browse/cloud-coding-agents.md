@@ -8,7 +8,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 
 ## Claude Code
 
-- [claude-code-github-action](../practices/claude-code-github-action.md) (tool) · Wiring anthropics/claude-code-action so @claude (or a prompt) runs Claude Code inside GitHub Actions · updated 2026-09-03
+- [claude-code-github-action](../practices/claude-code-github-action.md) (tool) · Wiring anthropics/claude-code-action so @claude (or a prompt) runs Claude Code inside GitHub Actions · get: https://code.claude.com/docs/en/github-actions · docs: https://code.claude.com/docs/en/github-actions · updated 2026-12-05
 - [claude-code-on-the-web](../practices/claude-code-on-the-web.md) (service) · Starting or teleporting a claude.ai/code cloud session, or contrasting it with Remote Control · updated 2026-11-04
 - [claude-code-routines](../practices/claude-code-routines.md) (service) · Creating a /schedule cloud routine, or choosing routines vs Desktop scheduled tasks vs /loop · get: https://code.claude.com/docs/en/setup · docs: https://code.claude.com/docs/en/routines · updated 2026-11-21
 - [claude-code-self-hosted](../practices/claude-code-self-hosted.md) (service) · Running Claude Code cloud sessions on your hosts instead of Anthropic-managed environments · pitfalls: [claude-managed-agents-self-hosted-gaps](../failure-modes/claude-managed-agents-self-hosted-gaps.md) · updated 2026-10-26
@@ -22,7 +22,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 - [cursor-bitbucket-cloud-agents](../practices/cursor-bitbucket-cloud-agents.md) (service) · Connecting Bitbucket Cloud to Cloud Agents/Bugbot, or enabling Bugbot on Bitbucket Data Center · updated 2026-09-16
 - [cursor-cloud-agents-api](../practices/cursor-cloud-agents-api.md) (service) · Launching Cloud Agents over HTTPS, or scripting saved environments via /v1/environments · updated 2026-10-25
 - [cursor-cloud-always-on](../practices/cursor-cloud-always-on.md) (service) · Designing always-on Cursor cloud agents that wake on PRs/Slack/cron or hold a long-lived objective · updated 2026-11-05
-- [cursor-github-cloud-agents](../practices/cursor-github-cloud-agents.md) (service) · Connecting the Cursor GitHub App, or starting a Cloud Agent with @cursor / @cursoragent on an issue or PR · updated 2026-09-03
+- [cursor-github-cloud-agents](../practices/cursor-github-cloud-agents.md) (service) · Connecting the Cursor GitHub App, or starting a Cloud Agent with @cursor / @cursoragent on an issue or PR · get: https://docs.grok.com/build/agents-window/integrations/github · docs: https://docs.grok.com/build/agents-window/integrations/github · updated 2026-12-05
 - [cursor-gitlab-cloud-agents](../practices/cursor-gitlab-cloud-agents.md) (service) · Connecting GitLab.com or self-hosted GitLab to Cursor Cloud Agents, Bugbot, or Automations · updated 2026-10-09
 - [cursor-grok-bot](../practices/cursor-grok-bot.md) (service) · Creating or governing Cursor Grok Bots (named teammates, shared computer, skills/routines) instead of a one-shot Cloud Agent · updated 2026-11-05
 - [cursor-jira](../practices/cursor-jira.md) (service) · Starting a Cloud Agent from a Jira work item, or contrasting Cursor Jira with Copilot-for-Jira · updated 2026-09-17

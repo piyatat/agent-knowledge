@@ -4265,4 +4265,41 @@ Sources consulted for initial seed (2026-08-06). Notes in this repo are summarie
 | OpenHands MCP settings | https://docs.openhands.dev/openhands/usage/settings/mcp-settings |
 | OpenHands in VS Code | https://docs.openhands.dev/openhands/usage/cli/ide/vscode |
 
+## Daily ingest 2026-12-05 (A2A, MCP stdio, LangSmith, Letta, Unstructured)
+
+| Topic | URL |
+| --- | --- |
+| A2A specification | https://a2a-protocol.org/latest/specification/ |
+| A2A streaming and async | https://a2a-protocol.org/latest/topics/streaming-and-async/ |
+| A2A life of a task | https://a2a-protocol.org/latest/topics/life-of-a-task/ |
+| MCP stdio transport | https://modelcontextprotocol.io/specification/2026-07-28/basic/transports/stdio |
+| MCP versioning | https://modelcontextprotocol.io/specification/2026-07-28/basic/versioning |
+| MCP logging | https://modelcontextprotocol.io/specification/2026-07-28/server/utilities/logging |
+| MCP transports overview | https://modelcontextprotocol.io/specification/2026-07-28/basic/transports |
+| Codex SDK | https://learn.chatgpt.com/docs/codex-sdk |
+| Claude Code GitHub Actions | https://code.claude.com/docs/en/github-actions |
+| Claude Console sign-in | https://platform.claude.com/login |
+| Agent Skills overview | https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview |
+| NLWeb repository | https://github.com/nlweb-ai/NLWeb |
+| NLWeb REST API | https://github.com/nlweb-ai/NLWeb/blob/main/docs/nlweb-rest-api.md |
+| Grok Build GitHub integration | https://docs.grok.com/build/agents-window/integrations/github |
+| Grok Build Python SDK | https://docs.grok.com/build/agents-window/sdk/python |
+| OpenAI Agents SDK | https://openai.github.io/openai-agents-python/ |
+| LangGraph quickstart | https://docs.langchain.com/oss/python/langgraph/quickstart |
+| Unstructured pricing | https://unstructured.io/pricing |
+| Unstructured Transform billing | https://docs.unstructured.io/transform/billing |
+| Unstructured Transform | https://transform.unstructured.io/ |
+| Unstructured Transform MCP | https://docs.unstructured.io/transform/get-started/overview |
+| Unstructured API keys | https://docs.unstructured.io/api-reference/troubleshooting/api-key-url |
+| Letta sign-up | https://app.letta.com/signup |
+| Letta pricing | https://docs.letta.com/pricing |
+| Hosted Letta MCP | https://docs.letta.com/platform/hosted-mcp |
+| Letta shared memory | https://docs.letta.com/v1-sdk/memory/shared-memory/index.md |
+| LangSmith pricing | https://www.langchain.com/pricing |
+| LangSmith usage and billing | https://docs.langchain.com/langsmith/usage-and-billing |
+| LangSmith billing | https://docs.langchain.com/langsmith/billing |
+| LangSmith account | https://docs.langchain.com/langsmith/admin |
+| LangSmith API keys | https://docs.langchain.com/langsmith/create-account-api-key |
+| LangSmith sign-up | https://smith.langchain.com/ |
+
 

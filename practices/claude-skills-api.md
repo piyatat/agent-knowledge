@@ -3,13 +3,13 @@ id: claude-skills-api
 title: Claude Skills API — GA container skills vs filesystem skills
 tags: [skills, sdk, api, orchestration]
 status: active
-updated: 2026-08-30
+updated: 2026-12-05
 when_to_use: Loading Skills on the Claude Messages API (/v1/skills, container) instead of SKILL.md on disk
 ---
 
 ## Summary
 
-On **19 August 2026** Agent Skills and `/v1/skills` left beta on the Claude API: no `skills-2025-10-02` header is required (old header still works). API Skills are **not** the same surface as Claude Code filesystem skills or claude.ai uploads — they do not sync.
+On **19 August 2026** Agent Skills and `/v1/skills` left beta on the Claude API: no `skills-2025-10-02` header is required (old header still works). API Skills are **not** the same surface as Claude Code filesystem skills or claude.ai uploads — they do not sync. A Claude Console account starts at the platform sign-in page.
 
 ## Notes
 
@@ -21,7 +21,8 @@ On **19 August 2026** Agent Skills and `/v1/skills` left beta on the Claude API:
 
 ## Sources
 
-- [Agent Skills overview](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview) — accessed 2026-08-30
+- [Claude Console sign-in](https://platform.claude.com/login) — accessed 2026-12-05
+- [Agent Skills overview](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview) — accessed 2026-12-05
 - [Using Agent Skills with the API](https://platform.claude.com/docs/en/build-with-claude/skills-guide) — accessed 2026-08-30
 - [Claude Platform release notes](https://platform.claude.com/docs/en/release-notes/overview) — accessed 2026-08-30
 - [Extend agents with skills (Agent SDK)](https://code.claude.com/docs/en/agent-sdk/skills) — accessed 2026-08-30

@@ -4,13 +4,13 @@ title: LangGraph — checkpointed agent graphs
 kind: tool
 tags: [langgraph, sdk, orchestration, durability]
 status: active
-updated: 2026-11-16
+updated: 2026-12-05
 when_to_use: Building a Python or TypeScript agent as an explicit graph that can pause, resume, and survive a crash
 ---
 
 ## Summary
 
-**LangGraph** (MIT) is the LangChain library for an agent as a graph: nodes, conditional edges, and a checkpointer that snapshots state per `thread_id`. Install Python with `pip install -U langgraph` (it includes `langgraph-checkpoint`) or JavaScript with `@langchain/langgraph`. Model calls need that provider’s API key. It is the graph runtime, not Pydantic AI ([`pydantic-ai`](../practices/pydantic-ai.md)), Strands ([`strands-agents`](../practices/strands-agents.md)), or Mastra ([`mastra`](../practices/mastra.md)). Hosting is LangSmith Agent Server ([`langsmith-agent-server`](../practices/langsmith-agent-server.md)); that product checkpoints for you.
+**LangGraph** (MIT) is the LangChain library for an agent as a graph: nodes, conditional edges, and a checkpointer that snapshots state per `thread_id`. The Python package is `langgraph` (it includes `langgraph-checkpoint`). The JavaScript package is `@langchain/langgraph`. The quickstart pages are the install pages. Model calls need that provider’s API key. It is the graph runtime, not Pydantic AI ([`pydantic-ai`](../practices/pydantic-ai.md)), Strands ([`strands-agents`](../practices/strands-agents.md)), or Mastra ([`mastra`](../practices/mastra.md)). Hosting is LangSmith Agent Server ([`langsmith-agent-server`](../practices/langsmith-agent-server.md)); that product checkpoints for you. Tracing the runs is LangSmith ([`langsmith`](../practices/langsmith.md)).
 
 ## Notes
 
@@ -24,7 +24,7 @@ when_to_use: Building a Python or TypeScript agent as an explicit graph that can
 
 ## Sources
 
-- [LangGraph quickstart (Python)](https://docs.langchain.com/oss/python/langgraph/quickstart) — accessed 2026-11-15
+- [LangGraph quickstart (Python)](https://docs.langchain.com/oss/python/langgraph/quickstart) — accessed 2026-12-05
 - [LangGraph quickstart (JavaScript)](https://docs.langchain.com/oss/javascript/langgraph/quickstart) — accessed 2026-11-15
 - [Checkpointers](https://docs.langchain.com/oss/python/langgraph/checkpointers) — accessed 2026-11-15
 - [Interrupts](https://docs.langchain.com/oss/python/langgraph/interrupts) — accessed 2026-11-15

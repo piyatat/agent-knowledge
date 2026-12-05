@@ -6,11 +6,13 @@
 
 Each line: id (opens the note with sources) · when it fits · get (install or sign-up page) and docs, where known · pitfalls (failure-mode notes about this product) · date last updated. Deprecated entries are listed last, without a get link. Back to [all categories](../llms.txt).
 
+- [letta](../practices/letta.md) (service) · Hosting stateful Letta agents with a cloud sandbox and in-context memory, separate from the Letta Code CLI · get: https://app.letta.com/signup · docs: https://docs.letta.com/pricing · pitfalls: [letta-agent-cap-and-mcp](../failure-modes/letta-agent-cap-and-mcp.md) · updated 2026-12-05
 - [mem0](../practices/mem0.md) (service) · Giving an agent durable facts about a user across sessions without running your own vector store · get: https://app.mem0.ai/ · docs: https://docs.mem0.ai/platform/quickstart · pitfalls: [mem0-agent-accounts](../failure-modes/mem0-agent-accounts.md) · updated 2026-11-17
 - [zep](../practices/zep.md) (service) · Storing and retrieving a user’s facts across agent sessions, including a voice agent · get: https://app.getzep.com/ · docs: https://help.getzep.com/install-sdks · pitfalls: [zep-memory-as-instructions](../failure-modes/zep-memory-as-instructions.md) · updated 2026-11-26
 
 ## Related practices
 
+- [letta-agent-cap-and-mcp](../failure-modes/letta-agent-cap-and-mcp.md) · Letta refused another agent, a cloud sandbox kept spending credits, or a hosted MCP message ran tools without a prompt
 - [agent-memory-poisoning](../failure-modes/agent-memory-poisoning.md) · Agents write long-term memory (files, vectors, MEMORIES.md) from email, Slack, RAG docs, or untrusted tool output
 - [memory-wiki-vs-rag](../practices/memory-wiki-vs-rag.md) · Choosing how agents should remember project conventions, decisions, or large corpora across sessions
 - [qdrant-cloud-idle-keys](../failure-modes/qdrant-cloud-idle-keys.md) · A Qdrant Cloud cluster vanished after a quiet week, or the first request with a new database key is 403

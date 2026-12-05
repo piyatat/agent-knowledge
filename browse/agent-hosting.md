@@ -17,7 +17,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 - [cloudflare-agents](../practices/cloudflare-agents.md) (service) · Hosting a durable agent with SQLite state and schedules on Cloudflare · get: https://dash.cloudflare.com/sign-up · docs: https://developers.cloudflare.com/agents/ · pitfalls: [cloudflare-ai-gateway-billing](../failure-modes/cloudflare-ai-gateway-billing.md), [cloudflare-r2-ia-and-class-a](../failure-modes/cloudflare-r2-ia-and-class-a.md) · updated 2026-11-22
 - [foundry-agent-service](../practices/foundry-agent-service.md) (service) · Hosting a prompt or containerized agent on Azure without running your own loop · updated 2026-11-14
 - [gemini-agent-runtime](../practices/gemini-agent-runtime.md) (service) · Deploying an ADK, LangGraph, or containerized agent on Google Cloud without running the server yourself · updated 2026-11-16
-- [langsmith-agent-server](../practices/langsmith-agent-server.md) (service) · Hosting a LangGraph or other framework agent with durable threads, separate from LangSmith tracing · updated 2026-11-15
+- [langsmith-agent-server](../practices/langsmith-agent-server.md) (service) · Hosting a LangGraph or other framework agent with durable threads, separate from LangSmith tracing · pitfalls: [langsmith-trace-tier-and-cap](../failure-modes/langsmith-trace-tier-and-cap.md) · updated 2026-11-15
 
 ## Related practices
 
