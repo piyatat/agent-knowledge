@@ -3162,7 +3162,7 @@
       "path": "practices/claude-skills-api.md",
       "title": "Claude Skills API — GA container skills vs filesystem skills",
       "kind": "service",
-      "category": "agent-hosting",
+      "category": "agent-skills",
       "tags": [
         "skills",
         "sdk",
@@ -3561,7 +3561,7 @@
       "path": "practices/agentgateway-aaif.md",
       "title": "agentgateway — AAIF proxy for MCP, A2A, and LLM traffic",
       "kind": "service",
-      "category": "agent-hosting",
+      "category": "mcp-tooling",
       "tags": [
         "aaif",
         "mcp",
@@ -3766,7 +3766,7 @@
       "path": "practices/openai-codex-app-server.md",
       "title": "Codex App Server — JSON-RPC harness vs SDK vs MCP",
       "kind": "tool",
-      "category": "coding-agents",
+      "category": "agent-frameworks",
       "tags": [
         "openai",
         "sdk",
@@ -4062,7 +4062,7 @@
       "path": "practices/cursor-service-accounts.md",
       "title": "Cursor service accounts — Enterprise automation keys",
       "kind": "service",
-      "category": "cloud-coding-agents",
+      "category": "auth-identity",
       "tags": [
         "cursor",
         "identity",
@@ -5289,7 +5289,7 @@
       "path": "practices/gemini-cli-conductor.md",
       "title": "Gemini CLI Conductor — spec/plan tracks in-repo",
       "kind": "tool",
-      "category": "coding-agents",
+      "category": "agent-skills",
       "tags": [
         "gemini",
         "extensions",
@@ -6834,7 +6834,7 @@
       "path": "practices/github-copilot-hydrafusion.md",
       "title": "Copilot Fusion — Standard, High, and Max (was HydraFusion)",
       "kind": "service",
-      "category": "models-inference",
+      "category": "coding-agents",
       "tags": [
         "github",
         "routing",
@@ -7218,7 +7218,7 @@
       "path": "practices/cursor-ios.md",
       "title": "Cursor for iOS — cloud inbox and Remote Control",
       "kind": "tool",
-      "category": "coding-agents",
+      "category": "cloud-coding-agents",
       "tags": [
         "cursor",
         "ux",
@@ -7627,7 +7627,7 @@
         "rules",
         "orchestration"
       ],
-      "status": "active",
+      "status": "deprecated",
       "updated": "2026-10-04",
       "when_to_use": "Encountering leftover Continue config.yaml / .continue/rules, or deciding not to start new work on Continue",
       "related": [
@@ -7983,13 +7983,11 @@
         "mcp",
         "agents-md"
       ],
-      "status": "active",
+      "status": "deprecated",
       "updated": "2026-11-20",
       "when_to_use": "Deciding not to start a Jules task after the 2026-11-11 read-only cutoff, or exporting history before the 2026-12-31 shutdown",
       "links": {
-        "get": "https://jules.google/",
-        "docs": "https://jules.google/docs/",
-        "home": "https://jules.google/"
+        "docs": "https://jules.google/docs/"
       },
       "related": [
         "jules-read-only-turndown",
@@ -8781,7 +8779,7 @@
       "path": "practices/openai-docs-mcp.md",
       "title": "OpenAI Docs MCP — hosted developer-docs server",
       "kind": "service",
-      "category": "mcp-tooling",
+      "category": "web-data",
       "tags": [
         "openai",
         "mcp",
@@ -11449,7 +11447,7 @@
         "interoperability"
       ],
       "kind": "tool",
-      "category": "agent-frameworks",
+      "category": "agent-protocols",
       "status": "active",
       "updated": "2026-11-17",
       "when_to_use": "Calling an A2A agent from a shell, CI job, or coding harness without writing SDK code",
@@ -12467,7 +12465,7 @@
         "api"
       ],
       "kind": "service",
-      "category": "models-inference",
+      "category": "model-gateways",
       "status": "active",
       "updated": "2026-11-16",
       "when_to_use": "Routing an agent through many model providers with one OpenAI-compatible key, or failing over when a provider errors",
@@ -13017,7 +13015,7 @@
         "hooks"
       ],
       "kind": "tool",
-      "category": "secrets-security",
+      "category": "code-review",
       "status": "active",
       "updated": "2026-11-17",
       "when_to_use": "Scanning code and dependencies from Claude, Cursor, Codex, or Copilot with the local Snyk CLI",
@@ -13041,7 +13039,7 @@
         "orchestration"
       ],
       "kind": "tool",
-      "category": "agent-frameworks",
+      "category": "agent-protocols",
       "status": "active",
       "updated": "2026-11-17",
       "when_to_use": "Embedding an Agent2Agent client or server in Python instead of shelling out to the a2a CLI",
@@ -13974,7 +13972,7 @@
         "models"
       ],
       "kind": "service",
-      "category": "models-inference",
+      "category": "web-data",
       "status": "active",
       "updated": "2026-11-18",
       "when_to_use": "Giving an agent a cited web answer, or calling several model providers through one Perplexity key",
@@ -14074,7 +14072,7 @@
         "coding"
       ],
       "kind": "service",
-      "category": "models-inference",
+      "category": "model-gateways",
       "status": "active",
       "updated": "2026-11-18",
       "when_to_use": "Routing Claude Code, Codex, Cursor, or Copilot through Nexus Auto instead of one provider key",
@@ -14203,7 +14201,7 @@
         "coding"
       ],
       "kind": "service",
-      "category": "models-inference",
+      "category": "model-gateways",
       "status": "active",
       "updated": "2026-11-18",
       "when_to_use": "Driving Claude Code, Codex, OpenCode, or Pi through Together-hosted models instead of one provider key",
@@ -19656,7 +19654,7 @@
         "records"
       ],
       "kind": "service",
-      "category": "databases",
+      "category": "saas-integrations",
       "status": "active",
       "updated": "2026-11-27",
       "when_to_use": "Reading or updating records in an Airtable base, or letting an agent build tables and automations",

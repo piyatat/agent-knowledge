@@ -64,7 +64,7 @@
     {
       "slug": "models-inference",
       "title": "Models and inference APIs",
-      "description": "Model providers, inference hosts, local model servers and routing across them."
+      "description": "Model providers, inference hosts and local model servers. Routers and proxies across providers are in model-gateways."
     },
     {
       "slug": "model-gateways",

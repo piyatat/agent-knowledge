@@ -2,7 +2,7 @@
 id: continue-agents
 title: Continue — acquired by Cursor; leftover config.yaml
 tags: [continue, mcp, rules, orchestration]
-status: active
+status: deprecated
 updated: 2026-10-04
 when_to_use: Encountering leftover Continue config.yaml / .continue/rules, or deciding not to start new work on Continue
 ---

@@ -2,7 +2,7 @@
 id: google-jules
 title: Google Jules — read-only until the 2026-12-31 shutdown
 tags: [jules, google, mcp, agents-md]
-status: active
+status: deprecated
 updated: 2026-11-20
 when_to_use: Deciding not to start a Jules task after the 2026-11-11 read-only cutoff, or exporting history before the 2026-12-31 shutdown
 ---
