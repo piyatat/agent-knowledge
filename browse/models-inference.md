@@ -16,3 +16,12 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 - [replicate](../practices/replicate.md) (service) · Running a model published on Replicate, including a community model, from an agent or the Replicate MCP server · get: https://replicate.com/signin · docs: https://replicate.com/docs/reference/mcp · pitfalls: [replicate-credit-and-hour-retention](../failure-modes/replicate-credit-and-hour-retention.md) · updated 2026-11-26
 - [together-ai](../practices/together-ai.md) (service) · Calling open models from an agent through an OpenAI-compatible API, including tools and a US-only endpoint · get: https://api.together.ai/signin · docs: https://docs.together.ai/docs/quickstart · pitfalls: [together-link-beta-routing](../failure-modes/together-link-beta-routing.md), [together-prepaid-and-compat](../failure-modes/together-prepaid-and-compat.md) · updated 2026-11-18
 - [xai-api](../practices/xai-api.md) (service) · Calling Grok from an agent with an API key, including web search or a stateful Responses thread · get: https://console.x.ai · docs: https://docs.x.ai/developers/quickstart · pitfalls: [xai-responses-retention](../failure-modes/xai-responses-retention.md) · updated 2026-11-19
+
+## Related practices
+
+- [huggingface-inference-bill-to](../failure-modes/huggingface-inference-bill-to.md) · An Inference Providers call fails on a free token, bills the user, or ignores a Team credit pool
+- [openai-codex-model-providers](../practices/openai-codex-model-providers.md) · Setting model_provider in Codex config.toml, or routing Codex through Bedrock, Vertex AI, Ollama, or LM Studio
+- [cerebras-retired-model-ids](../failure-modes/cerebras-retired-model-ids.md) · A Cerebras model id from an old guide 404s, or reasoning_effort none still returns thinking tokens
+- [fal-credit-lock-and-concurrency](../failure-modes/fal-credit-lock-and-concurrency.md) · A fal request returned 429, the account locked, or an MCP run billed the wrong account
+- [replicate-credit-and-hour-retention](../failure-modes/replicate-credit-and-hour-retention.md) · A Replicate prediction returned 429, a failed run still cost money, or the output URL was gone an hour later
+- [vllm-api-key-gaps](../failure-modes/vllm-api-key-gaps.md) · A vLLM server has an API key set and is still callable without that key

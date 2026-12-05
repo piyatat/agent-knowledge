@@ -14,3 +14,13 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 - [incident-io](../practices/incident-io.md) (service) · Declaring an incident or paging on-call from an agent, or reading what is already open · get: https://incident.io/free-trial · docs: https://docs.incident.io/ai/remote-mcp · pitfalls: [incident-io-basic-plan-and-page](../failure-modes/incident-io-basic-plan-and-page.md) · updated 2026-11-27
 - [pagerduty](../practices/pagerduty.md) (service) · Reading who is on call or changing a PagerDuty incident from an agent, instead of only receiving a Cursor trigger · get: https://www.pagerduty.com/sign-up/ · docs: https://docs.pagerduty.com/ai-automation/advance/pagerduty-mcp-server · pitfalls: [pagerduty-free-plan-and-default-writes](../failure-modes/pagerduty-free-plan-and-default-writes.md) · updated 2026-11-27
 - [sentry](../practices/sentry.md) (service) · Capturing application errors and traces, or letting an agent search Sentry issues and call Seer · get: https://sentry.io/signup/ · docs: https://docs.sentry.io/ai/agent-setup/get-started/ · pitfalls: [sentry-quota-and-seer-billing](../failure-modes/sentry-quota-and-seer-billing.md) · updated 2026-11-23
+
+## Related practices
+
+- [axiom-unclaimed-org-and-query-cap](../failure-modes/axiom-unclaimed-org-and-query-cap.md) · An Axiom organization an agent created was deleted, a monitor never notified, or an APL query returned 429 or a short result
+- [checkly-hobby-cap-and-account](../failure-modes/checkly-hobby-cap-and-account.md) · Checkly checks stopped on a free account, a browser check returned 402, or an agent edited a different Checkly account
+- [grafana-cloud-sql-and-assistant](../failure-modes/grafana-cloud-sql-and-assistant.md) · A Grafana query changed rows, MCP lists no tools, a second stack never connects, or Assistant chats stop on the free plan
+- [honeycomb-intelligence-and-throttle](../failure-modes/honeycomb-intelligence-and-throttle.md) · Honeycomb MCP authenticates but lists no tools, a query misses older spans, or ingest accepts only one event in ten
+- [incident-io-basic-plan-and-page](../failure-modes/incident-io-basic-plan-and-page.md) · An incident.io agent could not connect, a write failed on a read-only session, or a page went out
+- [datadog-mcp-write-and-site](../failure-modes/datadog-mcp-write-and-site.md) · A Datadog MCP tool is missing, a write is hidden, or the client is pointed at the wrong site
+- [pagerduty-free-plan-and-default-writes](../failure-modes/pagerduty-free-plan-and-default-writes.md) · A PagerDuty agent could not connect on Free, or a default connection acknowledged an incident

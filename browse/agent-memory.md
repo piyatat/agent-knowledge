@@ -8,3 +8,12 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 
 - [mem0](../practices/mem0.md) (service) · Giving an agent durable facts about a user across sessions without running your own vector store · get: https://app.mem0.ai/ · docs: https://docs.mem0.ai/platform/quickstart · pitfalls: [mem0-agent-accounts](../failure-modes/mem0-agent-accounts.md) · updated 2026-11-17
 - [zep](../practices/zep.md) (service) · Storing and retrieving a user’s facts across agent sessions, including a voice agent · get: https://app.getzep.com/ · docs: https://help.getzep.com/install-sdks · pitfalls: [zep-memory-as-instructions](../failure-modes/zep-memory-as-instructions.md) · updated 2026-11-26
+
+## Related practices
+
+- [agent-memory-poisoning](../failure-modes/agent-memory-poisoning.md) · Agents write long-term memory (files, vectors, MEMORIES.md) from email, Slack, RAG docs, or untrusted tool output
+- [memory-wiki-vs-rag](../practices/memory-wiki-vs-rag.md) · Choosing how agents should remember project conventions, decisions, or large corpora across sessions
+- [qdrant-cloud-idle-keys](../failure-modes/qdrant-cloud-idle-keys.md) · A Qdrant Cloud cluster vanished after a quiet week, or the first request with a new database key is 403
+- [mem0-agent-accounts](../failure-modes/mem0-agent-accounts.md) · A coding agent offers to create a Mem0 account itself, or memories appear under a user nobody claimed
+- [neo4j-aura-pause-and-write-tool](../failure-modes/neo4j-aura-pause-and-write-tool.md) · An Aura Free instance rejected queries after a few idle days, or an agent’s Cypher wrote when the task was to read
+- [zep-memory-as-instructions](../failure-modes/zep-memory-as-instructions.md) · An agent inserts a Zep context block into the system or developer message, or a voice wrapper does that for you

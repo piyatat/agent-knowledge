@@ -13,3 +13,10 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 - [ap2-payments](../practices/ap2-payments.md) (protocol) · Authorizing an agent to buy from a merchant with signed checkout and payment mandates · updated 2026-11-15
 - [ucp-commerce](../practices/ucp-commerce.md) (protocol) · Letting an agent discover a merchant and check out over UCP instead of scraping a storefront · updated 2026-11-15
 - [x402-payments](../practices/x402-payments.md) (protocol) · Letting an agent pay for an HTTP, MCP, or A2A resource with the x402 payment-required flow · updated 2026-11-15
+
+## Related practices
+
+- [orb-test-key-and-grace](../failure-modes/orb-test-key-and-grace.md) · Orb usage is missing from an invoice, a test key changed the wrong account, or an agent granted credits it should only have read
+- [paddle-sandbox-key-and-live-writes](../failure-modes/paddle-sandbox-key-and-live-writes.md) · A Paddle MCP call returned an auth error, a sandbox test moved a live catalog, or an agent could read prices and could not change them
+- [stripe-mcp-key-and-confirmation](../failure-modes/stripe-mcp-key-and-confirmation.md) · Stripe MCP returns 401, an OAuth session dies after two weeks, or a refund never finishes
+- [polar-live-mcp-and-refund-fees](../failure-modes/polar-live-mcp-and-refund-fees.md) · A Polar test charge moved real money, a refund left the fee, or an agent-created organization disappeared before anyone claimed it

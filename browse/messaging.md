@@ -15,3 +15,13 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 - [sendgrid](../practices/sendgrid.md) (service) · Sending transactional email from a Twilio account after a sender is verified · get: https://signup.sendgrid.com/ · docs: https://www.twilio.com/docs/sendgrid/ui/account-and-settings/upgrading-your-plan · pitfalls: [sendgrid-trial-stop-and-full-key](../failure-modes/sendgrid-trial-stop-and-full-key.md) · updated 2026-11-27
 - [svix](../practices/svix.md) (service) · Sending webhooks to your customers, or letting an agent debug Svix deliveries and ingest · get: https://dashboard.svix.com/signup · docs: https://docs.svix.com/ai/dashboard-mcp · pitfalls: [svix-idempotency-and-disable](../failure-modes/svix-idempotency-and-disable.md) · updated 2026-11-25
 - [twilio](../practices/twilio.md) (service) · Sending an SMS or WhatsApp message, placing a call, or checking a phone number from an app · get: https://www.twilio.com/try-twilio · docs: https://www.twilio.com/docs/ai/mcp · pitfalls: [twilio-trial-and-docs-mcp](../failure-modes/twilio-trial-and-docs-mcp.md) · updated 2026-11-27
+
+## Related practices
+
+- [sendgrid-trial-stop-and-full-key](../failure-modes/sendgrid-trial-stop-and-full-key.md) · SendGrid API sends stopped after a trial, sandbox returned 200 and nothing arrived, or a key could change the account
+- [customer-io-trial-and-live-write](../failure-modes/customer-io-trial-and-live-write.md) · A Customer.io trial or new Essentials account dropped mail, or an agent published a live campaign
+- [knock-sandbox-and-service-token](../failure-modes/knock-sandbox-and-service-token.md) · A Knock agent edited the live workflow, a test send appeared on the bill, or in-app messages could not be sandboxed
+- [postmark-approval-and-sandbox-quota](../failure-modes/postmark-approval-and-sandbox-quota.md) · Postmark refused a recipient, a test send used the monthly allowance, or a bulk broadcast returned error 14
+- [hookdeck-developer-lock-and-mcp-write](../failure-modes/hookdeck-developer-lock-and-mcp-write.md) · Hookdeck stopped showing the dashboard, a paused connection dropped events, or an agent retried or edited a live connection
+- [loops-send-quota-and-test-inbox](../failure-modes/loops-send-quota-and-test-inbox.md) · A Loops transactional call returned success but no mail arrived, a campaign skipped new contacts, or MCP could not sign in
+- [twilio-trial-and-docs-mcp](../failure-modes/twilio-trial-and-docs-mcp.md) · A Twilio SMS to a real user failed on a new account, US 10DLC will not register, or an agent treated the Twilio MCP server as permission to send

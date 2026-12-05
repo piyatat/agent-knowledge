@@ -13,3 +13,10 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 - [linear-mcp](../practices/linear-mcp.md) (service) · Reading or updating Linear issues, projects, and documents from a coding agent · get: https://linear.app/signup · docs: https://linear.app/docs/mcp · pitfalls: [linear-mcp-token-and-readonly](../failure-modes/linear-mcp-token-and-readonly.md) · updated 2026-11-22
 - [notion-mcp](../practices/notion-mcp.md) (service) · Giving a coding agent Notion pages and databases through Notion's hosted MCP server · get: https://www.notion.com/signup · docs: https://developers.notion.com/guides/mcp/get-started-with-mcp · pitfalls: [notion-mcp-plan-and-rate-limit](../failure-modes/notion-mcp-plan-and-rate-limit.md) · updated 2026-11-21
 - [sanity](../practices/sanity.md) (service) · Editing structured content in a Sanity dataset, or letting an agent query and publish documents · get: https://www.sanity.io/get-started · docs: https://www.sanity.io/docs/ai/mcp-server · pitfalls: [sanity-mcp-writes-and-public-dataset](../failure-modes/sanity-mcp-writes-and-public-dataset.md) · updated 2026-11-25
+
+## Related practices
+
+- [hubspot-search-cap-and-mcp-confirm](../failure-modes/hubspot-search-cap-and-mcp-confirm.md) · A HubSpot search returned 400 past the first pages, a 429 arrived under the daily cap, or an MCP write never landed
+- [airtable-api-grace-and-mcp-write](../failure-modes/airtable-api-grace-and-mcp-write.md) · Airtable API calls returned 429, a base stopped accepting records, or an agent changed schema
+- [intercom-region-and-operator-apply](../failure-modes/intercom-region-and-operator-apply.md) · Intercom MCP connected and returned nothing, a note reopened a conversation, or Fin Operator published a change
+- [sanity-mcp-writes-and-public-dataset](../failure-modes/sanity-mcp-writes-and-public-dataset.md) · A Sanity agent published a draft, opened a dataset to the public, or a read-only content call returned 403

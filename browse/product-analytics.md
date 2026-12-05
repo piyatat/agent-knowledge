@@ -13,3 +13,13 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 - [posthog](../practices/posthog.md) (service) · Querying product analytics, feature flags, or errors in PostHog, or letting an agent change them · get: https://us.posthog.com/signup · docs: https://posthog.com/docs/model-context-protocol · pitfalls: [posthog-mcp-quota-and-pin](../failure-modes/posthog-mcp-quota-and-pin.md) · updated 2026-11-27
 - [statsig](../practices/statsig.md) (service) · Checking or changing Statsig feature gates and experiments, or letting an agent use the console · get: https://console.statsig.com/sign_up · docs: https://docs.statsig.com/integrations/mcp/overview · pitfalls: [statsig-mcp-confirm-and-meter](../failure-modes/statsig-mcp-confirm-and-meter.md) · updated 2026-11-26
 - [unleash](../practices/unleash.md) (service) · Evaluating feature flags inside the app from a polled Unleash configuration, or letting an agent change those flags · get: https://auth.app.getunleash.io/sign-up · docs: https://docs.getunleash.io/integrate/mcp · pitfalls: [unleash-change-request-and-oss-cap](../failure-modes/unleash-change-request-and-oss-cap.md) · updated 2026-11-26
+
+## Related practices
+
+- [growthbook-mcp-write-passthrough](../failure-modes/growthbook-mcp-write-passthrough.md) · A GrowthBook agent deleted a flag, a skill workflow was skipped, or managed-warehouse events stopped at the free allowance
+- [launchdarkly-mcp-writes-and-token](../failure-modes/launchdarkly-mcp-writes-and-token.md) · A LaunchDarkly agent turned a flag on, a hosted MCP call returned 401 with an API token, or an old tool name failed after reconnecting
+- [mixpanel-free-pause-and-region](../failure-modes/mixpanel-free-pause-and-region.md) · A Mixpanel report stopped, MCP hit the wrong region, or a service account wrote Lexicon data
+- [unleash-change-request-and-oss-cap](../failure-modes/unleash-change-request-and-oss-cap.md) · An Unleash flag did not match what the agent reported, a release was refused, or Open Source rejected a second project
+- [amplitude-free-block-and-region](../failure-modes/amplitude-free-block-and-region.md) · An Amplitude chart is missing events, MCP signed into the wrong region, or a free org lost its charts
+- [posthog-mcp-quota-and-pin](../failure-modes/posthog-mcp-quota-and-pin.md) · A PostHog MCP call returns 429, a flag serves the quota default, or a write lands in the wrong project
+- [statsig-mcp-confirm-and-meter](../failure-modes/statsig-mcp-confirm-and-meter.md) · A Statsig MCP update did nothing, a review approval did not ship, or Metric Lifts stopped on the free tier

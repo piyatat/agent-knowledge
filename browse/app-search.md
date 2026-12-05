@@ -11,3 +11,9 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 - [meilisearch-cloud](../practices/meilisearch-cloud.md) (service) · Hosting typo-tolerant catalog search, or letting an agent search a Meilisearch project over MCP · get: https://cloud.meilisearch.com/register · docs: https://www.meilisearch.com/docs/getting_started/integrations/mcp · pitfalls: [meilisearch-mcp-key-and-samples](../failure-modes/meilisearch-mcp-key-and-samples.md) · updated 2026-11-24
 - [sourcegraph](../practices/sourcegraph.md) (service) · Letting a coding agent search and navigate a private multi-repo codebase through Sourcegraph MCP · get: https://sourcegraph.com/contact · docs: https://sourcegraph.com/docs/api/mcp · pitfalls: [sourcegraph-mcp-default-tools](../failure-modes/sourcegraph-mcp-default-tools.md) · updated 2026-11-17
 - [typesense-cloud](../practices/typesense-cloud.md) (service) · Hosting a product or content catalog on a dedicated search cluster, or letting an agent create that cluster and index it · get: https://cloud.typesense.org/signup · docs: https://typesense.org/docs/guide/typesense-cloud/mcp-server.html · pitfalls: [typesense-free-tier-and-mcp](../failure-modes/typesense-free-tier-and-mcp.md) · updated 2026-11-24
+
+## Related practices
+
+- [elastic-trial-and-mcp-write](../failure-modes/elastic-trial-and-mcp-write.md) · An Elastic Cloud trial stopped the project, search billed while idle, or an agent called a write API
+- [meilisearch-mcp-key-and-samples](../failure-modes/meilisearch-mcp-key-and-samples.md) · Meilisearch MCP returns feature_not_enabled or a permission error, a long query misses words, or sample documents include private fields
+- [typesense-free-tier-and-mcp](../failure-modes/typesense-free-tier-and-mcp.md) · A Typesense Cloud cluster was deleted, the free hours ran out, or an agent resized, imported, or terminated a cluster

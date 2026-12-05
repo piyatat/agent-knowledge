@@ -6,18 +6,40 @@
 
 Each line: id (opens the note with sources) · when it fits · get (install or sign-up page) and docs, where known · pitfalls (failure-mode notes about this product) · date last updated. Deprecated entries are listed last, without a get link. Back to [all categories](../llms.txt).
 
+## Claude Code
+
 - [claude-code-jetbrains](../practices/claude-code-jetbrains.md) (tool) · Installing Claude Code in IntelliJ/PyCharm/WebStorm, or allowlisting the hidden ide MCP tools · updated 2026-09-12
 - [claude-code-vscode](../practices/claude-code-vscode.md) (tool) · Installing Claude Code in VS Code/Cursor/Open VSX, or deciding extension panel vs terminal CLI · updated 2026-11-14
+
+## Cursor
+
 - [cursor-jetbrains-acp](../practices/cursor-jetbrains-acp.md) (tool) · Running Cursor’s agent inside IntelliJ/PyCharm/WebStorm instead of the Cursor editor · updated 2026-09-06
 - [cursor-xcode](../practices/cursor-xcode.md) (tool) · Letting Cursor’s agent build, test, or preview an Xcode project via Apple’s MCP tools · updated 2026-09-17
-- [gemini-code-assist](../practices/gemini-code-assist.md) (tool) · Using Gemini inside VS Code or IntelliJ, or migrating a consumer Code Assist account after the June 2026 cutoff · updated 2026-11-14
+
+## GitHub Copilot
+
 - [github-copilot-jetbrains](../practices/github-copilot-jetbrains.md) (tool) · Choosing Copilot’s JetBrains plugin, AI Assistant ACP agent, Copilot CLI in the IDE terminal, or JetBrains Air · updated 2026-11-03
 - [github-copilot-jetbrains-air](../practices/github-copilot-jetbrains-air.md) (tool) · Delegating Copilot tasks from JetBrains Air (IDE or Air Teams cloud) instead of the Copilot plugin, AI Assistant, or GitHub-hosted cloud sandbox · updated 2026-11-03
 - [github-copilot-visual-studio](../practices/github-copilot-visual-studio.md) (tool) · Using Copilot Agent/Plan/Ask in Visual Studio (2022 17.14+ or 2026), or contrasting it with VS Code Agent Host · updated 2026-10-23
 - [github-copilot-xcode-coding-assistant](../practices/github-copilot-xcode-coding-assistant.md) (tool) · Enabling GitHub Copilot in Xcode Settings → Intelligence, or choosing native coding assistant vs the Copilot for Xcode extension · updated 2026-11-04
 - [github-copilot-xcode-eclipse](../practices/github-copilot-xcode-eclipse.md) (tool) · Enabling Copilot agent/chat/MCP in Xcode or Eclipse, or checking which features those IDEs still lack vs VS Code · updated 2026-09-29
+
+## Other products
+
+- [gemini-code-assist](../practices/gemini-code-assist.md) (tool) · Using Gemini inside VS Code or IntelliJ, or migrating a consumer Code Assist account after the June 2026 cutoff · updated 2026-11-14
 - [jetbrains-ai-assistant](../practices/jetbrains-ai-assistant.md) (tool) · Choosing an agent inside a JetBrains IDE, or installing one from the ACP registry versus Junie or the Copilot plugin · updated 2026-11-14
 - [jetbrains-junie](../practices/jetbrains-junie.md) (tool) · Using Junie inside a JetBrains IDE (AI Chat or Junie tool window), or contrasting it with Cursor / Copilot / Claude in the same repo · updated 2026-09-22
 - [openai-codex-ide](../practices/openai-codex-ide.md) (tool) · Installing Codex beside the editor, choosing Agent Host vs the Codex extension, or local IDE chat vs Codex cloud handoff · updated 2026-09-28
 - [vscode-agent-harnesses](../practices/vscode-agent-harnesses.md) (tool) · Choosing a VS Code Session Target, migrating off the deprecated Local harness before February 2027, or starting a cloud sandbox session · updated 2026-11-11
 - [zed-external-agents](../practices/zed-external-agents.md) (tool) · Installing Claude/Codex/OpenCode/Cursor/Copilot in Zed via ACP, or deciding Zed Agent settings vs an External Agent · updated 2026-09-23
+
+## Related practices
+
+- [github-copilot-ide-agent](../practices/github-copilot-ide-agent.md) · Using Copilot Chat Agent/Plan/Ask in an IDE, choosing Agent Host vs cloud agent, or setting Assisted permissions
+- [claude-code-permissions](../practices/claude-code-permissions.md) · Writing Claude Code permission rules, fencing working-directory writes, or choosing defaultMode vs a PreToolUse hook
+- [cursor-acp-extensions](../practices/cursor-acp-extensions.md) · Embedding Cursor via agent acp in a custom IDE/client, or implementing cursor/* RPCs
+- [gemini-cli-acp](../practices/gemini-cli-acp.md) · Embedding Gemini CLI in an IDE via Agent Client Protocol, or comparing ACP agents (Cursor vs Gemini)
+- [github-copilot-custom-agents](../practices/github-copilot-custom-agents.md) · Authoring Copilot .agent.md profiles for CLI, cloud agent, or IDE chat, or scoping tools/MCP/hooks per persona
+- [github-copilot-mcp](../practices/github-copilot-mcp.md) · Adding MCP for Copilot cloud agent / code review, or contrasting it with Copilot CLI MCP
+- [github-copilot-sandbox](../practices/github-copilot-sandbox.md) · Enabling Copilot CLI /sandbox, copilot --cloud, Copilot-app local sandboxing, or VS Code Agent Host MXC
+- [vscode-assisted-permissions](../practices/vscode-assisted-permissions.md) · Enabling chat.assistedPermissions, scoping Copilot-harness Allow Once to a host/command/path, or contrasting JetBrains assisted approvals

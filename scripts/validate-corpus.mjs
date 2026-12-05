@@ -227,6 +227,12 @@ for (const entry of entries) {
   } else if ("category" in entry) {
     fail(`Manifest entry ${entry.id}: category is only for tool, service and protocol entries`);
   }
+  if ("product" in entry) {
+    if (!isDirectory) fail(`Manifest entry ${entry.id}: product is only for tool, service and protocol entries`);
+    else if (typeof entry.product !== "string" || !/^[\w .&+-]{2,40}$/.test(entry.product)) {
+      fail(`Manifest entry ${entry.id}: product must be a short plain name such as "Claude Code"`);
+    }
+  }
   if (!SLUG.test(entry.id)) fail(`Manifest entry id "${entry.id}" must be lowercase kebab-case`);
   if ("status" in entry && !STATUSES.has(entry.status)) {
     fail(`Manifest entry ${entry.id}: status must be one of ${[...STATUSES].join(", ")} (got "${entry.status}")`);

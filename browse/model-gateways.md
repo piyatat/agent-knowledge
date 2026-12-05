@@ -14,3 +14,12 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 - [portkey](../practices/portkey.md) (service) · Routing an agent's model calls through one gateway with fallbacks, budgets, and a shared MCP front door · get: https://app.portkey.ai/ · docs: https://portkey.ai/docs/product/ai-gateway · updated 2026-11-17
 - [together-link](../practices/together-link.md) (service) · Driving Claude Code, Codex, OpenCode, or Pi through Together-hosted models instead of one provider key · get: https://docs.together.ai/docs/togetherlink · docs: https://docs.together.ai/docs/togetherlink · pitfalls: [together-link-beta-routing](../failure-modes/together-link-beta-routing.md), [together-prepaid-and-compat](../failure-modes/together-prepaid-and-compat.md) · updated 2026-11-18
 - [vercel-ai-gateway](../practices/vercel-ai-gateway.md) (service) · Routing an agent's model calls through Vercel with one key, budgets, and provider failover · get: https://vercel.com/signup · docs: https://vercel.com/docs/ai-gateway · pitfalls: [vercel-ai-gateway-credits](../failure-modes/vercel-ai-gateway-credits.md) · updated 2026-11-18
+
+## Related practices
+
+- [agent-model-routing-fallback](../practices/agent-model-routing-fallback.md) · Selecting primary vs fallback models when quality, latency, or provider errors demand it
+- [fireworks-nexus-auto-billing](../failure-modes/fireworks-nexus-auto-billing.md) · A Nexus Auto turn billed the wrong account, firerouter 404s, or a Fireworks platform key cannot connect a harness
+- [helicone-billing-order](../failure-modes/helicone-billing-order.md) · A Helicone gateway request is billed to the wrong account, or a 429 is not the provider rate limit you think it is
+- [openai-codex-model-providers](../practices/openai-codex-model-providers.md) · Setting model_provider in Codex config.toml, or routing Codex through Bedrock, Vertex AI, Ollama, or LM Studio
+- [together-prepaid-and-compat](../failure-modes/together-prepaid-and-compat.md) · A Together request 404s, bills past zero, or an OpenAI sample fails on the Together base URL
+- [vercel-ai-gateway-credits](../failure-modes/vercel-ai-gateway-credits.md) · A Vercel AI Gateway purchase, budget, or BYOK key does not cap spend the way you expect

@@ -12,3 +12,8 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 - [openapi](../practices/openapi.md) (protocol) · Reading or writing an OpenAPI document so a client matches the API’s schemas and security schemes · docs: https://spec.openapis.org/oas/v3.1.2.html · pitfalls: [openapi-31-null-and-oauth-flow](../failure-modes/openapi-31-null-and-oauth-flow.md) · updated 2026-12-05
 - [otlp](../practices/otlp.md) (protocol) · Sending traces, metrics, or logs from an agent to a collector with the OpenTelemetry Protocol · docs: https://opentelemetry.io/docs/specs/otlp/ · pitfalls: [otlp-partial-success-and-profiles-path](../failure-modes/otlp-partial-success-and-profiles-path.md) · updated 2026-11-27
 - [standard-webhooks](../practices/standard-webhooks.md) (protocol) · Verifying or sending webhooks with Standard Webhooks headers instead of a vendor-specific signature · docs: https://github.com/standard-webhooks/standard-webhooks/blob/main/spec/standard-webhooks.md · pitfalls: [standard-webhooks-reserialized-body](../failure-modes/standard-webhooks-reserialized-body.md) · updated 2026-11-22
+
+## Related practices
+
+- [cloudevents-binary-body-and-size](../failure-modes/cloudevents-binary-body-and-size.md) · An HTTP body parsed as a CloudEvent had no id or type, a duplicate was processed twice, or a large event was dropped
+- [openapi-31-null-and-oauth-flow](../failure-modes/openapi-31-null-and-oauth-flow.md) · A client rejected null for a field marked nullable, a format accepted the wrong JSON type, or an OpenAPI OAuth flow failed

@@ -10,3 +10,14 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 - [e2b-sandboxes](../practices/e2b-sandboxes.md) (service) · Running agent-generated code in an isolated Linux VM you can pause and resume · updated 2026-11-15
 - [modal-sandboxes](../practices/modal-sandboxes.md) (service) · Running agent-generated or user code in a Modal container that can burst CPU and memory · updated 2026-11-15
 - [vercel-sandbox](../practices/vercel-sandbox.md) (service) · Running untrusted or agent-generated code in a Vercel Firecracker microVM with Active CPU billing · get: https://vercel.com/signup · docs: https://vercel.com/docs/sandbox · pitfalls: [vercel-hobby-pause-and-mcp-write](../failure-modes/vercel-hobby-pause-and-mcp-write.md) · updated 2026-11-22
+
+## Related practices
+
+- [agent-code-sandboxing](../practices/agent-code-sandboxing.md) · Agents run shell, Python, or other LLM-generated code that must not escape the host
+- [infisical-mcp-returns-secrets](../failure-modes/infisical-mcp-returns-secrets.md) · An Infisical MCP tool returned secret values, a write tool was exposed, or an organization admin could not open an Agent Vault project
+- [agentcore-runtime-v2-billing](../failure-modes/agentcore-runtime-v2-billing.md) · An AgentCore session costs more than the model wait suggested, a V2 runtime never becomes ready, or a committed baseline bills while the agent is idle
+- [computer-use-containment](../practices/computer-use-containment.md) · Granting agents desktop, GUI, or browser control beyond scoped APIs
+- [cursor-self-hosted-integrations](../practices/cursor-self-hosted-integrations.md) · Running Cloud Agent tool execution on AWS Lambda, Daytona, E2B, Modal, Vercel, Cloudflare, Namespace, or Coder instead of a Cursor-managed VM
+- [fly-free-overage-and-mcp-grant](../failure-modes/fly-free-overage-and-mcp-grant.md) · Fly usage crossed the free allowance, a stopped Machine still costs money, or MCP refused a write
+- [openai-sandbox-agents](../practices/openai-sandbox-agents.md) · An openai-agents job needs a real filesystem, shell, mounts, or resumable workspace — not only a chat turn
+- [railway-free-sleep-and-mcp-token](../failure-modes/railway-free-sleep-and-mcp-token.md) · A Railway service slept or stopped, MCP rejected a token, or an agent deploy also billed model tokens

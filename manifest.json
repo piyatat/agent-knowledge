@@ -630,6 +630,7 @@
       "title": "A2A vs MCP vs ACP vs AHP — four different agent wires",
       "kind": "protocol",
       "category": "agent-protocols",
+      "product": "A2A",
       "tags": [
         "a2a",
         "mcp",
@@ -845,6 +846,7 @@
       "title": "MCP 2026 stateless core migration",
       "kind": "protocol",
       "category": "agent-protocols",
+      "product": "MCP",
       "tags": [
         "mcp",
         "stateless",
@@ -1089,6 +1091,7 @@
       "title": "MCP Streamable HTTP transport",
       "kind": "protocol",
       "category": "agent-protocols",
+      "product": "MCP",
       "tags": [
         "mcp",
         "transport",
@@ -1152,6 +1155,7 @@
       "title": "Using A2A for agent-to-agent delegation",
       "kind": "protocol",
       "category": "agent-protocols",
+      "product": "A2A",
       "tags": [
         "a2a",
         "orchestration",
@@ -1319,6 +1323,7 @@
       "title": "Cursor cloud agents — subscriptions, /goal, isolated subagents",
       "kind": "service",
       "category": "cloud-coding-agents",
+      "product": "Cursor",
       "tags": [
         "cursor",
         "orchestration",
@@ -1447,6 +1452,7 @@
       "title": "Cursor Automations — standing rules vs subscriptions",
       "kind": "service",
       "category": "cloud-coding-agents",
+      "product": "Cursor",
       "tags": [
         "cursor",
         "automations",
@@ -1482,6 +1488,7 @@
       "title": "Cursor Bugbot — PR review agent",
       "kind": "service",
       "category": "code-review",
+      "product": "Cursor",
       "tags": [
         "cursor",
         "review",
@@ -1671,6 +1678,7 @@
       "title": "A2A Agent Card discovery and well-known URIs",
       "kind": "protocol",
       "category": "agent-protocols",
+      "product": "A2A",
       "tags": [
         "a2a",
         "discovery",
@@ -1822,6 +1830,7 @@
       "title": "MCP 2026 roadmap — five priority areas",
       "kind": "protocol",
       "category": "agent-protocols",
+      "product": "MCP",
       "tags": [
         "mcp",
         "roadmap",
@@ -1954,6 +1963,7 @@
       "title": "Cursor CLI headless agent in scripts and CI",
       "kind": "tool",
       "category": "coding-agents",
+      "product": "Cursor",
       "tags": [
         "cursor",
         "cli",
@@ -2209,6 +2219,7 @@
       "title": "A2A streaming SSE vs push-notification webhooks",
       "kind": "protocol",
       "category": "agent-protocols",
+      "product": "A2A",
       "tags": [
         "a2a",
         "streaming",
@@ -2386,6 +2397,7 @@
       "title": "MCP stdio transport — stdout is protocol, stderr is logs",
       "kind": "protocol",
       "category": "agent-protocols",
+      "product": "MCP",
       "tags": [
         "mcp",
         "transport",
@@ -2664,6 +2676,7 @@
       "title": "Cloud Agents — managed VM vs My Machines vs Team Pools",
       "kind": "service",
       "category": "cloud-coding-agents",
+      "product": "Cursor",
       "tags": [
         "cursor",
         "ops",
@@ -2689,6 +2702,7 @@
       "title": "A2A Task vs Message, contextId, and artifacts",
       "kind": "protocol",
       "category": "agent-protocols",
+      "product": "A2A",
       "tags": [
         "a2a",
         "orchestration",
@@ -2711,6 +2725,7 @@
       "title": "A2A extensions — Agent Card URI, A2A-Extensions header",
       "kind": "protocol",
       "category": "agent-protocols",
+      "product": "A2A",
       "tags": [
         "a2a",
         "extensions",
@@ -2759,6 +2774,7 @@
       "title": "Cursor Origin — git forge for agents (early beta)",
       "kind": "service",
       "category": "hosting",
+      "product": "Cursor",
       "tags": [
         "cursor",
         "git",
@@ -2876,6 +2892,7 @@
       "title": "A2A protocol bindings — JSON-RPC, gRPC, HTTP+JSON, A2A-Version",
       "kind": "protocol",
       "category": "agent-protocols",
+      "product": "A2A",
       "tags": [
         "a2a",
         "transport",
@@ -2961,6 +2978,7 @@
       "title": "ACP — Agent Client Protocol (IDE ↔ coding agent)",
       "kind": "protocol",
       "category": "agent-protocols",
+      "product": "ACP",
       "tags": [
         "acp",
         "glossary",
@@ -3093,6 +3111,7 @@
       "title": "Cursor Python SDK — local and cloud Agent.create",
       "kind": "tool",
       "category": "agent-frameworks",
+      "product": "Cursor",
       "tags": [
         "cursor",
         "sdk",
@@ -3227,6 +3246,7 @@
       "title": "ACP v2 session and prompt lifecycle (draft)",
       "kind": "protocol",
       "category": "agent-protocols",
+      "product": "ACP",
       "tags": [
         "acp",
         "session",
@@ -3296,6 +3316,7 @@
       "title": "OpenAI Agents SDK — Agent + Runner vs Responses API",
       "kind": "tool",
       "category": "agent-frameworks",
+      "product": "OpenAI",
       "tags": [
         "sdk",
         "orchestration",
@@ -3390,6 +3411,7 @@
       "title": "OpenAI Codex SDK — coding threads vs Agents SDK",
       "kind": "tool",
       "category": "agent-frameworks",
+      "product": "OpenAI Codex",
       "tags": [
         "sdk",
         "openai",
@@ -3434,6 +3456,7 @@
       "title": "Claude Code plugins and marketplaces",
       "kind": "tool",
       "category": "agent-skills",
+      "product": "Claude Code",
       "tags": [
         "plugins",
         "skills",
@@ -3628,6 +3651,7 @@
       "title": "Cursor Slack — @cursor Cloud Agents vs subscriptions",
       "kind": "service",
       "category": "cloud-coding-agents",
+      "product": "Cursor",
       "tags": [
         "cursor",
         "slack",
@@ -3676,6 +3700,7 @@
       "title": "Cursor Team Pools — named routing, any-repo, hibernation",
       "kind": "service",
       "category": "cloud-coding-agents",
+      "product": "Cursor",
       "tags": [
         "cursor",
         "ops",
@@ -3742,6 +3767,7 @@
       "title": "Origin apps — marketplace, publish, and the Origin API",
       "kind": "service",
       "category": "hosting",
+      "product": "Cursor",
       "tags": [
         "cursor",
         "git",
@@ -3767,6 +3793,7 @@
       "title": "Codex App Server — JSON-RPC harness vs SDK vs MCP",
       "kind": "tool",
       "category": "agent-frameworks",
+      "product": "OpenAI Codex",
       "tags": [
         "openai",
         "sdk",
@@ -3812,6 +3839,7 @@
       "title": "Cursor Linear — @Cursor Cloud Agents vs automations",
       "kind": "service",
       "category": "cloud-coding-agents",
+      "product": "Cursor",
       "tags": [
         "cursor",
         "linear",
@@ -3838,6 +3866,7 @@
       "title": "Cursor GitHub — App install vs @cursor mentions",
       "kind": "service",
       "category": "cloud-coding-agents",
+      "product": "Cursor",
       "tags": [
         "cursor",
         "github",
@@ -3862,6 +3891,7 @@
       "title": "Cursor Cloud Agents API — durable agent plus runs",
       "kind": "service",
       "category": "cloud-coding-agents",
+      "product": "Cursor",
       "tags": [
         "cursor",
         "api",
@@ -3911,6 +3941,7 @@
       "title": "Claude Code hooks — settings.json lifecycle gates",
       "kind": "tool",
       "category": "coding-agents",
+      "product": "Claude Code",
       "tags": [
         "claude",
         "hooks",
@@ -3946,6 +3977,7 @@
       "title": "Claude Code GitHub Action — @claude in workflows",
       "kind": "tool",
       "category": "cloud-coding-agents",
+      "product": "Claude Code",
       "tags": [
         "claude",
         "github",
@@ -3968,6 +4000,7 @@
       "title": "Claude Code subagents — .claude/agents vs built-ins",
       "kind": "tool",
       "category": "coding-agents",
+      "product": "Claude Code",
       "tags": [
         "claude",
         "subagent",
@@ -4063,6 +4096,7 @@
       "title": "Cursor service accounts — Enterprise automation keys",
       "kind": "service",
       "category": "auth-identity",
+      "product": "Cursor",
       "tags": [
         "cursor",
         "identity",
@@ -4106,6 +4140,7 @@
       "title": "Codex Cloud environments — publish, secrets, and VPN",
       "kind": "service",
       "category": "cloud-coding-agents",
+      "product": "OpenAI Codex",
       "tags": [
         "openai",
         "sandbox",
@@ -4153,6 +4188,7 @@
       "title": "Codex GitHub Action — openai/codex-action@v1",
       "kind": "tool",
       "category": "cloud-coding-agents",
+      "product": "OpenAI Codex",
       "tags": [
         "openai",
         "github",
@@ -4175,6 +4211,7 @@
       "title": "GitHub Copilot cloud agent — Actions-hosted coding",
       "kind": "service",
       "category": "cloud-coding-agents",
+      "product": "GitHub Copilot",
       "tags": [
         "github",
         "orchestration",
@@ -4255,6 +4292,7 @@
       "title": "Claude Code headless — claude -p and --bare",
       "kind": "tool",
       "category": "coding-agents",
+      "product": "Claude Code",
       "tags": [
         "claude",
         "cli",
@@ -4383,6 +4421,7 @@
       "title": "GitHub Copilot CLI — terminal agent vs cloud coding agent",
       "kind": "tool",
       "category": "coding-agents",
+      "product": "GitHub Copilot",
       "tags": [
         "github",
         "cli",
@@ -4528,6 +4567,7 @@
       "title": "Gemini CLI extensions — gemini-extension.json packages",
       "kind": "tool",
       "category": "agent-skills",
+      "product": "Gemini CLI",
       "tags": [
         "gemini",
         "extensions",
@@ -4670,6 +4710,7 @@
       "title": "Cursor in JetBrains — ACP Registry agent",
       "kind": "tool",
       "category": "ide-integrations",
+      "product": "Cursor",
       "tags": [
         "cursor",
         "acp",
@@ -4830,6 +4871,7 @@
       "title": "GitHub Copilot code review — agentic PR comments",
       "kind": "service",
       "category": "code-review",
+      "product": "GitHub Copilot",
       "tags": [
         "github",
         "review",
@@ -4903,6 +4945,7 @@
       "title": "Cursor Agent browser — native MCP webview",
       "kind": "tool",
       "category": "browser-automation",
+      "product": "Cursor",
       "tags": [
         "cursor",
         "browser",
@@ -5008,6 +5051,7 @@
       "title": "Claude Code VS Code extension vs bundled CLI",
       "kind": "tool",
       "category": "ide-integrations",
+      "product": "Claude Code",
       "tags": [
         "claude",
         "ux",
@@ -5031,6 +5075,7 @@
       "title": "Codex /review — working-tree review without edits",
       "kind": "service",
       "category": "code-review",
+      "product": "OpenAI Codex",
       "tags": [
         "openai",
         "review",
@@ -5120,6 +5165,7 @@
       "title": "GitHub Copilot Spaces — curated grounded context",
       "kind": "service",
       "category": "cloud-coding-agents",
+      "product": "GitHub Copilot",
       "tags": [
         "github",
         "context",
@@ -5290,6 +5336,7 @@
       "title": "Gemini CLI Conductor — spec/plan tracks in-repo",
       "kind": "tool",
       "category": "agent-skills",
+      "product": "Gemini CLI",
       "tags": [
         "gemini",
         "extensions",
@@ -5408,6 +5455,7 @@
       "title": "Claude Code routines — cloud schedule, API, and GitHub triggers",
       "kind": "service",
       "category": "cloud-coding-agents",
+      "product": "Claude Code",
       "tags": [
         "claude",
         "automations",
@@ -5461,6 +5509,7 @@
       "title": "Claude Code in Slack — @Claude web sessions vs Claude Tag",
       "kind": "service",
       "category": "cloud-coding-agents",
+      "product": "Claude Code",
       "tags": [
         "claude",
         "slack",
@@ -5485,6 +5534,7 @@
       "title": "Claude Code Chrome — Claude in Chrome browser tools",
       "kind": "tool",
       "category": "browser-automation",
+      "product": "Claude Code",
       "tags": [
         "claude",
         "browser",
@@ -5510,6 +5560,7 @@
       "title": "Claude Code on the web — --cloud, --teleport, cloud sessions",
       "kind": "service",
       "category": "cloud-coding-agents",
+      "product": "Claude Code",
       "tags": [
         "claude",
         "hosting",
@@ -5601,6 +5652,7 @@
       "title": "Codex in Slack and Linear — @Codex cloud chats from chat/issues",
       "kind": "service",
       "category": "cloud-coding-agents",
+      "product": "OpenAI Codex",
       "tags": [
         "openai",
         "slack",
@@ -5669,6 +5721,7 @@
       "title": "Claude Code Desktop — Code tab vs CLI vs cloud",
       "kind": "tool",
       "category": "coding-agents",
+      "product": "Claude Code",
       "tags": [
         "claude",
         "ux",
@@ -5718,6 +5771,7 @@
       "title": "Claude Code review — /code-review, ultrareview, GitHub App",
       "kind": "service",
       "category": "code-review",
+      "product": "Claude Code",
       "tags": [
         "claude",
         "review",
@@ -5743,6 +5797,7 @@
       "title": "Claude Code in JetBrains — plugin plus hidden ide MCP",
       "kind": "tool",
       "category": "ide-integrations",
+      "product": "Claude Code",
       "tags": [
         "claude",
         "acp",
@@ -5789,6 +5844,7 @@
       "title": "Codex exec — non-interactive CLI and exec resume",
       "kind": "tool",
       "category": "coding-agents",
+      "product": "OpenAI Codex",
       "tags": [
         "openai",
         "cli",
@@ -6112,6 +6168,7 @@
       "title": "Copilot automations — personal vs shared cloud-agent workflows",
       "kind": "service",
       "category": "cloud-coding-agents",
+      "product": "GitHub Copilot",
       "tags": [
         "github",
         "automations",
@@ -6186,6 +6243,7 @@
       "title": "Copilot in JetBrains — plugin vs AI Assistant ACP vs CLI",
       "kind": "tool",
       "category": "ide-integrations",
+      "product": "GitHub Copilot",
       "tags": [
         "github",
         "acp",
@@ -6309,6 +6367,7 @@
       "title": "Codex GitLab — @codex review and cloud MR tasks",
       "kind": "service",
       "category": "cloud-coding-agents",
+      "product": "OpenAI Codex",
       "tags": [
         "openai",
         "gitlab",
@@ -6419,6 +6478,7 @@
       "title": "Codex Security plugin — scans, diffs, and Security Cloud",
       "kind": "service",
       "category": "code-review",
+      "product": "OpenAI Codex",
       "tags": [
         "openai",
         "plugins",
@@ -6442,6 +6502,7 @@
       "title": "Cursor GitLab — Cloud Agents and Bugbot (Premium+)",
       "kind": "service",
       "category": "cloud-coding-agents",
+      "product": "Cursor",
       "tags": [
         "cursor",
         "gitlab",
@@ -6465,6 +6526,7 @@
       "title": "Cursor Microsoft Teams — @Cursor Cloud Agents",
       "kind": "service",
       "category": "cloud-coding-agents",
+      "product": "Cursor",
       "tags": [
         "cursor",
         "automations",
@@ -6488,6 +6550,7 @@
       "title": "Cursor Bitbucket — Cloud vs Data Center identities",
       "kind": "service",
       "category": "cloud-coding-agents",
+      "product": "Cursor",
       "tags": [
         "cursor",
         "git",
@@ -6511,6 +6574,7 @@
       "title": "Cursor Azure DevOps — Cloud Agents and Bugbot (public beta)",
       "kind": "service",
       "category": "cloud-coding-agents",
+      "product": "Cursor",
       "tags": [
         "cursor",
         "git",
@@ -6534,6 +6598,7 @@
       "title": "Copilot cloud agent from Jira — assign, @mention, automation",
       "kind": "service",
       "category": "cloud-coding-agents",
+      "product": "GitHub Copilot",
       "tags": [
         "github",
         "automations",
@@ -6582,6 +6647,7 @@
       "title": "Cursor Grok Bot — named Bots on a shared cloud computer",
       "kind": "service",
       "category": "cloud-coding-agents",
+      "product": "Cursor",
       "tags": [
         "cursor",
         "computer-use",
@@ -6607,6 +6673,7 @@
       "title": "Cursor Jira — assign or @Cursor Cloud Agents",
       "kind": "service",
       "category": "cloud-coding-agents",
+      "product": "Cursor",
       "tags": [
         "cursor",
         "automations",
@@ -6630,6 +6697,7 @@
       "title": "Cursor in Notion — agents from specs and task boards",
       "kind": "service",
       "category": "cloud-coding-agents",
+      "product": "Cursor",
       "tags": [
         "cursor",
         "automations",
@@ -6653,6 +6721,7 @@
       "title": "Cursor + Xcode MCP bridge (xcrun mcpbridge)",
       "kind": "tool",
       "category": "ide-integrations",
+      "product": "Cursor",
       "tags": [
         "cursor",
         "mcp",
@@ -6719,6 +6788,7 @@
       "title": "ChatGPT Sites — hosted web apps from Codex/ChatGPT",
       "kind": "service",
       "category": "hosting",
+      "product": "OpenAI Codex",
       "tags": [
         "openai",
         "hosting",
@@ -6788,6 +6858,7 @@
       "title": "Claude Code self-hosted environments — org runners for cloud sessions",
       "kind": "service",
       "category": "cloud-coding-agents",
+      "product": "Claude Code",
       "tags": [
         "claude",
         "ops",
@@ -6835,6 +6906,7 @@
       "title": "Copilot Fusion — Standard, High, and Max (was HydraFusion)",
       "kind": "service",
       "category": "coding-agents",
+      "product": "GitHub Copilot",
       "tags": [
         "github",
         "routing",
@@ -6861,6 +6933,7 @@
       "title": "Cursor × Sentry — Seer handoff and Automation issue triggers",
       "kind": "service",
       "category": "cloud-coding-agents",
+      "product": "Cursor",
       "tags": [
         "cursor",
         "automations",
@@ -6891,6 +6964,7 @@
       "title": "Copilot × Sentry — Seer send-to-agent and Copilot-app canvas",
       "kind": "service",
       "category": "cloud-coding-agents",
+      "product": "GitHub Copilot",
       "tags": [
         "github",
         "automations",
@@ -6934,6 +7008,7 @@
       "title": "Cursor Automations — PagerDuty incident triggers",
       "kind": "service",
       "category": "cloud-coding-agents",
+      "product": "Cursor",
       "tags": [
         "cursor",
         "automations",
@@ -7068,6 +7143,7 @@
       "title": "Codex IDE extension — VS Code, Cursor, JetBrains, Xcode",
       "kind": "tool",
       "category": "ide-integrations",
+      "product": "OpenAI Codex",
       "tags": [
         "openai",
         "ux",
@@ -7219,6 +7295,7 @@
       "title": "Cursor for iOS — cloud inbox and Remote Control",
       "kind": "tool",
       "category": "cloud-coding-agents",
+      "product": "Cursor",
       "tags": [
         "cursor",
         "ux",
@@ -7382,6 +7459,7 @@
       "title": "Cursor TypeScript SDK — @cursor/sdk local and cloud",
       "kind": "tool",
       "category": "agent-frameworks",
+      "product": "Cursor",
       "tags": [
         "cursor",
         "sdk",
@@ -7454,6 +7532,7 @@
       "title": "JetBrains Junie — IDE coding agent in AI Chat",
       "kind": "tool",
       "category": "ide-integrations",
+      "product": "JetBrains Junie",
       "tags": [
         "jetbrains",
         "orchestration",
@@ -7479,6 +7558,7 @@
       "title": "Junie CLI — terminal agent, headless CI, ACP",
       "kind": "tool",
       "category": "coding-agents",
+      "product": "JetBrains Junie",
       "tags": [
         "jetbrains",
         "cli",
@@ -8123,6 +8203,7 @@
       "title": "Copilot cloud agent in Slack and Microsoft Teams",
       "kind": "service",
       "category": "cloud-coding-agents",
+      "product": "GitHub Copilot",
       "tags": [
         "github",
         "slack",
@@ -8318,6 +8399,7 @@
       "title": "Copilot in Xcode and Eclipse — agent mode vs VS Code",
       "kind": "tool",
       "category": "ide-integrations",
+      "product": "GitHub Copilot",
       "tags": [
         "github",
         "ux",
@@ -8342,6 +8424,7 @@
       "title": "Copilot in Visual Studio — Agent, Plan, and SDK chat",
       "kind": "tool",
       "category": "ide-integrations",
+      "product": "GitHub Copilot",
       "tags": [
         "github",
         "ux",
@@ -8552,6 +8635,7 @@
       "title": "GitHub Agentic Workflows — markdown compiled to Actions",
       "kind": "service",
       "category": "cloud-coding-agents",
+      "product": "GitHub",
       "tags": [
         "github",
         "automations",
@@ -8598,6 +8682,7 @@
       "title": "Copilot /fleet — parallel subagents vs coded workflows",
       "kind": "service",
       "category": "coding-agents",
+      "product": "GitHub Copilot",
       "tags": [
         "github",
         "orchestration",
@@ -8621,6 +8706,7 @@
       "title": "GitHub Spec Kit — spec-driven skills for any coding agent",
       "kind": "tool",
       "category": "agent-skills",
+      "product": "GitHub",
       "tags": [
         "github",
         "skills",
@@ -8780,6 +8866,7 @@
       "title": "OpenAI Docs MCP — hosted developer-docs server",
       "kind": "service",
       "category": "web-data",
+      "product": "OpenAI",
       "tags": [
         "openai",
         "mcp",
@@ -9358,6 +9445,7 @@
       "title": "GitHub AI Scan — PR diffs and on-demand repo backlog",
       "kind": "service",
       "category": "code-review",
+      "product": "GitHub",
       "tags": [
         "github",
         "security",
@@ -9380,6 +9468,7 @@
       "title": "GitHub agentic autofix — assign CodeQL alerts to Copilot",
       "kind": "service",
       "category": "code-review",
+      "product": "GitHub",
       "tags": [
         "github",
         "security",
@@ -9729,6 +9818,7 @@
       "title": "GitHub secret-detection classifier — alerts, push protection, Copilot review",
       "kind": "service",
       "category": "code-review",
+      "product": "GitHub",
       "tags": [
         "github",
         "security",
@@ -9772,6 +9862,7 @@
       "title": "Claude Managed Agents — hosted harness, sessions, vaults",
       "kind": "service",
       "category": "agent-hosting",
+      "product": "Claude Managed Agents",
       "tags": [
         "claude",
         "api",
@@ -9803,6 +9894,7 @@
       "title": "GitHub package firewall — npm proxy for agents and CI",
       "kind": "service",
       "category": "secrets-security",
+      "product": "GitHub",
       "tags": [
         "github",
         "security",
@@ -9891,6 +9983,7 @@
       "title": "Claude Managed Agents multiagent — workflows, subagents, advisor",
       "kind": "service",
       "category": "agent-hosting",
+      "product": "Claude Managed Agents",
       "tags": [
         "claude",
         "orchestration",
@@ -10120,6 +10213,7 @@
       "title": "Linear Loops — scheduled and event-triggered Linear Agent",
       "kind": "service",
       "category": "cloud-coding-agents",
+      "product": "Linear",
       "tags": [
         "linear",
         "automations",
@@ -10168,6 +10262,7 @@
       "title": "Cursor Agent SDK — agents as a versioned bot/ project",
       "kind": "tool",
       "category": "agent-frameworks",
+      "product": "Cursor",
       "tags": [
         "cursor",
         "sdk",
@@ -10453,6 +10548,7 @@
       "title": "GitHub Copilot app — desktop agent director",
       "kind": "tool",
       "category": "coding-agents",
+      "product": "GitHub Copilot",
       "tags": [
         "github",
         "ux",
@@ -10574,6 +10670,7 @@
       "title": "Copilot in JetBrains Air — ACP agent, local and Air Teams cloud",
       "kind": "tool",
       "category": "ide-integrations",
+      "product": "GitHub Copilot",
       "tags": [
         "github",
         "acp",
@@ -10643,6 +10740,7 @@
       "title": "Copilot in Xcode’s coding assistant — native Intelligence vs extension",
       "kind": "tool",
       "category": "ide-integrations",
+      "product": "GitHub Copilot",
       "tags": [
         "github",
         "ux",
@@ -10712,6 +10810,7 @@
       "title": "Cursor Cloud Agent Apps — hosted web apps with Postgres and Cursor auth",
       "kind": "service",
       "category": "hosting",
+      "product": "Cursor",
       "tags": [
         "cursor",
         "hosting",
@@ -11415,6 +11514,7 @@
       ],
       "kind": "tool",
       "category": "agent-frameworks",
+      "product": "GitHub Copilot",
       "status": "active",
       "updated": "2026-11-19",
       "when_to_use": "Embedding the Copilot harness in an app, including one runtime for many sessions, instead of spawning the CLI",
@@ -11448,6 +11548,7 @@
       ],
       "kind": "tool",
       "category": "agent-protocols",
+      "product": "A2A",
       "status": "active",
       "updated": "2026-11-17",
       "when_to_use": "Calling an A2A agent from a shell, CI job, or coding harness without writing SDK code",
@@ -11496,6 +11597,7 @@
       ],
       "kind": "tool",
       "category": "ide-integrations",
+      "product": "JetBrains",
       "status": "active",
       "updated": "2026-11-14",
       "when_to_use": "Choosing an agent inside a JetBrains IDE, or installing one from the ACP registry versus Junie or the Copilot plugin",
@@ -11544,6 +11646,7 @@
       ],
       "kind": "service",
       "category": "mcp-tooling",
+      "product": "MCP",
       "status": "active",
       "updated": "2026-11-14",
       "when_to_use": "Publishing or discovering a public MCP server's install metadata",
@@ -11567,6 +11670,7 @@
       ],
       "kind": "tool",
       "category": "coding-agents",
+      "product": "Augment",
       "status": "active",
       "updated": "2026-11-18",
       "when_to_use": "Running Augment's coding agent in a terminal, CI job, or ACP editor instead of Cosmos cloud",
@@ -11598,6 +11702,7 @@
       ],
       "kind": "service",
       "category": "cloud-coding-agents",
+      "product": "Augment",
       "status": "active",
       "updated": "2026-11-14",
       "when_to_use": "Waking an Augment agent on a PR, ticket, Slack message, or schedule in a cloud or self-hosted sandbox",
@@ -11622,6 +11727,7 @@
       ],
       "kind": "tool",
       "category": "coding-agents",
+      "product": "Mistral",
       "status": "active",
       "updated": "2026-11-14",
       "when_to_use": "Running Mistral's coding agent locally, in VS Code, over ACP, or as a GitHub sandbox session",
@@ -11790,6 +11896,7 @@
       ],
       "kind": "service",
       "category": "agent-hosting",
+      "product": "Cloudflare",
       "status": "active",
       "updated": "2026-11-22",
       "when_to_use": "Hosting a durable agent with SQLite state and schedules on Cloudflare",
@@ -11844,6 +11951,7 @@
       ],
       "kind": "service",
       "category": "sandboxes",
+      "product": "Vercel",
       "status": "active",
       "updated": "2026-11-22",
       "when_to_use": "Running untrusted or agent-generated code in a Vercel Firecracker microVM with Active CPU billing",
@@ -12222,6 +12330,7 @@
       ],
       "kind": "tool",
       "category": "mcp-tooling",
+      "product": "MCP",
       "status": "active",
       "updated": "2026-11-15",
       "when_to_use": "Debugging an MCP server from a shell, CI job, or browser, including tool lists and skill checks",
@@ -12441,6 +12550,7 @@
       ],
       "kind": "tool",
       "category": "agent-frameworks",
+      "product": "Vercel",
       "status": "active",
       "updated": "2026-11-16",
       "when_to_use": "Building a TypeScript tool-calling agent with the Vercel AI SDK instead of Mastra or LangGraph",
@@ -12514,6 +12624,7 @@
       ],
       "kind": "tool",
       "category": "mcp-tooling",
+      "product": "MCP",
       "status": "active",
       "updated": "2026-11-16",
       "when_to_use": "Implementing an MCP server or client with the official TypeScript or Python SDK instead of FastMCP",
@@ -12657,6 +12768,7 @@
       ],
       "kind": "service",
       "category": "mcp-tooling",
+      "product": "GitHub",
       "status": "active",
       "updated": "2026-11-16",
       "when_to_use": "Giving a coding agent GitHub issues, pull requests, and repository tools through GitHub's hosted MCP server",
@@ -13016,6 +13128,7 @@
       ],
       "kind": "tool",
       "category": "code-review",
+      "product": "Snyk",
       "status": "active",
       "updated": "2026-11-17",
       "when_to_use": "Scanning code and dependencies from Claude, Cursor, Codex, or Copilot with the local Snyk CLI",
@@ -13040,6 +13153,7 @@
       ],
       "kind": "tool",
       "category": "agent-protocols",
+      "product": "A2A",
       "status": "active",
       "updated": "2026-11-17",
       "when_to_use": "Embedding an Agent2Agent client or server in Python instead of shelling out to the a2a CLI",
@@ -13196,6 +13310,7 @@
       ],
       "kind": "tool",
       "category": "secrets-security",
+      "product": "Snyk",
       "status": "active",
       "updated": "2026-11-17",
       "when_to_use": "Inventorying local coding-agent MCP servers and skills for prompt injection before trusting them",
@@ -13400,6 +13515,7 @@
       ],
       "kind": "tool",
       "category": "agent-frameworks",
+      "product": "Mistral",
       "status": "active",
       "updated": "2026-11-17",
       "when_to_use": "Building a Python agent that runs locally, on your servers, or hosted by Mistral, with sessions that survive a crash",
@@ -13866,6 +13982,7 @@
       ],
       "kind": "service",
       "category": "model-gateways",
+      "product": "Vercel",
       "status": "active",
       "updated": "2026-11-18",
       "when_to_use": "Routing an agent's model calls through Vercel with one key, budgets, and provider failover",
@@ -13920,6 +14037,7 @@
       ],
       "kind": "service",
       "category": "model-gateways",
+      "product": "Cloudflare",
       "status": "active",
       "updated": "2026-11-18",
       "when_to_use": "Proxying Workers AI or a third-party model through Cloudflare with logs, cache, or one bill",
@@ -14148,6 +14266,7 @@
       ],
       "kind": "service",
       "category": "models-inference",
+      "product": "Together AI",
       "status": "active",
       "updated": "2026-11-18",
       "when_to_use": "Calling open models from an agent through an OpenAI-compatible API, including tools and a US-only endpoint",
@@ -14202,6 +14321,7 @@
       ],
       "kind": "service",
       "category": "model-gateways",
+      "product": "Together AI",
       "status": "active",
       "updated": "2026-11-18",
       "when_to_use": "Driving Claude Code, Codex, OpenCode, or Pi through Together-hosted models instead of one provider key",
@@ -14475,6 +14595,7 @@
       ],
       "kind": "service",
       "category": "workflows-queues",
+      "product": "Vercel",
       "status": "active",
       "updated": "2026-11-19",
       "when_to_use": "Running an agent loop on Vercel that must retry one step, wait for approval, and resume after a deploy",
@@ -14527,6 +14648,7 @@
       ],
       "kind": "service",
       "category": "workflows-queues",
+      "product": "Cloudflare",
       "status": "active",
       "updated": "2026-11-19",
       "when_to_use": "Running a multi-step agent on Workers that must retry a step and wait days for an approval event",
@@ -15567,6 +15689,7 @@
       ],
       "kind": "service",
       "category": "vector-retrieval",
+      "product": "Upstash",
       "status": "active",
       "updated": "2026-11-20",
       "when_to_use": "Storing agent embeddings in a serverless index that can scale to zero",
@@ -15916,6 +16039,7 @@
       ],
       "kind": "service",
       "category": "documents",
+      "product": "Mistral",
       "status": "active",
       "updated": "2026-11-21",
       "when_to_use": "Turning a PDF or scan into markdown with Mistral's hosted OCR instead of a local parser",
@@ -16327,6 +16451,7 @@
       ],
       "kind": "service",
       "category": "databases",
+      "product": "Upstash",
       "status": "active",
       "updated": "2026-11-23",
       "when_to_use": "Caching or rate-limiting with hosted Redis, or letting an agent run commands and change Upstash databases",
@@ -16428,6 +16553,7 @@
       ],
       "kind": "service",
       "category": "saas-integrations",
+      "product": "Linear",
       "status": "active",
       "updated": "2026-11-22",
       "when_to_use": "Reading or updating Linear issues, projects, and documents from a coding agent",
@@ -16820,6 +16946,7 @@
       ],
       "kind": "service",
       "category": "storage-media",
+      "product": "Cloudflare",
       "status": "active",
       "updated": "2026-12-05",
       "when_to_use": "Storing agent artifacts, uploads, or public files in object storage without an egress fee",
@@ -18036,6 +18163,7 @@
       ],
       "kind": "service",
       "category": "auth-identity",
+      "product": "Auth0",
       "status": "active",
       "updated": "2026-12-05",
       "when_to_use": "Adding Auth0 sign-in to an app, or letting an agent change that tenant through the Auth0 MCP server",
@@ -18666,6 +18794,7 @@
       ],
       "kind": "service",
       "category": "auth-identity",
+      "product": "Auth0",
       "status": "active",
       "updated": "2026-11-26",
       "when_to_use": "Checking whether a user can act on an object, instead of encoding those relationships in app code",
@@ -19604,6 +19733,7 @@
       ],
       "kind": "service",
       "category": "hosting",
+      "product": "Vercel",
       "status": "active",
       "updated": "2026-12-05",
       "when_to_use": "Deploying a web app on Vercel, or letting an agent inspect logs and publish a deployment",
@@ -20037,6 +20167,7 @@
       ],
       "kind": "service",
       "category": "storage-media",
+      "product": "AWS",
       "status": "active",
       "updated": "2026-12-05",
       "when_to_use": "Storing blobs in Amazon S3, or choosing S3 when the rest of the stack is already on AWS",
@@ -20216,6 +20347,7 @@
       ],
       "kind": "service",
       "category": "workflows-queues",
+      "product": "AWS",
       "status": "active",
       "updated": "2026-12-05",
       "when_to_use": "Decoupling AWS workers with a pull queue, or choosing SQS instead of an HTTP callback queue",
@@ -20267,6 +20399,7 @@
       ],
       "kind": "service",
       "category": "data-warehouses",
+      "product": "Google Cloud",
       "status": "active",
       "updated": "2026-12-04",
       "when_to_use": "Querying warehouse tables that already live in Google Cloud, or letting an agent run BigQuery SQL",
@@ -20364,6 +20497,7 @@
       ],
       "kind": "service",
       "category": "databases",
+      "product": "AWS",
       "status": "active",
       "updated": "2026-12-04",
       "when_to_use": "Storing key-value or document items on AWS, or choosing DynamoDB instead of a hosted document API",
@@ -20411,6 +20545,7 @@
       ],
       "kind": "service",
       "category": "workflows-queues",
+      "product": "Google Cloud",
       "status": "active",
       "updated": "2026-12-05",
       "when_to_use": "Fanning messages out to Google Cloud workers, or letting an agent publish and manage Pub/Sub topics",
@@ -20509,6 +20644,7 @@
       ],
       "kind": "service",
       "category": "storage-media",
+      "product": "Google Cloud",
       "status": "active",
       "updated": "2026-12-05",
       "when_to_use": "Storing blobs in Google Cloud, or letting an agent read and write a Cloud Storage bucket",
@@ -20676,6 +20812,7 @@
       ],
       "kind": "service",
       "category": "hosting",
+      "product": "AWS",
       "status": "active",
       "updated": "2026-12-05",
       "when_to_use": "Running a short event handler on AWS, or choosing Lambda instead of a container that stays warm",
@@ -20726,6 +20863,7 @@
       ],
       "kind": "service",
       "category": "hosting",
+      "product": "Google Cloud",
       "status": "active",
       "updated": "2026-12-05",
       "when_to_use": "Deploying a container or source archive that should scale to zero on Google Cloud",

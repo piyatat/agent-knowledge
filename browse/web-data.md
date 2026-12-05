@@ -15,3 +15,11 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 - [parallel-search](../practices/parallel-search.md) (service) · Giving an agent web excerpts, a page fetch, or a researched answer from Parallel · get: https://platform.parallel.ai · docs: https://docs.parallel.ai/search/search-quickstart · pitfalls: [parallel-search-default-mode](../failure-modes/parallel-search-default-mode.md) · updated 2026-11-20
 - [perplexity-agent-api](../practices/perplexity-agent-api.md) (service) · Giving an agent a cited web answer, or calling several model providers through one Perplexity key · get: https://console.perplexity.ai · docs: https://docs.perplexity.ai/docs/agent-api/quickstart · pitfalls: [perplexity-agent-search-opt-in](../failure-modes/perplexity-agent-search-opt-in.md) · updated 2026-11-18
 - [tavily](../practices/tavily.md) (service) · Giving an agent ranked web search and URL extracts, or a keyed crawl and research run · get: https://app.tavily.com/home · docs: https://docs.tavily.com/documentation/mcp · pitfalls: [tavily-mcp-keyless](../failure-modes/tavily-mcp-keyless.md) · updated 2026-11-17
+
+## Related practices
+
+- [prompt-injection-agent-defense](../failure-modes/prompt-injection-agent-defense.md) · Threat-modeling agents that read untrusted content or call powerful tools (shell, email, MCP)
+- [parallel-search-default-mode](../failure-modes/parallel-search-default-mode.md) · A Parallel search costs five times the fast rate, returns 422, or the EU host rejects the mode
+- [brave-search-prepaid-pause](../failure-modes/brave-search-prepaid-pause.md) · Brave Search starts rejecting calls after the credits run out, or a pay-per-request search returns 404 instead of 402
+- [perplexity-agent-search-opt-in](../failure-modes/perplexity-agent-search-opt-in.md) · A Perplexity Agent API answer has no citations, tools set to an empty list did not stop search, or signup credit is rejected
+- [apify-usage-block-and-actor-search](../failure-modes/apify-usage-block-and-actor-search.md) · An Apify Actor stopped for usage, search missed a Store Actor, or call-actor returned no rows

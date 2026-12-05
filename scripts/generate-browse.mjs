@@ -91,6 +91,41 @@ function entryLine(e) {
   return parts.join(" · ");
 }
 
+const knowledgeNotes = entries.filter((e) => (e.kind ?? "knowledge") === "knowledge");
+const RELATED_LIMIT = 8;
+
+// Knowledge notes linked (either direction) from at least two entries in the category,
+// so cross-cutting practices such as MCP OAuth are reachable from the browse page.
+function relatedNotes(list) {
+  const ids = new Set(list.map((e) => e.id));
+  const minLinks = list.length <= 4 ? 1 : 2;
+  return knowledgeNotes
+    .map((k) => {
+      const linked = new Set((k.related ?? []).filter((id) => ids.has(id)));
+      for (const e of list) if ((e.related ?? []).includes(k.id)) linked.add(e.id);
+      return [k, linked.size];
+    })
+    .filter(([k, n]) => n >= minLinks && k.status !== "deprecated")
+    .sort(([a, n], [b, m]) => m - n || byCodePoint(a.id, b.id))
+    .slice(0, RELATED_LIMIT)
+    .map(([k]) => `- ${mdLink(k.id, `../${k.path}`)} · ${(k.when_to_use ?? "").replace(/\s+/g, " ").trim()}`);
+}
+
+// Entries sharing a product (e.g. Claude Code hooks, headless, routines) are grouped under
+// one heading when at least two of them fall in the same category.
+function groupedLines(list) {
+  const counts = new Map();
+  for (const e of list) if (e.product) counts.set(e.product, (counts.get(e.product) ?? 0) + 1);
+  const groups = [...counts].filter(([, n]) => n >= 2).map(([name]) => name).sort(byCodePoint);
+  if (!groups.length) return list.map(entryLine);
+  const lines = [];
+  for (const name of groups) {
+    lines.push(`## ${name}`, "", ...list.filter((e) => e.product === name).map(entryLine), "");
+  }
+  lines.push("## Other products", "", ...list.filter((e) => !groups.includes(e.product)).map(entryLine));
+  return lines;
+}
+
 const sizes = [];
 const written = new Set();
 mkdirSync(browseDir, { recursive: true });
@@ -107,9 +142,11 @@ for (const cat of categories) {
     "",
     "Each line: id (opens the note with sources) · when it fits · get (install or sign-up page) and docs, where known · pitfalls (failure-mode notes about this product) · date last updated. Deprecated entries are listed last, without a get link. Back to [all categories](../llms.txt).",
     "",
-    ...list.map(entryLine),
+    ...groupedLines(list),
     "",
   ];
+  const related = relatedNotes(list);
+  if (related.length) lines.push("## Related practices", "", ...related, "");
   const text = lines.join("\n");
   const file = `${cat.slug}.md`;
   writeFileSync(join(browseDir, file), text, "utf8");

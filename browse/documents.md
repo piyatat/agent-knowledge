@@ -10,3 +10,10 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 - [llamaparse](../practices/llamaparse.md) (service) · Turning PDFs, scans, or Office files into markdown or JSON for an agent · get: https://cloud.llamaindex.ai · docs: https://developers.llamaindex.ai/llamaparse/quickstart/ · pitfalls: [llamaparse-credit-tier-and-cache](../failure-modes/llamaparse-credit-tier-and-cache.md) · updated 2026-11-20
 - [mistral-ocr](../practices/mistral-ocr.md) (service) · Turning a PDF or scan into markdown with Mistral's hosted OCR instead of a local parser · get: https://console.mistral.ai/api-keys · docs: https://docs.mistral.ai/studio/document-processing/basic_ocr · pitfalls: [mistral-ocr-size-and-url](../failure-modes/mistral-ocr-size-and-url.md) · updated 2026-11-21
 - [reducto](../practices/reducto.md) (service) · Parsing a document into grounded blocks, or extracting fields from it, on Reducto · get: https://studio.reducto.ai/ · docs: https://docs.reducto.ai/quickstart · pitfalls: [reducto-parse-defaults-to-r1](../failure-modes/reducto-parse-defaults-to-r1.md) · updated 2026-11-20
+
+## Related practices
+
+- [mistral-ocr-size-and-url](../failure-modes/mistral-ocr-size-and-url.md) · Mistral OCR returns no pages, a URL fails, or a long PDF has to be split
+- [docling-archive-and-local-mcp](../failure-modes/docling-archive-and-local-mcp.md) · A Docling Office or EPUB conversion fails as an archive limit, an ODS sheet is shorter than the file, or MCP parsed the file locally
+- [llamaparse-credit-tier-and-cache](../failure-modes/llamaparse-credit-tier-and-cache.md) · A LlamaParse job costs the Agentic rate, a reparse is not free, or a token is rejected in the other region
+- [reducto-parse-defaults-to-r1](../failure-modes/reducto-parse-defaults-to-r1.md) · A Reducto Parse call changes model on 7 December 2026, or r-1 ignores the OCR settings you sent

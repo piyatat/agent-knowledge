@@ -6,12 +6,22 @@
 
 Each line: id (opens the note with sources) · when it fits · get (install or sign-up page) and docs, where known · pitfalls (failure-mode notes about this product) · date last updated. Deprecated entries are listed last, without a get link. Back to [all categories](../llms.txt).
 
-- [agno](../practices/agno.md) (tool) · Building a Python agent, team, or workflow and serving it as an API or MCP server you host · updated 2026-11-17
-- [claude-agent-sdk](../practices/claude-agent-sdk.md) (tool) · Embedding Claude Code’s agent loop in Python/TypeScript instead of driving the CLI or calling the Messages API yourself · get: https://code.claude.com/docs/en/agent-sdk/overview · docs: https://code.claude.com/docs/en/agent-sdk/overview · updated 2026-11-19
-- [crewai](../practices/crewai.md) (tool) · Building a Python multi-agent crew with Flows, or scaffolding one with the crewai CLI · updated 2026-11-15
+## Cursor
+
 - [cursor-agent-sdk](../practices/cursor-agent-sdk.md) (tool) · Defining a Cursor agent as a bot/ TypeScript project with evals, or choosing it instead of Automations or @cursor/sdk · updated 2026-11-09
 - [cursor-sdk](../practices/cursor-sdk.md) (tool) · Scripting the same Cursor agent from Python (local cwd or Cloud VM) instead of the CLI or editor · updated 2026-09-21
 - [cursor-sdk-typescript](../practices/cursor-sdk-typescript.md) (tool) · Scripting Cursor from Node/Bun with @cursor/sdk, or replacing the local agent system prompt · updated 2026-10-28
+
+## OpenAI Codex
+
+- [openai-codex-app-server](../practices/openai-codex-app-server.md) (tool) · Embedding Codex (auth, history, approvals, streamed events) in a custom client instead of the Codex SDK or a deprecated MCP server · updated 2026-09-29
+- [openai-codex-sdk](../practices/openai-codex-sdk.md) (tool) · Driving Codex CLI/app-server from TypeScript or Python instead of openai-agents or a raw Responses loop · updated 2026-09-02
+
+## Other products
+
+- [agno](../practices/agno.md) (tool) · Building a Python agent, team, or workflow and serving it as an API or MCP server you host · updated 2026-11-17
+- [claude-agent-sdk](../practices/claude-agent-sdk.md) (tool) · Embedding Claude Code’s agent loop in Python/TypeScript instead of driving the CLI or calling the Messages API yourself · get: https://code.claude.com/docs/en/agent-sdk/overview · docs: https://code.claude.com/docs/en/agent-sdk/overview · updated 2026-11-19
+- [crewai](../practices/crewai.md) (tool) · Building a Python multi-agent crew with Flows, or scaffolding one with the crewai CLI · updated 2026-11-15
 - [dspy](../practices/dspy.md) (tool) · Building a Python LM program as signatures and modules, then compiling it against a metric · updated 2026-11-17
 - [github-copilot-sdk](../practices/github-copilot-sdk.md) (tool) · Embedding the Copilot harness in an app, including one runtime for many sessions, instead of spawning the CLI · get: https://github.com/microsoft/copilot-sdk · docs: https://docs.github.com/en/copilot/how-tos/copilot-sdk/setup/multi-tenancy · updated 2026-11-19
 - [google-adk](../practices/google-adk.md) (tool) · Building a production Gemini or Google Cloud agent in code instead of Gemini CLI or Jules · updated 2026-11-16
@@ -22,9 +32,18 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 - [microsoft-agent-framework](../practices/microsoft-agent-framework.md) (tool) · Building a .NET or Python agent after Semantic Kernel or AutoGen, or hosting one on Foundry · updated 2026-11-14
 - [mistral-agents-sdk](../practices/mistral-agents-sdk.md) (tool) · Building a Python agent that runs locally, on your servers, or hosted by Mistral, with sessions that survive a crash · get: https://docs.mistral.ai/studio/agents/getting-started/quickstart · docs: https://docs.mistral.ai/studio/agents/overview · updated 2026-11-17
 - [openai-agents-sdk](../practices/openai-agents-sdk.md) (tool) · Choosing openai-agents (Python/JS) instead of owning the Responses API loop yourself · updated 2026-09-18
-- [openai-codex-app-server](../practices/openai-codex-app-server.md) (tool) · Embedding Codex (auth, history, approvals, streamed events) in a custom client instead of the Codex SDK or a deprecated MCP server · updated 2026-09-29
-- [openai-codex-sdk](../practices/openai-codex-sdk.md) (tool) · Driving Codex CLI/app-server from TypeScript or Python instead of openai-agents or a raw Responses loop · updated 2026-09-02
 - [pydantic-ai](../practices/pydantic-ai.md) (tool) · Building a typed Python agent with Pydantic AI, including MCP tools and approval gates · get: https://pydantic.dev/docs/ai/overview/install/ · docs: https://pydantic.dev/docs/ai/overview/ · updated 2026-11-24
 - [smolagents](../practices/smolagents.md) (tool) · Running a small Python agent that acts by writing code, or sandboxing that code off the host · updated 2026-11-15
 - [strands-agents](../practices/strands-agents.md) (tool) · Building a Python or TypeScript agent loop with Strands instead of Google ADK or a hand-rolled Bedrock loop · updated 2026-11-15
 - [vercel-ai-sdk](../practices/vercel-ai-sdk.md) (tool) · Building a TypeScript tool-calling agent with the Vercel AI SDK instead of Mastra or LangGraph · pitfalls: [vercel-ai-gateway-credits](../failure-modes/vercel-ai-gateway-credits.md) · updated 2026-11-16
+
+## Related practices
+
+- [durable-agent-workflows](../practices/durable-agent-workflows.md) · Agent loops must survive crashes, timeouts, or hours-long human approvals
+- [cursor-local-agent-stores](../practices/cursor-local-agent-stores.md) · Persisting local @cursor/sdk agents across process restarts, or swapping SQLite for JSONL/Postgres
+- [haystack-text-always-exits](../failure-modes/haystack-text-always-exits.md) · A Haystack agent stopped on plain text before calling the finish tool, or a confirmation hook never asked
+- [human-in-the-loop-approvals](../practices/human-in-the-loop-approvals.md) · Agents can mutate prod, spend money, delete data, or push code without review
+- [acp-client-system-prompt](../practices/acp-client-system-prompt.md) · Sending session-scoped system instructions over ACP, or replacing _meta / user-message persona hacks
+- [agent-code-sandboxing](../practices/agent-code-sandboxing.md) · Agents run shell, Python, or other LLM-generated code that must not escape the host
+- [cursor-agent-sdk-cloud-agents](../practices/cursor-agent-sdk-cloud-agents.md) · Mounting cursor-cloud-agents or the improve extension so an Agent SDK bot can launch, steer, or self-edit via Cloud Agents
+- [malicious-skills-supply-chain](../failure-modes/malicious-skills-supply-chain.md) · Installing, ranking, or allowlisting third-party SKILL.md packages from a public marketplace

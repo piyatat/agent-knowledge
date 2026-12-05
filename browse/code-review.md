@@ -6,17 +6,35 @@
 
 Each line: id (opens the note with sources) · when it fits · get (install or sign-up page) and docs, where known · pitfalls (failure-mode notes about this product) · date last updated. Deprecated entries are listed last, without a get link. Back to [all categories](../llms.txt).
 
+## GitHub
+
+- [github-agentic-autofix](../practices/github-agentic-autofix.md) (service) · Assigning code scanning alerts to Copilot, enabling the Agentic autofix policy, or choosing it vs Copilot Autofix suggestions · updated 2026-10-15
+- [github-code-scanning-ai-scan](../practices/github-code-scanning-ai-scan.md) (service) · Enabling AI Scan on PRs or a repo backlog, budgeting Code Security AI Credits, or PATCHing repository_scan · updated 2026-11-14
+- [github-secret-detection-model](../practices/github-secret-detection-model.md) (service) · Enabling GitHub AI secret alerts or push protection, or adding Copilot /security-review secret checks beside gitleaks · updated 2026-10-19
+
+## OpenAI Codex
+
+- [openai-codex-review](../practices/openai-codex-review.md) (service) · Running Codex /review or codex review, or contrasting it with Copilot/Bugbot PR review · updated 2026-09-09
+- [openai-codex-security](../practices/openai-codex-security.md) (service) · Installing Codex Security for a local scan, a diff scan in CI, or Codex Security Cloud on a GitHub repo · updated 2026-09-30
+
+## Other products
+
 - [semgrep-guardian](../practices/semgrep-guardian.md) (tool) · Scanning code a coding agent just wrote, or triaging Semgrep findings from the editor over MCP · updated 2026-11-16
 - [snyk-studio](../practices/snyk-studio.md) (tool) · Scanning code and dependencies from Claude, Cursor, Codex, or Copilot with the local Snyk CLI · updated 2026-11-17
 - [claude-code-code-review](../practices/claude-code-code-review.md) (service) · Running /code-review or ultrareview, or enabling Claude GitHub PR review · updated 2026-10-23
 - [coderabbit-review](../practices/coderabbit-review.md) (service) · Adding a hosted pull-request reviewer on GitHub, GitLab, Bitbucket, or Azure DevOps · updated 2026-11-14
 - [cursor-bugbot-review](../practices/cursor-bugbot-review.md) (service) · Wiring Cursor’s PR review agent (comments, checks, /review, Autofix) without treating it as a merge gate by default · updated 2026-10-11
-- [github-agentic-autofix](../practices/github-agentic-autofix.md) (service) · Assigning code scanning alerts to Copilot, enabling the Agentic autofix policy, or choosing it vs Copilot Autofix suggestions · updated 2026-10-15
-- [github-code-scanning-ai-scan](../practices/github-code-scanning-ai-scan.md) (service) · Enabling AI Scan on PRs or a repo backlog, budgeting Code Security AI Credits, or PATCHing repository_scan · updated 2026-11-14
 - [github-copilot-code-review](../practices/github-copilot-code-review.md) (service) · Requesting Copilot as a PR reviewer, configuring personal/enterprise auto-review, or contrasting it with Copilot cloud agent / Cursor Bugbot · updated 2026-11-07
-- [github-secret-detection-model](../practices/github-secret-detection-model.md) (service) · Enabling GitHub AI secret alerts or push protection, or adding Copilot /security-review secret checks beside gitleaks · updated 2026-10-19
 - [graphite-agent](../practices/graphite-agent.md) (service) · Adding a hosted GitHub pull-request reviewer that also stacks PRs, or starting a Cursor Cloud Agent from Graphite · updated 2026-11-15
 - [greptile-review](../practices/greptile-review.md) (service) · Adding a hosted reviewer on GitHub, GitLab, Bitbucket, or Cursor Origin, or reviewing a local branch with the Greptile CLI · updated 2026-11-14
-- [openai-codex-review](../practices/openai-codex-review.md) (service) · Running Codex /review or codex review, or contrasting it with Copilot/Bugbot PR review · updated 2026-09-09
-- [openai-codex-security](../practices/openai-codex-security.md) (service) · Installing Codex Security for a local scan, a diff scan in CI, or Codex Security Cloud on a GitHub repo · updated 2026-09-30
 - [qodo-platform](../practices/qodo-platform.md) (service) · Adding Qodo review on a pull request, or giving a local coding agent Qodo skills · updated 2026-11-14
+
+## Related practices
+
+- [github-copilot-security-extension](../practices/github-copilot-security-extension.md) · Working code scanning alerts in the Copilot app, or choosing it vs agentic autofix / AI Scan
+- [human-in-the-loop-approvals](../practices/human-in-the-loop-approvals.md) · Agents can mutate prod, spend money, delete data, or push code without review
+- [malicious-skills-supply-chain](../failure-modes/malicious-skills-supply-chain.md) · Installing, ranking, or allowlisting third-party SKILL.md packages from a public marketplace
+- [claude-code-security](../practices/claude-code-security.md) · Running /claude-security on a repo or diff, or contrasting it with security-guidance / Code Review / Codex Security
+- [cursor-security-agents](../practices/cursor-security-agents.md) · Wiring Cursor-managed security review on PRs or a scheduled codebase scan (not Bugbot quality review)
+- [github-license-compliance](../practices/github-license-compliance.md) · Blocking PRs on license policy, or having a coding agent check PURLs before adding a dependency
+- [openai-codex-plugins](../practices/openai-codex-plugins.md) · Installing or packaging Codex/ChatGPT plugins (.codex-plugin or root plugin.json) instead of Cursor or Claude Code plugin formats

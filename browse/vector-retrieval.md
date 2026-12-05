@@ -16,3 +16,14 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 - [voyage-ai](../practices/voyage-ai.md) (service) · Embedding passages or reranking chunks with Voyage before they go into an agent's context · get: https://dash.voyageai.com/ · docs: https://docs.voyageai.com/docs/embeddings · pitfalls: [voyage-embed-mismatch-and-batch](../failure-modes/voyage-embed-mismatch-and-batch.md) · updated 2026-11-20
 - [weaviate](../practices/weaviate.md) (service) · Storing vectors for an agent on Weaviate Cloud, or asking the Query Agent over those collections · get: https://console.weaviate.cloud/ · docs: https://docs.weaviate.io/cloud/manage-clusters/create · pitfalls: [weaviate-free-idle-and-mcp-write](../failure-modes/weaviate-free-idle-and-mcp-write.md) · updated 2026-11-20
 - [zilliz-cloud](../practices/zilliz-cloud.md) (service) · Storing vectors for an agent on managed Milvus, including a free cluster or pay-per-operation serverless search · get: https://cloud.zilliz.com/signup · docs: https://docs.zilliz.com/docs/free-and-serverless-clusters · pitfalls: [zilliz-serverless-vcu-floor](../failure-modes/zilliz-serverless-vcu-floor.md) · updated 2026-11-20
+
+## Related practices
+
+- [upstash-vector-dimension-and-batch](../failure-modes/upstash-vector-dimension-and-batch.md) · An Upstash Vector upsert fails on dimension, a follow-up query misses the row, or a batch write bills one request per vector
+- [chroma-cloud-query-billing](../failure-modes/chroma-cloud-query-billing.md) · A Chroma Cloud query costs more than the vector search suggested, or Sync and the CLI are missing on an EU database
+- [lancedb-avx2-import](../failure-modes/lancedb-avx2-import.md) · A LanceDB import dies with Illegal instruction, or an embedded table has no SQL or Functions API
+- [turbopuffer-query-and-write-floor](../failure-modes/turbopuffer-query-and-write-floor.md) · An agent’s turbopuffer memory lookup costs like a large scan, or many single-row writes cost far more than their bytes
+- [zilliz-serverless-vcu-floor](../failure-modes/zilliz-serverless-vcu-floor.md) · A Zilliz Cloud search costs more than the rows scanned, a batched query is rejected, or a trial cluster disappears after the credits expire
+- [cohere-trial-keys-and-input-type](../failure-modes/cohere-trial-keys-and-input-type.md) · Cohere calls start failing after a quiet month of testing, or semantic search ranks the wrong passages
+- [pinecone-read-cap-and-index-lag](../failure-modes/pinecone-read-cap-and-index-lag.md) · A Pinecone query starts returning 429, or a search right after upsert comes back empty
+- [voyage-embed-mismatch-and-batch](../failure-modes/voyage-embed-mismatch-and-batch.md) · Voyage retrieval ranks the wrong chunks, or a batch embed job bills before the free tokens are used

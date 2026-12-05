@@ -6,14 +6,17 @@
 
 Each line: id (opens the note with sources) · when it fits · get (install or sign-up page) and docs, where known · pitfalls (failure-mode notes about this product) · date last updated. Deprecated entries are listed last, without a get link. Back to [all categories](../llms.txt).
 
+## Claude Code
+
 - [claude-code-github-action](../practices/claude-code-github-action.md) (tool) · Wiring anthropics/claude-code-action so @claude (or a prompt) runs Claude Code inside GitHub Actions · updated 2026-09-03
-- [cursor-ios](../practices/cursor-ios.md) (tool) · Starting or steering a Cloud Agent from the iPhone/iPad app, or handing a desktop session to the phone · updated 2026-10-08
-- [openai-codex-github-action](../practices/openai-codex-github-action.md) (tool) · Running Codex via codex exec in GitHub Actions instead of Claude Code or Cursor CLI · updated 2026-09-04
-- [augment-cosmos](../practices/augment-cosmos.md) (service) · Waking an Augment agent on a PR, ticket, Slack message, or schedule in a cloud or self-hosted sandbox · updated 2026-11-14
 - [claude-code-on-the-web](../practices/claude-code-on-the-web.md) (service) · Starting or teleporting a claude.ai/code cloud session, or contrasting it with Remote Control · updated 2026-11-04
 - [claude-code-routines](../practices/claude-code-routines.md) (service) · Creating a /schedule cloud routine, or choosing routines vs Desktop scheduled tasks vs /loop · get: https://code.claude.com/docs/en/setup · docs: https://code.claude.com/docs/en/routines · updated 2026-11-21
 - [claude-code-self-hosted](../practices/claude-code-self-hosted.md) (service) · Running Claude Code cloud sessions on your hosts instead of Anthropic-managed environments · pitfalls: [claude-managed-agents-self-hosted-gaps](../failure-modes/claude-managed-agents-self-hosted-gaps.md) · updated 2026-10-26
 - [claude-code-slack](../practices/claude-code-slack.md) (service) · Setting up @Claude in Slack, or choosing the earlier per-user Slack app vs Claude Tag · updated 2026-10-14
+
+## Cursor
+
+- [cursor-ios](../practices/cursor-ios.md) (tool) · Starting or steering a Cloud Agent from the iPhone/iPad app, or handing a desktop session to the phone · updated 2026-10-08
 - [cursor-automations](../practices/cursor-automations.md) (service) · Configuring scheduled or event-triggered Cursor cloud agents (not a running agent’s PR/Slack subscription) · updated 2026-10-27
 - [cursor-azure-devops](../practices/cursor-azure-devops.md) (service) · Connecting Azure DevOps Services to Cloud Agents or Bugbot, or checking which Cursor features still require GitHub · updated 2026-09-16
 - [cursor-bitbucket-cloud-agents](../practices/cursor-bitbucket-cloud-agents.md) (service) · Connecting Bitbucket Cloud to Cloud Agents/Bugbot, or enabling Bugbot on Bitbucket Data Center · updated 2026-09-16
@@ -31,16 +34,38 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 - [cursor-self-hosted-pools](../practices/cursor-self-hosted-pools.md) (service) · Routing Cloud Agents to a named self-hosted worker fleet, scaling to zero, or keeping workspace state across idle follow-ups · updated 2026-10-26
 - [cursor-sentry](../practices/cursor-sentry.md) (service) · Starting a Cursor Cloud Agent from a Sentry issue, or wiring Sentry triggers on an Automation · get: https://docs.sentry.io/integrations/coding-agents/cursor/ · docs: https://docs.sentry.io/product/ai-in-sentry/seer/autofix/ · pitfalls: [sentry-quota-and-seer-billing](../failure-modes/sentry-quota-and-seer-billing.md) · updated 2026-11-21
 - [cursor-slack-cloud-agents](../practices/cursor-slack-cloud-agents.md) (service) · Starting or steering a Cloud Agent from Slack, or configuring channel routing / pool / team billing for @cursor · updated 2026-10-17
-- [github-agentic-workflows](../practices/github-agentic-workflows.md) (service) · Authoring a .md + .lock.yml agentic workflow with gh aw, or contrasting it with Copilot automations · updated 2026-10-30
+
+## GitHub Copilot
+
 - [github-copilot-automations](../practices/github-copilot-automations.md) (service) · Creating a personal or shared Copilot automation, or contrasting it with VS Code local automations / Agentic Workflows · updated 2026-10-30
 - [github-copilot-coding-agent](../practices/github-copilot-coding-agent.md) (service) · Assigning Copilot a background coding task on GitHub, or choosing Cloud sandbox vs Actions · updated 2026-11-01
 - [github-copilot-jira](../practices/github-copilot-jira.md) (service) · Starting Copilot cloud agent from a Jira work item, or contrasting Jira assign vs Cursor @Cursor on Jira · updated 2026-09-17
 - [github-copilot-sentry](../practices/github-copilot-sentry.md) (service) · Sending a Sentry Seer RCA to Copilot cloud agent, or fixing crashes from the Copilot app Sentry canvas · pitfalls: [sentry-quota-and-seer-billing](../failure-modes/sentry-quota-and-seer-billing.md) · updated 2026-09-18
 - [github-copilot-slack-teams](../practices/github-copilot-slack-teams.md) (service) · Starting or steering a Copilot cloud agent from Slack or Microsoft Teams, or installing the consolidated GitHub Teams app · updated 2026-11-07
 - [github-copilot-spaces](../practices/github-copilot-spaces.md) (service) · Creating a Copilot Space, or wiring copilot_spaces MCP tools in IDE agent mode · updated 2026-09-09
-- [gitlab-duo-agent-platform](../practices/gitlab-duo-agent-platform.md) (service) · Choosing a GitLab Duo flow, running duo / glab duo, or starting work from Slack @GitLab · updated 2026-11-01
-- [linear-loops-agent](../practices/linear-loops-agent.md) (service) · Automating Linear Agent on a schedule or Slack/GitHub/issue event, or contrasting Loops with Cursor @Cursor mentions · pitfalls: [linear-mcp-token-and-readonly](../failure-modes/linear-mcp-token-and-readonly.md) · updated 2026-10-26
+
+## OpenAI Codex
+
+- [openai-codex-github-action](../practices/openai-codex-github-action.md) (tool) · Running Codex via codex exec in GitHub Actions instead of Claude Code or Cursor CLI · updated 2026-09-04
 - [openai-codex-cloud-environments](../practices/openai-codex-cloud-environments.md) (service) · Creating a reusable Codex Cloud environment, sharing it in a workspace, or contrasting it with local CLI sandbox · updated 2026-09-30
 - [openai-codex-gitlab](../practices/openai-codex-gitlab.md) (service) · Connecting GitLab.com or self-managed GitLab to Codex cloud, or requesting @codex review on a merge request · updated 2026-09-15
 - [openai-codex-slack](../practices/openai-codex-slack.md) (service) · Installing @Codex in Slack or Linear, or contrasting it with local Linear MCP · updated 2026-09-11
+
+## Other products
+
+- [augment-cosmos](../practices/augment-cosmos.md) (service) · Waking an Augment agent on a PR, ticket, Slack message, or schedule in a cloud or self-hosted sandbox · updated 2026-11-14
+- [github-agentic-workflows](../practices/github-agentic-workflows.md) (service) · Authoring a .md + .lock.yml agentic workflow with gh aw, or contrasting it with Copilot automations · updated 2026-10-30
+- [gitlab-duo-agent-platform](../practices/gitlab-duo-agent-platform.md) (service) · Choosing a GitLab Duo flow, running duo / glab duo, or starting work from Slack @GitLab · updated 2026-11-01
+- [linear-loops-agent](../practices/linear-loops-agent.md) (service) · Automating Linear Agent on a schedule or Slack/GitHub/issue event, or contrasting Loops with Cursor @Cursor mentions · pitfalls: [linear-mcp-token-and-readonly](../failure-modes/linear-mcp-token-and-readonly.md) · updated 2026-10-26
 - [google-jules](../practices/google-jules.md) (service, deprecated) · Deciding not to start a Jules task after the 2026-11-11 read-only cutoff, or exporting history before the 2026-12-31 shutdown · docs: https://jules.google/docs/ · pitfalls: [jules-read-only-turndown](../failure-modes/jules-read-only-turndown.md) · updated 2026-11-20
+
+## Related practices
+
+- [prompt-injection-agent-defense](../failure-modes/prompt-injection-agent-defense.md) · Threat-modeling agents that read untrusted content or call powerful tools (shell, email, MCP)
+- [claude-code-remote-control](../practices/claude-code-remote-control.md) · Connecting claude.ai/code or the Claude mobile app to a local CLI/VS Code session, or contrasting it with Claude Code on the web
+- [claude-code-gitlab-ci](../practices/claude-code-gitlab-ci.md) · Running Claude Code in GitLab CI/CD (beta) from @claude comments or MR/web triggers
+- [cursor-environment-json](../practices/cursor-environment-json.md) · Authoring .cursor/environment.json, choosing snapshot vs Dockerfile, or splitting install from per-run services
+- [cursor-privacy-mode](../practices/cursor-privacy-mode.md) · Enabling Cloud Agents under Privacy Mode, explaining ZDR vs training, or reviewing Legacy Privacy Mode blocks
+- [cursor-skills-cloud-sync](../practices/cursor-skills-cloud-sync.md) · Making personal Cursor skills available to Cloud Agents, or debugging why a self-hosted worker lacks a skill
+- [openai-codex-automations](../practices/openai-codex-automations.md) · Scheduling a Codex/ChatGPT Work task, or contrasting it with Cursor/Copilot/Claude automations
+- [cursor-cloud-mcp-diagnostics](../practices/cursor-cloud-mcp-diagnostics.md) · A Cursor cloud agent must inspect its own run, sibling runs, environment, builds, or setup logs

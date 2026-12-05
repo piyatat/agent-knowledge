@@ -18,3 +18,14 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 - [supabase](../practices/supabase.md) (service) · Hosting an app’s Postgres with Auth and Storage, or letting an agent query a Supabase project · get: https://supabase.com/dashboard/sign-up · docs: https://supabase.com/docs/guides/ai-tools/mcp · pitfalls: [supabase-mcp-sql-and-pause](../failure-modes/supabase-mcp-sql-and-pause.md) · updated 2026-11-26
 - [turso](../practices/turso.md) (service) · Giving an app or agent many SQLite databases, embedded sync, or SQL over a hosted MCP server · get: https://app.turso.tech/signup · docs: https://docs.turso.tech/integrations/mcp · pitfalls: [turso-quota-block-and-engine](../failure-modes/turso-quota-block-and-engine.md) · updated 2026-11-22
 - [upstash-redis](../practices/upstash-redis.md) (service) · Caching or rate-limiting with hosted Redis, or letting an agent run commands and change Upstash databases · get: https://console.upstash.com/ · docs: https://upstash.com/docs/agent-resources/mcp · pitfalls: [upstash-redis-token-and-plan](../failure-modes/upstash-redis-token-and-plan.md) · updated 2026-11-23
+
+## Related practices
+
+- [appwrite-free-pause-and-write](../failure-modes/appwrite-free-pause-and-write.md) · An Appwrite project stopped answering after a quiet week, or an agent created or deleted data while reading
+- [cockroach-continuum-and-mcp-write](../failure-modes/cockroach-continuum-and-mcp-write.md) · A CockroachDB bill continued with no queries, the trial cluster was paused or throttled, or an agent wrote through MCP
+- [convex-mcp-production-and-cap](../failure-modes/convex-mcp-production-and-cap.md) · A Convex agent cannot read production rows, or a free-plan mutation fails at the resource cap
+- [dynamodb-ondemand-free-tier-and-size](../failure-modes/dynamodb-ondemand-free-tier-and-size.md) · A new DynamoDB table was billed immediately, a put was rejected, or a read missed a write that just succeeded
+- [mongodb-atlas-mcp-and-free-tier](../failure-modes/mongodb-atlas-mcp-and-free-tier.md) · An Atlas agent cannot authorize, tool calls return 429 or 403, or a Free cluster stops accepting connections
+- [planetscale-branch-billing-and-mcp](../failure-modes/planetscale-branch-billing-and-mcp.md) · A PlanetScale branch or resize charged more than expected, MCP queries fail an IP check, or writes still run after query access was tightened
+- [turso-quota-block-and-engine](../failure-modes/turso-quota-block-and-engine.md) · Turso queries fail after a limit, a deleted database will not restore, or a libSQL client cannot open a Turso-engine database
+- [firebase-spark-shutoff-and-mcp-write](../failure-modes/firebase-spark-shutoff-and-mcp-write.md) · A Firebase product stopped on Spark, Storage returned 402, or an agent deleted a Firestore database

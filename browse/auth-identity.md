@@ -6,13 +6,29 @@
 
 Each line: id (opens the note with sources) · when it fits · get (install or sign-up page) and docs, where known · pitfalls (failure-mode notes about this product) · date last updated. Deprecated entries are listed last, without a get link. Back to [all categories](../llms.txt).
 
+## Auth0
+
+- [auth0](../practices/auth0.md) (service) · Adding Auth0 sign-in to an app, or letting an agent change that tenant through the Auth0 MCP server · get: https://auth0.com/signup · docs: https://auth0.com/docs/get-started/auth0-mcp-server/getting-started-with-auth0-mcp-server · pitfalls: [auth0-fga-trial-and-list-rate](../failure-modes/auth0-fga-trial-and-list-rate.md), [auth0-mcp-beta-and-rate-limit](../failure-modes/auth0-mcp-beta-and-rate-limit.md) · updated 2026-12-05
+- [auth0-fga](../practices/auth0-fga.md) (service) · Checking whether a user can act on an object, instead of encoding those relationships in app code · get: https://dashboard.fga.dev/ · docs: https://docs.fga.dev/ · pitfalls: [auth0-fga-trial-and-list-rate](../failure-modes/auth0-fga-trial-and-list-rate.md) · updated 2026-11-26
+
+## Other products
+
 - [better-auth](../practices/better-auth.md) (tool) · Adding email, social, or organization sign-in inside a TypeScript app instead of a hosted auth vendor · get: https://better-auth.com/docs/installation · docs: https://better-auth.com/docs/introduction · pitfalls: [better-auth-secret-and-origin](../failure-modes/better-auth-secret-and-origin.md) · updated 2026-11-23
 - [cerbos](../practices/cerbos.md) (tool) · Deciding allow or deny from a versioned policy instead of relationship tuples · get: https://docs.cerbos.dev/cerbos/latest/installation/binary.html · docs: https://docs.cerbos.dev/cerbos/latest/ · pitfalls: [cerbos-default-deny-and-admin](../failure-modes/cerbos-default-deny-and-admin.md) · updated 2026-11-26
 - [openfga](../practices/openfga.md) (tool) · Running relationship checks on a server you operate instead of Auth0 FGA · get: https://openfga.dev/docs/getting-started/setup-openfga/docker · docs: https://openfga.dev/docs/fga · pitfalls: [openfga-default-auth-and-list-cap](../failure-modes/openfga-default-auth-and-list-cap.md) · updated 2026-11-26
-- [auth0](../practices/auth0.md) (service) · Adding Auth0 sign-in to an app, or letting an agent change that tenant through the Auth0 MCP server · get: https://auth0.com/signup · docs: https://auth0.com/docs/get-started/auth0-mcp-server/getting-started-with-auth0-mcp-server · pitfalls: [auth0-fga-trial-and-list-rate](../failure-modes/auth0-fga-trial-and-list-rate.md), [auth0-mcp-beta-and-rate-limit](../failure-modes/auth0-mcp-beta-and-rate-limit.md) · updated 2026-12-05
-- [auth0-fga](../practices/auth0-fga.md) (service) · Checking whether a user can act on an object, instead of encoding those relationships in app code · get: https://dashboard.fga.dev/ · docs: https://docs.fga.dev/ · pitfalls: [auth0-fga-trial-and-list-rate](../failure-modes/auth0-fga-trial-and-list-rate.md) · updated 2026-11-26
 - [clerk](../practices/clerk.md) (service) · Adding sign-up, sessions, and organizations to an app, or letting an agent manage a Clerk workspace · get: https://dashboard.clerk.com/sign-up · docs: https://clerk.com/docs/guides/ai/mcp/clerk-mcp-server · pitfalls: [clerk-mcp-workspace-and-secret](../failure-modes/clerk-mcp-workspace-and-secret.md) · updated 2026-12-05
 - [cursor-service-accounts](../practices/cursor-service-accounts.md) (service) · Giving CI, Team Pools, or the Cloud Agents API a non-human Cursor identity · updated 2026-10-07
 - [stytch](../practices/stytch.md) (service) · Adding passwordless or organization login, or letting an agent configure a Stytch workspace · get: https://stytch.com/dashboard/create-account · docs: https://stytch.com/docs/resources/workspace-management/stytch-mcp-server · pitfalls: [stytch-test-host-and-sandbox](../failure-modes/stytch-test-host-and-sandbox.md) · updated 2026-11-25
 - [unkey](../practices/unkey.md) (service) · Issuing and verifying keys for your own API, or letting an agent manage those keys and a Compute deployment · get: https://app.unkey.com/auth/sign-up · docs: https://www.unkey.com/docs/platform/ai-coding/mcp-servers · pitfalls: [unkey-verify-and-free-quota](../failure-modes/unkey-verify-and-free-quota.md) · updated 2026-11-24
 - [workos](../practices/workos.md) (service) · Adding enterprise SSO and user auth with WorkOS, or letting an agent manage a WorkOS workspace · get: https://workos.com/signup · docs: https://workos.com/docs/mcp · pitfalls: [workos-mcp-sandbox-and-audience](../failure-modes/workos-mcp-sandbox-and-audience.md) · updated 2026-11-24
+
+## Related practices
+
+- [auth0-mcp-beta-and-rate-limit](../failure-modes/auth0-mcp-beta-and-rate-limit.md) · An Auth0 agent changed a live login flow, a private-cloud tenant will not sign in, or Management API calls return 429
+- [better-auth-secret-and-origin](../failure-modes/better-auth-secret-and-origin.md) · Sessions died after a Better Auth secret change, a callback URL was accepted from an untrusted site, or rate limits ignore the real client IP
+- [cerbos-default-deny-and-admin](../failure-modes/cerbos-default-deny-and-admin.md) · A Cerbos check denied an action that should be allowed, or a PDP was reachable without TLS
+- [oauth-21-pkce-and-query-token](../failure-modes/oauth-21-pkce-and-query-token.md) · An authorization-code login failed after a redirect or token request, a bearer token in a URL was ignored, or a refresh token stopped working
+- [stytch-test-host-and-sandbox](../failure-modes/stytch-test-host-and-sandbox.md) · A Stytch login returned billing_not_verified, a magic link never arrived, or SMS OTP in Test returned 429
+- [auth0-fga-trial-and-list-rate](../failure-modes/auth0-fga-trial-and-list-rate.md) · An Auth0 FGA check or list returned a rate limit, the trial tuple or user cap was hit, or a token was rejected
+- [openfga-default-auth-and-list-cap](../failure-modes/openfga-default-auth-and-list-cap.md) · An OpenFGA check returned 400, a list looked complete at 1000 rows, or a restart dropped the tuples
+- [workos-mcp-sandbox-and-audience](../failure-modes/workos-mcp-sandbox-and-audience.md) · A WorkOS agent changed the wrong environment, a delete did not run, or an MCP client cannot sign in through AuthKit

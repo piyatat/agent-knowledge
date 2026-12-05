@@ -19,3 +19,14 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 - [temporal](../practices/temporal.md) (service) · Running an agent loop that must survive a worker crash and wait days for approval · get: https://cloud.temporal.io/ · docs: https://docs.temporal.io/ai · pitfalls: [temporal-workflow-io](../failure-modes/temporal-workflow-io.md) · updated 2026-11-18
 - [trigger-dev](../practices/trigger-dev.md) (service) · Running a TypeScript agent that must survive a deploy, wait for approval, and resume after a crash · get: https://cloud.trigger.dev/login · docs: https://trigger.dev/docs/introduction · pitfalls: [trigger-dev-version-lock](../failure-modes/trigger-dev-version-lock.md) · updated 2026-11-18
 - [vercel-workflows](../practices/vercel-workflows.md) (service) · Running an agent loop on Vercel that must retry one step, wait for approval, and resume after a deploy · get: https://vercel.com/signup · docs: https://vercel.com/docs/workflows · pitfalls: [vercel-workflow-serialization](../failure-modes/vercel-workflow-serialization.md) · updated 2026-11-19
+
+## Related practices
+
+- [durable-agent-workflows](../practices/durable-agent-workflows.md) · Agent loops must survive crashes, timeouts, or hours-long human approvals
+- [human-in-the-loop-approvals](../practices/human-in-the-loop-approvals.md) · Agents can mutate prod, spend money, delete data, or push code without review
+- [hatchet-durable-side-effects](../failure-modes/hatchet-durable-side-effects.md) · A Hatchet durable task sent a duplicate write, or a new run was rejected after the daily or queue cap
+- [inngest-agent-replay](../failure-modes/inngest-agent-replay.md) · A resumed Inngest agent takes a new path, double-sends a write, or dies on run state size
+- [n8n-agent-draft-and-queue](../failure-modes/n8n-agent-draft-and-queue.md) · An n8n agent ignores an edit that Preview already shows, or a channel agent fails on a queue-mode instance
+- [confluent-trial-suspend-and-mcp-write](../failure-modes/confluent-trial-suspend-and-mcp-write.md) · A Confluent Cloud organization stopped serving data after the trial, or an agent restarted a connector or deleted a Flink statement
+- [temporal-workflow-io](../failure-modes/temporal-workflow-io.md) · A Temporal agent calls a tool that does I/O, or a replay repeats a model call
+- [trigger-dev-version-lock](../failure-modes/trigger-dev-version-lock.md) · A Trigger.dev deploy, retry, or replay does not run the code you just shipped

@@ -11,3 +11,9 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 - [cloudinary](../practices/cloudinary.md) (service) · Transforming and delivering images or video from a CDN, or letting an agent manage a Cloudinary product environment · get: https://cloudinary.com/users/register_free · docs: https://cloudinary.com/documentation/cloudinary_llm_mcp · pitfalls: [cloudinary-credit-window-and-admin-limit](../failure-modes/cloudinary-credit-window-and-admin-limit.md) · updated 2026-11-26
 - [google-cloud-storage](../practices/google-cloud-storage.md) (service) · Storing blobs in Google Cloud, or letting an agent read and write a Cloud Storage bucket · get: https://console.cloud.google.com/freetrial?redirectPath=/storage · docs: https://docs.cloud.google.com/storage/docs/use-cloud-storage-mcp · updated 2026-12-05
 - [mux](../practices/mux.md) (service) · Uploading video and playing it back from an app, or letting an agent manage a Mux environment · get: https://dashboard.mux.com/signup · docs: https://www.mux.com/docs/integrations/mcp-server · pitfalls: [mux-free-cap-and-execute](../failure-modes/mux-free-cap-and-execute.md) · updated 2026-11-26
+
+## Related practices
+
+- [cloudinary-credit-window-and-admin-limit](../failure-modes/cloudinary-credit-window-and-admin-limit.md) · A Cloudinary transform URL failed after heavy use, an Admin API call returned 420, or a generated image never appeared
+- [gcs-list-soft-delete-and-mcp](../failure-modes/gcs-list-soft-delete-and-mcp.md) · A Cloud Storage bill grew after listings or deletes, Always Free did not cover the bucket, or an agent wrote or removed an object
+- [amazon-s3-list-and-public-block](../failure-modes/amazon-s3-list-and-public-block.md) · An S3 bill jumped after listings or an aborted upload, a public object 403s, or the free allowance was not the 5 GB line

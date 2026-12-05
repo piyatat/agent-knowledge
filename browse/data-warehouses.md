@@ -12,3 +12,11 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 - [motherduck](../practices/motherduck.md) (service) · Querying analytical tables with hosted DuckDB, or letting an agent read and write a MotherDuck organization · get: https://app.motherduck.com/ · docs: https://motherduck.com/docs/key-tasks/ai-and-motherduck/mcp-workflows/mcp-setup/ · pitfalls: [motherduck-mcp-write-and-unclaimed](../failure-modes/motherduck-mcp-write-and-unclaimed.md) · updated 2026-11-23
 - [snowflake](../practices/snowflake.md) (service) · Querying a warehouse that already holds the data, or exposing Cortex tools to an external agent · get: https://signup.snowflake.com/ · docs: https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-mcp · pitfalls: [snowflake-trial-ai-and-mcp-sql](../failure-modes/snowflake-trial-ai-and-mcp-sql.md) · updated 2026-12-04
 - [tinybird](../practices/tinybird.md) (service) · Publishing SQL over event data as an API, or letting an agent query a Tinybird workspace · get: https://cloud.tinybird.co/signup · docs: https://www.tinybird.co/docs/forward/query-data/mcp · pitfalls: [tinybird-free-query-and-mcp-token](../failure-modes/tinybird-free-query-and-mcp-token.md) · updated 2026-11-25
+
+## Related practices
+
+- [airbyte-credit-arrears-and-sync](../failure-modes/airbyte-credit-arrears-and-sync.md) · An Airbyte sync kept running after credits hit zero, a manual sync was refused, or an agent started a full refresh
+- [bigquery-scan-and-mcp-write](../failure-modes/bigquery-scan-and-mcp-write.md) · A small BigQuery query scanned far more than the rows returned, the sandbox rejected DML, or MCP changed a table
+- [snowflake-trial-ai-and-mcp-sql](../failure-modes/snowflake-trial-ai-and-mcp-sql.md) · A Snowflake trial rejected Cortex, an MCP analyst call did not return rows, or a SQL tool changed data
+- [tinybird-free-query-and-mcp-token](../failure-modes/tinybird-free-query-and-mcp-token.md) · A Tinybird query returned 429, an MCP SQL call returned 403, or text-to-SQL stopped after the free credits
+- [motherduck-mcp-write-and-unclaimed](../failure-modes/motherduck-mcp-write-and-unclaimed.md) · A MotherDuck agent changed tables it was only supposed to read, a Standard Duckling kept billing after the query, or an unclaimed organization vanished

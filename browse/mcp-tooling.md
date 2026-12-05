@@ -6,14 +6,28 @@
 
 Each line: id (opens the note with sources) · when it fits · get (install or sign-up page) and docs, where known · pitfalls (failure-mode notes about this product) · date last updated. Deprecated entries are listed last, without a get link. Back to [all categories](../llms.txt).
 
-- [docker-mcp-toolkit](../practices/docker-mcp-toolkit.md) (tool) · Running catalog MCP servers in containers and sharing one gateway across coding agents · pitfalls: [docker-mcp-dynamic-tools](../failure-modes/docker-mcp-dynamic-tools.md) · updated 2026-11-17
-- [fastmcp](../practices/fastmcp.md) (tool) · Building a Python MCP server or client that must speak the 2026-07-28 revision and older clients · get: https://gofastmcp.com/docs/getting-started/installation · docs: https://gofastmcp.com/docs/getting-started/welcome · updated 2026-11-18
+## MCP
+
 - [mcp-inspector](../practices/mcp-inspector.md) (tool) · Debugging an MCP server from a shell, CI job, or browser, including tool lists and skill checks · updated 2026-11-15
 - [mcp-official-sdks](../practices/mcp-official-sdks.md) (tool) · Implementing an MCP server or client with the official TypeScript or Python SDK instead of FastMCP · updated 2026-11-16
+- [mcp-official-registry](../practices/mcp-official-registry.md) (service) · Publishing or discovering a public MCP server's install metadata · updated 2026-11-14
+
+## Other products
+
+- [docker-mcp-toolkit](../practices/docker-mcp-toolkit.md) (tool) · Running catalog MCP servers in containers and sharing one gateway across coding agents · pitfalls: [docker-mcp-dynamic-tools](../failure-modes/docker-mcp-dynamic-tools.md) · updated 2026-11-17
+- [fastmcp](../practices/fastmcp.md) (tool) · Building a Python MCP server or client that must speak the 2026-07-28 revision and older clients · get: https://gofastmcp.com/docs/getting-started/installation · docs: https://gofastmcp.com/docs/getting-started/welcome · updated 2026-11-18
 - [serena](../practices/serena.md) (tool) · Giving a coding agent symbol-level search and edit over MCP instead of only grep and line edits · updated 2026-11-17
 - [agentgateway-aaif](../practices/agentgateway-aaif.md) (service) · Putting a policy/observability proxy in front of MCP servers, A2A agents, or LLM backends instead of exposing them raw · updated 2026-09-01
 - [composio](../practices/composio.md) (service) · Giving an agent authenticated GitHub, Gmail, Slack, or other app tools without writing each OAuth flow · updated 2026-11-26
 - [github-mcp-server](../practices/github-mcp-server.md) (service) · Giving a coding agent GitHub issues, pull requests, and repository tools through GitHub's hosted MCP server · updated 2026-11-16
-- [mcp-official-registry](../practices/mcp-official-registry.md) (service) · Publishing or discovering a public MCP server's install metadata · updated 2026-11-14
 - [nango](../practices/nango.md) (service) · Giving an agent a user's SaaS tools through a scoped session, without handing it provider credentials · get: https://app.nango.dev/signup · docs: https://nango.dev/docs/guides/agent-sessions · pitfalls: [nango-session-cap-and-timeout](../failure-modes/nango-session-cap-and-timeout.md) · updated 2026-11-26
 - [nlweb-site-mcp](../practices/nlweb-site-mcp.md) (service) · Exposing a website’s catalog to agents via natural language instead of scraping HTML · updated 2026-08-31
+
+## Related practices
+
+- [mcp-local-server-security](../practices/mcp-local-server-security.md) · Installing or reviewing a local stdio MCP server, or writing fleet policy for laptop-side MCP
+- [mcp-server-trust-failures](../failure-modes/mcp-server-trust-failures.md) · Threat-modeling remote MCP servers that proxy third-party APIs or can change their tool list after install
+- [mcp-sdk-v1-spec-mismatch](../failure-modes/mcp-sdk-v1-spec-mismatch.md) · An MCP server or client built from the v1 package fails to handshake with a 2026-07-28 peer
+- [mcp-skills-extension](../practices/mcp-skills-extension.md) · Serving or consuming Agent Skills over MCP (skills/list, skill://) — SEP-2640 is Final; VS Code 1.146 Copilot host is Preview
+- [nango-session-cap-and-timeout](../failure-modes/nango-session-cap-and-timeout.md) · A Nango session failed to create, a connection was refused, or a tool timeout may have run the call twice
+- [smithery-proxy-shutdown](../failure-modes/smithery-proxy-shutdown.md) · An MCP client still points at server.smithery.ai, run.tools, or a Smithery API key

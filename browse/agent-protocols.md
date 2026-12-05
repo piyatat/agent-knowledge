@@ -6,6 +6,8 @@
 
 Each line: id (opens the note with sources) · when it fits · get (install or sign-up page) and docs, where known · pitfalls (failure-mode notes about this product) · date last updated. Deprecated entries are listed last, without a get link. Back to [all categories](../llms.txt).
 
+## A2A
+
 - [a2a-cli](../practices/a2a-cli.md) (tool) · Calling an A2A agent from a shell, CI job, or coding harness without writing SDK code · updated 2026-11-17
 - [a2a-python-sdk](../practices/a2a-python-sdk.md) (tool) · Embedding an Agent2Agent client or server in Python instead of shelling out to the a2a CLI · updated 2026-11-17
 - [a2a-agent-card-discovery](../practices/a2a-agent-card-discovery.md) (protocol) · Publishing or consuming an Agent2Agent Agent Card so peers can find skills and auth without a shared tool loop · updated 2026-09-20
@@ -14,16 +16,36 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 - [a2a-streaming-async](../practices/a2a-streaming-async.md) (protocol) · Choosing A2A message/stream vs webhook push for long tasks, or threat-modeling Agent Card pushNotifications · updated 2026-08-25
 - [a2a-task-lifecycle](../practices/a2a-task-lifecycle.md) (protocol) · Implementing A2A SendMessage results (Message vs Task) or continuing work after a terminal task · updated 2026-08-27
 - [a2a-vs-mcp](../glossary/a2a-vs-mcp.md) (protocol) · Choosing protocols for tools vs peer agents vs IDE↔agent embedding vs multi-client session hosts, including which ACP is meant · updated 2026-11-15
-- [ag-ui-vs-a2ui](../glossary/ag-ui-vs-a2ui.md) (protocol) · Choosing how an agent talks to a frontend vs declaring widgets vs shipping a sandboxed MCP iframe · updated 2026-10-25
-- [agent-client-protocol-acp](../glossary/agent-client-protocol-acp.md) (protocol) · Connecting a coding agent to an IDE via Agent Client Protocol, or confirming this is not IBM's archived Agent Communication Protocol · updated 2026-11-15
-- [agent-host-protocol-ahp](../glossary/agent-host-protocol-ahp.md) (protocol) · Distinguishing AHP from ACP/MCP/A2A, or connecting a UI to a persistent agent-host process · updated 2026-11-02
-- [agent-skills-open-standard](../practices/agent-skills-open-standard.md) (protocol) · Authoring portable SKILL.md packages or implementing skill discovery across Cursor/Claude/Codex-class agents · pitfalls: [malicious-skills-supply-chain](../failure-modes/malicious-skills-supply-chain.md) · updated 2026-08-30
 - [agent-to-agent-a2a-protocol](../practices/agent-to-agent-a2a-protocol.md) (protocol) · Delegating work to peer agents via Agent2Agent instead of stuffing everything into one tool loop · updated 2026-11-14
-- [agents-md-open-format](../practices/agents-md-open-format.md) (protocol) · Authoring a portable AGENTS.md for multiple coding agents, or deciding filename vs CLAUDE.md / Cursor rules · updated 2026-11-20
-- [llms-txt](../practices/llms-txt.md) (protocol) · Publishing a site index agents can fetch before scraping HTML, or choosing which llms.txt covers a path · updated 2026-11-14
+
+## ACP
+
+- [agent-client-protocol-acp](../glossary/agent-client-protocol-acp.md) (protocol) · Connecting a coding agent to an IDE via Agent Client Protocol, or confirming this is not IBM's archived Agent Communication Protocol · updated 2026-11-15
+- [acp-v2-session-lifecycle](../practices/acp-v2-session-lifecycle.md) (protocol, draft) · Implementing or migrating an ACP client/agent to protocolVersion 2 session semantics · updated 2026-11-15
+
+## MCP
+
 - [mcp-2026-roadmap](../practices/mcp-2026-roadmap.md) (protocol) · Deciding whether a missing MCP feature is already in 2026-07-28 or still roadmap (DPoP, WIF, HTTP-over-stdio) · updated 2026-08-23
 - [mcp-stateless-core](../practices/mcp-stateless-core.md) (protocol) · Upgrading MCP servers/clients to the 2026-07-28 revision or debugging session breakage · updated 2026-08-12
 - [mcp-stdio-transport](../practices/mcp-stdio-transport.md) (protocol) · Implementing or debugging a local MCP subprocess (npx/python/docker) whose stdout must stay JSON-RPC · updated 2026-08-26
 - [mcp-streamable-http-transport](../practices/mcp-streamable-http-transport.md) (protocol) · Choosing or migrating MCP remote transport away from legacy HTTP+SSE · updated 2026-08-15
-- [acp-v2-session-lifecycle](../practices/acp-v2-session-lifecycle.md) (protocol, draft) · Implementing or migrating an ACP client/agent to protocolVersion 2 session semantics · updated 2026-11-15
+
+## Other products
+
+- [ag-ui-vs-a2ui](../glossary/ag-ui-vs-a2ui.md) (protocol) · Choosing how an agent talks to a frontend vs declaring widgets vs shipping a sandboxed MCP iframe · updated 2026-10-25
+- [agent-host-protocol-ahp](../glossary/agent-host-protocol-ahp.md) (protocol) · Distinguishing AHP from ACP/MCP/A2A, or connecting a UI to a persistent agent-host process · updated 2026-11-02
+- [agent-skills-open-standard](../practices/agent-skills-open-standard.md) (protocol) · Authoring portable SKILL.md packages or implementing skill discovery across Cursor/Claude/Codex-class agents · pitfalls: [malicious-skills-supply-chain](../failure-modes/malicious-skills-supply-chain.md) · updated 2026-08-30
+- [agents-md-open-format](../practices/agents-md-open-format.md) (protocol) · Authoring a portable AGENTS.md for multiple coding agents, or deciding filename vs CLAUDE.md / Cursor rules · updated 2026-11-20
+- [llms-txt](../practices/llms-txt.md) (protocol) · Publishing a site index agents can fetch before scraping HTML, or choosing which llms.txt covers a path · updated 2026-11-14
 - [webmcp-browser-tools](../practices/webmcp-browser-tools.md) (protocol, draft) · A website should expose structured tools to a browser agent instead of relying on DOM scraping · updated 2026-11-16
+
+## Related practices
+
+- [a2a-aaif-governance](../glossary/a2a-aaif-governance.md) · Explaining who governs A2A vs MCP, or whether AAIF hosting changed the wire
+- [a2a-enterprise-auth](../practices/a2a-enterprise-auth.md) · Declaring Agent Card securitySchemes or sending credentials on A2A JSON-RPC / gRPC / HTTP+JSON calls
+- [mcp-data-model-transport](../practices/mcp-data-model-transport.md) · Assuming MCP JSON-RPC fields are the application types, or tracking the Transports WG split of data model from stdio/HTTP wire format
+- [a2a-signed-agent-cards](../practices/a2a-signed-agent-cards.md) · Publishing or verifying an A2A v1.0 Agent Card so peers can detect tampering before they delegate
+- [acp-client-system-prompt](../practices/acp-client-system-prompt.md) · Sending session-scoped system instructions over ACP, or replacing _meta / user-message persona hacks
+- [gemini-cli-remote-subagents](../practices/gemini-cli-remote-subagents.md) · Pointing Gemini CLI at a remote A2A agent via .gemini/agents, or configuring apiKey/http/oauth/google-credentials
+- [mcp-apps-extension](../practices/mcp-apps-extension.md) · Shipping interactive MCP tool UIs (forms, charts, dashboards) inside a host iframe
+- [mcp-oauth-scopes](../practices/mcp-oauth-scopes.md) · Securing remote HTTP MCP servers, designing least-privilege tool scopes, or adding insufficient_scope step-up

@@ -10,3 +10,14 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 - [doppler](../practices/doppler.md) (service) · Storing app secrets for people and agents, or letting an agent read and edit a Doppler config · get: https://dashboard.doppler.com/register · docs: https://docs.doppler.com/docs/start · pitfalls: [doppler-mcp-cli-token](../failure-modes/doppler-mcp-cli-token.md) · updated 2026-11-25
 - [github-package-firewall](../practices/github-package-firewall.md) (service) · Pointing a coding agent, Actions runner, or laptop npm at GitHub’s enterprise package firewall instead of registry.npmjs.org · updated 2026-10-20
 - [infisical](../practices/infisical.md) (service) · Giving an agent API access without placing credentials in its environment, or administering Infisical secrets · get: https://app.infisical.com/signup · docs: https://infisical.com/docs/documentation/platform/agent-vault/overview · pitfalls: [infisical-mcp-returns-secrets](../failure-modes/infisical-mcp-returns-secrets.md) · updated 2026-11-25
+
+## Related practices
+
+- [doppler-mcp-cli-token](../failure-modes/doppler-mcp-cli-token.md) · A Doppler agent printed secret values, changed the wrong project, or a Developer workplace rejected another user
+- [malicious-skills-supply-chain](../failure-modes/malicious-skills-supply-chain.md) · Installing, ranking, or allowlisting third-party SKILL.md packages from a public marketplace
+- [agent-code-sandboxing](../practices/agent-code-sandboxing.md) · Agents run shell, Python, or other LLM-generated code that must not escape the host
+- [github-actions-workflow-lockfiles](../practices/github-actions-workflow-lockfiles.md) · Pinning GitHub Actions/reusable workflows so a moved tag cannot change what a run executes, including agent-authored workflows
+- [github-copilot-sandbox](../practices/github-copilot-sandbox.md) · Enabling Copilot CLI /sandbox, copilot --cloud, Copilot-app local sandboxing, or VS Code Agent Host MXC
+- [github-enterprise-app-installations](../practices/github-enterprise-app-installations.md) · Replacing a classic enterprise PAT with a GitHub App, or installing an App on the enterprise account itself
+- [infisical-mcp-returns-secrets](../failure-modes/infisical-mcp-returns-secrets.md) · An Infisical MCP tool returned secret values, a write tool was exposed, or an organization admin could not open an Agent Vault project
+- [mcp-local-server-security](../practices/mcp-local-server-security.md) · Installing or reviewing a local stdio MCP server, or writing fleet policy for laptop-side MCP

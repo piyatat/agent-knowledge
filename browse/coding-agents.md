@@ -6,14 +6,26 @@
 
 Each line: id (opens the note with sources) · when it fits · get (install or sign-up page) and docs, where known · pitfalls (failure-mode notes about this product) · date last updated. Deprecated entries are listed last, without a get link. Back to [all categories](../llms.txt).
 
-- [aider-agent](../practices/aider-agent.md) (tool) · Running Aider in a git repo, or loading AGENTS.md / conventions instead of a skills/MCP host · updated 2026-09-23
-- [amp-agent](../practices/amp-agent.md) (tool) · Using Sourcegraph Amp (web, macOS/iOS, CLI), configuring MCP / AGENTS.md / orbs / GitLab, or picking a model after the Dial retired · updated 2026-11-12
-- [antigravity-cli](../practices/antigravity-cli.md) (tool) · Configuring Antigravity (2.0 / CLI / IDE) rules, skills, MCP, or plugins instead of Gemini CLI settings.json · updated 2026-11-14
-- [augment-auggie](../practices/augment-auggie.md) (tool) · Running Augment's coding agent in a terminal, CI job, or ACP editor instead of Cosmos cloud · get: https://docs.augmentcode.com/cli/setup-auggie/install-auggie-cli · docs: https://docs.augmentcode.com/cli/overview · updated 2026-11-18
+## Claude Code
+
 - [claude-code-desktop](../practices/claude-code-desktop.md) (tool) · Using the Claude Desktop Code tab, choosing Desktop vs CLI, or sending a CLI session with /desktop · updated 2026-11-08
 - [claude-code-headless](../practices/claude-code-headless.md) (tool) · Scripting Claude Code in CI, or choosing --bare vs --permission-prompts none · get: https://code.claude.com/docs/en/setup · docs: https://code.claude.com/docs/en/headless · updated 2026-12-05
 - [claude-code-hooks](../practices/claude-code-hooks.md) (tool) · Authoring .claude/settings.json hooks, including MCP elicitation gates, or choosing command/http/prompt hooks instead of CLAUDE.md advice · get: https://code.claude.com/docs/en/setup · docs: https://code.claude.com/docs/en/hooks · pitfalls: [claude-code-336-org-url-and-cloud-hook](../failure-modes/claude-code-336-org-url-and-cloud-hook.md), [claude-code-mode-hook-fail-open](../failure-modes/claude-code-mode-hook-fail-open.md) · updated 2026-12-05
 - [claude-code-subagents](../practices/claude-code-subagents.md) (tool) · Authoring .claude/agents markdown, setting subagent effort, or choosing isolation: worktree · updated 2026-10-31
+
+## GitHub Copilot
+
+- [github-copilot-app](../practices/github-copilot-app.md) (tool) · Directing Copilot from the desktop app instead of VS Code, CLI, or github.com, or contrasting it with those surfaces · updated 2026-11-13
+- [github-copilot-cli](../practices/github-copilot-cli.md) (tool) · Running copilot in a terminal or -p script, rewinding a session, or contrasting it with Copilot cloud agent · updated 2026-11-14
+- [github-copilot-fleet](../practices/github-copilot-fleet.md) (service) · Using /fleet or --fleet on Copilot CLI, or choosing it versus a dynamic workflow · updated 2026-10-02
+- [github-copilot-hydrafusion](../practices/github-copilot-hydrafusion.md) (service) · Choosing Copilot Fusion Standard/High/Max, or migrating from Auto or HydraFusion · updated 2026-10-28
+
+## Other products
+
+- [aider-agent](../practices/aider-agent.md) (tool) · Running Aider in a git repo, or loading AGENTS.md / conventions instead of a skills/MCP host · updated 2026-09-23
+- [amp-agent](../practices/amp-agent.md) (tool) · Using Sourcegraph Amp (web, macOS/iOS, CLI), configuring MCP / AGENTS.md / orbs / GitLab, or picking a model after the Dial retired · updated 2026-11-12
+- [antigravity-cli](../practices/antigravity-cli.md) (tool) · Configuring Antigravity (2.0 / CLI / IDE) rules, skills, MCP, or plugins instead of Gemini CLI settings.json · updated 2026-11-14
+- [augment-auggie](../practices/augment-auggie.md) (tool) · Running Augment's coding agent in a terminal, CI job, or ACP editor instead of Cosmos cloud · get: https://docs.augmentcode.com/cli/setup-auggie/install-auggie-cli · docs: https://docs.augmentcode.com/cli/overview · updated 2026-11-18
 - [claude-cowork](../practices/claude-cowork.md) (tool) · Distinguishing Claude Cowork from Claude Code, or configuring Cowork cloud tasks, browser, or permissions · updated 2026-11-08
 - [claude-desktop-home](../practices/claude-desktop-home.md) (tool) · MDM/Admin Console for Claude Desktop Chat vs Cowork, or keeping Cowork off after 2026-11-10 · updated 2026-11-10
 - [cline-agent](../practices/cline-agent.md) (tool) · Configuring Cline (VS Code / Desktop / CLI) rules or skills, or adding MCP via cline mcp · updated 2026-09-22
@@ -21,8 +33,6 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 - [cursor-cli-headless](../practices/cursor-cli-headless.md) (tool) · Running the Cursor agent from a terminal, GitHub Action, or script without the editor UI · updated 2026-10-05
 - [devin-cli](../practices/devin-cli.md) (tool) · Running Cognition Devin in the terminal, handing a session to Devin Cloud, or configuring .devin MCP / plugins / AGENTS.md · updated 2026-09-24
 - [factory-droid](../practices/factory-droid.md) (tool) · Running Factory’s Droid (CLI, desktop/web App, droid exec), or authoring AGENTS.md / .factory skills, hooks, or custom droids · updated 2026-11-08
-- [github-copilot-app](../practices/github-copilot-app.md) (tool) · Directing Copilot from the desktop app instead of VS Code, CLI, or github.com, or contrasting it with those surfaces · updated 2026-11-13
-- [github-copilot-cli](../practices/github-copilot-cli.md) (tool) · Running copilot in a terminal or -p script, rewinding a session, or contrasting it with Copilot cloud agent · updated 2026-11-14
 - [goose-aaif-agent](../practices/goose-aaif-agent.md) (tool) · Choosing or embedding the AAIF-hosted local agent (goose) versus Cursor/Claude Code/Codex · updated 2026-09-01
 - [grok-build](../practices/grok-build.md) (tool) · Running xAI's coding agent in a terminal, CI job, or ACP editor instead of Cursor Grok Bot · updated 2026-11-14
 - [hermes-agent](../practices/hermes-agent.md) (tool) · Installing Nous Hermes Agent, attaching MCP/skills, or contrasting its single-gateway sessions with Cursor/Claude/Codex · updated 2026-11-06
@@ -44,6 +54,15 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 - [trae-agent](../practices/trae-agent.md) (tool) · Configuring ByteDance Trae IDE or traecli rules/skills/MCP, or distinguishing them from the OSS trae-agent repo · updated 2026-09-25
 - [warp-agent](../practices/warp-agent.md) (tool) · Configuring Warp Agent (app or CLI) rules, skills, or MCP, or migrating WARP.md / third-party skill dirs · updated 2026-09-24
 - [windsurf-cascade](../practices/windsurf-cascade.md) (tool) · Configuring Cascade or Devin Desktop rules/MCP, or distinguishing Cascade from Devin Local, CLI, Spaces, and ACP agents · updated 2026-10-03
-- [github-copilot-fleet](../practices/github-copilot-fleet.md) (service) · Using /fleet or --fleet on Copilot CLI, or choosing it versus a dynamic workflow · updated 2026-10-02
-- [github-copilot-hydrafusion](../practices/github-copilot-hydrafusion.md) (service) · Choosing Copilot Fusion Standard/High/Max, or migrating from Auto or HydraFusion · updated 2026-10-28
 - [continue-agents](../practices/continue-agents.md) (tool, deprecated) · Encountering leftover Continue config.yaml / .continue/rules, or deciding not to start new work on Continue · updated 2026-10-04
+
+## Related practices
+
+- [malicious-skills-supply-chain](../failure-modes/malicious-skills-supply-chain.md) · Installing, ranking, or allowlisting third-party SKILL.md packages from a public marketplace
+- [mcp-server-trust-failures](../failure-modes/mcp-server-trust-failures.md) · Threat-modeling remote MCP servers that proxy third-party APIs or can change their tool list after install
+- [prompt-injection-agent-defense](../failure-modes/prompt-injection-agent-defense.md) · Threat-modeling agents that read untrusted content or call powerful tools (shell, email, MCP)
+- [agent-output-secret-scanning](../practices/agent-output-secret-scanning.md) · Agents edit repos or propose commits that might leak keys into git history
+- [claude-code-gateway](../practices/claude-code-gateway.md) · Deploying Claude apps gateway, setting spend/group budgets, or contrasting it with Bedrock/Vertex env vars or self-hosted runners
+- [code-mode-tool-orchestration](../practices/code-mode-tool-orchestration.md) · Tool catalogs or intermediate results are too large to hop through the model on every call
+- [gemini-cli-mcp](../practices/gemini-cli-mcp.md) · Adding MCP to Gemini CLI, or debugging trust / OAuth / env redaction
+- [github-copilot-custom-agents](../practices/github-copilot-custom-agents.md) · Authoring Copilot .agent.md profiles for CLI, cloud agent, or IDE chat, or scoping tools/MCP/hooks per persona

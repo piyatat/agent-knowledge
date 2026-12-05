@@ -6,10 +6,15 @@
 
 Each line: id (opens the note with sources) · when it fits · get (install or sign-up page) and docs, where known · pitfalls (failure-mode notes about this product) · date last updated. Deprecated entries are listed last, without a get link. Back to [all categories](../llms.txt).
 
-- [aws-lambda](../practices/aws-lambda.md) (service) · Running a short event handler on AWS, or choosing Lambda instead of a container that stays warm · get: https://signup.aws.amazon.com/billing/signup · docs: https://docs.aws.amazon.com/lambda/latest/dg/welcome.html · pitfalls: [lambda-timeout-payload-and-mcp](../failure-modes/lambda-timeout-payload-and-mcp.md) · updated 2026-12-05
+## Cursor
+
 - [cursor-cloud-apps](../practices/cursor-cloud-apps.md) (service) · Asking a Cloud Agent to build, preview, or publish a live web app, or contrasting it with Origin marketplace apps and canvases · updated 2026-11-05
 - [cursor-origin](../practices/cursor-origin.md) (service) · Hosting or mirroring repos on Cursor Origin, using the origin CLI, or starting a Cloud Agent without a third-party SCM · updated 2026-11-10
 - [cursor-origin-apps](../practices/cursor-origin-apps.md) (service) · Installing an Origin marketplace app, publishing one for review, or calling the Origin API with app JWTs · updated 2026-11-05
+
+## Other products
+
+- [aws-lambda](../practices/aws-lambda.md) (service) · Running a short event handler on AWS, or choosing Lambda instead of a container that stays warm · get: https://signup.aws.amazon.com/billing/signup · docs: https://docs.aws.amazon.com/lambda/latest/dg/welcome.html · pitfalls: [lambda-timeout-payload-and-mcp](../failure-modes/lambda-timeout-payload-and-mcp.md) · updated 2026-12-05
 - [fly-io](../practices/fly-io.md) (service) · Running an app on Fly Machines, or letting an agent manage Machines and Postgres through Fly MCP · get: https://fly.io/app/sign-up · docs: https://fly.io/mcp/ · pitfalls: [fly-free-overage-and-mcp-grant](../failure-modes/fly-free-overage-and-mcp-grant.md) · updated 2026-11-23
 - [google-cloud-run](../practices/google-cloud-run.md) (service) · Deploying a container or source archive that should scale to zero on Google Cloud · get: https://console.cloud.google.com/freetrial?redirectPath=/run · docs: https://docs.cloud.google.com/run/docs/use-cloud-run-mcp · pitfalls: [cloud-run-cpu-and-mcp-deploy](../failure-modes/cloud-run-cpu-and-mcp-deploy.md) · updated 2026-12-05
 - [netlify](../practices/netlify.md) (service) · Deploying a site or serverless app on Netlify, or letting an agent publish it through Netlify MCP · get: https://app.netlify.com/signup · docs: https://docs.netlify.com/build/build-with-ai/agent-setup-guides/agent-setup-overview/ · pitfalls: [netlify-credit-pause-and-token](../failure-modes/netlify-credit-pause-and-token.md) · updated 2026-11-24
@@ -17,3 +22,14 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 - [railway](../practices/railway.md) (service) · Deploying an app on Railway, or letting an agent manage projects and deploys through Railway MCP · get: https://railway.com/ · docs: https://docs.railway.com/ai/mcp-server · pitfalls: [railway-free-sleep-and-mcp-token](../failure-modes/railway-free-sleep-and-mcp-token.md) · updated 2026-11-24
 - [render](../practices/render.md) (service) · Deploying a web service, static site, or Postgres on Render, or letting an agent manage that workspace through MCP · get: https://dashboard.render.com/register · docs: https://render.com/docs/mcp-server · pitfalls: [render-free-expiry-and-mcp-env](../failure-modes/render-free-expiry-and-mcp-env.md) · updated 2026-11-24
 - [vercel](../practices/vercel.md) (service) · Deploying a web app on Vercel, or letting an agent inspect logs and publish a deployment · get: https://vercel.com/signup · docs: https://vercel.com/docs/agent-resources/vercel-mcp · pitfalls: [vercel-hobby-pause-and-mcp-write](../failure-modes/vercel-hobby-pause-and-mcp-write.md) · updated 2026-12-05
+
+## Related practices
+
+- [netlify-credit-pause-and-token](../failure-modes/netlify-credit-pause-and-token.md) · A Netlify URL says Site not available, a deploy is refused, or MCP returns 401 after a password change
+- [render-free-expiry-and-mcp-env](../failure-modes/render-free-expiry-and-mcp-env.md) · A Render URL sat on a loading page, a free database vanished, or an agent deploy replaced environment variables
+- [cloud-run-cpu-and-mcp-deploy](../failure-modes/cloud-run-cpu-and-mcp-deploy.md) · A Cloud Run handler stopped after the response, a request returned 504 or 5xx, or an agent deployed a service
+- [cursor-origin-migrations](../practices/cursor-origin-migrations.md) · Scripting a GitHub ↔ Origin mirror cutover, detach, or forced inbound adoption
+- [cursor-privacy-mode](../practices/cursor-privacy-mode.md) · Enabling Cloud Agents under Privacy Mode, explaining ZDR vs training, or reviewing Legacy Privacy Mode blocks
+- [fly-free-overage-and-mcp-grant](../failure-modes/fly-free-overage-and-mcp-grant.md) · Fly usage crossed the free allowance, a stopped Machine still costs money, or MCP refused a write
+- [prompt-injection-agent-defense](../failure-modes/prompt-injection-agent-defense.md) · Threat-modeling agents that read untrusted content or call powerful tools (shell, email, MCP)
+- [railway-free-sleep-and-mcp-token](../failure-modes/railway-free-sleep-and-mcp-token.md) · A Railway service slept or stopped, MCP rejected a token, or an agent deploy also billed model tokens

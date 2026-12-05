@@ -6,9 +6,22 @@
 
 Each line: id (opens the note with sources) · when it fits · get (install or sign-up page) and docs, where known · pitfalls (failure-mode notes about this product) · date last updated. Deprecated entries are listed last, without a get link. Back to [all categories](../llms.txt).
 
-- [agent-package-manager-apm](../practices/agent-package-manager-apm.md) (tool) · Declaring shared skills/prompts/MCP in apm.yml, installing across Copilot/Cursor/Claude/Codex, or enabling Dependabot for APM · updated 2026-11-05
-- [claude-code-plugins](../practices/claude-code-plugins.md) (tool) · Packaging or installing Claude Code skills/hooks/MCP/LSP/mods as a plugin, or pinning engines["claude-code"] in plugin.json · get: https://code.claude.com/docs/en/plugins/install · docs: https://code.claude.com/docs/en/plugins/overview · pitfalls: [claude-plugin-marketplace-autoupdate](../failure-modes/claude-plugin-marketplace-autoupdate.md) · updated 2026-12-05
+## Gemini CLI
+
 - [gemini-cli-conductor](../practices/gemini-cli-conductor.md) (tool) · Installing the Conductor extension for spec-driven tracks, or contrasting it with built-in Plan mode · updated 2026-09-10
 - [gemini-cli-extensions](../practices/gemini-cli-extensions.md) (tool) · Packaging or installing a Gemini CLI extension instead of loose settings.json MCP or skills · updated 2026-11-10
+
+## Other products
+
+- [agent-package-manager-apm](../practices/agent-package-manager-apm.md) (tool) · Declaring shared skills/prompts/MCP in apm.yml, installing across Copilot/Cursor/Claude/Codex, or enabling Dependabot for APM · updated 2026-11-05
+- [claude-code-plugins](../practices/claude-code-plugins.md) (tool) · Packaging or installing Claude Code skills/hooks/MCP/LSP/mods as a plugin, or pinning engines["claude-code"] in plugin.json · get: https://code.claude.com/docs/en/plugins/install · docs: https://code.claude.com/docs/en/plugins/overview · pitfalls: [claude-plugin-marketplace-autoupdate](../failure-modes/claude-plugin-marketplace-autoupdate.md) · updated 2026-12-05
 - [github-spec-kit](../practices/github-spec-kit.md) (tool) · Installing specify-cli /speckit-* skills, or contrasting Spec Kit with Conductor or Claude workflows · updated 2026-10-02
 - [claude-skills-api](../practices/claude-skills-api.md) (service) · Loading Skills on the Claude Messages API (/v1/skills, container) instead of SKILL.md on disk · pitfalls: [malicious-skills-supply-chain](../failure-modes/malicious-skills-supply-chain.md) · updated 2026-08-30
+
+## Related practices
+
+- [malicious-skills-supply-chain](../failure-modes/malicious-skills-supply-chain.md) · Installing, ranking, or allowlisting third-party SKILL.md packages from a public marketplace
+- [claude-code-skills](../practices/claude-code-skills.md) · Authoring .claude/skills SKILL.md, migrating .claude/commands into skills, or using a skill an MCP server publishes
+- [cursor-plugins](../practices/cursor-plugins.md) · Packaging or installing rules/skills/MCP/hooks as a Cursor or Agent Plugin instead of loose files
+- [gemini-cli-skills](../practices/gemini-cli-skills.md) · Installing or authoring SKILL.md for Gemini CLI, or contrasting skills with GEMINI.md
+- [github-copilot-skills](../practices/github-copilot-skills.md) · Adding SKILL.md for Copilot CLI / cloud agent / IDE, installing with copilot skill / gh skill, or allowing MCP-served skills in VS Code

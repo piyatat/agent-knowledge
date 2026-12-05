@@ -13,3 +13,9 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 - [playwright-mcp](../practices/playwright-mcp.md) (tool) · Giving a coding agent a local browser through @playwright/mcp instead of Stagehand or a hosted browser · updated 2026-11-16
 - [stagehand](../practices/stagehand.md) (tool) · Driving a browser from agent code with act, extract, and observe, locally or on Browserbase · updated 2026-11-16
 - [browserbase](../practices/browserbase.md) (service) · Giving an agent a hosted browser, or using Search and Fetch before opening a full session · updated 2026-11-16
+
+## Related practices
+
+- [playwright-mcp-containment](../practices/playwright-mcp-containment.md) · Connecting @playwright/mcp (or similar browser MCP) to a coding agent
+- [computer-use-containment](../practices/computer-use-containment.md) · Granting agents desktop, GUI, or browser control beyond scoped APIs
+- [cursor-design-mode](../practices/cursor-design-mode.md) · Pointing Agent at a live UI element, drawing on the page, or contrasting Design Mode with Agent/Ask/Plan/Debug

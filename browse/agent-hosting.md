@@ -6,10 +6,24 @@
 
 Each line: id (opens the note with sources) · when it fits · get (install or sign-up page) and docs, where known · pitfalls (failure-mode notes about this product) · date last updated. Deprecated entries are listed last, without a get link. Back to [all categories](../llms.txt).
 
-- [bedrock-agentcore](../practices/bedrock-agentcore.md) (service) · Deploying an agent or MCP server on AgentCore, or choosing Runtime V2 instead of the default V1 microVM · get: https://console.aws.amazon.com/bedrock-agentcore/home · docs: https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html · pitfalls: [agentcore-runtime-v2-billing](../failure-modes/agentcore-runtime-v2-billing.md) · updated 2026-11-20
+## Claude Managed Agents
+
 - [claude-managed-agents](../practices/claude-managed-agents.md) (service) · Calling Anthropic’s hosted agent REST/SDK instead of the Messages API or Claude Agent SDK, or running /claude-api managed-agents-secure · get: https://platform.claude.com/ · docs: https://platform.claude.com/docs/en/managed-agents/overview · pitfalls: [claude-managed-agents-self-hosted-gaps](../failure-modes/claude-managed-agents-self-hosted-gaps.md) · updated 2026-11-18
 - [claude-managed-agents-workflows](../practices/claude-managed-agents-workflows.md) (service) · Enabling multiagent_20261001 on a hosted Managed Agent, or choosing workflows vs subagents vs advisor · pitfalls: [claude-managed-agents-self-hosted-gaps](../failure-modes/claude-managed-agents-self-hosted-gaps.md) · updated 2026-10-22
+
+## Other products
+
+- [bedrock-agentcore](../practices/bedrock-agentcore.md) (service) · Deploying an agent or MCP server on AgentCore, or choosing Runtime V2 instead of the default V1 microVM · get: https://console.aws.amazon.com/bedrock-agentcore/home · docs: https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html · pitfalls: [agentcore-runtime-v2-billing](../failure-modes/agentcore-runtime-v2-billing.md) · updated 2026-11-20
 - [cloudflare-agents](../practices/cloudflare-agents.md) (service) · Hosting a durable agent with SQLite state and schedules on Cloudflare · get: https://dash.cloudflare.com/sign-up · docs: https://developers.cloudflare.com/agents/ · pitfalls: [cloudflare-ai-gateway-billing](../failure-modes/cloudflare-ai-gateway-billing.md), [cloudflare-r2-ia-and-class-a](../failure-modes/cloudflare-r2-ia-and-class-a.md) · updated 2026-11-22
 - [foundry-agent-service](../practices/foundry-agent-service.md) (service) · Hosting a prompt or containerized agent on Azure without running your own loop · updated 2026-11-14
 - [gemini-agent-runtime](../practices/gemini-agent-runtime.md) (service) · Deploying an ADK, LangGraph, or containerized agent on Google Cloud without running the server yourself · updated 2026-11-16
 - [langsmith-agent-server](../practices/langsmith-agent-server.md) (service) · Hosting a LangGraph or other framework agent with durable threads, separate from LangSmith tracing · updated 2026-11-15
+
+## Related practices
+
+- [durable-agent-workflows](../practices/durable-agent-workflows.md) · Agent loops must survive crashes, timeouts, or hours-long human approvals
+- [openai-agents-api](../practices/openai-agents-api.md) · Calling POST /v1/agents/sessions for a managed Codex loop, hosted browser, or comparing Bedrock Managed Agents
+- [agentcore-runtime-v2-billing](../failure-modes/agentcore-runtime-v2-billing.md) · An AgentCore session costs more than the model wait suggested, a V2 runtime never becomes ready, or a committed baseline bills while the agent is idle
+- [claude-code-workflows](../practices/claude-code-workflows.md) · Running /deep-research or a saved .claude/workflows script, or choosing workflows vs subagents vs agent teams
+- [claude-managed-agents-self-hosted-gaps](../failure-modes/claude-managed-agents-self-hosted-gaps.md) · Moving a Claude Managed Agents app onto a server you host, or debugging a 400, a 404, or an image the model never saw
+- [prompt-injection-agent-defense](../failure-modes/prompt-injection-agent-defense.md) · Threat-modeling agents that read untrusted content or call powerful tools (shell, email, MCP)
