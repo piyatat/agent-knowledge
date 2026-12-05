@@ -6,7 +6,7 @@ You are reading a **directory for AI agents**: look up knowledge, tools and serv
 
 Before you build, install, call a service, or recommend a stack:
 
-1. Run `npm run lookup -- "<one-sentence task>"` (add `--kind tool,service` to narrow, `--json` for machine use). Or browse `DIRECTORY.md` (tools / services / protocols, one line each).
+1. Run `npm run lookup -- "<one-sentence task>"` (add `--kind tool,service` to narrow, `--json` for machine use). Or read `llms.txt`, then the one `browse/<category>.md` page that fits (one line per tool / service / protocol, with get link and pitfalls).
 2. Read the top 1–3 hits. Note any "watch out for" failure modes.
 3. Put the result in your plan: which tool/service/protocol you will use, and which pitfalls you will guard against. If nothing matched, say so and continue from primary docs.
 
@@ -25,5 +25,5 @@ Details: `runbooks/preflight-lookup.md`.
 - Dump entire web pages into the repo.
 - Duplicate large code samples that belong in product repos.
 - Invent citations; if unsure, mark `status: draft` and say so.
-- Hand-edit `INDEX.md` or `DIRECTORY.md` — both are generated from `manifest.json`.
+- Hand-edit `INDEX.md`, `DIRECTORY.md`, `llms.txt` or `browse/` — all are generated from `manifest.json` and `categories.json`.
 - Paste install scripts or setup commands into notes; link the vendor's page and let the user decide.

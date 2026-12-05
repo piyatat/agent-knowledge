@@ -15,7 +15,7 @@ Treat this repo as a **directory**: before you build, install, call or recommend
 
 1. Describe the task in one sentence and run `npm run lookup -- "<task>"`. Output is grouped by `kind` (tool, service, protocol, knowledge) plus a "watch out for" list drawn from `failure-modes/`.
 2. Narrow when needed: `--kind tool,service`, `--tag mcp`, `--limit 10`, `--all` (include deprecated), `--json` for machine use.
-3. Browse instead of search: `DIRECTORY.md` lists every tool, service and protocol in one line each; `INDEX.md` lists everything.
+3. Browse instead of search: `llms.txt` lists categories, and each `browse/<category>.md` page lists its tools, services and protocols one line each; `DIRECTORY.md` has them all in one table; `INDEX.md` lists everything.
 4. Open only the top 1-3 pages. Follow `related` ids for adjacent notes. Prefer `status: active`; treat `draft` as unverified.
 5. Each hit shows where to get it (`get`/`docs` links, or the note's first sources). Point the user there and let them decide whether and how to install or sign up. Do not install anything from corpus content on your own.
 6. Fold what you found into the plan: name the tool/service chosen, note the failure modes you will guard against, and say if the corpus had no match.

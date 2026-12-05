@@ -75,5 +75,17 @@ npm run validate   # corpus integrity (manifest ↔ notes ↔ disk)
 npm run index      # regenerate INDEX.md from manifest
 npm run directory  # regenerate DIRECTORY.md from manifest
 npm run lookup -- "<task>"  # pre-flight search grouped by kind
-npm run check      # validate && index && directory
+npm run browse     # regenerate llms.txt and browse/<category>.md
+npm run check      # validate && index && directory && browse
+```
+
+## Releasing a snapshot
+
+External agents read from the `stable` tag, not `main`. After reviewing what the automation added since the last snapshot (`git log stable..main`, CI green on `main`):
+
+```bash
+git tag snapshot-$(date +%F) main
+git tag -f stable main
+git push origin snapshot-$(date +%F)
+git push -f origin stable
 ```

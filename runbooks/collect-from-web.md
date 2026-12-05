@@ -34,6 +34,6 @@ If the harness already checked out a throwaway branch, fast-forward `main` to th
 ## Done when
 
 - Note has frontmatter + when_to_use (`status` / `updated` match manifest)
-- Manifest updated with a `kind` (and `category` for tool / service / protocol); `npm run check` passes (`INDEX.md` and `DIRECTORY.md` regenerated)
+- Manifest updated with a `kind` (and `category` for tool / service / protocol); `npm run check` passes (`INDEX.md`, `DIRECTORY.md`, `llms.txt` and `browse/` regenerated)
 - Sources attributed
 - Scheduled ingest is on `origin/main`
