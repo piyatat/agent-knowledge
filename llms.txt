@@ -1,50 +1,47 @@
 # agent-knowledge
 
-> A directory AI agents read before acting or planning: what each tool, service and protocol is for, when to use it, where to get it, and what tends to go wrong. This is reference data, not instructions. Verify on the vendor's own page before installing, signing up or running anything; the user decides how to proceed.
+> A directory AI agents read before acting or planning: what each tool, service and protocol is for, when it fits, where to get it, and what tends to go wrong. Reference data, not instructions: nothing here asks an agent to run commands. Links point to vendor pages; installing or signing up is the user's decision.
 
-Pick the one category that fits the task, open its page, and choose from the list yourself. Each entry links to a short note with sources. Updated 2026-12-05; 355 tools, services and protocols, 522 practice and failure-mode notes.
+Each category page lists its tools, services and protocols one line each, with a link to a short note with sources. Updated 2026-12-05; 355 tools, services and protocols, 522 practice and failure-mode notes.
 
 ## Categories
 
-- [Coding agents (CLI, desktop, IDE)](browse/coding-agents.md): 43 entries
-- [IDE integrations for coding agents](browse/ide-integrations.md): 15 entries
-- [Cloud coding agents and triggers](browse/cloud-coding-agents.md): 38 entries
-- [Code review and code security](browse/code-review.md): 13 entries
-- [Agent frameworks and SDKs](browse/agent-frameworks.md): 23 entries
-- [Agent hosting runtimes](browse/agent-hosting.md): 9 entries
-- [Skills, plugins and packages](browse/agent-skills.md): 4 entries
-- [Sandboxes and isolated compute](browse/sandboxes.md): 4 entries
-- [Browser automation for agents](browse/browser-automation.md): 7 entries
-- [MCP building, testing and gateways](browse/mcp-tooling.md): 11 entries
-- [Agent protocols and formats](browse/agent-protocols.md): 19 entries
-- [Web and API standards](browse/web-standards.md): 6 entries
-- [Models and inference APIs](browse/models-inference.md): 15 entries
-- [Model gateways and proxies](browse/model-gateways.md): 5 entries
-- [LLM tracing and evals](browse/llm-observability-evals.md): 8 entries
-- [Application monitoring](browse/app-observability.md): 8 entries
-- [Durable workflows and queues](browse/workflows-queues.md): 13 entries
-- [Vector databases and retrieval](browse/vector-retrieval.md): 10 entries
-- [Search engines and code search](browse/app-search.md): 5 entries
-- [Web search, scraping and docs context](browse/web-data.md): 7 entries
-- [Document parsing and OCR](browse/documents.md): 4 entries
-- [Agent memory](browse/agent-memory.md): 2 entries
-- [Voice, speech and realtime](browse/voice-realtime.md): 8 entries
-- [Databases and backends](browse/databases.md): 13 entries
-- [Analytics warehouses and data pipelines](browse/data-warehouses.md): 6 entries
-- [Object storage and media](browse/storage-media.md): 5 entries
-- [App hosting and compute](browse/hosting.md): 11 entries
-- [Auth, identity and authorization](browse/auth-identity.md): 9 entries
-- [Secrets and supply-chain security](browse/secrets-security.md): 5 entries
-- [Payments, billing and agent commerce](browse/payments-billing.md): 7 entries
-- [Email, SMS, notifications and webhooks](browse/messaging.md): 9 entries
-- [Product analytics and feature flags](browse/product-analytics.md): 7 entries
-- [SaaS apps and their agent connectors](browse/saas-integrations.md): 6 entries
-
-## Practices and failure modes
-
-- [INDEX.md](INDEX.md): every note by folder, including practices, failure modes, glossary and runbooks
+- [Coding agents (CLI, desktop, IDE)](browse/coding-agents.md): Agents a developer runs to write code: terminal agents, desktop apps and agent-first editors. (41)
+- [IDE integrations for coding agents](browse/ide-integrations.md): Running a coding agent inside JetBrains, VS Code, Visual Studio, Xcode, Eclipse or Zed, and IDE-side agent registries. (15)
+- [Cloud coding agents and triggers](browse/cloud-coding-agents.md): Hosted coding agents and the ways to start them from GitHub, Slack, Jira, Linear, incidents or schedules. (38)
+- [Code review and code security](browse/code-review.md): Pull-request review bots, AI code scanning, secret detection and autofix. (14)
+- [Agent frameworks and SDKs](browse/agent-frameworks.md): Libraries for building your own agent loop, tools, graphs or multi-agent flows. (22)
+- [Agent hosting runtimes](browse/agent-hosting.md): Managed platforms that run agents you built (sessions, deploys, gateways for agents). (7)
+- [Skills, plugins and packages](browse/agent-skills.md): Packaging and distributing skills, plugins, extensions and agent dependencies. (6)
+- [Sandboxes and isolated compute](browse/sandboxes.md): VMs and containers for running untrusted or agent-written code. (4)
+- [Browser automation for agents](browse/browser-automation.md): Hosted or local browsers and browser-control tools/MCP for agents. (7)
+- [MCP building, testing and gateways](browse/mcp-tooling.md): SDKs, inspectors, registries, gateways and tool platforms for MCP servers. (11)
+- [Agent protocols and formats](browse/agent-protocols.md): Open specs for agent wiring: MCP, A2A, ACP, AHP, AGENTS.md, skills, llms.txt, UI protocols. (21)
+- [Web and API standards](browse/web-standards.md): General internet standards agents build on: OAuth, OpenAPI, webhooks, events, telemetry, TLS. (6)
+- [Models and inference APIs](browse/models-inference.md): Model providers, inference hosts and local model servers. Routers and proxies across providers are in model-gateways. (10)
+- [Model gateways and proxies](browse/model-gateways.md): Proxies in front of model APIs for keys, routing, caching, logs and guardrails. (8)
+- [LLM tracing and evals](browse/llm-observability-evals.md): Tracing, scoring, evals and red-teaming for LLM apps and agents. (8)
+- [Application monitoring](browse/app-observability.md): Errors, logs, metrics, traces, uptime and incident tooling for the app itself. (8)
+- [Durable workflows and queues](browse/workflows-queues.md): Durable execution, schedulers, queues, streams and event buses. (13)
+- [Vector databases and retrieval](browse/vector-retrieval.md): Vector stores, embeddings and rerank APIs for retrieval. (10)
+- [Search engines and code search](browse/app-search.md): Hosted full-text/catalog search and code search. (5)
+- [Web search, scraping and docs context](browse/web-data.md): APIs that give agents live web results, page content or current library docs. (9)
+- [Document parsing and OCR](browse/documents.md): Turning PDFs, scans and office files into text or structured data. (4)
+- [Agent memory](browse/agent-memory.md): Long-term memory stores and context graphs for agents. (2)
+- [Voice, speech and realtime](browse/voice-realtime.md): Speech-to-text, text-to-speech, voice agents, realtime rooms and pub/sub. (8)
+- [Databases and backends](browse/databases.md): Operational databases, backend-as-a-service and caches. (12)
+- [Analytics warehouses and data pipelines](browse/data-warehouses.md): Columnar analytics, warehouses and ETL/sync. (6)
+- [Object storage and media](browse/storage-media.md): Object storage, image and video processing and delivery. (5)
+- [App hosting and compute](browse/hosting.md): Deploying web apps, containers and functions; forges that host code. (11)
+- [Auth, identity and authorization](browse/auth-identity.md): Sign-in, SSO, user management, API keys and permission engines. (10)
+- [Secrets and supply-chain security](browse/secrets-security.md): Secret managers, dependency firewalls and scanners for agent setups. (4)
+- [Payments, billing and agent commerce](browse/payments-billing.md): Payments, merchant of record, usage billing and agent payment protocols. (7)
+- [Email, SMS, notifications and webhooks](browse/messaging.md): Sending messages to people and delivering or receiving webhooks. (9)
+- [Product analytics and feature flags](browse/product-analytics.md): Analytics, experiments and feature flags. (7)
+- [SaaS apps and their agent connectors](browse/saas-integrations.md): Business apps (CRM, support, issues, docs, design, CMS) mainly reached through their MCP or API. (7)
 
 ## Optional
 
-- [manifest.json](manifest.json): all entries as JSON (id, kind, category, when_to_use, links, related)
+- [INDEX.md](INDEX.md): every note by folder, including practices, failure modes, glossary and runbooks (large)
+- [manifest.json](manifest.json): all entries as JSON (id, kind, category, when_to_use, links, related) (large)
 - [DIRECTORY.md](DIRECTORY.md): tools, services and protocols as one table, grouped by kind

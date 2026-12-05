@@ -4,7 +4,7 @@
 
 Look here **before acting or while planning**: find the tool, service or protocol that already covers the job, then open its note. The `get` column points to the official page to install or sign up; whether and how to proceed is the user's call. For free-text lookup run `npm run lookup -- "<task>"`. Knowledge/practice notes are in `INDEX.md`.
 
-## Tools (115)
+## Tools (114)
 
 Installable agents, CLIs, SDKs, IDE integrations and plugins.
 
@@ -44,7 +44,6 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [kiro-cli](practices/kiro-cli.md) | Installing kiro-cli, choosing V3 vs --v2, or replacing an Amazon Q Developer IDE plugin before its 2027-04-30… | — | kiro, cli, mcp, amazon | active |
 | [windsurf-cascade](practices/windsurf-cascade.md) | Configuring Cascade or Devin Desktop rules/MCP, or distinguishing Cascade from Devin Local, CLI, Spaces, and… | — | windsurf, mcp, agents-md, rules | active |
 | [cline-agent](practices/cline-agent.md) | Configuring Cline (VS Code / Desktop / CLI) rules or skills, or adding MCP via cline mcp | — | cline, skills, mcp, agents-md | active |
-| [continue-agents](practices/continue-agents.md) | Encountering leftover Continue config.yaml / .continue/rules, or deciding not to start new work on Continue | — | continue, mcp, rules, orchestration | active |
 | [openhands-agent](practices/openhands-agent.md) | Running or embedding OpenHands (Canvas, CLI, SDK, Cloud), or adding MCP / AGENTS.md for its agents | — | openhands, mcp, agents-md, orchestration | active |
 | [opencode-agent](practices/opencode-agent.md) | Installing or configuring SST OpenCode (TUI, desktop, IDE), or adding MCP / SKILL.md / AGENTS.md for it | — | opencode, mcp, skills, agents-md | active |
 | [factory-droid](practices/factory-droid.md) | Running Factory’s Droid (CLI, desktop/web App, droid exec), or authoring AGENTS.md / .factory skills, hooks,… | — | factory, cli, skills, agents-md | active |
@@ -126,7 +125,7 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [openfga](practices/openfga.md) | Running relationship checks on a server you operate instead of Auth0 FGA | [link](https://openfga.dev/docs/getting-started/setup-openfga/docker) | openfga, authorization, rebac, cncf | active |
 | [cerbos](practices/cerbos.md) | Deciding allow or deny from a versioned policy instead of relationship tuples | [link](https://docs.cerbos.dev/cerbos/latest/installation/binary.html) | cerbos, authorization, policy, pdp | active |
 
-## Services (212)
+## Services (211)
 
 Hosted platforms, cloud agents, integrations and managed features.
 
@@ -174,7 +173,6 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [cursor-sentry](practices/cursor-sentry.md) | Starting a Cursor Cloud Agent from a Sentry issue, or wiring Sentry triggers on an Automation | [link](https://docs.sentry.io/integrations/coding-agents/cursor/) | cursor, automations, orchestration, ops | active |
 | [github-copilot-sentry](practices/github-copilot-sentry.md) | Sending a Sentry Seer RCA to Copilot cloud agent, or fixing crashes from the Copilot app Sentry canvas | — | github, automations, orchestration, ops | active |
 | [cursor-pagerduty](practices/cursor-pagerduty.md) | Starting a Cursor Automation from PagerDuty incident events (not a mention-based Cloud Agent) | — | cursor, automations, orchestration, ops | active |
-| [google-jules](practices/google-jules.md) | Deciding not to start a Jules task after the 2026-11-11 read-only cutoff, or exporting history before the 202… | [link](https://jules.google/) | jules, google, mcp, agents-md | active |
 | [github-copilot-slack-teams](practices/github-copilot-slack-teams.md) | Starting or steering a Copilot cloud agent from Slack or Microsoft Teams, or installing the consolidated GitH… | — | github, slack, orchestration, automations | active |
 | [bedrock-agentcore](practices/bedrock-agentcore.md) | Deploying an agent or MCP server on AgentCore, or choosing Runtime V2 instead of the default V1 microVM | [link](https://console.aws.amazon.com/bedrock-agentcore/home) | amazon, mcp, hosting, orchestration | active |
 | [github-agentic-workflows](practices/github-agentic-workflows.md) | Authoring a .md + .lock.yml agentic workflow with gh aw, or contrasting it with Copilot automations | — | github, automations, ci, orchestration | active |
