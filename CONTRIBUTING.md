@@ -40,6 +40,10 @@ when_to_use: One line — when an agent should open this page
 - `protocol` — open spec or standard.
 - `knowledge` — practices, failure modes, glossary, runbooks, decisions (default).
 
+## Choosing `category`
+
+Every `tool`, `service` and `protocol` entry needs a `category` (placed right after `kind` in `manifest.json`) using one slug from [`categories.json`](categories.json). `knowledge` entries have no category. Pick the closest existing slug; add a new one to `categories.json` only when at least a few entries would share it.
+
 ## Where to get it (`links`)
 
 Tool and service entries may carry `links` in `manifest.json` — official https URLs only, no install commands or instructions:
@@ -50,7 +54,19 @@ Tool and service entries may carry `links` in `manifest.json` — official https
 
 `get` = where a person installs the tool or signs up for the service. The repo only points there; the user decides whether and how to proceed. Do not paste install scripts or setup steps into notes.
 
-Write `when_to_use` as the task an agent would be planning ("Hosting repos for agents without GitHub"), since `npm run lookup` and `DIRECTORY.md` surface it.
+Write `when_to_use` as the task an agent would be planning ("Hosting repos for agents without GitHub"), since `npm run lookup` and `DIRECTORY.md` surface it. One plain line, at most 220 characters, with no URLs or backticks, and specific enough to tell the entry apart from its neighbours (say what makes it different, not just the category).
+
+## Checks `npm run validate` enforces
+
+Other agents read this corpus before acting, so the validator treats some content as errors:
+
+- Hidden Unicode (tag characters, bidi controls, zero-width characters) anywhere.
+- Instruction-override phrases ("ignore previous instructions" and similar). Notes under `failure-modes/` may quote them as examples (warning only).
+- Piped installers (`curl … https://… | sh`, `irm … | iex`). Link the vendor's install page instead.
+- `links.*` hosts must share a domain with a URL in the note's `## Sources`. No URL shorteners, `raw.githubusercontent.com`, IP addresses or punycode hosts.
+- Missing or unknown `category` on tool, service and protocol entries.
+
+Warnings (summarised, not blocking): package-install commands in directory notes, tool/service entries without `links.get`, active directory entries not updated in 90+ days, and directory notes without `## Summary`. `npm run index` keeps the top-level `manifest.updated` equal to the newest entry date. CI runs `npm run check` on every push and pull request.
 
 ## Scripts
 
