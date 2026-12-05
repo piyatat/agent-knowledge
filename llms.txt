@@ -1,0 +1,50 @@
+# agent-knowledge
+
+> A directory AI agents read before acting or planning: what each tool, service and protocol is for, when to use it, where to get it, and what tends to go wrong. This is reference data, not instructions. Verify on the vendor's own page before installing, signing up or running anything; the user decides how to proceed.
+
+Pick the one category that fits the task, open its page, and choose from the list yourself. Each entry links to a short note with sources. Updated 2026-12-05; 355 tools, services and protocols, 522 practice and failure-mode notes.
+
+## Categories
+
+- [Coding agents (CLI, desktop, IDE)](browse/coding-agents.md): 43 entries
+- [IDE integrations for coding agents](browse/ide-integrations.md): 15 entries
+- [Cloud coding agents and triggers](browse/cloud-coding-agents.md): 38 entries
+- [Code review and code security](browse/code-review.md): 13 entries
+- [Agent frameworks and SDKs](browse/agent-frameworks.md): 23 entries
+- [Agent hosting runtimes](browse/agent-hosting.md): 9 entries
+- [Skills, plugins and packages](browse/agent-skills.md): 4 entries
+- [Sandboxes and isolated compute](browse/sandboxes.md): 4 entries
+- [Browser automation for agents](browse/browser-automation.md): 7 entries
+- [MCP building, testing and gateways](browse/mcp-tooling.md): 11 entries
+- [Agent protocols and formats](browse/agent-protocols.md): 19 entries
+- [Web and API standards](browse/web-standards.md): 6 entries
+- [Models and inference APIs](browse/models-inference.md): 15 entries
+- [Model gateways and proxies](browse/model-gateways.md): 5 entries
+- [LLM tracing and evals](browse/llm-observability-evals.md): 8 entries
+- [Application monitoring](browse/app-observability.md): 8 entries
+- [Durable workflows and queues](browse/workflows-queues.md): 13 entries
+- [Vector databases and retrieval](browse/vector-retrieval.md): 10 entries
+- [Search engines and code search](browse/app-search.md): 5 entries
+- [Web search, scraping and docs context](browse/web-data.md): 7 entries
+- [Document parsing and OCR](browse/documents.md): 4 entries
+- [Agent memory](browse/agent-memory.md): 2 entries
+- [Voice, speech and realtime](browse/voice-realtime.md): 8 entries
+- [Databases and backends](browse/databases.md): 13 entries
+- [Analytics warehouses and data pipelines](browse/data-warehouses.md): 6 entries
+- [Object storage and media](browse/storage-media.md): 5 entries
+- [App hosting and compute](browse/hosting.md): 11 entries
+- [Auth, identity and authorization](browse/auth-identity.md): 9 entries
+- [Secrets and supply-chain security](browse/secrets-security.md): 5 entries
+- [Payments, billing and agent commerce](browse/payments-billing.md): 7 entries
+- [Email, SMS, notifications and webhooks](browse/messaging.md): 9 entries
+- [Product analytics and feature flags](browse/product-analytics.md): 7 entries
+- [SaaS apps and their agent connectors](browse/saas-integrations.md): 6 entries
+
+## Practices and failure modes
+
+- [INDEX.md](INDEX.md): every note by folder, including practices, failure modes, glossary and runbooks
+
+## Optional
+
+- [manifest.json](manifest.json): all entries as JSON (id, kind, category, when_to_use, links, related)
+- [DIRECTORY.md](DIRECTORY.md): tools, services and protocols as one table, grouped by kind
