@@ -10,8 +10,17 @@ const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const manifestPath = join(root, "manifest.json");
 const indexPath = join(root, "INDEX.md");
 
-const manifest = JSON.parse(readFileSync(manifestPath, "utf8"));
+const manifestText = readFileSync(manifestPath, "utf8");
+const manifest = JSON.parse(manifestText);
 const entries = manifest.entries ?? [];
+
+const newestEntry = entries.map((e) => e.updated).filter(Boolean).sort().at(-1);
+if (newestEntry && manifest.updated !== newestEntry) {
+  // Text replace keeps the rest of the manifest's formatting untouched.
+  const bumped = manifestText.replace(/^(  "updated": )"[^"]*"/m, `$1"${newestEntry}"`);
+  writeFileSync(manifestPath, bumped, "utf8");
+  manifest.updated = newestEntry;
+}
 
 function titleCaseFolder(folder) {
   return folder
