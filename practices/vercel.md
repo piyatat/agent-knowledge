@@ -4,7 +4,7 @@ title: Vercel — framework hosting with a hosted MCP server
 kind: service
 tags: [vercel, hosting, mcp, deploy]
 status: active
-updated: 2026-11-27
+updated: 2026-12-05
 when_to_use: Deploying a web app on Vercel, or letting an agent inspect logs and publish a deployment
 ---
 
@@ -21,6 +21,7 @@ when_to_use: Deploying a web app on Vercel, or letting an agent inspect logs and
 - **What MCP can change.** `create_deployment` can set `target` to production; omitting it builds a preview. `deploy_to_vercel` is on root connections, requires `preview` or `production`, and accepts inline files only: 300 files, 3 MiB each, 4 MiB total encoded. It cannot read a local path. `get_project_env` returns a decrypted value. `create_project_env` can upsert over an existing variable. Project-scoped connections do not register `deploy_to_vercel`.
 - **Spend controls.** Reaching the end of the $20 credit does not stop Pro deployments. New Pro customers get a spend notification at $200. That notification does not pause projects. Pause is a separate Spend Management action on a team or project budget, and the check runs every few minutes, so spend can pass the amount. A team budget on Pro counts usage past the credit. A project budget counts usage the credit still covers. On Pro, AI Gateway and v0 usage does not count toward those budgets. Raising the amount does not resume a paused project.
 - **Caveats.** A paused Hobby team stays paused until a person moves it, and an MCP session can ship production and read environment values. Details: `vercel-hobby-pause-and-mcp-write`.
+- **Alternatives.** AWS Lambda (`aws-lambda`) when the handler is a short AWS event function. Cloud Run (`google-cloud-run`) when the workload is a container on Google Cloud that should scale to zero.
 
 ## Sources
 

@@ -16854,14 +16854,14 @@
       "tags": ["vercel", "hosting", "mcp", "deploy"],
       "kind": "service",
       "status": "active",
-      "updated": "2026-11-27",
+      "updated": "2026-12-05",
       "when_to_use": "Deploying a web app on Vercel, or letting an agent inspect logs and publish a deployment",
       "links": {
         "get": "https://vercel.com/signup",
         "docs": "https://vercel.com/docs/agent-resources/vercel-mcp",
         "home": "https://vercel.com/"
       },
-      "related": ["vercel-hobby-pause-and-mcp-write", "netlify", "railway", "render", "vercel-sandbox", "fly-io"]
+      "related": ["vercel-hobby-pause-and-mcp-write", "netlify", "railway", "render", "vercel-sandbox", "fly-io", "aws-lambda", "google-cloud-run"]
     },
     {
       "id": "vercel-hobby-pause-and-mcp-write",
@@ -17206,7 +17206,7 @@
         "docs": "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/welcome.html",
         "home": "https://aws.amazon.com/sqs/"
       },
-      "related": ["amazon-sqs-request-and-redelivery", "qstash", "inngest", "trigger-dev", "svix", "google-cloud-pubsub", "confluent-cloud"]
+      "related": ["amazon-sqs-request-and-redelivery", "qstash", "inngest", "trigger-dev", "svix", "google-cloud-pubsub", "confluent-cloud", "aws-lambda"]
     },
     {
       "id": "amazon-sqs-request-and-redelivery",
@@ -17314,7 +17314,7 @@
         "docs": "https://docs.cloud.google.com/pubsub/docs/use-pubsub-mcp",
         "home": "https://cloud.google.com/pubsub"
       },
-      "related": ["pubsub-redelivery-and-mcp-publish", "amazon-sqs", "qstash", "google-bigquery", "cloudevents", "confluent-cloud", "google-cloud-storage"]
+      "related": ["pubsub-redelivery-and-mcp-publish", "amazon-sqs", "qstash", "google-bigquery", "cloudevents", "confluent-cloud", "google-cloud-storage", "google-cloud-run"]
     },
     {
       "id": "pubsub-redelivery-and-mcp-publish",
@@ -17420,7 +17420,7 @@
         "docs": "https://datatracker.ietf.org/doc/html/draft-ietf-oauth-v2-1/",
         "home": "https://oauth.net/2.1/"
       },
-      "related": ["oauth-21-pkce-and-query-token", "clerk", "auth0", "workos", "stytch", "better-auth"]
+      "related": ["oauth-21-pkce-and-query-token", "clerk", "auth0", "workos", "stytch", "better-auth", "openapi"]
     },
     {
       "id": "oauth-21-pkce-and-query-token",
@@ -17443,6 +17443,86 @@
       "updated": "2026-12-05",
       "when_to_use": "A headless Claude Code run exited 1 with no tool error, a skill left the conversation, or an allowlist stopped blocking Artifacts",
       "related": ["claude-code-headless", "claude-code-skills", "claude-code-plugins", "claude-code-hooks", "claude-code-mcp"]
+    },
+    {
+      "id": "aws-lambda",
+      "path": "practices/aws-lambda.md",
+      "title": "AWS Lambda — event functions, with separate Web Function and MicroVM meters",
+      "tags": ["aws", "lambda", "serverless", "compute"],
+      "kind": "service",
+      "status": "active",
+      "updated": "2026-12-05",
+      "when_to_use": "Running a short event handler on AWS, or choosing Lambda instead of a container that stays warm",
+      "links": {
+        "get": "https://signup.aws.amazon.com/billing/signup",
+        "docs": "https://docs.aws.amazon.com/lambda/latest/dg/welcome.html",
+        "home": "https://aws.amazon.com/lambda/"
+      },
+      "related": ["lambda-timeout-payload-and-mcp", "amazon-sqs", "google-cloud-run", "vercel", "cloudflare-agents", "modal-sandboxes"]
+    },
+    {
+      "id": "lambda-timeout-payload-and-mcp",
+      "path": "failure-modes/lambda-timeout-payload-and-mcp.md",
+      "title": "A Lambda call timed out at 3 seconds, or MCP used the caller’s IAM",
+      "tags": ["aws", "lambda", "serverless", "billing", "mcp"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-05",
+      "when_to_use": "A Lambda invoke stopped at a few seconds, the bill counted extra requests, or an agent changed a function through MCP",
+      "related": ["aws-lambda", "amazon-sqs", "oauth-2-1"]
+    },
+    {
+      "id": "google-cloud-run",
+      "path": "practices/google-cloud-run.md",
+      "title": "Google Cloud Run — scale-to-zero containers, with a remote MCP that can deploy",
+      "tags": ["gcp", "cloud-run", "serverless", "mcp"],
+      "kind": "service",
+      "status": "active",
+      "updated": "2026-12-05",
+      "when_to_use": "Deploying a container or source archive that should scale to zero on Google Cloud",
+      "links": {
+        "get": "https://console.cloud.google.com/freetrial?redirectPath=/run",
+        "docs": "https://docs.cloud.google.com/run/docs/use-cloud-run-mcp",
+        "home": "https://cloud.google.com/run"
+      },
+      "related": ["cloud-run-cpu-and-mcp-deploy", "google-cloud-pubsub", "google-cloud-storage", "aws-lambda", "vercel", "cloudflare-agents"]
+    },
+    {
+      "id": "cloud-run-cpu-and-mcp-deploy",
+      "path": "failure-modes/cloud-run-cpu-and-mcp-deploy.md",
+      "title": "Cloud Run stalled between requests, or MCP deployed a service",
+      "tags": ["gcp", "cloud-run", "serverless", "mcp", "billing"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-05",
+      "when_to_use": "A Cloud Run handler stopped after the response, a request returned 504 or 5xx, or an agent deployed a service",
+      "related": ["google-cloud-run", "google-cloud-pubsub", "aws-lambda"]
+    },
+    {
+      "id": "openapi",
+      "path": "practices/openapi.md",
+      "title": "OpenAPI 3.1 — a JSON Schema 2020-12 description of an HTTP API",
+      "tags": ["openapi", "http", "api", "schema"],
+      "kind": "protocol",
+      "status": "active",
+      "updated": "2026-12-05",
+      "when_to_use": "Reading or writing an OpenAPI document so a client matches the API’s schemas and security schemes",
+      "links": {
+        "docs": "https://spec.openapis.org/oas/v3.1.2.html",
+        "home": "https://openapis.org/"
+      },
+      "related": ["openapi-31-null-and-oauth-flow", "oauth-2-1", "standard-webhooks", "cloudevents"]
+    },
+    {
+      "id": "openapi-31-null-and-oauth-flow",
+      "path": "failure-modes/openapi-31-null-and-oauth-flow.md",
+      "title": "An OpenAPI 3.1 schema ignored nullable, or the named OAuth flow is gone",
+      "tags": ["openapi", "schema", "oauth", "api"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-05",
+      "when_to_use": "A client rejected null for a field marked nullable, a format accepted the wrong JSON type, or an OpenAPI OAuth flow failed",
+      "related": ["openapi", "oauth-2-1", "oauth-21-pkce-and-query-token"]
     }
   ]
 }

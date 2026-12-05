@@ -4204,4 +4204,35 @@ Sources consulted for initial seed (2026-08-06). Notes in this repo are summarie
 | Run Claude Code programmatically | https://code.claude.com/docs/en/headless |
 | Claude Code setup | https://code.claude.com/docs/en/setup |
 
+## Daily ingest 2026-12-05 (Lambda, Cloud Run, OpenAPI)
+
+| Topic | URL |
+| --- | --- |
+| AWS Lambda | https://aws.amazon.com/lambda/ |
+| AWS Lambda pricing | https://aws.amazon.com/lambda/pricing/ |
+| Free serverless computing on AWS | https://aws.amazon.com/free/serverless/ |
+| AWS Free Tier FAQs | https://aws.amazon.com/free/free-tier-faqs/ |
+| What is AWS Lambda? | https://docs.aws.amazon.com/lambda/latest/dg/welcome.html |
+| Configure Lambda Event Function timeout | https://docs.aws.amazon.com/lambda/latest/dg/configuration-timeout.html |
+| Lambda quotas | https://docs.aws.amazon.com/lambda/latest/dg/gettingstarted-limits.html |
+| AWS account sign-up | https://signup.aws.amazon.com/billing/signup |
+| AWS MCP Server | https://docs.aws.amazon.com/agent-toolkit/latest/userguide/mcp-server.html |
+| Setting up the AWS MCP Server | https://docs.aws.amazon.com/agent-toolkit/latest/userguide/getting-started-aws-mcp-server.html |
+| How AWS MCP Server works with IAM | https://docs.aws.amazon.com/agent-toolkit/latest/userguide/security_iam_service-with-iam.html |
+| AWS Lambda Tool MCP Server | https://github.com/awslabs/mcp/blob/main/src/lambda-tool-mcp-server/README.md |
+| Cloud Run | https://cloud.google.com/run |
+| Cloud Run pricing | https://cloud.google.com/run/pricing |
+| Google Cloud free-trial sign-up for Cloud Run | https://console.cloud.google.com/freetrial?redirectPath=/run |
+| Use the Cloud Run MCP server | https://docs.cloud.google.com/run/docs/use-cloud-run-mcp |
+| Cloud Run MCP reference | https://docs.cloud.google.com/run/docs/reference/mcp |
+| Cloud Run billing settings | https://docs.cloud.google.com/run/docs/configuring/billing-settings |
+| Cloud Run request timeout | https://docs.cloud.google.com/run/docs/configuring/request-timeout |
+| Cloud Run quotas | https://docs.cloud.google.com/run/quotas |
+| Cloud Run container runtime contract | https://docs.cloud.google.com/run/docs/container-contract |
+| Configure Cloud Run CPU limits | https://docs.cloud.google.com/run/docs/configuring/services/cpu |
+| Cloud Run RevisionSpec | https://docs.cloud.google.com/run/docs/reference/rest/v1/RevisionSpec |
+| OpenAPI Specification 3.1.2 | https://spec.openapis.org/oas/v3.1.2.html |
+| OpenAPI Specification 3.0.4 | https://spec.openapis.org/oas/v3.0.4.html |
+| OpenAPI Initiative | https://openapis.org/ |
+
 

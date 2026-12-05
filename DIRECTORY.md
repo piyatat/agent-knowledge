@@ -126,7 +126,7 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [openfga](practices/openfga.md) | Running relationship checks on a server you operate instead of Auth0 FGA | [link](https://openfga.dev/docs/getting-started/setup-openfga/docker) | openfga, authorization, rebac, cncf | active |
 | [cerbos](practices/cerbos.md) | Deciding allow or deny from a versioned policy instead of relationship tuples | [link](https://docs.cerbos.dev/cerbos/latest/installation/binary.html) | cerbos, authorization, policy, pdp | active |
 
-## Services (210)
+## Services (212)
 
 Hosted platforms, cloud agents, integrations and managed features.
 
@@ -342,8 +342,10 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [google-cloud-pubsub](practices/google-cloud-pubsub.md) | Fanning messages out to Google Cloud workers, or letting an agent publish and manage Pub/Sub topics | [link](https://console.cloud.google.com/freetrial) | gcp, pubsub, messaging, mcp | active |
 | [google-cloud-storage](practices/google-cloud-storage.md) | Storing blobs in Google Cloud, or letting an agent read and write a Cloud Storage bucket | [link](https://console.cloud.google.com/freetrial?redirectPath=/storage) | gcp, storage, objects, mcp | active |
 | [confluent-cloud](practices/confluent-cloud.md) | Streaming events on managed Kafka, or letting an agent inspect topics and change a connector or Flink stateme… | [link](https://confluent.cloud/signup) | confluent, kafka, streaming, mcp | active |
+| [aws-lambda](practices/aws-lambda.md) | Running a short event handler on AWS, or choosing Lambda instead of a container that stays warm | [link](https://signup.aws.amazon.com/billing/signup) | aws, lambda, serverless, compute | active |
+| [google-cloud-run](practices/google-cloud-run.md) | Deploying a container or source archive that should scale to zero on Google Cloud | [link](https://console.cloud.google.com/freetrial?redirectPath=/run) | gcp, cloud-run, serverless, mcp | active |
 
-## Protocols and standards (27)
+## Protocols and standards (28)
 
 Open specs agents and tools use to talk to each other.
 
@@ -376,3 +378,4 @@ Open specs agents and tools use to talk to each other.
 | [acme](practices/acme.md) | Issuing or renewing a TLS certificate for a public hostname without a manual CA dashboard | — | acme, tls, certificates, lets-encrypt | active |
 | [cloudevents](practices/cloudevents.md) | Describing an event so a broker, webhook, or another protocol can carry the same envelope | — | cloudevents, events, cncf, http | active |
 | [oauth-2-1](practices/oauth-2-1.md) | Choosing an OAuth grant for an app or MCP client, or checking whether a token request still matches OAuth 2.1 | — | oauth, oidc, auth, pkce | active |
+| [openapi](practices/openapi.md) | Reading or writing an OpenAPI document so a client matches the API’s schemas and security schemes | — | openapi, http, api, schema | active |
