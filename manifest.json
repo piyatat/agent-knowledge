@@ -854,8 +854,8 @@
         "migration"
       ],
       "status": "active",
-      "updated": "2026-08-12",
-      "when_to_use": "Upgrading MCP servers/clients to the 2026-07-28 revision or debugging session breakage",
+      "updated": "2026-12-05",
+      "when_to_use": "Upgrading MCP servers or clients to the 2026-07-28 revision, or debugging a missing session handshake",
       "related": [
         "mcp-mrtr-input-required",
         "mcp-deprecated-roots-sampling",
@@ -1098,8 +1098,8 @@
         "stateless"
       ],
       "status": "active",
-      "updated": "2026-08-15",
-      "when_to_use": "Choosing or migrating MCP remote transport away from legacy HTTP+SSE",
+      "updated": "2026-12-05",
+      "when_to_use": "Choosing or migrating a remote MCP transport away from legacy HTTP+SSE",
       "related": [
         "mcp-stateless-core",
         "mcp-mrtr-input-required",
@@ -1838,8 +1838,8 @@
         "transport"
       ],
       "status": "active",
-      "updated": "2026-08-23",
-      "when_to_use": "Deciding whether a missing MCP feature is already in 2026-07-28 or still roadmap (DPoP, WIF, HTTP-over-stdio)",
+      "updated": "2026-12-05",
+      "when_to_use": "Deciding whether a missing MCP feature shipped in 2026-07-28 or waits for the 2027-03-30 release",
       "related": [
         "mcp-stateless-core",
         "mcp-oauth-scopes",
@@ -3616,6 +3616,11 @@
       "status": "active",
       "updated": "2026-09-01",
       "when_to_use": "Choosing or embedding the AAIF-hosted local agent (goose) versus Cursor/Claude Code/Codex",
+      "links": {
+        "get": "https://goose-docs.ai/docs/getting-started/installation/",
+        "docs": "https://goose-docs.ai/docs/getting-started/using-extensions",
+        "home": "https://goose-docs.ai/"
+      },
       "related": [
         "a2a-aaif-governance",
         "agent-client-protocol-acp",
@@ -7687,6 +7692,11 @@
       "status": "active",
       "updated": "2026-09-22",
       "when_to_use": "Configuring Cline (VS Code / Desktop / CLI) rules or skills, or adding MCP via cline mcp",
+      "links": {
+        "get": "https://docs.cline.bot/getting-started/installing-cline",
+        "docs": "https://docs.cline.bot/mcp/mcp-overview",
+        "home": "https://docs.cline.bot/getting-started/installing-cline"
+      },
       "related": [
         "continue-agents",
         "agents-md-open-format",
@@ -7731,8 +7741,13 @@
         "orchestration"
       ],
       "status": "active",
-      "updated": "2026-09-23",
-      "when_to_use": "Running or embedding OpenHands (Canvas, CLI, SDK, Cloud), or adding MCP / AGENTS.md for its agents",
+      "updated": "2026-12-05",
+      "when_to_use": "Running OpenHands through Agent Canvas or the SDK, or adding MCP, rather than the unmaintained CLI",
+      "links": {
+        "get": "https://docs.openhands.dev/openhands/usage/agent-canvas/setup",
+        "docs": "https://docs.openhands.dev/openhands/usage/settings/mcp-settings",
+        "home": "https://docs.openhands.dev/"
+      },
       "related": [
         "agents-md-open-format",
         "agent-skills-open-standard",
@@ -7883,6 +7898,11 @@
       "status": "active",
       "updated": "2026-09-23",
       "when_to_use": "Running Aider in a git repo, or loading AGENTS.md / conventions instead of a skills/MCP host",
+      "links": {
+        "get": "https://aider.chat/docs/install.html",
+        "docs": "https://aider.chat/docs/",
+        "home": "https://aider.chat/docs/"
+      },
       "related": [
         "agents-md-open-format",
         "prompt-caching-for-agents",
@@ -8043,6 +8063,11 @@
       "status": "active",
       "updated": "2026-09-25",
       "when_to_use": "Installing Kilo Code (VS Code/CLI/cloud) or migrating archived Roo Code rules, modes, and MCP",
+      "links": {
+        "get": "https://kilo.ai/docs/getting-started/installing",
+        "docs": "https://kilo.ai/docs/code-with-ai/platforms/cli",
+        "home": "https://kilo.ai/docs"
+      },
       "related": [
         "agents-md-open-format",
         "opencode-agent",
@@ -11913,7 +11938,8 @@
         "bedrock-agentcore",
         "e2b-sandboxes",
         "prompt-injection-agent-defense",
-        "cloudflare-r2"
+        "cloudflare-r2",
+        "cloudflare-workers"
       ]
     },
     {
@@ -14997,7 +15023,7 @@
       "category": "vector-retrieval",
       "status": "active",
       "updated": "2026-11-19",
-      "when_to_use": "Embedding passages and reranking retrieved chunks before they go into an agent's context",
+      "when_to_use": "Embedding or reranking with Cohere, or calling its Command chat models on the same trial or production key",
       "links": {
         "get": "https://dashboard.cohere.com/api-keys",
         "docs": "https://docs.cohere.com/docs/embeddings",
@@ -15165,7 +15191,7 @@
       "category": "vector-retrieval",
       "status": "active",
       "updated": "2026-11-20",
-      "when_to_use": "Embedding passages or reranking chunks with Voyage before they go into an agent's context",
+      "when_to_use": "Embedding or reranking with Voyage by MongoDB, including the open-weight nano model, when another database stores the vectors",
       "links": {
         "get": "https://dash.voyageai.com/",
         "docs": "https://docs.voyageai.com/docs/embeddings",
@@ -16313,7 +16339,8 @@
         "loops",
         "knock",
         "postmark",
-        "sendgrid"
+        "sendgrid",
+        "amazon-ses"
       ]
     },
     {
@@ -19750,7 +19777,9 @@
         "vercel-sandbox",
         "fly-io",
         "aws-lambda",
-        "google-cloud-run"
+        "google-cloud-run",
+        "cloudflare-workers",
+        "azure-functions"
       ]
     },
     {
@@ -19990,7 +20019,8 @@
         "twilio",
         "resend",
         "postmark",
-        "loops"
+        "loops",
+        "amazon-ses"
       ]
     },
     {
@@ -20827,6 +20857,8 @@
         "google-cloud-run",
         "vercel",
         "cloudflare-agents",
+        "cloudflare-workers",
+        "azure-functions",
         "modal-sandboxes"
       ]
     },
@@ -20878,7 +20910,9 @@
         "google-cloud-storage",
         "aws-lambda",
         "vercel",
-        "cloudflare-agents"
+        "cloudflare-agents",
+        "cloudflare-workers",
+        "azure-functions"
       ]
     },
     {
@@ -20946,6 +20980,156 @@
         "openapi",
         "oauth-2-1",
         "oauth-21-pkce-and-query-token"
+      ]
+    },
+    {
+      "id": "cloudflare-workers",
+      "path": "practices/cloudflare-workers.md",
+      "title": "Cloudflare Workers — edge isolates, with an API MCP that can change the account",
+      "tags": [
+        "cloudflare",
+        "workers",
+        "serverless",
+        "edge"
+      ],
+      "kind": "service",
+      "category": "hosting",
+      "product": "Cloudflare",
+      "status": "active",
+      "updated": "2026-12-05",
+      "when_to_use": "Running JavaScript, TypeScript, Python, or Rust on Cloudflare's edge, where CPU time is billed apart from wall time",
+      "links": {
+        "get": "https://dash.cloudflare.com/sign-up",
+        "docs": "https://developers.cloudflare.com/workers/platform/limits/",
+        "home": "https://developers.cloudflare.com/workers/"
+      },
+      "related": [
+        "cloudflare-workers-cpu-and-subrequests",
+        "cloudflare-agents",
+        "cloudflare-workflows",
+        "cloudflare-r2",
+        "aws-lambda",
+        "azure-functions",
+        "google-cloud-run",
+        "vercel"
+      ]
+    },
+    {
+      "id": "cloudflare-workers-cpu-and-subrequests",
+      "path": "failure-modes/cloudflare-workers-cpu-and-subrequests.md",
+      "title": "A Worker hit a 10 ms CPU cap, error 1027, or MCP execute changed the account",
+      "tags": [
+        "cloudflare",
+        "workers",
+        "billing",
+        "mcp"
+      ],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-05",
+      "when_to_use": "A Cloudflare Worker returned 1102 or 1027, a fetch stopped after a few dozen calls, or an agent changed the account through MCP",
+      "related": [
+        "cloudflare-workers"
+      ]
+    },
+    {
+      "id": "azure-functions",
+      "path": "practices/azure-functions.md",
+      "title": "Azure Functions — event functions, with a smaller Flex grant than Consumption",
+      "tags": [
+        "azure",
+        "functions",
+        "serverless",
+        "compute"
+      ],
+      "kind": "service",
+      "category": "hosting",
+      "status": "active",
+      "updated": "2026-12-05",
+      "when_to_use": "Running an event-driven function on Azure, including Flex Consumption as Linux Consumption approaches retirement",
+      "links": {
+        "get": "https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account",
+        "docs": "https://learn.microsoft.com/en-us/azure/azure-functions/functions-scale",
+        "home": "https://azure.microsoft.com/en-us/products/functions"
+      },
+      "related": [
+        "azure-functions-timeout-and-grant",
+        "aws-lambda",
+        "google-cloud-run",
+        "cloudflare-workers",
+        "vercel"
+      ]
+    },
+    {
+      "id": "azure-functions-timeout-and-grant",
+      "path": "failure-modes/azure-functions-timeout-and-grant.md",
+      "title": "An Azure Function stopped near 230 seconds, or the free grant was the Flex one",
+      "tags": [
+        "azure",
+        "functions",
+        "billing",
+        "mcp",
+        "timeout"
+      ],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-05",
+      "when_to_use": "An HTTP function died near 230 seconds, a move to Flex cut the free grant, or the MCP webhook no longer requires a key",
+      "related": [
+        "azure-functions",
+        "aws-lambda",
+        "cloudflare-workers"
+      ]
+    },
+    {
+      "id": "amazon-ses",
+      "path": "practices/amazon-ses.md",
+      "title": "Amazon SES — sandbox email on AWS, with Essentials as the default plan",
+      "tags": [
+        "aws",
+        "ses",
+        "email",
+        "messaging"
+      ],
+      "kind": "service",
+      "category": "messaging",
+      "product": "AWS",
+      "status": "active",
+      "updated": "2026-12-05",
+      "when_to_use": "Sending email from an AWS account, where each Region starts in a sandbox and new accounts land on Essentials",
+      "links": {
+        "get": "https://signup.aws.amazon.com/billing/signup",
+        "docs": "https://docs.aws.amazon.com/ses/latest/dg/request-production-access.html",
+        "home": "https://aws.amazon.com/ses/pricing/"
+      },
+      "related": [
+        "amazon-ses-sandbox-and-plan",
+        "resend",
+        "sendgrid",
+        "postmark",
+        "aws-lambda"
+      ]
+    },
+    {
+      "id": "amazon-ses-sandbox-and-plan",
+      "path": "failure-modes/amazon-ses-sandbox-and-plan.md",
+      "title": "SES refused an unverified recipient, or the bill used the Essentials rate",
+      "tags": [
+        "aws",
+        "ses",
+        "email",
+        "billing",
+        "sandbox"
+      ],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-05",
+      "when_to_use": "SES rejected mail to a real inbox, a production-access request sat for days, or the per-thousand rate was 16 cents",
+      "related": [
+        "amazon-ses",
+        "resend",
+        "sendgrid",
+        "postmark"
       ]
     }
   ]

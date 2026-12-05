@@ -22,22 +22,22 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 
 ## Other products
 
-- [aider-agent](../practices/aider-agent.md) (tool) · Running Aider in a git repo, or loading AGENTS.md / conventions instead of a skills/MCP host · updated 2026-09-23
+- [aider-agent](../practices/aider-agent.md) (tool) · Running Aider in a git repo, or loading AGENTS.md / conventions instead of a skills/MCP host · get: https://aider.chat/docs/install.html · docs: https://aider.chat/docs/ · updated 2026-09-23
 - [amp-agent](../practices/amp-agent.md) (tool) · Using Sourcegraph Amp (web, macOS/iOS, CLI), configuring MCP / AGENTS.md / orbs / GitLab, or picking a model after the Dial retired · updated 2026-11-12
 - [antigravity-cli](../practices/antigravity-cli.md) (tool) · Configuring Antigravity (2.0 / CLI / IDE) rules, skills, MCP, or plugins instead of Gemini CLI settings.json · updated 2026-11-14
 - [augment-auggie](../practices/augment-auggie.md) (tool) · Running Augment's coding agent in a terminal, CI job, or ACP editor instead of Cosmos cloud · get: https://docs.augmentcode.com/cli/setup-auggie/install-auggie-cli · docs: https://docs.augmentcode.com/cli/overview · updated 2026-11-18
 - [claude-cowork](../practices/claude-cowork.md) (tool) · Distinguishing Claude Cowork from Claude Code, or configuring Cowork cloud tasks, browser, or permissions · updated 2026-11-08
 - [claude-desktop-home](../practices/claude-desktop-home.md) (tool) · MDM/Admin Console for Claude Desktop Chat vs Cowork, or keeping Cowork off after 2026-11-10 · updated 2026-11-10
-- [cline-agent](../practices/cline-agent.md) (tool) · Configuring Cline (VS Code / Desktop / CLI) rules or skills, or adding MCP via cline mcp · updated 2026-09-22
+- [cline-agent](../practices/cline-agent.md) (tool) · Configuring Cline (VS Code / Desktop / CLI) rules or skills, or adding MCP via cline mcp · get: https://docs.cline.bot/getting-started/installing-cline · docs: https://docs.cline.bot/mcp/mcp-overview · updated 2026-09-22
 - [crush-agent](../practices/crush-agent.md) (tool) · Running Charm Crush in a repo, or configuring crush.json context paths and MCP · updated 2026-09-25
 - [cursor-cli-headless](../practices/cursor-cli-headless.md) (tool) · Running the Cursor agent from a terminal, GitHub Action, or script without the editor UI · updated 2026-10-05
 - [devin-cli](../practices/devin-cli.md) (tool) · Running Cognition Devin in the terminal, handing a session to Devin Cloud, or configuring .devin MCP / plugins / AGENTS.md · updated 2026-09-24
 - [factory-droid](../practices/factory-droid.md) (tool) · Running Factory’s Droid (CLI, desktop/web App, droid exec), or authoring AGENTS.md / .factory skills, hooks, or custom droids · updated 2026-11-08
-- [goose-aaif-agent](../practices/goose-aaif-agent.md) (tool) · Choosing or embedding the AAIF-hosted local agent (goose) versus Cursor/Claude Code/Codex · updated 2026-09-01
+- [goose-aaif-agent](../practices/goose-aaif-agent.md) (tool) · Choosing or embedding the AAIF-hosted local agent (goose) versus Cursor/Claude Code/Codex · get: https://goose-docs.ai/docs/getting-started/installation/ · docs: https://goose-docs.ai/docs/getting-started/using-extensions · updated 2026-09-01
 - [grok-build](../practices/grok-build.md) (tool) · Running xAI's coding agent in a terminal, CI job, or ACP editor instead of Cursor Grok Bot · updated 2026-11-14
 - [hermes-agent](../practices/hermes-agent.md) (tool) · Installing Nous Hermes Agent, attaching MCP/skills, or contrasting its single-gateway sessions with Cursor/Claude/Codex · updated 2026-11-06
 - [jetbrains-junie-cli](../practices/jetbrains-junie-cli.md) (tool) · Running Junie from a terminal or CI, or connecting Junie CLI to a JetBrains IDE over ACP · updated 2026-09-22
-- [kilo-code](../practices/kilo-code.md) (tool) · Installing Kilo Code (VS Code/CLI/cloud) or migrating archived Roo Code rules, modes, and MCP · updated 2026-09-25
+- [kilo-code](../practices/kilo-code.md) (tool) · Installing Kilo Code (VS Code/CLI/cloud) or migrating archived Roo Code rules, modes, and MCP · get: https://kilo.ai/docs/getting-started/installing · docs: https://kilo.ai/docs/code-with-ai/platforms/cli · updated 2026-09-25
 - [kimi-code](../practices/kimi-code.md) (tool) · Running Moonshot Kimi Code CLI, or authoring .kimi-code AGENTS.md / skills / mcp.json · updated 2026-09-25
 - [kiro-cli](../practices/kiro-cli.md) (tool) · Installing kiro-cli, choosing V3 vs --v2, or replacing an Amazon Q Developer IDE plugin before its 2027-04-30 end of support · updated 2026-11-14
 - [letta-code](../practices/letta-code.md) (tool) · Running a terminal coding agent that keeps memory across machines, or calling Letta agents from another MCP client · updated 2026-11-15
@@ -46,7 +46,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 - [openai-codex-exec](../practices/openai-codex-exec.md) (tool) · Scripting Codex with codex exec / codex e, running that turn on an existing app server, or resuming a headless session · get: https://developers.openai.com/codex/cli · docs: https://developers.openai.com/codex/cli/reference · pitfalls: [codex-174-exec-approval-and-symlink](../failure-modes/codex-174-exec-approval-and-symlink.md), [codex-lazy-mcp-and-exec-resume](../failure-modes/codex-lazy-mcp-and-exec-resume.md) · updated 2026-12-04
 - [openclaw-agent](../practices/openclaw-agent.md) (tool) · Installing or hardening OpenClaw (Gateway, AGENTS.md/SOUL.md, ClawHub skills), or contrasting its Code Mode with MCP code-mode · updated 2026-11-08
 - [opencode-agent](../practices/opencode-agent.md) (tool) · Installing or configuring SST OpenCode (TUI, desktop, IDE), or adding MCP / SKILL.md / AGENTS.md for it · updated 2026-10-04
-- [openhands-agent](../practices/openhands-agent.md) (tool) · Running or embedding OpenHands (Canvas, CLI, SDK, Cloud), or adding MCP / AGENTS.md for its agents · updated 2026-09-23
+- [openhands-agent](../practices/openhands-agent.md) (tool) · Running OpenHands through Agent Canvas or the SDK, or adding MCP, rather than the unmaintained CLI · get: https://docs.openhands.dev/openhands/usage/agent-canvas/setup · docs: https://docs.openhands.dev/openhands/usage/settings/mcp-settings · updated 2026-12-05
 - [pi-coding-agent](../practices/pi-coding-agent.md) (tool) · Running a minimal terminal coding agent you extend with packages, or embedding the Pi SDK · updated 2026-11-14
 - [qwen-code](../practices/qwen-code.md) (tool) · Running the Qwen Code terminal agent, or authoring QWEN.md / .qwen skills / mcpServers · updated 2026-09-24
 - [replit-agent](../practices/replit-agent.md) (tool) · Configuring Replit Agent project context, workspace skills, or MCP servers (not AGENTS.md hosts) · updated 2026-09-24

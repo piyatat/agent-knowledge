@@ -10,7 +10,7 @@ when_to_use: Sending transactional email from a Twilio account after a sender is
 
 ## Summary
 
-**SendGrid** is Twilio’s email API. A new account gets one 60-day trial: 100 Email API messages a day and, separately, 100 Marketing Campaigns messages a day with 100 stored contacts. After those 60 days, sending stops until that product is on a paid plan. There is no hosted MCP server that sends mail. Twilio’s docs MCP indexes SendGrid’s public docs and does not call the account. Use SendGrid when email should live on the same Twilio account as SMS. Use Resend ([`resend`](../practices/resend.md)) when an agent should manage mail over MCP. Use Postmark ([`postmark`](../practices/postmark.md)) when a reviewed transactional stream matters more than a Twilio login.
+**SendGrid** is Twilio’s email API. A new account gets one 60-day trial: 100 Email API messages a day and, separately, 100 Marketing Campaigns messages a day with 100 stored contacts. After those 60 days, sending stops until that product is on a paid plan. There is no hosted MCP server that sends mail. Twilio’s docs MCP indexes SendGrid’s public docs and does not call the account. Use SendGrid when email should live on the same Twilio account as SMS. Use Resend ([`resend`](../practices/resend.md)) when an agent should manage mail over MCP. Use Postmark ([`postmark`](../practices/postmark.md)) when a reviewed transactional stream matters more than a Twilio login. Use SES ([`amazon-ses`](../practices/amazon-ses.md)) when the mail should stay in an AWS account that may still be sandboxed.
 
 ## Notes
 

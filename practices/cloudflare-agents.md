@@ -10,7 +10,7 @@ when_to_use: Hosting a durable agent with SQLite state and schedules on Cloudfla
 
 ## Summary
 
-**Cloudflare Agents** is an SDK and runtime for agents on **Durable Objects**. Each named instance has its own SQLite database, WebSockets, schedules, and a harness that calls models and tools. The documented harness is **Pi** ([`pi-coding-agent`](../practices/pi-coding-agent.md)), which keeps running after the object is evicted. This is Cloudflare hosting, not the local `pi` CLI and not a Linux VM sandbox ([`e2b-sandboxes`](../practices/e2b-sandboxes.md)).
+**Cloudflare Agents** is an SDK and runtime for agents on **Durable Objects**. Each named instance has its own SQLite database, WebSockets, schedules, and a harness that calls models and tools. The documented harness is **Pi** ([`pi-coding-agent`](../practices/pi-coding-agent.md)), which keeps running after the object is evicted. This is Cloudflare hosting, not the local `pi` CLI and not a Linux VM sandbox ([`e2b-sandboxes`](../practices/e2b-sandboxes.md)). A Worker without a durable object is Workers ([`cloudflare-workers`](../practices/cloudflare-workers.md)).
 
 ## Notes
 

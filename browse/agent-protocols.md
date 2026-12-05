@@ -25,10 +25,10 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 
 ## MCP
 
-- [mcp-2026-roadmap](../practices/mcp-2026-roadmap.md) (protocol) · Deciding whether a missing MCP feature is already in 2026-07-28 or still roadmap (DPoP, WIF, HTTP-over-stdio) · updated 2026-08-23
-- [mcp-stateless-core](../practices/mcp-stateless-core.md) (protocol) · Upgrading MCP servers/clients to the 2026-07-28 revision or debugging session breakage · updated 2026-08-12
+- [mcp-2026-roadmap](../practices/mcp-2026-roadmap.md) (protocol) · Deciding whether a missing MCP feature shipped in 2026-07-28 or waits for the 2027-03-30 release · updated 2026-12-05
+- [mcp-stateless-core](../practices/mcp-stateless-core.md) (protocol) · Upgrading MCP servers or clients to the 2026-07-28 revision, or debugging a missing session handshake · updated 2026-12-05
 - [mcp-stdio-transport](../practices/mcp-stdio-transport.md) (protocol) · Implementing or debugging a local MCP subprocess (npx/python/docker) whose stdout must stay JSON-RPC · updated 2026-08-26
-- [mcp-streamable-http-transport](../practices/mcp-streamable-http-transport.md) (protocol) · Choosing or migrating MCP remote transport away from legacy HTTP+SSE · updated 2026-08-15
+- [mcp-streamable-http-transport](../practices/mcp-streamable-http-transport.md) (protocol) · Choosing or migrating a remote MCP transport away from legacy HTTP+SSE · updated 2026-12-05
 
 ## Other products
 

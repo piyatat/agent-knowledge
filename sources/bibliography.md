@@ -4235,4 +4235,34 @@ Sources consulted for initial seed (2026-08-06). Notes in this repo are summarie
 | OpenAPI Specification 3.0.4 | https://spec.openapis.org/oas/v3.0.4.html |
 | OpenAPI Initiative | https://openapis.org/ |
 
+## Daily ingest 2026-12-05 (Workers, Azure Functions, SES, MCP 2026-07-28)
+
+| Topic | URL |
+| --- | --- |
+| MCP development roadmap | https://modelcontextprotocol.io/development/roadmap |
+| MCP 2026-07-28 changelog | https://modelcontextprotocol.io/specification/2026-07-28/changelog |
+| MCP Streamable HTTP | https://modelcontextprotocol.io/specification/2026-07-28/basic/transports/streamable-http |
+| The 2026-07-28 specification | https://blog.modelcontextprotocol.io/posts/2026-07-28/ |
+| Cloudflare Workers | https://developers.cloudflare.com/workers/ |
+| Workers limits | https://developers.cloudflare.com/workers/platform/limits/ |
+| Workers pricing | https://developers.cloudflare.com/workers/platform/pricing/ |
+| Cloudflare sign-up | https://dash.cloudflare.com/sign-up |
+| Cloudflare MCP servers | https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/ |
+| Azure Functions | https://azure.microsoft.com/en-us/products/functions |
+| Create your Azure account | https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account |
+| Azure Functions pricing | https://azure.microsoft.com/en-us/pricing/details/functions/ |
+| Azure Functions scale and hosting | https://learn.microsoft.com/en-us/azure/azure-functions/functions-scale |
+| Flex Consumption plan | https://learn.microsoft.com/en-us/azure/azure-functions/flex-consumption-plan |
+| MCP bindings for Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-mcp |
+| Amazon SES pricing | https://aws.amazon.com/ses/pricing/ |
+| Request SES production access | https://docs.aws.amazon.com/ses/latest/dg/request-production-access.html |
+| AWS account sign-up | https://signup.aws.amazon.com/billing/signup |
+| Install goose | https://goose-docs.ai/docs/getting-started/installation/ |
+| Install Aider | https://aider.chat/docs/install.html |
+| Installing Cline | https://docs.cline.bot/getting-started/installing-cline |
+| Install Kilo Code | https://kilo.ai/docs/getting-started/installing |
+| Install Agent Canvas | https://docs.openhands.dev/openhands/usage/agent-canvas/setup |
+| OpenHands MCP settings | https://docs.openhands.dev/openhands/usage/settings/mcp-settings |
+| OpenHands in VS Code | https://docs.openhands.dev/openhands/usage/cli/ide/vscode |
+
 

@@ -6,6 +6,7 @@
 
 Each line: id (opens the note with sources) · when it fits · get (install or sign-up page) and docs, where known · pitfalls (failure-mode notes about this product) · date last updated. Deprecated entries are listed last, without a get link. Back to [all categories](../llms.txt).
 
+- [amazon-ses](../practices/amazon-ses.md) (service) · Sending email from an AWS account, where each Region starts in a sandbox and new accounts land on Essentials · get: https://signup.aws.amazon.com/billing/signup · docs: https://docs.aws.amazon.com/ses/latest/dg/request-production-access.html · updated 2026-12-05
 - [customer-io](../practices/customer-io.md) (service) · Sending lifecycle email, push, or SMS from one audience, or letting an agent draft a Customer.io campaign · get: https://fly.customer.io/signup · docs: https://docs.customer.io/ai/mcp/get-started/ · pitfalls: [customer-io-trial-and-live-write](../failure-modes/customer-io-trial-and-live-write.md) · updated 2026-11-27
 - [hookdeck](../practices/hookdeck.md) (service) · Receiving provider webhooks into your own services, or letting an agent inspect and retry Hookdeck deliveries · get: https://dashboard.hookdeck.com/signup · docs: https://hookdeck.com/docs · pitfalls: [hookdeck-developer-lock-and-mcp-write](../failure-modes/hookdeck-developer-lock-and-mcp-write.md) · updated 2026-11-25
 - [knock](../practices/knock.md) (service) · Sending one product workflow across email, in-app, push, SMS, and chat, or letting an agent edit those workflows · get: https://dashboard.knock.app/signup · docs: https://docs.knock.app/ai/mcp-server · pitfalls: [knock-sandbox-and-service-token](../failure-modes/knock-sandbox-and-service-token.md) · updated 2026-11-27
@@ -18,6 +19,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 
 ## Related practices
 
+- [amazon-ses-sandbox-and-plan](../failure-modes/amazon-ses-sandbox-and-plan.md) · SES rejected mail to a real inbox, a production-access request sat for days, or the per-thousand rate was 16 cents
 - [sendgrid-trial-stop-and-full-key](../failure-modes/sendgrid-trial-stop-and-full-key.md) · SendGrid API sends stopped after a trial, sandbox returned 200 and nothing arrived, or a key could change the account
 - [customer-io-trial-and-live-write](../failure-modes/customer-io-trial-and-live-write.md) · A Customer.io trial or new Essentials account dropped mail, or an agent published a live campaign
 - [knock-sandbox-and-service-token](../failure-modes/knock-sandbox-and-service-token.md) · A Knock agent edited the live workflow, a test send appeared on the bill, or in-app messages could not be sandboxed

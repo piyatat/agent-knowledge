@@ -9,7 +9,7 @@ when_to_use: Choosing or embedding the AAIF-hosted local agent (goose) versus Cu
 
 ## Summary
 
-**goose** is the AAIF-hosted, vendor-neutral local agent (desktop + CLI + embed API, Rust). It is a **runtime**, not a protocol: it consumes MCP extensions, Agent Skills, and can speak **ACP** (as a server to IDEs, or as a client wrapping Claude Code / Codex / Amp / Pi). Do not confuse it with IBM’s old Agent Communication Protocol (merged into A2A).
+**goose** is the AAIF-hosted, vendor-neutral local agent (desktop + CLI + embed API, Rust). It is a **runtime**, not a protocol: it consumes MCP extensions, Agent Skills, and can speak **ACP** (as a server to IDEs, or as a client wrapping Claude Code / Codex / Amp / Pi). Do not confuse it with IBM’s old Agent Communication Protocol (merged into A2A). Desktop and CLI installers are on the install page (`links.get`).
 
 ## Notes
 
@@ -22,6 +22,7 @@ when_to_use: Choosing or embedding the AAIF-hosted local agent (goose) versus Cu
 ## Sources
 
 - [goose home](https://goose-docs.ai/) — accessed 2026-09-01
+- [Install goose](https://goose-docs.ai/docs/getting-started/installation/) — accessed 2026-12-05
 - [Using Extensions](https://goose-docs.ai/docs/getting-started/using-extensions) — accessed 2026-09-01
 - [ACP Providers](https://goose-docs.ai/docs/guides/acp-providers) — accessed 2026-09-01
 - [Recipes](https://goose-docs.ai/docs/guides/recipes/) — accessed 2026-09-01

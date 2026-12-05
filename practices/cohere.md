@@ -5,7 +5,7 @@ kind: service
 tags: [cohere, embeddings, rerank, retrieval]
 status: active
 updated: 2026-11-19
-when_to_use: Embedding passages and reranking retrieved chunks before they go into an agent's context
+when_to_use: Embedding or reranking with Cohere, or calling its Command chat models on the same trial or production key
 ---
 
 ## Summary

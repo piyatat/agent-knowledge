@@ -9,7 +9,7 @@ when_to_use: Configuring Cline (VS Code / Desktop / CLI) rules or skills, or add
 
 ## Summary
 
-**Cline** is an open coding agent (IDE extension, Desktop, CLI). Always-on **rules** vs on-demand **skills** (`SKILL.md`). Reads **AGENTS.md** and `~/.agents/AGENTS.md`. MCP is `mcpServers` JSON (stdio or remote). Not Continue ([`continue-agents`](../practices/continue-agents.md)) and not Cursor plugins.
+**Cline** is an open coding agent (IDE extension, Desktop, CLI). Always-on **rules** vs on-demand **skills** (`SKILL.md`). Reads **AGENTS.md** and `~/.agents/AGENTS.md`. MCP is `mcpServers` JSON (stdio or remote). Not Continue ([`continue-agents`](../practices/continue-agents.md)) and not Cursor plugins. Desktop, IDE, and CLI install paths are on `links.get`. The CLI package name on that page is cline.
 
 ## Notes
 
@@ -21,6 +21,7 @@ when_to_use: Configuring Cline (VS Code / Desktop / CLI) rules or skills, or add
 ## Sources
 
 - [Cline skills](https://docs.cline.bot/customization/skills) — accessed 2026-09-22
+- [Installing Cline](https://docs.cline.bot/getting-started/installing-cline) — accessed 2026-12-05
 - [Cline rules](https://docs.cline.bot/customization/cline-rules) — accessed 2026-09-22
 - [Cline MCP](https://docs.cline.bot/mcp/mcp-overview) — accessed 2026-09-22
 - [Cline config layout](https://docs.cline.bot/getting-started/config) — accessed 2026-09-22

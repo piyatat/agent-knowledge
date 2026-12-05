@@ -16,7 +16,7 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [openai-agents-sdk](practices/openai-agents-sdk.md) | Choosing openai-agents (Python/JS) instead of owning the Responses API loop yourself | — | sdk, orchestration, handoff, tools | active |
 | [openai-codex-sdk](practices/openai-codex-sdk.md) | Driving Codex CLI/app-server from TypeScript or Python instead of openai-agents or a raw Responses loop | — | sdk, openai, orchestration, sandbox | active |
 | [claude-code-plugins](practices/claude-code-plugins.md) | Packaging or installing Claude Code skills/hooks/MCP/LSP/mods as a plugin, or pinning engines["claude-code"]… | [link](https://code.claude.com/docs/en/plugins/install) | plugins, skills, claude, supply-chain | active |
-| [goose-aaif-agent](practices/goose-aaif-agent.md) | Choosing or embedding the AAIF-hosted local agent (goose) versus Cursor/Claude Code/Codex | — | aaif, goose, mcp, acp | active |
+| [goose-aaif-agent](practices/goose-aaif-agent.md) | Choosing or embedding the AAIF-hosted local agent (goose) versus Cursor/Claude Code/Codex | [link](https://goose-docs.ai/docs/getting-started/installation/) | aaif, goose, mcp, acp | active |
 | [openai-codex-app-server](practices/openai-codex-app-server.md) | Embedding Codex (auth, history, approvals, streamed events) in a custom client instead of the Codex SDK or a… | — | openai, sdk, orchestration, transport | active |
 | [claude-code-hooks](practices/claude-code-hooks.md) | Authoring .claude/settings.json hooks, including MCP elicitation gates, or choosing command/http/prompt hooks… | [link](https://code.claude.com/docs/en/setup) | claude, hooks, permissions, safety | active |
 | [claude-code-github-action](practices/claude-code-github-action.md) | Wiring anthropics/claude-code-action so @claude (or a prompt) runs Claude Code inside GitHub Actions | — | claude, github, ci, orchestration | active |
@@ -43,20 +43,20 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [jetbrains-junie-cli](practices/jetbrains-junie-cli.md) | Running Junie from a terminal or CI, or connecting Junie CLI to a JetBrains IDE over ACP | — | jetbrains, cli, ci, acp | active |
 | [kiro-cli](practices/kiro-cli.md) | Installing kiro-cli, choosing V3 vs --v2, or replacing an Amazon Q Developer IDE plugin before its 2027-04-30… | — | kiro, cli, mcp, amazon | active |
 | [windsurf-cascade](practices/windsurf-cascade.md) | Configuring Cascade or Devin Desktop rules/MCP, or distinguishing Cascade from Devin Local, CLI, Spaces, and… | — | windsurf, mcp, agents-md, rules | active |
-| [cline-agent](practices/cline-agent.md) | Configuring Cline (VS Code / Desktop / CLI) rules or skills, or adding MCP via cline mcp | — | cline, skills, mcp, agents-md | active |
-| [openhands-agent](practices/openhands-agent.md) | Running or embedding OpenHands (Canvas, CLI, SDK, Cloud), or adding MCP / AGENTS.md for its agents | — | openhands, mcp, agents-md, orchestration | active |
+| [cline-agent](practices/cline-agent.md) | Configuring Cline (VS Code / Desktop / CLI) rules or skills, or adding MCP via cline mcp | [link](https://docs.cline.bot/getting-started/installing-cline) | cline, skills, mcp, agents-md | active |
+| [openhands-agent](practices/openhands-agent.md) | Running OpenHands through Agent Canvas or the SDK, or adding MCP, rather than the unmaintained CLI | [link](https://docs.openhands.dev/openhands/usage/agent-canvas/setup) | openhands, mcp, agents-md, orchestration | active |
 | [opencode-agent](practices/opencode-agent.md) | Installing or configuring SST OpenCode (TUI, desktop, IDE), or adding MCP / SKILL.md / AGENTS.md for it | — | opencode, mcp, skills, agents-md | active |
 | [factory-droid](practices/factory-droid.md) | Running Factory’s Droid (CLI, desktop/web App, droid exec), or authoring AGENTS.md / .factory skills, hooks,… | — | factory, cli, skills, agents-md | active |
 | [amp-agent](practices/amp-agent.md) | Using Sourcegraph Amp (web, macOS/iOS, CLI), configuring MCP / AGENTS.md / orbs / GitLab, or picking a model… | — | amp, mcp, agents-md, orchestration | active |
 | [zed-external-agents](practices/zed-external-agents.md) | Installing Claude/Codex/OpenCode/Cursor/Copilot in Zed via ACP, or deciding Zed Agent settings vs an External… | — | zed, acp, mcp, orchestration | active |
 | [claude-cowork](practices/claude-cowork.md) | Distinguishing Claude Cowork from Claude Code, or configuring Cowork cloud tasks, browser, or permissions | — | claude, orchestration, browser, automations | active |
-| [aider-agent](practices/aider-agent.md) | Running Aider in a git repo, or loading AGENTS.md / conventions instead of a skills/MCP host | — | aider, agents-md, cli, git | active |
+| [aider-agent](practices/aider-agent.md) | Running Aider in a git repo, or loading AGENTS.md / conventions instead of a skills/MCP host | [link](https://aider.chat/docs/install.html) | aider, agents-md, cli, git | active |
 | [warp-agent](practices/warp-agent.md) | Configuring Warp Agent (app or CLI) rules, skills, or MCP, or migrating WARP.md / third-party skill dirs | — | warp, mcp, agents-md, skills | active |
 | [devin-cli](practices/devin-cli.md) | Running Cognition Devin in the terminal, handing a session to Devin Cloud, or configuring .devin MCP / plugin… | — | devin, cli, mcp, agents-md | active |
 | [qwen-code](practices/qwen-code.md) | Running the Qwen Code terminal agent, or authoring QWEN.md / .qwen skills / mcpServers | — | qwen, cli, mcp, skills | active |
 | [replit-agent](practices/replit-agent.md) | Configuring Replit Agent project context, workspace skills, or MCP servers (not AGENTS.md hosts) | — | replit, skills, mcp, memory | active |
 | [trae-agent](practices/trae-agent.md) | Configuring ByteDance Trae IDE or traecli rules/skills/MCP, or distinguishing them from the OSS trae-agent re… | — | trae, cli, mcp, skills | active |
-| [kilo-code](practices/kilo-code.md) | Installing Kilo Code (VS Code/CLI/cloud) or migrating archived Roo Code rules, modes, and MCP | — | kilo, cli, mcp, skills | active |
+| [kilo-code](practices/kilo-code.md) | Installing Kilo Code (VS Code/CLI/cloud) or migrating archived Roo Code rules, modes, and MCP | [link](https://kilo.ai/docs/getting-started/installing) | kilo, cli, mcp, skills | active |
 | [kimi-code](practices/kimi-code.md) | Running Moonshot Kimi Code CLI, or authoring .kimi-code AGENTS.md / skills / mcp.json | — | kimi, cli, mcp, skills | active |
 | [crush-agent](practices/crush-agent.md) | Running Charm Crush in a repo, or configuring crush.json context paths and MCP | — | crush, cli, mcp, agents-md | active |
 | [antigravity-cli](practices/antigravity-cli.md) | Configuring Antigravity (2.0 / CLI / IDE) rules, skills, MCP, or plugins instead of Gemini CLI settings.json | — | antigravity, gemini, cli, mcp | active |
@@ -125,7 +125,7 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [openfga](practices/openfga.md) | Running relationship checks on a server you operate instead of Auth0 FGA | [link](https://openfga.dev/docs/getting-started/setup-openfga/docker) | openfga, authorization, rebac, cncf | active |
 | [cerbos](practices/cerbos.md) | Deciding allow or deny from a versioned policy instead of relationship tuples | [link](https://docs.cerbos.dev/cerbos/latest/installation/binary.html) | cerbos, authorization, policy, pdp | active |
 
-## Services (211)
+## Services (214)
 
 Hosted platforms, cloud agents, integrations and managed features.
 
@@ -237,10 +237,10 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [qdrant-cloud](practices/qdrant-cloud.md) | Storing and querying vectors for an agent on Qdrant Cloud, or moving an open-source Qdrant server there | [link](https://cloud.qdrant.io/) | qdrant, vectors, memory, search | active |
 | [brave-search-api](practices/brave-search-api.md) | Giving an agent web search or extracted page context from Brave’s index, with an API key or a per-request pay… | [link](https://api-dashboard.search.brave.com/register) | brave, search, web, x402 | active |
 | [pinecone](practices/pinecone.md) | Storing text or vectors for an agent and searching them by meaning or by exact terms | [link](https://app.pinecone.io/) | pinecone, vectors, search, memory | active |
-| [cohere](practices/cohere.md) | Embedding passages and reranking retrieved chunks before they go into an agent's context | [link](https://dashboard.cohere.com/api-keys) | cohere, embeddings, rerank, retrieval | active |
+| [cohere](practices/cohere.md) | Embedding or reranking with Cohere, or calling its Command chat models on the same trial or production key | [link](https://dashboard.cohere.com/api-keys) | cohere, embeddings, rerank, retrieval | active |
 | [n8n](practices/n8n.md) | Running an open-ended agent or a tool-calling workflow on n8n Cloud or a self-hosted n8n instance | [link](https://app.n8n.cloud/register) | n8n, workflows, agents, mcp | active |
 | [weaviate](practices/weaviate.md) | Storing vectors for an agent on Weaviate Cloud, or asking the Query Agent over those collections | [link](https://console.weaviate.cloud/) | weaviate, vectors, search, mcp | active |
-| [voyage-ai](practices/voyage-ai.md) | Embedding passages or reranking chunks with Voyage before they go into an agent's context | [link](https://dash.voyageai.com/) | voyage, embeddings, rerank, retrieval | active |
+| [voyage-ai](practices/voyage-ai.md) | Embedding or reranking with Voyage by MongoDB, including the open-weight nano model, when another database st… | [link](https://dash.voyageai.com/) | voyage, embeddings, rerank, retrieval | active |
 | [chroma-cloud](practices/chroma-cloud.md) | Storing and searching embeddings on hosted Chroma instead of a local Chroma database | [link](https://www.trychroma.com/signup) | chroma, vectors, search, retrieval | active |
 | [zilliz-cloud](practices/zilliz-cloud.md) | Storing vectors for an agent on managed Milvus, including a free cluster or pay-per-operation serverless sear… | [link](https://cloud.zilliz.com/signup) | zilliz, milvus, vectors, search | active |
 | [turbopuffer](practices/turbopuffer.md) | Storing agent documents in namespaces and querying them by vector or attribute without operating a database | [link](https://turbopuffer.com/join) | turbopuffer, vectors, search, retrieval | active |
@@ -342,6 +342,9 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [confluent-cloud](practices/confluent-cloud.md) | Streaming events on managed Kafka, or letting an agent inspect topics and change a connector or Flink stateme… | [link](https://confluent.cloud/signup) | confluent, kafka, streaming, mcp | active |
 | [aws-lambda](practices/aws-lambda.md) | Running a short event handler on AWS, or choosing Lambda instead of a container that stays warm | [link](https://signup.aws.amazon.com/billing/signup) | aws, lambda, serverless, compute | active |
 | [google-cloud-run](practices/google-cloud-run.md) | Deploying a container or source archive that should scale to zero on Google Cloud | [link](https://console.cloud.google.com/freetrial?redirectPath=/run) | gcp, cloud-run, serverless, mcp | active |
+| [cloudflare-workers](practices/cloudflare-workers.md) | Running JavaScript, TypeScript, Python, or Rust on Cloudflare's edge, where CPU time is billed apart from wal… | [link](https://dash.cloudflare.com/sign-up) | cloudflare, workers, serverless, edge | active |
+| [azure-functions](practices/azure-functions.md) | Running an event-driven function on Azure, including Flex Consumption as Linux Consumption approaches retirem… | [link](https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account) | azure, functions, serverless, compute | active |
+| [amazon-ses](practices/amazon-ses.md) | Sending email from an AWS account, where each Region starts in a sandbox and new accounts land on Essentials | [link](https://signup.aws.amazon.com/billing/signup) | aws, ses, email, messaging | active |
 
 ## Protocols and standards (28)
 
@@ -350,13 +353,13 @@ Open specs agents and tools use to talk to each other.
 | id | use when | get | tags | status |
 | --- | --- | --- | --- | --- |
 | [a2a-vs-mcp](glossary/a2a-vs-mcp.md) | Choosing protocols for tools vs peer agents vs IDE↔agent embedding vs multi-client session hosts, including w… | — | a2a, mcp, acp, ahp | active |
-| [mcp-stateless-core](practices/mcp-stateless-core.md) | Upgrading MCP servers/clients to the 2026-07-28 revision or debugging session breakage | — | mcp, stateless, transport, migration | active |
-| [mcp-streamable-http-transport](practices/mcp-streamable-http-transport.md) | Choosing or migrating MCP remote transport away from legacy HTTP+SSE | — | mcp, transport, stateless | active |
+| [mcp-stateless-core](practices/mcp-stateless-core.md) | Upgrading MCP servers or clients to the 2026-07-28 revision, or debugging a missing session handshake | — | mcp, stateless, transport, migration | active |
+| [mcp-streamable-http-transport](practices/mcp-streamable-http-transport.md) | Choosing or migrating a remote MCP transport away from legacy HTTP+SSE | — | mcp, transport, stateless | active |
 | [agent-to-agent-a2a-protocol](practices/agent-to-agent-a2a-protocol.md) | Delegating work to peer agents via Agent2Agent instead of stuffing everything into one tool loop | — | a2a, orchestration, mcp | active |
 | [agent-skills-open-standard](practices/agent-skills-open-standard.md) | Authoring portable SKILL.md packages or implementing skill discovery across Cursor/Claude/Codex-class agents | — | skills, mcp, tokens, architecture | active |
 | [ag-ui-vs-a2ui](glossary/ag-ui-vs-a2ui.md) | Choosing how an agent talks to a frontend vs declaring widgets vs shipping a sandboxed MCP iframe | — | ag-ui, a2ui, ux, glossary | active |
 | [a2a-agent-card-discovery](practices/a2a-agent-card-discovery.md) | Publishing or consuming an Agent2Agent Agent Card so peers can find skills and auth without a shared tool loop | — | a2a, discovery, orchestration, security | active |
-| [mcp-2026-roadmap](practices/mcp-2026-roadmap.md) | Deciding whether a missing MCP feature is already in 2026-07-28 or still roadmap (DPoP, WIF, HTTP-over-stdio) | — | mcp, roadmap, identity, transport | active |
+| [mcp-2026-roadmap](practices/mcp-2026-roadmap.md) | Deciding whether a missing MCP feature shipped in 2026-07-28 or waits for the 2027-03-30 release | — | mcp, roadmap, identity, transport | active |
 | [a2a-streaming-async](practices/a2a-streaming-async.md) | Choosing A2A message/stream vs webhook push for long tasks, or threat-modeling Agent Card pushNotifications | — | a2a, streaming, webhooks, security | active |
 | [mcp-stdio-transport](practices/mcp-stdio-transport.md) | Implementing or debugging a local MCP subprocess (npx/python/docker) whose stdout must stay JSON-RPC | — | mcp, transport, stdio, reliability | active |
 | [a2a-task-lifecycle](practices/a2a-task-lifecycle.md) | Implementing A2A SendMessage results (Message vs Task) or continuing work after a terminal task | — | a2a, orchestration, durability, ux | active |

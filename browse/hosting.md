@@ -15,6 +15,8 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 ## Other products
 
 - [aws-lambda](../practices/aws-lambda.md) (service) · Running a short event handler on AWS, or choosing Lambda instead of a container that stays warm · get: https://signup.aws.amazon.com/billing/signup · docs: https://docs.aws.amazon.com/lambda/latest/dg/welcome.html · pitfalls: [lambda-timeout-payload-and-mcp](../failure-modes/lambda-timeout-payload-and-mcp.md) · updated 2026-12-05
+- [azure-functions](../practices/azure-functions.md) (service) · Running an event-driven function on Azure, including Flex Consumption as Linux Consumption approaches retirement · get: https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account · docs: https://learn.microsoft.com/en-us/azure/azure-functions/functions-scale · pitfalls: [azure-functions-timeout-and-grant](../failure-modes/azure-functions-timeout-and-grant.md) · updated 2026-12-05
+- [cloudflare-workers](../practices/cloudflare-workers.md) (service) · Running JavaScript, TypeScript, Python, or Rust on Cloudflare's edge, where CPU time is billed apart from wall time · get: https://dash.cloudflare.com/sign-up · docs: https://developers.cloudflare.com/workers/platform/limits/ · pitfalls: [cloudflare-workers-cpu-and-subrequests](../failure-modes/cloudflare-workers-cpu-and-subrequests.md) · updated 2026-12-05
 - [fly-io](../practices/fly-io.md) (service) · Running an app on Fly Machines, or letting an agent manage Machines and Postgres through Fly MCP · get: https://fly.io/app/sign-up · docs: https://fly.io/mcp/ · pitfalls: [fly-free-overage-and-mcp-grant](../failure-modes/fly-free-overage-and-mcp-grant.md) · updated 2026-11-23
 - [google-cloud-run](../practices/google-cloud-run.md) (service) · Deploying a container or source archive that should scale to zero on Google Cloud · get: https://console.cloud.google.com/freetrial?redirectPath=/run · docs: https://docs.cloud.google.com/run/docs/use-cloud-run-mcp · pitfalls: [cloud-run-cpu-and-mcp-deploy](../failure-modes/cloud-run-cpu-and-mcp-deploy.md) · updated 2026-12-05
 - [netlify](../practices/netlify.md) (service) · Deploying a site or serverless app on Netlify, or letting an agent publish it through Netlify MCP · get: https://app.netlify.com/signup · docs: https://docs.netlify.com/build/build-with-ai/agent-setup-guides/agent-setup-overview/ · pitfalls: [netlify-credit-pause-and-token](../failure-modes/netlify-credit-pause-and-token.md) · updated 2026-11-24
@@ -25,6 +27,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 
 ## Related practices
 
+- [azure-functions-timeout-and-grant](../failure-modes/azure-functions-timeout-and-grant.md) · An HTTP function died near 230 seconds, a move to Flex cut the free grant, or the MCP webhook no longer requires a key
 - [netlify-credit-pause-and-token](../failure-modes/netlify-credit-pause-and-token.md) · A Netlify URL says Site not available, a deploy is refused, or MCP returns 401 after a password change
 - [render-free-expiry-and-mcp-env](../failure-modes/render-free-expiry-and-mcp-env.md) · A Render URL sat on a loading page, a free database vanished, or an agent deploy replaced environment variables
 - [cloud-run-cpu-and-mcp-deploy](../failure-modes/cloud-run-cpu-and-mcp-deploy.md) · A Cloud Run handler stopped after the response, a request returned 504 or 5xx, or an agent deployed a service
@@ -32,4 +35,3 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 - [cursor-privacy-mode](../practices/cursor-privacy-mode.md) · Enabling Cloud Agents under Privacy Mode, explaining ZDR vs training, or reviewing Legacy Privacy Mode blocks
 - [fly-free-overage-and-mcp-grant](../failure-modes/fly-free-overage-and-mcp-grant.md) · Fly usage crossed the free allowance, a stopped Machine still costs money, or MCP refused a write
 - [prompt-injection-agent-defense](../failure-modes/prompt-injection-agent-defense.md) · Threat-modeling agents that read untrusted content or call powerful tools (shell, email, MCP)
-- [railway-free-sleep-and-mcp-token](../failure-modes/railway-free-sleep-and-mcp-token.md) · A Railway service slept or stopped, MCP rejected a token, or an agent deploy also billed model tokens
