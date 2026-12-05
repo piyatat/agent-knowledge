@@ -19,8 +19,8 @@ jobs:
       - run: npm run check
       - name: Generated files are up to date
         run: |
-          if ! git diff --quiet -- INDEX.md DIRECTORY.md manifest.json; then
-            echo "::error::INDEX.md, DIRECTORY.md or manifest.json changed after npm run check. Run it locally and commit the result."
-            git diff --stat
+          if [ -n "$(git status --porcelain -- INDEX.md DIRECTORY.md manifest.json llms.txt browse)" ]; then
+            echo "::error::Generated files changed after npm run check. Run it locally and commit the result."
+            git status --short
             exit 1
           fi
