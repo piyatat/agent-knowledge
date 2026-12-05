@@ -9,7 +9,7 @@ when_to_use: Diagnosing empty Copilot usage-metrics breakdowns, or reading clien
 
 ## Summary
 
-The Copilot **usage metrics API** (2026-11-05) flags users whose **client telemetry never arrived** or whose IDE/extension is **below the metrics minimum**. They still count as active via **server-side** signals; feature, language, model, and lines-of-code breakdowns stay thin. Not addressed-rate (`github-copilot-usage-metrics-review`), not BYOK breakout (`github-copilot-usage-metrics-byok`), and not how to export traces (`github-copilot-otel`). Policy **Copilot usage metrics** must be on.
+The Copilot **usage metrics API** (2026-11-05) flags users whose **client telemetry never arrived** or whose IDE/extension is **below the metrics minimum**. They still count as active via **server-side** signals; feature, language, model, and lines-of-code breakdowns stay thin. Not addressed-rate ([`github-copilot-usage-metrics-review`](../practices/github-copilot-usage-metrics-review.md)), not BYOK breakout ([`github-copilot-usage-metrics-byok`](../practices/github-copilot-usage-metrics-byok.md)), and not how to export traces ([`github-copilot-otel`](../practices/github-copilot-otel.md)). Policy **Copilot usage metrics** must be on.
 
 ## Notes
 

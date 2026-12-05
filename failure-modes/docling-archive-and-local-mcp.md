@@ -10,7 +10,7 @@ when_to_use: A Docling Office or EPUB conversion fails as an archive limit, an O
 
 ## Summary
 
-Docling (`docling`) rejects an Office or EPUB package whose declared uncompressed size is too large, silently shortens a repeated ODS grid, and keeps MCP conversion on the local process until remote mode is set. A small upload can still fail or come back incomplete.
+Docling ([`docling`](../practices/docling.md)) rejects an Office or EPUB package whose declared uncompressed size is too large, silently shortens a repeated ODS grid, and keeps MCP conversion on the local process until remote mode is set. A small upload can still fail or come back incomplete.
 
 ## Notes
 

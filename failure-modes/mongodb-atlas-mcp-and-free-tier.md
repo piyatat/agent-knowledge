@@ -10,7 +10,7 @@ when_to_use: An Atlas agent cannot authorize, tool calls return 429 or 403, or a
 
 ## Summary
 
-MongoDB Atlas (`mongodb-atlas`) marketplace OAuth works only for clients MongoDB has already registered, and AI client access is off by default outside a brand-new signup organization. A Free cluster pauses after 30 days with no connections, caps at 100 operations per second, and can fail to resume if its MongoDB version is too old to restore.
+MongoDB Atlas ([`mongodb-atlas`](../practices/mongodb-atlas.md)) marketplace OAuth works only for clients MongoDB has already registered, and AI client access is off by default outside a brand-new signup organization. A Free cluster pauses after 30 days with no connections, caps at 100 operations per second, and can fail to resume if its MongoDB version is too old to restore.
 
 ## Notes
 

@@ -9,7 +9,7 @@ when_to_use: Running parallel Claude Code sessions, or isolating a subagent in i
 
 ## Summary
 
-`claude --worktree` / `-w` starts a session in an isolated git checkout so parallel edits do not collide. Default path is `.claude/worktrees/<name>/` on a new `worktree-<name>` branch. This is not a subagent (same session, `claude-code-subagents`) and not Cursor `agent --worktree` (`cursor-worktrees`). Desktop sessions get a worktree automatically.
+`claude --worktree` / `-w` starts a session in an isolated git checkout so parallel edits do not collide. Default path is `.claude/worktrees/<name>/` on a new `worktree-<name>` branch. This is not a subagent (same session, [`claude-code-subagents`](../practices/claude-code-subagents.md)) and not Cursor `agent --worktree` ([`cursor-worktrees`](../practices/cursor-worktrees.md)). Desktop sessions get a worktree automatically.
 
 ## Notes
 

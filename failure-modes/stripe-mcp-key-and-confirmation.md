@@ -10,7 +10,7 @@ when_to_use: Stripe MCP returns 401, an OAuth session dies after two weeks, or a
 
 ## Summary
 
-Stripe MCP (`stripe`) stops accepting ordinary secret keys and non-agent restricted keys on **11 January 2027**. OAuth refresh tokens also die **14 days** after the first approval, and refreshing does not extend that window. A refund or a Treasury money movement can look stuck because Stripe is waiting for a person, not because the tool failed.
+Stripe MCP ([`stripe`](../practices/stripe.md)) stops accepting ordinary secret keys and non-agent restricted keys on **11 January 2027**. OAuth refresh tokens also die **14 days** after the first approval, and refreshing does not extend that window. A refund or a Treasury money movement can look stuck because Stripe is waiting for a person, not because the tool failed.
 
 ## Notes
 

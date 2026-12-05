@@ -17,6 +17,7 @@
     "directory": "node scripts/generate-directory.mjs",
     "lookup": "node scripts/lookup.mjs",
     "browse": "node scripts/generate-browse.mjs",
-    "check": "npm run validate && npm run index && npm run directory && npm run browse"
+    "link-ids": "node scripts/link-ids.mjs",
+    "check": "npm run link-ids && npm run validate && npm run index && npm run directory && npm run browse"
   }
 }

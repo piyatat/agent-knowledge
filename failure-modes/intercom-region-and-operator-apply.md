@@ -10,7 +10,7 @@ when_to_use: Intercom MCP connected and returned nothing, a note reopened a conv
 
 ## Summary
 
-Intercom (`intercom`) MCP is US or EU only. The wrong regional host fails after the user clicks Allow. A bearer token never gets Fin Operator. `apply_proposals` writes live workspace configuration, and some of those changes cannot be undone. Tool annotations ask a careful client to confirm. They do not block the call. Search defaults to five results, so a short page is not an empty inbox.
+Intercom ([`intercom`](../practices/intercom.md)) MCP is US or EU only. The wrong regional host fails after the user clicks Allow. A bearer token never gets Fin Operator. `apply_proposals` writes live workspace configuration, and some of those changes cannot be undone. Tool annotations ask a careful client to confirm. They do not block the call. Search defaults to five results, so a short page is not an empty inbox.
 
 ## Notes
 

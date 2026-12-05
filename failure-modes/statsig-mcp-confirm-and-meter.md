@@ -10,7 +10,7 @@ when_to_use: A Statsig MCP update did nothing, a review approval did not ship, o
 
 ## Summary
 
-Statsig (`statsig`) will not apply an update or an `api_destructive` call until the agent supplies `confirmation`. Approving a review is a separate step and does not commit the change. On the free Developer tier, crossing 2 million metered events stops Metric Lift calculations after warnings. Gate and config targeting keep working.
+Statsig ([`statsig`](../practices/statsig.md)) will not apply an update or an `api_destructive` call until the agent supplies `confirmation`. Approving a review is a separate step and does not commit the change. On the free Developer tier, crossing 2 million metered events stops Metric Lift calculations after warnings. Gate and config targeting keep working.
 
 ## Notes
 

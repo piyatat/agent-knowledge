@@ -9,7 +9,7 @@ when_to_use: Enabling GitHub AI secret alerts or push protection, or adding Copi
 
 ## Summary
 
-GitHub’s **purpose-built secret classifier** (announced 2026-10-07) scores regex candidates plus nearby code. It does **not** generate prose. Existing AI password **alerts** upgraded automatically (included in GHSP/GHAS). **Push protection** is private preview; Copilot **`/security-review`** secret checks are coming as an opt-in, credit-consuming add-on. Not a replacement for local/CI scanners (`agent-output-secret-scanning`).
+GitHub’s **purpose-built secret classifier** (announced 2026-10-07) scores regex candidates plus nearby code. It does **not** generate prose. Existing AI password **alerts** upgraded automatically (included in GHSP/GHAS). **Push protection** is private preview; Copilot **`/security-review`** secret checks are coming as an opt-in, credit-consuming add-on. Not a replacement for local/CI scanners ([`agent-output-secret-scanning`](../practices/agent-output-secret-scanning.md)).
 
 ## Notes
 

@@ -10,7 +10,7 @@ when_to_use: An Upstash agent ran a destructive Redis command, a REST token appe
 
 ## Summary
 
-The local Upstash Redis MCP (`upstash-redis`) puts a database token in the client. The standard token can run any command, including deletes. The account MCP keeps that token on the server unless a tool is called with `include_credentials: true`. Creating a branch or changing plan can leave the Free tier.
+The local Upstash Redis MCP ([`upstash-redis`](../practices/upstash-redis.md)) puts a database token in the client. The standard token can run any command, including deletes. The account MCP keeps that token on the server unless a tool is called with `include_credentials: true`. Creating a branch or changing plan can leave the Free tier.
 
 ## Notes
 

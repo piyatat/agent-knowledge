@@ -9,7 +9,7 @@ when_to_use: Authoring or CI-gating Gemini CLI evals/*.eval.ts that assert tool 
 
 ## Summary
 
-Gemini CLI’s **Eval Development Kit (EDK)** is the in-repo harness for **behavioral evals**: assert which tools ran (and in what order) instead of matching model prose. Files live under `evals/`. Not a product telemetry sink (`gemini-cli-telemetry`) and not a generic golden-task design note (`agent-eval-harness`).
+Gemini CLI’s **Eval Development Kit (EDK)** is the in-repo harness for **behavioral evals**: assert which tools ran (and in what order) instead of matching model prose. Files live under `evals/`. Not a product telemetry sink ([`gemini-cli-telemetry`](../practices/gemini-cli-telemetry.md)) and not a generic golden-task design note ([`agent-eval-harness`](../practices/agent-eval-harness.md)).
 
 ## Notes
 

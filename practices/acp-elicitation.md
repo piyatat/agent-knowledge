@@ -9,7 +9,7 @@ when_to_use: Implementing ACP elicitation/create in an IDE or coding agent, or c
 
 ## Summary
 
-**ACP elicitation** (stabilized 2026-07-24; in schema 1.7.0) lets a coding **agent** ask the **IDE client** for structured input. Same two modes as MCP 2026-07-28 — **form** (restricted JSON Schema, non-sensitive) and **URL** (out-of-band OAuth/payment) — but ACP sends `elicitation/create` **directly** on the persistent IDE↔agent connection. Not MCP server elicitation (`mcp-elicitation-modes`) and not ACP terminal login (`acp-terminal-auth`).
+**ACP elicitation** (stabilized 2026-07-24; in schema 1.7.0) lets a coding **agent** ask the **IDE client** for structured input. Same two modes as MCP 2026-07-28 — **form** (restricted JSON Schema, non-sensitive) and **URL** (out-of-band OAuth/payment) — but ACP sends `elicitation/create` **directly** on the persistent IDE↔agent connection. Not MCP server elicitation ([`mcp-elicitation-modes`](../practices/mcp-elicitation-modes.md)) and not ACP terminal login ([`acp-terminal-auth`](../practices/acp-terminal-auth.md)).
 
 ## Notes
 

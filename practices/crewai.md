@@ -10,7 +10,7 @@ when_to_use: Building a Python multi-agent crew with Flows, or scaffolding one w
 
 ## Summary
 
-**CrewAI** is a Python framework that pairs **Flows** (stateful, event-driven control) with **Crews** (role-playing agents that collaborate on tasks). Install the CLI with `uv tool install crewai`. It is not LangGraph (`langgraph`) and not a hosted runtime — CrewAI AMP and the LangSmith Agent Server (`langsmith-agent-server`) are the hosted options.
+**CrewAI** is a Python framework that pairs **Flows** (stateful, event-driven control) with **Crews** (role-playing agents that collaborate on tasks). Install the CLI with `uv tool install crewai`. It is not LangGraph ([`langgraph`](../practices/langgraph.md)) and not a hosted runtime — CrewAI AMP and the LangSmith Agent Server ([`langsmith-agent-server`](../practices/langsmith-agent-server.md)) are the hosted options.
 
 ## Notes
 
@@ -19,7 +19,7 @@ when_to_use: Building a Python multi-agent crew with Flows, or scaffolding one w
 - **Shape.** Docs say production apps should start with a Flow and call a Crew only for a step that needs a team. A Flow holds state and branching. A Crew holds agents (role, goal, backstory, tools) and tasks. `{placeholder}` text is filled from `crew.jsonc` `inputs` or an interactive prompt. Coding agents can load upstream skills with `npx skills add crewaiinc/skills`.
 - **Hosted.** **CrewAI AMP** is their SaaS (sign-up at `app.crewai.com`, including a no-code builder). **CrewAI Factory** is a container you run, including on-prem. Either is separate from `crewai run` on a laptop. To put a crew on LangSmith Agent Server, wrap it in the Functional API; that still needs a LangSmith key and the model key.
 - **Supply chain.** CrewAI’s own packages set `exclude-newer = "3 days"`, so transitive dependencies they pull will not resolve a release younger than three days. Your direct dependencies are not under that pin. Tools you put in `tools/` execute as your code.
-- **Alternatives.** LangGraph when you want an explicit checkpointed graph. Mastra (`mastra`) for TypeScript. Google ADK (`google-adk`) when the deploy target is Gemini Enterprise. OpenAI Agents SDK (`openai-agents-sdk`) for a handoff loop on the Responses API.
+- **Alternatives.** LangGraph when you want an explicit checkpointed graph. Mastra ([`mastra`](../practices/mastra.md)) for TypeScript. Google ADK ([`google-adk`](../practices/google-adk.md)) when the deploy target is Gemini Enterprise. OpenAI Agents SDK ([`openai-agents-sdk`](../practices/openai-agents-sdk.md)) for a handoff loop on the Responses API.
 - **Caveats.** A JSON scaffold will not match a YAML tutorial unless you pass `--classic`. Crew tools are not a sandbox. Do not commit `.env`. Windows builds can fail on `chroma-hnswlib` until the Visual Studio C++ build tools are installed.
 
 ## Sources

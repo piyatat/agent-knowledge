@@ -9,7 +9,7 @@ when_to_use: Installing Claude Code in IntelliJ/PyCharm/WebStorm, or allowlistin
 
 ## Summary
 
-Claude Code in JetBrains is a **Marketplace plugin + your PATH `claude`**, not a bundled CLI and not Cursor’s ACP Registry agent (`cursor-jetbrains-acp`). The plugin starts `claude` in the IDE terminal and exposes a hidden local MCP server named `ide` (filtered from `/mcp`) so diffs, selection, and diagnostics reach the CLI. Works with IntelliJ IDEA, PyCharm, Android Studio, WebStorm, PhpStorm, GoLand.
+Claude Code in JetBrains is a **Marketplace plugin + your PATH `claude`**, not a bundled CLI and not Cursor’s ACP Registry agent ([`cursor-jetbrains-acp`](../practices/cursor-jetbrains-acp.md)). The plugin starts `claude` in the IDE terminal and exposes a hidden local MCP server named `ide` (filtered from `/mcp`) so diffs, selection, and diagnostics reach the CLI. Works with IntelliJ IDEA, PyCharm, Android Studio, WebStorm, PhpStorm, GoLand.
 
 ## Notes
 

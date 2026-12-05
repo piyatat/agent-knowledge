@@ -10,7 +10,7 @@ when_to_use: A PostHog MCP call returns 429, a flag serves the quota default, or
 
 ## Summary
 
-PostHog (`posthog`) meters the MCP server per credential, and the free plan drops data once a product allowance is gone. A project pin only chooses where a session starts. The same login can still switch to another project it can open.
+PostHog ([`posthog`](../practices/posthog.md)) meters the MCP server per credential, and the free plan drops data once a product allowance is gone. A project pin only chooses where a session starts. The same login can still switch to another project it can open.
 
 ## Notes
 

@@ -19,7 +19,7 @@ Remote MCP should use OAuth 2.1 + PKCE as a resource server, bind tokens to the 
 - 2026-07-28 auth hardening: validate `iss` on the authorization response (RFC 9207) before redeeming a code; bind client credentials to the issuing AS; set `application_type` if still using DCR so localhost CLI redirects are not rejected.
 - CIMD is the preferred registration mechanism; DCR is deprecated and kept only for AS that cannot do CIMD. Confused-deputy risk is worse when DCR + a static third-party client ID share a consent cookie.
 - Map scopes to tool classes (read/write/admin or per-tool); re-check on each call (deny by default). Prefer short-lived access tokens + refresh rotation; log agent identity, tool, and args.
-- **Step-up**: if a token lacks the scope for this tool/resource, return HTTP **403** `insufficient_scope` **before** the handler or SSE stream (`mcp-scope-challenges`). Clients re-authorize with the advertised scope set (cap retries). TypeScript SDK 2.1.0 `scopeChallenge` / `requireScopes` is the implementable path; DPoP is a separate opt-in (`mcp-dpop-extension`).
+- **Step-up**: if a token lacks the scope for this tool/resource, return HTTP **403** `insufficient_scope` **before** the handler or SSE stream ([`mcp-scope-challenges`](../practices/mcp-scope-challenges.md)). Clients re-authorize with the advertised scope set (cap retries). TypeScript SDK 2.1.0 `scopeChallenge` / `requireScopes` is the implementable path; DPoP is a separate opt-in ([`mcp-dpop-extension`](../practices/mcp-dpop-extension.md)).
 
 ## Sources
 

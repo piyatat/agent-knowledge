@@ -10,7 +10,7 @@ when_to_use: Sessions died after a Better Auth secret change, a callback URL was
 
 ## Summary
 
-Better Auth (`better-auth`) encrypts and signs with `BETTER_AUTH_SECRET`. Replacing that single value does not keep old ciphertext readable. Versioned `BETTER_AUTH_SECRETS` does, for data encrypted under a key you still list. Calls through `auth.api` skip the origin checks the HTTP handler would have applied, and `disableOriginCheck` also turns CSRF protection off.
+Better Auth ([`better-auth`](../practices/better-auth.md)) encrypts and signs with `BETTER_AUTH_SECRET`. Replacing that single value does not keep old ciphertext readable. Versioned `BETTER_AUTH_SECRETS` does, for data encrypted under a key you still list. Calls through `auth.api` skip the origin checks the HTTP handler would have applied, and `disableOriginCheck` also turns CSRF protection off.
 
 ## Notes
 

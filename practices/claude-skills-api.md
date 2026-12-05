@@ -17,7 +17,7 @@ On **19 August 2026** Agent Skills and `/v1/skills` left beta on the Claude API:
 - Progressive disclosure still applies: list metadata first, load `SKILL.md` when matched, then scripts/refs. API runtime is a sandbox with **no network** and **no runtime package install** — only preinstalled code-execution packages.
 - Sharing: API custom Skills are **workspace-wide**. claude.ai custom Skills are **per user** (no admin org distribution). Claude Code uses `~/.claude/skills/` and `.claude/skills/` (and plugins). Copy the zip/folder per surface yourself.
 - SDK (27 Aug 2026): `client.skills` is GA. On new-enough SDKs, `client.beta.skills` also drops the beta header; `delete()` then removes the Skill **and all versions**. Requests that still send the header keep the old single-version delete.
-- Not covered by ZDR. Treat uploaded Skills like software (`malicious-skills-supply-chain`). Content scanning on claude.ai/Cowork does not cover API uploads.
+- Not covered by ZDR. Treat uploaded Skills like software ([`malicious-skills-supply-chain`](../failure-modes/malicious-skills-supply-chain.md)). Content scanning on claude.ai/Cowork does not cover API uploads.
 
 ## Sources
 

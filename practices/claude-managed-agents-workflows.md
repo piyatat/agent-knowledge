@@ -9,7 +9,7 @@ when_to_use: Enabling multiagent_20261001 on a hosted Managed Agent, or choosing
 
 ## Summary
 
-**Managed Agents** `multiagent.type: multiagent_20261001` (public beta, header `managed-agents-2026-04-01`) lets the session agent **delegate to subagents**, **write a dynamic workflow** the server runs in the background, and optionally **consult an advisor** mid-turn. This is the hosted harness (`claude-managed-agents`), not Claude Code `/workflows` (`claude-code-workflows`) and not Copilot `extension.mjs` workflows (`github-copilot-dynamic-workflows`).
+**Managed Agents** `multiagent.type: multiagent_20261001` (public beta, header `managed-agents-2026-04-01`) lets the session agent **delegate to subagents**, **write a dynamic workflow** the server runs in the background, and optionally **consult an advisor** mid-turn. This is the hosted harness ([`claude-managed-agents`](../practices/claude-managed-agents.md)), not Claude Code `/workflows` ([`claude-code-workflows`](../practices/claude-code-workflows.md)) and not Copilot `extension.mjs` workflows ([`github-copilot-dynamic-workflows`](../practices/github-copilot-dynamic-workflows.md)).
 
 ## Notes
 

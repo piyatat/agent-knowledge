@@ -9,7 +9,7 @@ when_to_use: Deploying an Amp app with amp boxes deploy, choosing a box vs an or
 
 ## Summary
 
-An Amp **box** is an always-on Ubuntu 24.04 VM (20 GB disk) that runs the apps you built in orbs or on a runner. Ask Amp to deploy, or run `amp boxes deploy`. Each app gets its own URL (e.g. `https://bug-tracker--acme.onamp.dev`). The box also runs an Amp **runner**, so a thread can inspect logs, data, and the live process. Not a per-thread **orb** (pauses when idle), not a **portal** preview (`amp-portals`), and not Cursor Cloud Apps (`cursor-cloud-apps`). News: 2026-11-10.
+An Amp **box** is an always-on Ubuntu 24.04 VM (20 GB disk) that runs the apps you built in orbs or on a runner. Ask Amp to deploy, or run `amp boxes deploy`. Each app gets its own URL (e.g. `https://bug-tracker--acme.onamp.dev`). The box also runs an Amp **runner**, so a thread can inspect logs, data, and the live process. Not a per-thread **orb** (pauses when idle), not a **portal** preview ([`amp-portals`](../practices/amp-portals.md)), and not Cursor Cloud Apps ([`cursor-cloud-apps`](../practices/cursor-cloud-apps.md)). News: 2026-11-10.
 
 ## Notes
 

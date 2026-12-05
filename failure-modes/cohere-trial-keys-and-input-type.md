@@ -10,7 +10,7 @@ when_to_use: Cohere calls start failing after a quiet month of testing, or seman
 
 ## Summary
 
-Cohere (`cohere`) trial keys, and production keys on newer chat models, stop at 1,000 API calls a month. Embed v3 and newer also require `input_type`. Semantic search uses a different value for stored passages than for the query. Using one value for both still returns vectors. They are the wrong vectors for that search.
+Cohere ([`cohere`](../practices/cohere.md)) trial keys, and production keys on newer chat models, stop at 1,000 API calls a month. Embed v3 and newer also require `input_type`. Semantic search uses a different value for stored passages than for the query. Using one value for both still returns vectors. They are the wrong vectors for that search.
 
 ## Notes
 

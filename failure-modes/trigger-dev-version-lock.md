@@ -10,7 +10,7 @@ when_to_use: A Trigger.dev deploy, retry, or replay does not run the code you ju
 
 ## Summary
 
-Trigger.dev locks a run to the version that was current when the run started. A later deploy, including a fix, leaves that run and its retries on the old snapshot. A dashboard replay is a new run and uses the current version unless you pick one. Chat agents stay on their starting version until you upgrade that session (`trigger-dev`).
+Trigger.dev locks a run to the version that was current when the run started. A later deploy, including a fix, leaves that run and its retries on the old snapshot. A dashboard replay is a new run and uses the current version unless you pick one. Chat agents stay on their starting version until you upgrade that session ([`trigger-dev`](../practices/trigger-dev.md)).
 
 ## Notes
 

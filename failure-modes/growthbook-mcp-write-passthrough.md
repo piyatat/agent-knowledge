@@ -10,7 +10,7 @@ when_to_use: A GrowthBook agent deleted a flag, a skill workflow was skipped, or
 
 ## Summary
 
-GrowthBook (`growthbook`) MCP write calls are authenticated passthroughs to the REST API. They accept DELETE and do not check the payload. Bundled skills describe a safer workflow only when the agent loads them. The Cloud Starter managed warehouse includes 1 million events, while one FAQ sentence describes overage as if the allowance were 2 million.
+GrowthBook ([`growthbook`](../practices/growthbook.md)) MCP write calls are authenticated passthroughs to the REST API. They accept DELETE and do not check the payload. Bundled skills describe a safer workflow only when the agent loads them. The Cloud Starter managed warehouse includes 1 million events, while one FAQ sentence describes overage as if the allowance were 2 million.
 
 ## Notes
 

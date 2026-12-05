@@ -9,7 +9,7 @@ when_to_use: Wiring githubChannel() in a Cursor Agent SDK bot, replaying a PR, o
 
 ## Summary
 
-`githubChannel()` wakes a versioned Agent SDK bot from GitHub events, resumes **one session per pull request**, and lets hooks/tools call Octokit as the host. With `cursorAccount`, Cursor pulls events — no public webhook URL, GitHub App, or PAT. Not `@cursor` on an issue/PR (`cursor-github-cloud-agents`), not a dashboard Automation (`cursor-automations`), and not Slack (`cursor-agent-sdk-slack`).
+`githubChannel()` wakes a versioned Agent SDK bot from GitHub events, resumes **one session per pull request**, and lets hooks/tools call Octokit as the host. With `cursorAccount`, Cursor pulls events — no public webhook URL, GitHub App, or PAT. Not `@cursor` on an issue/PR ([`cursor-github-cloud-agents`](../practices/cursor-github-cloud-agents.md)), not a dashboard Automation ([`cursor-automations`](../practices/cursor-automations.md)), and not Slack ([`cursor-agent-sdk-slack`](../practices/cursor-agent-sdk-slack.md)).
 
 ## Notes
 

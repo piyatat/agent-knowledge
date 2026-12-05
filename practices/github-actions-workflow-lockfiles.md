@@ -9,7 +9,7 @@ when_to_use: Pinning GitHub Actions/reusable workflows so a moved tag cannot cha
 
 ## Summary
 
-**Workflow dependency lockfiles** (public preview, 2026-10-14) pin every `uses:` action — including **transitive** deps and reusable-workflow calls — to a verified commit in `.github/workflows/actions.lock`. GitHub Actions then runs those SHAs even if a tag or branch moves. Not SHA-pinning inside the YAML, not Dependabot by itself, and not an Agentic Workflow `.lock.yml` (`github-agentic-workflows`). Locking does **not** prove the dependency is safe — review before you lock.
+**Workflow dependency lockfiles** (public preview, 2026-10-14) pin every `uses:` action — including **transitive** deps and reusable-workflow calls — to a verified commit in `.github/workflows/actions.lock`. GitHub Actions then runs those SHAs even if a tag or branch moves. Not SHA-pinning inside the YAML, not Dependabot by itself, and not an Agentic Workflow `.lock.yml` ([`github-agentic-workflows`](../practices/github-agentic-workflows.md)). Locking does **not** prove the dependency is safe — review before you lock.
 
 ## Notes
 

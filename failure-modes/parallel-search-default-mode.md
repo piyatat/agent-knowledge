@@ -10,7 +10,7 @@ when_to_use: A Parallel search costs five times the fast rate, returns 422, or t
 
 ## Summary
 
-Parallel Search (`parallel-search`) defaults to `advanced` when `mode` is omitted: about 3 seconds and **$5 / 1,000** requests, five times `fast` or `turbo`. New `/v1/search` and `/v1/extract` bodies also reject the older field layout with **422**. The hosted MCP `web_search` tool does not share that default: it uses `fast` unless an override sets `mode`.
+Parallel Search ([`parallel-search`](../practices/parallel-search.md)) defaults to `advanced` when `mode` is omitted: about 3 seconds and **$5 / 1,000** requests, five times `fast` or `turbo`. New `/v1/search` and `/v1/extract` bodies also reject the older field layout with **422**. The hosted MCP `web_search` tool does not share that default: it uses `fast` unless an override sets `mode`.
 
 ## Notes
 

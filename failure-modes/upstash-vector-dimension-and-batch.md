@@ -10,7 +10,7 @@ when_to_use: An Upstash Vector upsert fails on dimension, a follow-up query miss
 
 ## Summary
 
-Upstash Vector (`upstash-vector`) fixes the dimension when the index is created, counts every vector in an upsert or delete as its own billable request, and does not make a write visible to the next query immediately. A free index also stops at 1536 dimensions and at daily query and update caps.
+Upstash Vector ([`upstash-vector`](../practices/upstash-vector.md)) fixes the dimension when the index is created, counts every vector in an upsert or delete as its own billable request, and does not make a write visible to the next query immediately. A free index also stops at 1536 dimensions and at daily query and update caps.
 
 ## Notes
 

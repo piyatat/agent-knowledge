@@ -9,7 +9,7 @@ when_to_use: Using Amp Spaces to spawn/coordinate threads, or distinguishing the
 
 ## Summary
 
-**Amp Spaces** (2026-11-06) are a conversation with **one coordinating agent** whose job is to spawn and steer **threads** in a single Amp project. You chat in the Space; Amp starts parallel threads and posts each as a live card. Not an orb (`amp-agent`), not Puck, not Devin Desktop Spaces (`devin-desktop-acp`), and not the per-thread voice/video **Space** tab (`ampcode.com/docs/collaborate/space`).
+**Amp Spaces** (2026-11-06) are a conversation with **one coordinating agent** whose job is to spawn and steer **threads** in a single Amp project. You chat in the Space; Amp starts parallel threads and posts each as a live card. Not an orb ([`amp-agent`](../practices/amp-agent.md)), not Puck, not Devin Desktop Spaces ([`devin-desktop-acp`](../practices/devin-desktop-acp.md)), and not the per-thread voice/video **Space** tab (`ampcode.com/docs/collaborate/space`).
 
 ## Notes
 

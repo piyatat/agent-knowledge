@@ -17,7 +17,7 @@ A **channel** is an MCP plugin that **pushes** chat messages, alerts, or webhook
 - Security: sender allowlist (Telegram/Discord pair a code; iMessage self-chat bypasses, then `/imessage:access allow`). Team/Enterprise: Owner must set `channelsEnabled`; optional `allowedChannelPlugins` replaces the Anthropic list. Pro/Max skip org checks. `--channels` and `--dangerously-load-development-channels` are omitted from `--help` during preview. Protocol 2026-07-28 channel servers may fail to register if `MCP_PROTOCOL_NEGOTIATION=auto`.
 - Events arrive only while the session is open — use a background/`-p` process for unattended. Inbound line shows in the terminal; the reply text appears on the other platform. Permission-relay channels can forward tool approvals to allowlisted senders (treat that as session authority). `-p` disables tools that need terminal input.
 - iMessage (macOS): reads `~/Library/Messages/chat.db` (Full Disk Access) and replies via AppleScript. Discord needs Message Content Intent. Telegram uses a BotFather token.
-- Contrast: `/loop` polls on a timer (`claude-code-routines`). Remote Control is you driving local from phone (`claude-code-remote-control`). Slack `@Claude` creates Claude Code on the web (`claude-code-slack`).
+- Contrast: `/loop` polls on a timer ([`claude-code-routines`](../practices/claude-code-routines.md)). Remote Control is you driving local from phone ([`claude-code-remote-control`](../practices/claude-code-remote-control.md)). Slack `@Claude` creates Claude Code on the web ([`claude-code-slack`](../practices/claude-code-slack.md)).
 
 ## Sources
 

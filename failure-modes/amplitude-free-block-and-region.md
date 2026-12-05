@@ -10,7 +10,7 @@ when_to_use: An Amplitude chart is missing events, MCP signed into the wrong reg
 
 ## Summary
 
-Amplitude (`amplitude`) still ingests events after a free org passes its monthly allowance, and those extra events stay out of charts until the next month or an upgrade. A third month over the limit blocks charts and dashboards. The product MCP cannot send the events that would fill the gap, and a US MCP URL will not see an EU org.
+Amplitude ([`amplitude`](../practices/amplitude.md)) still ingests events after a free org passes its monthly allowance, and those extra events stay out of charts until the next month or an upgrade. A third month over the limit blocks charts and dashboards. The product MCP cannot send the events that would fill the gap, and a US MCP URL will not see an EU org.
 
 ## Notes
 

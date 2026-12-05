@@ -17,7 +17,7 @@ when_to_use: Embedding Cursor via agent acp in a custom IDE/client, or implement
 - **Blocking** (must reply): `cursor/ask_question` (multi-choice; respond `answered` / `skipped` / `cancelled`) and `cursor/create_plan` (markdown plan + todos/phases; `accepted` / `rejected` / `cancelled`).
 - **Notifications** (display only): `cursor/update_todos` (`merge` true/false), `cursor/task` (subagent types include `explore`, `browser_use`, `shell`, `computer_use`, `{ custom }`; set `agentId` to resume), `cursor/generate_image`.
 - Hosts already using this: JetBrains ACP Registry, avante.nvim (`provider = "cursor"`), Zed-style stdio clients. Spawn from the project cwd so `.cursor/mcp.json` resolves.
-- Do not mix this wire with ACP **v2** (`auth/login`, `session/resume`, `state_update`) unless Cursor documents a v2 advertise. See `acp-v2-session-lifecycle`.
+- Do not mix this wire with ACP **v2** (`auth/login`, `session/resume`, `state_update`) unless Cursor documents a v2 advertise. See [`acp-v2-session-lifecycle`](../practices/acp-v2-session-lifecycle.md).
 
 ## Sources
 

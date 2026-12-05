@@ -9,7 +9,7 @@ when_to_use: Using /design or /design-sync, migrating claude.ai/design systems, 
 
 ## Summary
 
-**Claude Design** is the Design **artifact template**: a conversation plus an on-canvas artboard editor. It now lives in ordinary Claude chats, Claude Code (`/design`, `/design-sync`), and the Artifacts tab. The standalone site **`claude.ai/design` closes 2026-12-14**. Not a generic Code artifact page (`claude-code-artifacts`) and not a Cursor/VS Code coding-agent canvas (`cursor-canvases`, `vscode-agent-canvases`).
+**Claude Design** is the Design **artifact template**: a conversation plus an on-canvas artboard editor. It now lives in ordinary Claude chats, Claude Code (`/design`, `/design-sync`), and the Artifacts tab. The standalone site **`claude.ai/design` closes 2026-12-14**. Not a generic Code artifact page ([`claude-code-artifacts`](../practices/claude-code-artifacts.md)) and not a Cursor/VS Code coding-agent canvas ([`cursor-canvases`](../practices/cursor-canvases.md), [`vscode-agent-canvases`](../practices/vscode-agent-canvases.md)).
 
 ## Notes
 

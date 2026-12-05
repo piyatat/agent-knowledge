@@ -10,7 +10,7 @@ when_to_use: An AgentCore session costs more than the model wait suggested, a V2
 
 ## Summary
 
-Amazon Bedrock AgentCore (`bedrock-agentcore`) defaults new runtimes to platform version **V1**. **V2** snapshots the environment, reclaims idle memory, and can switch a session onto a committed baseline that is billed until the session ends. A create that returns before the runtime is `READY` is still in progress.
+Amazon Bedrock AgentCore ([`bedrock-agentcore`](../practices/bedrock-agentcore.md)) defaults new runtimes to platform version **V1**. **V2** snapshots the environment, reclaims idle memory, and can switch a session onto a committed baseline that is billed until the session ends. A create that returns before the runtime is `READY` is still in progress.
 
 ## Notes
 

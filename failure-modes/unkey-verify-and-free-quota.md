@@ -10,7 +10,7 @@ when_to_use: An Unkey verification looked successful for a rejected key, a free 
 
 ## Summary
 
-Unkey (`unkey`) `keys.verifyKey` answers HTTP 200 for a rejected key, and a root key that lacks verify permission looks the same as a missing key (`NOT_FOUND`). A free workspace that stays over its valid-request quota is limited to 5 API requests a minute after 5 days. The main MCP server can also change Compute, so a broad grant can roll back a deployment.
+Unkey ([`unkey`](../practices/unkey.md)) `keys.verifyKey` answers HTTP 200 for a rejected key, and a root key that lacks verify permission looks the same as a missing key (`NOT_FOUND`). A free workspace that stays over its valid-request quota is limited to 5 API requests a minute after 5 days. The main MCP server can also change Compute, so a broad grant can roll back a deployment.
 
 ## Notes
 

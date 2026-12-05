@@ -9,7 +9,7 @@ when_to_use: Scripting Claude Code in CI, or choosing --bare vs --permission-pro
 
 ## Summary
 
-`claude -p` / `--print` runs Claude Code **non-interactively** and exits. `--bare` skips auto-discovery of hooks, skills, plugins, MCP, auto memory, and `CLAUDE.md` — recommended for CI and becoming the default for `-p`. This is the CLI surface of `claude-agent-sdk`, not Cursor `agent -p` (`cursor-cli-headless`).
+`claude -p` / `--print` runs Claude Code **non-interactively** and exits. `--bare` skips auto-discovery of hooks, skills, plugins, MCP, auto memory, and `CLAUDE.md` — recommended for CI and becoming the default for `-p`. This is the CLI surface of [`claude-agent-sdk`](../practices/claude-agent-sdk.md), not Cursor `agent -p` ([`cursor-cli-headless`](../practices/cursor-cli-headless.md)).
 
 ## Notes
 
@@ -19,7 +19,7 @@ when_to_use: Scripting Claude Code in CI, or choosing --bare vs --permission-pro
 - Background Bash started during `-p` is killed ~5s after the final result; background **subagents** wait (default 10 min, `CLAUDE_CODE_PRINT_BG_WAIT_CEILING_MS`). SIGTERM → abort, kill Bash tree, `SessionEnd`, exit 143. Stdin cap 10MB.
 - `--safe-mode` is different: keeps auth, model, built-in tools, and permissions, but drops customizations; managed policy still applies. `--bare` is the CI default you should plan for.
 - Unattended hosts that still have a permission host (Agent SDK `canUseTool`, or `--permission-prompt-tool`): pass **`--permission-prompts none`** (v2.1.259+) so Claude **denies** instead of waiting. Combine with `--permission-mode auto` if the classifier should still allow pre-approved work. The flag also hides person-only tools such as `AskUserQuestion` and cancels unanswered MCP elicitation. Default is `host`. Earlier CLIs reject the flag as unknown.
-- **v2.1.337 (2026-12-04):** `claude -p` and SDK runs end with `is_error: true` and exit 1 when auto mode could not check an action. `CLAUDE_CODE_DISABLE_UNCHECKED_ACTIONS_ERROR=1` opts out (`claude-code-337-background-skill-and-unchecked-exit`).
+- **v2.1.337 (2026-12-04):** `claude -p` and SDK runs end with `is_error: true` and exit 1 when auto mode could not check an action. `CLAUDE_CODE_DISABLE_UNCHECKED_ACTIONS_ERROR=1` opts out ([`claude-code-337-background-skill-and-unchecked-exit`](../failure-modes/claude-code-337-background-skill-and-unchecked-exit.md)).
 
 ## Sources
 

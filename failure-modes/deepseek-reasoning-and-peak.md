@@ -10,7 +10,7 @@ when_to_use: A DeepSeek tool call returns 400, sampling settings do nothing, or 
 
 ## Summary
 
-DeepSeek (`deepseek-api`) thinks by default. A later turn that includes `tools` must send back every earlier `reasoning_content`, or the API returns HTTP 400. The same call can also cost the peak rate, or bill web pages as tokens after the 2026-11-18 search-fee change.
+DeepSeek ([`deepseek-api`](../practices/deepseek-api.md)) thinks by default. A later turn that includes `tools` must send back every earlier `reasoning_content`, or the API returns HTTP 400. The same call can also cost the peak rate, or bill web pages as tokens after the 2026-11-18 search-fee change.
 
 ## Notes
 

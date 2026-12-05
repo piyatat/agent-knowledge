@@ -17,7 +17,7 @@ A2A v1.0 treats **JSON-RPC**, **gRPC**, and **HTTP+JSON/REST** as equivalent bin
 - Same operations, three shapes: e.g. SendMessage → JSON-RPC `message/send`, gRPC `SendMessage`, REST `POST /message:send`. Custom bindings (WebSocket, MQTT) use a URI `protocolBinding` under `https://a2a-protocol.org/bindings/…` (`cpb-` / `experimental-cpb-` repos) and MUST cover every core operation.
 - Versioning: `Major.Minor` only (patch is not negotiated). Server MUST honor the requested minor; unknown → `VersionNotSupportedError` (−32009 / gRPC `FAILED_PRECONDITION` / HTTP 400). Empty header = 0.3. Clients MAY pass `A2A-Version` as a query param instead of a header. One agent MAY expose several versions on different URLs.
 - Errors: HTTP+JSON uses ProtoJSON `google.rpc.Status` (not RFC 9457). Include `google.rpc.ErrorInfo` with `domain: "a2a-protocol.org"` and an UPPER_SNAKE `reason`. Map tables live in the spec — do not invent codes.
-- Bindings are not extensions (`a2a-extensions`). Extensions add methods/data on an existing transport; bindings change the transport.
+- Bindings are not extensions ([`a2a-extensions`](../practices/a2a-extensions.md)). Extensions add methods/data on an existing transport; bindings change the transport.
 
 ## Sources
 

@@ -9,7 +9,7 @@ when_to_use: Scripting a GitHub ↔ Origin mirror cutover, detach, or forced inb
 
 ## Summary
 
-The **Origin Migration API** is for operators moving a repo between GitHub and Origin **mirror states**. Call it as a **Cursor user** (`origin auth login` or `origin api` with a user key), never as an Origin App. Early beta; review the OpenAPI spec. Not the Origin Apps / installation-token path (`cursor-origin-apps`) and not everyday clone/PR via `origin` CLI (`cursor-origin`).
+The **Origin Migration API** is for operators moving a repo between GitHub and Origin **mirror states**. Call it as a **Cursor user** (`origin auth login` or `origin api` with a user key), never as an Origin App. Early beta; review the OpenAPI spec. Not the Origin Apps / installation-token path ([`cursor-origin-apps`](../practices/cursor-origin-apps.md)) and not everyday clone/PR via `origin` CLI ([`cursor-origin`](../practices/cursor-origin.md)).
 
 ## Notes
 

@@ -13,12 +13,12 @@ Keyless Tavily is a header, not the default MCP URL. Without that header the ser
 
 ## Notes
 
-- **Sign-in prompt.** `https://mcp.tavily.com/mcp/` without `X-Tavily-Access-Mode: keyless` starts OAuth. Clients that can only store a URL cannot send the header; put an API key on the request instead (`tavily`).
+- **Sign-in prompt.** `https://mcp.tavily.com/mcp/` without `X-Tavily-Access-Mode: keyless` starts OAuth. Clients that can only store a URL cannot send the header; put an API key on the request instead ([`tavily`](../practices/tavily.md)).
 - **Missing tools.** Keyless covers `/search` and `/extract` only. `/crawl`, `/map`, and `/research` require a key. The free key is **1,000** credits a month.
 - **Both headers.** A keyless header plus a valid `Authorization: Bearer` uses the key’s limits. Success payloads match the keyed schema.
 - **Rate limit.** Keyless is free and capped. The error text tells the agent how to continue. A 429-style stop is a quota, not a bad query.
 - **Names.** The keyless page says `tavily-search` and `tavily-extract`. The MCP page says `tavily_search` and `tavily_extract`. Call `tools/list` after connect and use those names.
-- Fetched pages are untrusted (`prompt-injection-agent-defense`).
+- Fetched pages are untrusted ([`prompt-injection-agent-defense`](../failure-modes/prompt-injection-agent-defense.md)).
 
 ## Sources
 

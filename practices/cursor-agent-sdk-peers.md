@@ -9,7 +9,7 @@ when_to_use: Connecting one Agent SDK agent to another via defineConnection({ ag
 
 ## Summary
 
-An Agent SDK **peer connection** lets one agent ask an **independent specialist** for help. The specialist keeps its own instructions, tools, and sessions. On Cursor hosting, team-owned agents reach each other by **deployment slug**; the SDK handles routing and authentication. Not a subagent inside one project (`cursor-agent-sdk`), not A2A (`agent-to-agent-a2a-protocol`), and not Cloud Agent delegation (`cursor-agent-sdk-cloud-agents`).
+An Agent SDK **peer connection** lets one agent ask an **independent specialist** for help. The specialist keeps its own instructions, tools, and sessions. On Cursor hosting, team-owned agents reach each other by **deployment slug**; the SDK handles routing and authentication. Not a subagent inside one project ([`cursor-agent-sdk`](../practices/cursor-agent-sdk.md)), not A2A ([`agent-to-agent-a2a-protocol`](../practices/agent-to-agent-a2a-protocol.md)), and not Cloud Agent delegation ([`cursor-agent-sdk-cloud-agents`](../practices/cursor-agent-sdk-cloud-agents.md)).
 
 ## Notes
 

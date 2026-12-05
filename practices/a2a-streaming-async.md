@@ -18,7 +18,7 @@ A2A long work is a **Task**, not a one-shot HTTP body. If the Agent Card has `ca
 - Push: `PushNotificationConfig` on `SendMessage`/`SendStreamingMessage` or later `CreateTaskPushNotificationConfig`. Fields: webhook `url`, optional client `token`, optional `authentication` for the **server** to auth to you. Notify on significant states; payload is a `StreamResponse`. Then `GetTask` for the full object.
 - **Server (outbound POST):** do not POST to arbitrary client URLs (SSRF / DDoS amplifier). Allowlist, ownership challenges, egress controls. Authenticate to the webhook as configured (Bearer/OAuth, API key, HMAC, mTLS).
 - **Webhook (inbound):** verify the A2A server (JWT+JWKS, HMAC, token). Reject stale timestamps; use `jti`/event ids against replays. Rotate keys.
-- Use SSE for interactive/low-latency; push for hours-long or serverless clients. Pair with `webhook-receiver-freshness` if the handler can go silent while still returning 200.
+- Use SSE for interactive/low-latency; push for hours-long or serverless clients. Pair with [`webhook-receiver-freshness`](../practices/webhook-receiver-freshness.md) if the handler can go silent while still returning 200.
 
 ## Sources
 

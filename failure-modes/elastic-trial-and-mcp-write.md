@@ -10,7 +10,7 @@ when_to_use: An Elastic Cloud trial stopped the project, search billed while idl
 
 ## Summary
 
-An Elastic Cloud organization trial lasts 14 days, then suspends the deployment and Serverless projects. Data is deleted 30 days after expiry if you do not subscribe. Adding a card ends the trial immediately. Serverless search compute keeps billing at a reduced rate while idle, and Agent Builder’s `execute_api` tool can change or delete data when the call is confirmed or pre-approved (`elastic-cloud`).
+An Elastic Cloud organization trial lasts 14 days, then suspends the deployment and Serverless projects. Data is deleted 30 days after expiry if you do not subscribe. Adding a card ends the trial immediately. Serverless search compute keeps billing at a reduced rate while idle, and Agent Builder’s `execute_api` tool can change or delete data when the call is confirmed or pre-approved ([`elastic-cloud`](../practices/elastic-cloud.md)).
 
 ## Notes
 

@@ -9,7 +9,7 @@ when_to_use: Running Claude Code cloud sessions on your hosts instead of Anthrop
 
 ## Summary
 
-A **self-hosted environment** (public beta, Team/Enterprise, off by default) executes **cloud** Claude Code sessions on runners you operate. The control plane, queue, and inference stay at `api.anthropic.com`. Not Remote Control (`claude-code-remote-control`), not Cursor Team Pools (`cursor-self-hosted-agents`), and not a substitute for local CLI/IDE sessions.
+A **self-hosted environment** (public beta, Team/Enterprise, off by default) executes **cloud** Claude Code sessions on runners you operate. The control plane, queue, and inference stay at `api.anthropic.com`. Not Remote Control ([`claude-code-remote-control`](../practices/claude-code-remote-control.md)), not Cursor Team Pools ([`cursor-self-hosted-agents`](../practices/cursor-self-hosted-agents.md)), and not a substitute for local CLI/IDE sessions.
 
 ## Notes
 

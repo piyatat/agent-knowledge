@@ -9,7 +9,7 @@ when_to_use: Planning SDK or server work against 2027-03-30, or assuming a Decem
 
 ## Summary
 
-**SEP-3398** is **Accepted** (vote **2026-10-14**). The MCP blog (**2026-11-11**, Den Delimarsky and David Soria Parra) restates it as de facto guidance: two dated specs a year, last Tuesday of **March** and **September**, overlapping **eight-month** planning, and a formal **Release Manager** role. Next Current revision is **`2027-03-30`**. Published spec stays **2026-07-28** until then. Wire format and version negotiation do **not** change because of the announcement. Not feature lifecycle (`mcp-feature-lifecycle`) and not the five-area roadmap (`mcp-2026-roadmap`).
+**SEP-3398** is **Accepted** (vote **2026-10-14**). The MCP blog (**2026-11-11**, Den Delimarsky and David Soria Parra) restates it as de facto guidance: two dated specs a year, last Tuesday of **March** and **September**, overlapping **eight-month** planning, and a formal **Release Manager** role. Next Current revision is **`2027-03-30`**. Published spec stays **2026-07-28** until then. Wire format and version negotiation do **not** change because of the announcement. Not feature lifecycle ([`mcp-feature-lifecycle`](../practices/mcp-feature-lifecycle.md)) and not the five-area roadmap ([`mcp-2026-roadmap`](../practices/mcp-2026-roadmap.md)).
 
 ## Notes
 

@@ -10,7 +10,7 @@ when_to_use: A Pub/Sub consumer saw the same message twice, a small-message bill
 
 ## Summary
 
-Pub/Sub redelivers a message when the acknowledgment deadline expires, and the default deadline is 10 seconds. Exactly-once delivery does not apply to push or export subscriptions, and it does not hold across regions. The remote MCP server can publish and can delete a subscription, which drops that subscription’s retained messages immediately (`google-cloud-pubsub`).
+Pub/Sub redelivers a message when the acknowledgment deadline expires, and the default deadline is 10 seconds. Exactly-once delivery does not apply to push or export subscriptions, and it does not hold across regions. The remote MCP server can publish and can delete a subscription, which drops that subscription’s retained messages immediately ([`google-cloud-pubsub`](../practices/google-cloud-pubsub.md)).
 
 ## Notes
 

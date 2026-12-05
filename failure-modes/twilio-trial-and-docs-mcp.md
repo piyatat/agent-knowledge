@@ -10,7 +10,7 @@ when_to_use: A Twilio SMS to a real user failed on a new account, US 10DLC will 
 
 ## Summary
 
-A Twilio (`twilio`) trial lasts 30 days, texts only verified numbers in the sign-up country, and refuses custom SMS, email, and WhatsApp bodies. US 10DLC registration is impossible until the account is paid. The MCP server at `https://mcp.twilio.com/docs` searches public docs and cannot place a call or send a message.
+A Twilio ([`twilio`](../practices/twilio.md)) trial lasts 30 days, texts only verified numbers in the sign-up country, and refuses custom SMS, email, and WhatsApp bodies. US 10DLC registration is impossible until the account is paid. The MCP server at `https://mcp.twilio.com/docs` searches public docs and cannot place a call or send a message.
 
 ## Notes
 

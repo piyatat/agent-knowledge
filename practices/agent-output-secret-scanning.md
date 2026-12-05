@@ -17,7 +17,7 @@ Assume agents will occasionally paste secrets into files. Block them with **pre-
 - Never commit `.env`; keep production keys off laptops; treat `NEXT_PUBLIC_` / `VITE_` as public by design.
 - If a secret lands in git: **rotate first**, then scrub history; deleting the line is not enough. Baselining helps adopt scanners on legacy repos without drowning in old findings.
 - Don't "test" scanners with documented example keys (often allowlisted); use synthetic realistic shapes.
-- GitHub (2026-10-07): a **ModernBERT** classifier now scores generic/password-like strings in context for secret-scanning **alerts** (included in GHSP/GHAS). **Push protection** and Copilot **`/security-review`** secret checks are preview/opt-in and can consume **AI Credits** — do not let an agent enable them. See `github-secret-detection-model`. Local gitleaks still catches agent commits that never reach github.com.
+- GitHub (2026-10-07): a **ModernBERT** classifier now scores generic/password-like strings in context for secret-scanning **alerts** (included in GHSP/GHAS). **Push protection** and Copilot **`/security-review`** secret checks are preview/opt-in and can consume **AI Credits** — do not let an agent enable them. See [`github-secret-detection-model`](../practices/github-secret-detection-model.md). Local gitleaks still catches agent commits that never reach github.com.
 
 ## Sources
 

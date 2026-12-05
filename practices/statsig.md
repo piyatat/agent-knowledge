@@ -10,7 +10,7 @@ when_to_use: Checking or changing Statsig feature gates and experiments, or lett
 
 ## Summary
 
-**Statsig** is a hosted product platform for feature gates, dynamic configs, experiments, and product analytics. A remote MCP server at `https://api.statsig.com/v3/mcp` lets an agent read and change one project. Version 3 ships 18 default tools and discovers the rest of the Console API on demand. Use Statsig when gates and experiments are the job. Use PostHog (`posthog`) when flags, product analytics, and errors should live in one project. Use GrowthBook (`growthbook`) when the same flags should be seat-priced or self-hosted. Use Unleash (`unleash`) when evaluation should happen in the SDK from a configuration you can also run yourself.
+**Statsig** is a hosted product platform for feature gates, dynamic configs, experiments, and product analytics. A remote MCP server at `https://api.statsig.com/v3/mcp` lets an agent read and change one project. Version 3 ships 18 default tools and discovers the rest of the Console API on demand. Use Statsig when gates and experiments are the job. Use PostHog ([`posthog`](../practices/posthog.md)) when flags, product analytics, and errors should live in one project. Use GrowthBook ([`growthbook`](../practices/growthbook.md)) when the same flags should be seat-priced or self-hosted. Use Unleash ([`unleash`](../practices/unleash.md)) when evaluation should happen in the SDK from a configuration you can also run yourself.
 
 ## Notes
 
@@ -18,8 +18,8 @@ when_to_use: Checking or changing Statsig feature gates and experiments, or lett
 - **What an agent can do.** `get_context`, `search`, and `fetch` orient the session. Read tools cover gates, experiments, dynamic configs, metrics, audit logs, and Logs Explorer. Create and update tools cover gates, experiments, and dynamic configs. `discover_tools` plus `api_read`, `api_write`, and `api_destructive` reach layers, segments, Parameter Stores, reviews, and partial updates. Clients that opt into expanded exposure also get typed tools for some of those. Legacy V1 connections still work.
 - **Permissions.** Project Settings → Roles sets a project MCP ceiling of no access, read only, or read and write. A role can only narrow that ceiling. Read-and-write MCP access does not override entity permissions or review rules. Update tools and `api_destructive` require a `confirmation`. Approving a review does not commit the change. `api_destructive` includes sensitive updates and review actions, not only deletion.
 - **Plans (pricing page, 2026-11-22).** Developer is free: 2 million metered events a calendar month, unlimited flag and config checks, 50,000 session replays, one year of analytics retention, and unlimited seats. Pro is $150 a month: 5 million events, then $0.05 per extra 1,000, 100,000 session replays, unlimited analytics retention, change reviews, and API controls. The $150 is charged at the start of the period; overages land on the next bill. Enterprise is custom and adds warehouse-native deployment, SSO, and a HIPAA BAA. Flag and config checks at 0% or 100% are not metered unless Metric Lifts are on and the gate is a partial rollout.
-- **Alternatives.** LaunchDarkly (`launchdarkly`) for flags, experiments, and a hosted MCP on another vendor. PostHog when the same project should also hold analytics and error tracking.
-- **Caveats.** Passing the free-event cap stops Metric Lift math, not gate targeting, and a confirmation is a real write. Details: `statsig-mcp-confirm-and-meter`.
+- **Alternatives.** LaunchDarkly ([`launchdarkly`](../practices/launchdarkly.md)) for flags, experiments, and a hosted MCP on another vendor. PostHog when the same project should also hold analytics and error tracking.
+- **Caveats.** Passing the free-event cap stops Metric Lift math, not gate targeting, and a confirmation is a real write. Details: [`statsig-mcp-confirm-and-meter`](../failure-modes/statsig-mcp-confirm-and-meter.md).
 
 ## Sources
 

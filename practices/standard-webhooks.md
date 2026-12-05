@@ -10,7 +10,7 @@ when_to_use: Verifying or sending webhooks with Standard Webhooks headers instea
 
 ## Summary
 
-**Standard Webhooks** is an open specification (version 1.0.0, Apache-2.0) for how a producer signs and retries an HTTP webhook. The body stays the producer’s payload. Authenticity lives in `webhook-id`, `webhook-timestamp`, and `webhook-signature`. Svix (`svix`) co-created the spec and sends those headers, plus `svix-id`, `svix-timestamp`, and `svix-signature` as aliases. Use the spec when you verify or emit webhooks yourself. Use Svix when a hosted sender should store endpoints, retry, and fan out.
+**Standard Webhooks** is an open specification (version 1.0.0, Apache-2.0) for how a producer signs and retries an HTTP webhook. The body stays the producer’s payload. Authenticity lives in `webhook-id`, `webhook-timestamp`, and `webhook-signature`. Svix ([`svix`](../practices/svix.md)) co-created the spec and sends those headers, plus `svix-id`, `svix-timestamp`, and `svix-signature` as aliases. Use the spec when you verify or emit webhooks yourself. Use Svix when a hosted sender should store endpoints, retry, and fan out.
 
 ## Notes
 
@@ -19,7 +19,7 @@ when_to_use: Verifying or sending webhooks with Standard Webhooks headers instea
 - **Payload.** Shape is a recommendation, not a requirement: JSON with `type`, an ISO-8601 event `timestamp`, and `data`. The spec suggests keeping payloads under about 20 KB and sending a URL for large assets. A thin payload (identifiers only) makes data access auditable. A full payload avoids a follow-up fetch.
 - **Delivery.** Success is any `2xx`. A `3xx` is a failure. Do not follow redirects. `410 Gone` means stop and disable the endpoint. `429`, `502`, and `504` should throttle. A recommended producer timeout is 15 to 30 seconds. The spec’s example retry schedule runs for a little over three days, with jitter advised. Consumers should reject timestamps outside a tolerance they choose. The spec does not fix that window.
 - **SSRF.** Producers that let customers set the URL should block internal networks. The spec points at a filtering proxy and a subnet that cannot reach internal services.
-- **Caveats.** Parsing the body as JSON and serializing it again breaks the signature. Details: `standard-webhooks-reserialized-body`.
+- **Caveats.** Parsing the body as JSON and serializing it again breaks the signature. Details: [`standard-webhooks-reserialized-body`](../failure-modes/standard-webhooks-reserialized-body.md).
 
 ## Sources
 

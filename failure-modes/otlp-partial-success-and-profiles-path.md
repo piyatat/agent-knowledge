@@ -10,7 +10,7 @@ when_to_use: An OTLP export returned HTTP 200 while dropping spans, or profiles 
 
 ## Summary
 
-OTLP (`otlp`) uses HTTP 200 for a batch the server only partly accepted, and the client must not retry that response. The spec’s profiles path is `/v1development/profiles`. The SDK environment-variable page documents `/v1/profiles` instead. Appending an HTTP path to a gRPC endpoint sends the export to the wrong place.
+OTLP ([`otlp`](../practices/otlp.md)) uses HTTP 200 for a batch the server only partly accepted, and the client must not retry that response. The spec’s profiles path is `/v1development/profiles`. The SDK environment-variable page documents `/v1/profiles` instead. Appending an HTTP path to a gRPC endpoint sends the export to the wrong place.
 
 ## Notes
 

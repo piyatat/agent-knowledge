@@ -10,7 +10,7 @@ when_to_use: A Grafana query changed rows, MCP lists no tools, a second stack ne
 
 ## Summary
 
-Grafana Cloud (`grafana-cloud`) MCP can run SQL that modifies a data source when Query is granted, and Write includes that Query scope. Connecting the server counts as an active Grafana Assistant user even when the tool calls spend no tokens. Free stops new Assistant chats after three active AI users or the included tokens, and it does not bill the overage. A second stack that reuses the same endpoint URL is dropped by some clients.
+Grafana Cloud ([`grafana-cloud`](../practices/grafana-cloud.md)) MCP can run SQL that modifies a data source when Query is granted, and Write includes that Query scope. Connecting the server counts as an active Grafana Assistant user even when the tool calls spend no tokens. Free stops new Assistant chats after three active AI users or the included tokens, and it does not bill the overage. A second stack that reuses the same endpoint URL is dropped by some clients.
 
 ## Notes
 

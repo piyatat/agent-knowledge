@@ -10,7 +10,7 @@ when_to_use: A Weaviate Cloud cluster stops answering after a quiet week, gRPC f
 
 ## Summary
 
-Weaviate Cloud (`weaviate`) deletes an unused free cluster, leaves the cluster MCP server writable unless you turn on read-only, and can change the gRPC host when a Shared Cloud cluster updates. An empty connection after a holiday, a surprise write, or a gRPC health-check error are these three cases.
+Weaviate Cloud ([`weaviate`](../practices/weaviate.md)) deletes an unused free cluster, leaves the cluster MCP server writable unless you turn on read-only, and can change the gRPC host when a Shared Cloud cluster updates. An empty connection after a holiday, a surprise write, or a gRPC health-check error are these three cases.
 
 ## Notes
 

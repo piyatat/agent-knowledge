@@ -10,7 +10,7 @@ when_to_use: A Render URL sat on a loading page, a free database vanished, or an
 
 ## Summary
 
-A Render (`render`) Free web service spins down after 15 minutes without inbound traffic and can be suspended for the rest of the month after 750 instance hours. A Free Postgres database expires 30 days after creation and is deleted after a further 14 days. The MCP server can replace every environment variable and trigger a deploy. Its SQL tool is read-only, and moving the workspace to Pro does not lift Free-instance limits.
+A Render ([`render`](../practices/render.md)) Free web service spins down after 15 minutes without inbound traffic and can be suspended for the rest of the month after 750 instance hours. A Free Postgres database expires 30 days after creation and is deleted after a further 14 days. The MCP server can replace every environment variable and trigger a deploy. Its SQL tool is read-only, and moving the workspace to Pro does not lift Free-instance limits.
 
 ## Notes
 

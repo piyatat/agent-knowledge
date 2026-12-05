@@ -10,7 +10,7 @@ when_to_use: An authorization-code login failed after a redirect or token reques
 
 ## Summary
 
-OAuth 2.1 draft 17 rejects the implicit and password grants, requires `S256` PKCE except for one confidential-client case, and tells resource servers to ignore an access token in a query string. A client that omits `redirect_uri` on the token request fails against a server that still requires the OAuth 2.0 parameter. Refresh-token rotation can strand a client that never received the new token (`oauth-2-1`).
+OAuth 2.1 draft 17 rejects the implicit and password grants, requires `S256` PKCE except for one confidential-client case, and tells resource servers to ignore an access token in a query string. A client that omits `redirect_uri` on the token request fails against a server that still requires the OAuth 2.0 parameter. Refresh-token rotation can strand a client that never received the new token ([`oauth-2-1`](../practices/oauth-2-1.md)).
 
 ## Notes
 

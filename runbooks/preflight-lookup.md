@@ -30,7 +30,7 @@ Treat this repo as a **directory**: before you build, install, call or recommend
 
 ## Gaps
 
-No match is itself a signal. Proceed from primary docs and, if the user wants it captured, follow `collect-from-web`.
+No match is itself a signal. Proceed from primary docs and, if the user wants it captured, follow [`collect-from-web`](../runbooks/collect-from-web.md).
 
 ## Sources
 

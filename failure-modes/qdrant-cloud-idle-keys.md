@@ -10,7 +10,7 @@ when_to_use: A Qdrant Cloud cluster vanished after a quiet week, or the first re
 
 ## Summary
 
-Qdrant Cloud (`qdrant-cloud`) deletes an unused free cluster, and its database API keys expire and survive the user who created them. A 403 on a fresh key is often the key not being active yet, not a wrong cluster URL.
+Qdrant Cloud ([`qdrant-cloud`](../practices/qdrant-cloud.md)) deletes an unused free cluster, and its database API keys expire and survive the user who created them. A 403 on a fresh key is often the key not being active yet, not a wrong cluster URL.
 
 ## Notes
 

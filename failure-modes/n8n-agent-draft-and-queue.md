@@ -10,7 +10,7 @@ when_to_use: An n8n agent ignores an edit that Preview already shows, or a chann
 
 ## Summary
 
-n8n (`n8n`) saves agent edits to a draft and keeps the last published snapshot running. Preview exercises the draft. Chat, channels, and schedules do not. Queue mode is a separate trap: the agents docs say it is unsupported, and channel connections can fail there.
+n8n ([`n8n`](../practices/n8n.md)) saves agent edits to a draft and keeps the last published snapshot running. Preview exercises the draft. Chat, channels, and schedules do not. Queue mode is a separate trap: the agents docs say it is unsupported, and channel connections can fail there.
 
 ## Notes
 

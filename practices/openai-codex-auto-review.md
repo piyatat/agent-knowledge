@@ -9,7 +9,7 @@ when_to_use: Setting approvals_reviewer = auto_review, or writing guardian / [au
 
 ## Summary
 
-**Auto-review** (Guardian) swaps **who** approves a sandbox-boundary request: a separate reviewer agent instead of you. The main Codex agent keeps the same `sandbox_mode` / writable roots / network limits. It is a reviewer, **not** a permission grant. Needs an interactive `approval_policy` (`on-request` or granular). `never`, `:danger-full-access`, or `--yolo` never create a reviewable request (`openai-codex-sandbox`).
+**Auto-review** (Guardian) swaps **who** approves a sandbox-boundary request: a separate reviewer agent instead of you. The main Codex agent keeps the same `sandbox_mode` / writable roots / network limits. It is a reviewer, **not** a permission grant. Needs an interactive `approval_policy` (`on-request` or granular). `never`, `:danger-full-access`, or `--yolo` never create a reviewable request ([`openai-codex-sandbox`](../practices/openai-codex-sandbox.md)).
 
 ## Notes
 

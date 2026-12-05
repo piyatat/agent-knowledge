@@ -9,7 +9,7 @@ when_to_use: Reclaiming disk from VS Code agent-session worktrees, or configurin
 
 ## Summary
 
-**VS Code 1.141** (2026-10-07) adds **Chat: Open Worktree Cleanup** so you can see how much disk inactive agent-session worktrees use and remove the ones you no longer need. Cleanup marks the session **done** and deletes the worktree; the branch stays so you can restore the session later. Not Cursor worktree retention (`cursor-worktrees`) and not harness selection (`vscode-agent-harnesses`).
+**VS Code 1.141** (2026-10-07) adds **Chat: Open Worktree Cleanup** so you can see how much disk inactive agent-session worktrees use and remove the ones you no longer need. Cleanup marks the session **done** and deletes the worktree; the branch stays so you can restore the session later. Not Cursor worktree retention ([`cursor-worktrees`](../practices/cursor-worktrees.md)) and not harness selection ([`vscode-agent-harnesses`](../practices/vscode-agent-harnesses.md)).
 
 ## Notes
 
@@ -19,7 +19,7 @@ when_to_use: Reclaiming disk from VS Code agent-session worktrees, or configurin
 - Suggestion (experimental): `chat.agentSessions.sessionStorageCleanupSuggestion.enabled` notifies in the Agents window when inactive worktrees use **≥ 5 GiB** or **20** are eligible. Dismiss hides it for the current window; **Don't Show Again** or `Chat: Disable Session Storage Cleanup Suggestions` turns it off. **1.144 Insiders** (2026-10-21): the same setting also warns when a **local worktree’s disk has < 5 GB free** and offers cleanup of recent worktrees — free-space pressure, not only accumulated unused checkouts.
 - **1.145 Insiders** (2026-10-26–28): Worktree Cleanup **persists size estimates** for unchanged idle sessions so reopen/refresh is faster; **bulk cleanup** now shows progress, keeps completed rows visible, and lets you **retry** failed removals. Still Insiders-only as of 2026-11-01 — do not assume 1.144 stable has the retry UI.
 - Automatic cleanup is still **preview** and **off** by default: `chat.agentSessions.autoMarkAsDoneMergedSessionsAfterDays` then `chat.agentSessions.autoDeleteMarkedAsDoneMergedSessionsAfterDays` (docs suggest `15`; `0` disables that stage). Eligible: not in progress, last-modified older than the threshold, ≥1 merged PR, no open related PRs. **External sessions are not eligible.** Only auto-marked sessions auto-delete. Worktrees are removed only when the branch tracks upstream with no outgoing/uncommitted changes — never force-removed. VS Code checks at startup and hourly while either setting is on.
-- Pair with the sessions list (`vscode-external-sessions`). Do not treat worktree isolation as a sandbox (`vscode-agent-sandboxing`).
+- Pair with the sessions list ([`vscode-external-sessions`](../practices/vscode-external-sessions.md)). Do not treat worktree isolation as a sandbox ([`vscode-agent-sandboxing`](../practices/vscode-agent-sandboxing.md)).
 
 ## Sources
 

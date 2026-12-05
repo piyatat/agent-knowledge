@@ -10,7 +10,7 @@ when_to_use: A Vercel site returns 503 DEPLOYMENT_PAUSED, or an agent published 
 
 ## Summary
 
-Vercel (`vercel`) pauses a Hobby team that spends its included usage, and that pause does not lift when 30 days pass. Visitors see `503 DEPLOYMENT_PAUSED`. Pro keeps serving past the $20 credit and bills the rest. The hosted MCP server can create a production deployment and return decrypted environment variables as the connected user.
+Vercel ([`vercel`](../practices/vercel.md)) pauses a Hobby team that spends its included usage, and that pause does not lift when 30 days pass. Visitors see `503 DEPLOYMENT_PAUSED`. Pro keeps serving past the $20 credit and bills the rest. The hosted MCP server can create a production deployment and return decrypted environment variables as the connected user.
 
 ## Notes
 

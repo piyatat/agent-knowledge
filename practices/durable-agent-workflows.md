@@ -19,12 +19,12 @@ Run long agent loops inside a durable workflow runtime so each tool call is a ch
 - Keep cross-step context **serializable** (IDs, configs); recreate DB clients and SDK handles inside the step.
 - Pair with stream reconnect (`runId`) so chat UIs survive network drops without restarting the agent.
 - Observability comes free when each tool call is a visible step with inputs/outputs/retries.
-- Inngest is one hosted runtime for this pattern (`inngest`): each model call and tool call is a step, and clocks, randomness, and external calls stay inside the step so a resume replays the same path (`inngest-agent-replay`).
-- Temporal (`temporal`) is another: the Workflow holds the loop, and model calls and other I/O run as Activities so a replay does not call them again (`temporal-workflow-io`).
-- Restate (`restate`) journals each model call and tool step on a server you run or on Restate Cloud. Parallel tool calls and a streamed response inside a step break that journal (`restate-agent-journal`).
-- DBOS (`dbos`) checkpoints the same loop in Postgres you operate (SQLite for a single Python process). A model or tool call that is not a step runs again on recovery, and a second worker picks up a crashed run only when Conductor is connected (`dbos-step-replay`).
-- Vercel Workflows (`vercel-workflows`) runs `"use workflow"` / `"use step"` on Vercel Functions and Queues. The workflow function cannot call Node, the network, or `Date.now()`; a value that will not serialize fails the run without a retry (`vercel-workflow-serialization`).
-- Cloudflare Workflows (`cloudflare-workflows`) is the Workers step primitive. A `waitForEvent` timeout fails the instance unless you catch it, and a waiting instance does not hold a concurrency slot (`cloudflare-workflow-event-timeout`).
+- Inngest is one hosted runtime for this pattern ([`inngest`](../practices/inngest.md)): each model call and tool call is a step, and clocks, randomness, and external calls stay inside the step so a resume replays the same path ([`inngest-agent-replay`](../failure-modes/inngest-agent-replay.md)).
+- Temporal ([`temporal`](../practices/temporal.md)) is another: the Workflow holds the loop, and model calls and other I/O run as Activities so a replay does not call them again ([`temporal-workflow-io`](../failure-modes/temporal-workflow-io.md)).
+- Restate ([`restate`](../practices/restate.md)) journals each model call and tool step on a server you run or on Restate Cloud. Parallel tool calls and a streamed response inside a step break that journal ([`restate-agent-journal`](../failure-modes/restate-agent-journal.md)).
+- DBOS ([`dbos`](../practices/dbos.md)) checkpoints the same loop in Postgres you operate (SQLite for a single Python process). A model or tool call that is not a step runs again on recovery, and a second worker picks up a crashed run only when Conductor is connected ([`dbos-step-replay`](../failure-modes/dbos-step-replay.md)).
+- Vercel Workflows ([`vercel-workflows`](../practices/vercel-workflows.md)) runs `"use workflow"` / `"use step"` on Vercel Functions and Queues. The workflow function cannot call Node, the network, or `Date.now()`; a value that will not serialize fails the run without a retry ([`vercel-workflow-serialization`](../failure-modes/vercel-workflow-serialization.md)).
+- Cloudflare Workflows ([`cloudflare-workflows`](../practices/cloudflare-workflows.md)) is the Workers step primitive. A `waitForEvent` timeout fails the instance unless you catch it, and a waiting instance does not hold a concurrency slot ([`cloudflare-workflow-event-timeout`](../failure-modes/cloudflare-workflow-event-timeout.md)).
 
 ## Sources
 

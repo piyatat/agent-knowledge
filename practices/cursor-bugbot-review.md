@@ -9,7 +9,7 @@ when_to_use: Wiring Cursor’s PR review agent (comments, checks, /review, Autof
 
 ## Summary
 
-Bugbot is a Cursor-managed review agent: it diffs PRs, comments with fixes, and publishes a CI check. Findings default to **neutral**, so requiring the check only proves a run happened — it does not block merge unless you enable fail-on-unresolved. Local **Agent Review** (`cursor-agent-review`) reviews the working tree inside Cursor and does not publish this check. **Security Review** (`cursor-security-agents`) is a separate Teams/Enterprise bot for exploitable bugs; Cursor’s 2026-09-23 launch keeps style and quality on Bugbot.
+Bugbot is a Cursor-managed review agent: it diffs PRs, comments with fixes, and publishes a CI check. Findings default to **neutral**, so requiring the check only proves a run happened — it does not block merge unless you enable fail-on-unresolved. Local **Agent Review** ([`cursor-agent-review`](../practices/cursor-agent-review.md)) reviews the working tree inside Cursor and does not publish this check. **Security Review** ([`cursor-security-agents`](../practices/cursor-security-agents.md)) is a separate Teams/Enterprise bot for exploitable bugs; Cursor’s 2026-09-23 launch keeps style and quality on Bugbot.
 
 ## Notes
 

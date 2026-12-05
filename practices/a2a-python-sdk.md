@@ -10,16 +10,16 @@ when_to_use: Embedding an Agent2Agent client or server in Python instead of shel
 
 ## Summary
 
-**`a2a-sdk`** is the A2A Project’s Python library (Apache-2.0, Google-maintained package metadata) for running an agent as an **A2A 1.0** server or calling one. It speaks JSON-RPC, HTTP+JSON/REST, and gRPC, with a compatibility mode for spec **0.3**. The shell client is `a2a-cli`. The protocol notes live under `agent-to-agent-a2a-protocol`.
+**`a2a-sdk`** is the A2A Project’s Python library (Apache-2.0, Google-maintained package metadata) for running an agent as an **A2A 1.0** server or calling one. It speaks JSON-RPC, HTTP+JSON/REST, and gRPC, with a compatibility mode for spec **0.3**. The shell client is [`a2a-cli`](../practices/a2a-cli.md). The protocol notes live under [`agent-to-agent-a2a-protocol`](../practices/agent-to-agent-a2a-protocol.md).
 
 ## Notes
 
 - **Install.** Python **3.10+**. `pip install a2a-sdk` or `uv add a2a-sdk`. Extras: `http-server` (Starlette), `fastapi`, `grpc`, `telemetry` (OpenTelemetry), `encryption`, `signing`, and SQL drivers `postgresql`, `mysql`, `sqlite` (or `sql` for all three). `a2a-sdk[all]` pulls those extras. Core dependencies include `httpx`, Pydantic v2, and protobuf.
-- **Server shape.** Publish an `AgentCard` (name, version, `supported_interfaces` with `protocol_binding` and `protocol_version`, capabilities such as streaming, and `AgentSkill` entries). Clients discover it at `/.well-known/agent-card.json` (`a2a-agent-card-discovery`). The helloworld sample in `a2a-samples` is a local demo (`uv run` on port 9999), not a production host.
-- **Auth.** The SDK does not pick an identity for you. Enterprise auth, signed cards, and per-skill `security_requirements` are protocol concerns (`a2a-enterprise-auth`, `a2a-signed-agent-cards`). Do not put tokens in the committed card.
+- **Server shape.** Publish an `AgentCard` (name, version, `supported_interfaces` with `protocol_binding` and `protocol_version`, capabilities such as streaming, and `AgentSkill` entries). Clients discover it at `/.well-known/agent-card.json` ([`a2a-agent-card-discovery`](../practices/a2a-agent-card-discovery.md)). The helloworld sample in `a2a-samples` is a local demo (`uv run` on port 9999), not a production host.
+- **Auth.** The SDK does not pick an identity for you. Enterprise auth, signed cards, and per-skill `security_requirements` are protocol concerns ([`a2a-enterprise-auth`](../practices/a2a-enterprise-auth.md), [`a2a-signed-agent-cards`](../practices/a2a-signed-agent-cards.md)). Do not put tokens in the committed card.
 - **Limits.** Compatibility covers spec 1.0 and 0.3 on all three transports for both client and server; see the SDK readme’s note on issue 742 for what 0.3 compatibility includes. Upgrading **0.3 → 1.0** of the SDK has a migration guide. gRPC and databases stay optional so a minimal client does not import them.
-- **Alternatives.** `a2a` CLI when a human or CI job only needs card get / send / task poll. Gemini CLI remote subagents (`gemini-cli-remote-subagents`) when the caller is already Gemini CLI.
-- **Caveats.** Card text, skill examples, and task payloads are untrusted (`prompt-injection-agent-defense`). A server that only implements the echo sample will accept real delegated work and do nothing useful. Pick the binding the peer’s card lists (`a2a-protocol-bindings`) instead of assuming JSON-RPC.
+- **Alternatives.** `a2a` CLI when a human or CI job only needs card get / send / task poll. Gemini CLI remote subagents ([`gemini-cli-remote-subagents`](../practices/gemini-cli-remote-subagents.md)) when the caller is already Gemini CLI.
+- **Caveats.** Card text, skill examples, and task payloads are untrusted ([`prompt-injection-agent-defense`](../failure-modes/prompt-injection-agent-defense.md)). A server that only implements the echo sample will accept real delegated work and do nothing useful. Pick the binding the peer’s card lists ([`a2a-protocol-bindings`](../practices/a2a-protocol-bindings.md)) instead of assuming JSON-RPC.
 
 ## Sources
 

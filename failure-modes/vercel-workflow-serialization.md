@@ -10,7 +10,7 @@ when_to_use: A Vercel Workflow run fails with SerializationError or MAX_EVENTS_E
 
 ## Summary
 
-Vercel Workflows (`vercel-workflows`) replay from an event log. A value that cannot be stored fails the run without a retry. Node, network, and clocks inside the workflow function are not part of that log. On the default Node runtime, 25,000 events end the run for good.
+Vercel Workflows ([`vercel-workflows`](../practices/vercel-workflows.md)) replay from an event log. A value that cannot be stored fails the run without a retry. Node, network, and clocks inside the workflow function are not part of that log. On the default Node runtime, 25,000 events end the run for good.
 
 ## Notes
 

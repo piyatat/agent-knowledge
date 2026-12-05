@@ -17,10 +17,10 @@ jobs:
         with:
           node-version: 22
       - run: npm run check
-      - name: Generated files are up to date
+      - name: Nothing left uncommitted by npm run check
         run: |
-          if [ -n "$(git status --porcelain -- INDEX.md DIRECTORY.md manifest.json llms.txt browse)" ]; then
-            echo "::error::Generated files changed after npm run check. Run it locally and commit the result."
+          if [ -n "$(git status --porcelain)" ]; then
+            echo "::error::npm run check changed files (generated pages or note links). Run it locally and commit the result."
             git status --short
             exit 1
           fi

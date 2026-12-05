@@ -10,7 +10,7 @@ when_to_use: Sending one product workflow across email, in-app, push, SMS, and c
 
 ## Summary
 
-**Knock** is hosted notification infrastructure. One workflow can deliver email, in-app feed or toast, push, SMS, Slack, and other channels, and it stores the recipient profiles. A remote MCP server at `https://mcp.knock.app/mcp` signs in with OAuth, or with a service token for a client that has no browser. Free is $0 with no card. Use Knock when several channels share one workflow and one preference model. Use Resend (`resend`) or Loops (`loops`) when the job is email only. Use Customer.io (`customer-io`) when the audience and the journeys live in one messaging product. Knock still leaves delivery to your own downstream provider, such as Postmark (`postmark`), and that provider bills you separately.
+**Knock** is hosted notification infrastructure. One workflow can deliver email, in-app feed or toast, push, SMS, Slack, and other channels, and it stores the recipient profiles. A remote MCP server at `https://mcp.knock.app/mcp` signs in with OAuth, or with a service token for a client that has no browser. Free is $0 with no card. Use Knock when several channels share one workflow and one preference model. Use Resend ([`resend`](../practices/resend.md)) or Loops ([`loops`](../practices/loops.md)) when the job is email only. Use Customer.io ([`customer-io`](../practices/customer-io.md)) when the audience and the journeys live in one messaging product. Knock still leaves delivery to your own downstream provider, such as Postmark ([`postmark`](../practices/postmark.md)), and that provider bills you separately.
 
 ## Notes
 
@@ -19,7 +19,7 @@ when_to_use: Sending one product workflow across email, in-app, push, SMS, and c
 - **Plans (pricing page and plans doc, 2026-11-24).** Free includes 10,000 messages, 500 guide recipients, and 500 agent credits a month. Starter is $250/month for 50,000 messages, then $0.005 each, plus 2,500 guide recipients ($0.05 each after that) and 2,000 agent credits ($0.01 each after that). The pricing cards define extra agent credits at $0.01. Enterprise is custom and adds per-tenant branding and preferences, per-tenant guides, translations, batch renders above 10 items, custom roles, SAML, directory sync, warehouse sync, and a HIPAA BAA. Going over Free does not hard-stop delivery; Knock asks you to add a billing method for the next month. The cycle anchor is the day you upgrade, and overage is billed in arrears.
 - **What counts.** A message is one successful delivery to one user on one channel, so email plus in-app is two messages. Skipped steps, bounces, and guide views are not messages. Guide recipients are a separate meter: a user who sees at least one guide that month. Usage from every environment shares the same plan. Sandboxed channel sends are previewed and are not billed. A channel condition that lets a message through is billed.
 - **Environments.** A new account has production only. Enabling environments adds development, copies the default email layout and nothing else, and cannot be turned off. Content is edited in the environment where it was created and promoted upward. Users, tenants, messages, and broadcasts stay per environment.
-- **Caveats.** A service token can change production, and in-app steps cannot be sandboxed. Details: `knock-sandbox-and-service-token`.
+- **Caveats.** A service token can change production, and in-app steps cannot be sandboxed. Details: [`knock-sandbox-and-service-token`](../failure-modes/knock-sandbox-and-service-token.md).
 
 ## Sources
 

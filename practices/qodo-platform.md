@@ -10,7 +10,7 @@ when_to_use: Adding Qodo review on a pull request, or giving a local coding agen
 
 ## Summary
 
-**Qodo** is a hosted code-review product (Qodo Merge, now described as Qodo Git) plus the **Agentic Toolbox**, which exposes the same review and codebase tools to a local coding agent. It is a separate reviewer from CodeRabbit (`coderabbit-review`), Greptile (`greptile-review`), and Copilot code review (`github-copilot-code-review`).
+**Qodo** is a hosted code-review product (Qodo Merge, now described as Qodo Git) plus the **Agentic Toolbox**, which exposes the same review and codebase tools to a local coding agent. It is a separate reviewer from CodeRabbit ([`coderabbit-review`](../practices/coderabbit-review.md)), Greptile ([`greptile-review`](../practices/greptile-review.md)), and Copilot code review ([`github-copilot-code-review`](../practices/github-copilot-code-review.md)).
 
 ## Notes
 
@@ -19,7 +19,7 @@ when_to_use: Adding Qodo review on a pull request, or giving a local coding agen
 - **Auth and tenancy:** the portal login is the admin path. Single-tenant portal hosts look like `app.yourcompany.st.qodo.ai`. Reviews run as the Qodo app on the forge. An unmigrated old GitHub app keeps working but misses rules, findings, and the Repositories page until you remove it and rerun the wizard.
 - **Pricing (docs):** every workspace starts with a **14-day** trial (full product, unlimited usage). When it ends, usage stops unless billing is on. **Pro Teams** and **Enterprise** share one credit pool per workspace (unlimited users on Pro Teams). Dollar amounts and credit packs are on Qodo’s pricing page, not in this note.
 - **Alternatives:** CodeRabbit or Greptile when you want a different hosted reviewer and already evaluated their forge coverage. Copilot code review when the seat is already GitHub-native. The toolbox when the coding agent should review locally with the same engine before the PR exists.
-- **Caveats:** a remediation request creates a PR; do not treat a Qodo comment as a merge gate. Skills and MCP from the toolbox are another supply chain (`malicious-skills-supply-chain`). If Qodo is rate-limited, the skill guidance says to say so and continue with local evidence rather than retry in a loop.
+- **Caveats:** a remediation request creates a PR; do not treat a Qodo comment as a merge gate. Skills and MCP from the toolbox are another supply chain ([`malicious-skills-supply-chain`](../failure-modes/malicious-skills-supply-chain.md)). If Qodo is rate-limited, the skill guidance says to say so and continue with local evidence rather than retry in a loop.
 
 ## Sources
 

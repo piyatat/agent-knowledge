@@ -10,7 +10,7 @@ when_to_use: An Axiom organization an agent created was deleted, a monitor never
 
 ## Summary
 
-Axiom (`axiom`) lets an agent create a real organization with one unauthenticated request. That organization is deleted, with its data, if nobody claims it within 24 hours. Query-cost limits exist only on Axiom Cloud and Enterprise, and an OAuth MCP session spends the member’s role budget. Personal stops at its included usage instead of billing more.
+Axiom ([`axiom`](../practices/axiom.md)) lets an agent create a real organization with one unauthenticated request. That organization is deleted, with its data, if nobody claims it within 24 hours. Query-cost limits exist only on Axiom Cloud and Enterprise, and an OAuth MCP session spends the member’s role budget. Personal stops at its included usage instead of billing more.
 
 ## Notes
 

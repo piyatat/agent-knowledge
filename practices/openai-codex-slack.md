@@ -9,7 +9,7 @@ when_to_use: Installing @Codex in Slack or Linear, or contrasting it with local 
 
 ## Summary
 
-**Codex in Slack** and **Codex in Linear** start a **Codex cloud** chat from `@Codex` (or a Linear assignee / triage rule) and reply with a link plus an optional summary. Paid ChatGPT plans with cloud chats, GitHub, and at least one environment. Not local CLI MCP, not Claude Slack (`claude-code-slack`), not Cursor Slack/Linear.
+**Codex in Slack** and **Codex in Linear** start a **Codex cloud** chat from `@Codex` (or a Linear assignee / triage rule) and reply with a link plus an optional summary. Paid ChatGPT plans with cloud chats, GitHub, and at least one environment. Not local CLI MCP, not Claude Slack ([`claude-code-slack`](../practices/claude-code-slack.md)), not Cursor Slack/Linear.
 
 ## Notes
 
@@ -17,8 +17,8 @@ when_to_use: Installing @Codex in Slack or Linear, or contrasting it with local 
 - Enterprise: admins can clear “Allow Codex Slack app to post answers on task completion” so Slack gets **only the link** (no environment-derived answer text in-thread).
 - Linear: paid plans; Enterprise admins enable cloud chats + the Linear connector. Assign the issue to Codex or `@Codex` in comments (follow-ups continue the same chat). Linear suggests a repo; same environment fallback as Slack. Triage rules can Delegate → Codex; those chats run as the **issue creator**.
 - Failures: missing Slack/GitHub/Linear connection → reconnect link. Wrong environment → reply with the env name and mention again. Always review diffs; models err.
-- Local Linear (CLI / IDE / desktop) is a different path: `codex mcp add linear --url https://mcp.linear.app/mcp` or `[mcp_servers.linear]` in `~/.codex/config.toml`, then `codex mcp login linear`. That does not spawn a cloud chat (`openai-codex-mcp`).
-- Contrast Claude Tag / Claude in Slack (web Claude Code session) and Cursor `@cursor` (`cursor-slack-cloud-agents`, `cursor-linear-cloud-agents`).
+- Local Linear (CLI / IDE / desktop) is a different path: `codex mcp add linear --url https://mcp.linear.app/mcp` or `[mcp_servers.linear]` in `~/.codex/config.toml`, then `codex mcp login linear`. That does not spawn a cloud chat ([`openai-codex-mcp`](../practices/openai-codex-mcp.md)).
+- Contrast Claude Tag / Claude in Slack (web Claude Code session) and Cursor `@cursor` ([`cursor-slack-cloud-agents`](../practices/cursor-slack-cloud-agents.md), [`cursor-linear-cloud-agents`](../practices/cursor-linear-cloud-agents.md)).
 
 ## Sources
 

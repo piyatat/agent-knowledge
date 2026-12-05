@@ -9,7 +9,7 @@ when_to_use: Assigning code scanning alerts to Copilot, enabling the Agentic aut
 
 ## Summary
 
-**Agentic autofix** (GA **2026-10-15**) assigns one or more **default-branch** code scanning alerts to Copilot cloud agent. The session explores the repo, proposes a fix, **re-runs CodeQL** to confirm the alert closes, iterates, then opens a **draft PR**. It is not one-click Copilot Autofix suggestions, not AI Scan PR findings (`github-code-scanning-ai-scan`), and not a merge gate. No Copilot **seat** is required; a Copilot **billing method** still is.
+**Agentic autofix** (GA **2026-10-15**) assigns one or more **default-branch** code scanning alerts to Copilot cloud agent. The session explores the repo, proposes a fix, **re-runs CodeQL** to confirm the alert closes, iterates, then opens a **draft PR**. It is not one-click Copilot Autofix suggestions, not AI Scan PR findings ([`github-code-scanning-ai-scan`](../practices/github-code-scanning-ai-scan.md)), and not a merge gate. No Copilot **seat** is required; a Copilot **billing method** still is.
 
 ## Notes
 
@@ -17,7 +17,7 @@ when_to_use: Assigning code scanning alerts to Copilot, enabling the Agentic aut
 - Start from a default-branch alert (**Assign to Copilot**, replacing Generate Fix when enabled), from the alert list or a security campaign (**up to 25** alerts → one PR), or REST `assignees: ["copilot-swe-agent[bot]"]`. PR-only / other-branch alerts cannot be assigned. Continue the session from the PR or the repo Agents tab.
 - Access: enterprise **Agentic autofix** Advanced Security policy, then org or repo Code Security settings. Changelog: GHEC (including data residency) with Code Security / Advanced Security. Docs: org owner/security manager enablement (enterprise must allow); public personal repos can enable directly. **Not** for Enterprise Managed User-owned repos. Org enablement defaults eligible repos on; a repo admin can opt out.
 - Cost: **Code Security AI Credits** plus Actions minutes (SKU “Advanced Security” in AI usage). Copilot Autofix suggestions do not consume those credits. Always review the draft PR.
-- Validation is the **default CodeQL query suite** only — custom queries, `security-extended`, and third-party SARIF are best-effort. Copilot honors applicable custom instructions (`github-copilot-instructions`). Treat alert text as untrusted (`prompt-injection-agent-defense`).
+- Validation is the **default CodeQL query suite** only — custom queries, `security-extended`, and third-party SARIF are best-effort. Copilot honors applicable custom instructions ([`github-copilot-instructions`](../practices/github-copilot-instructions.md)). Treat alert text as untrusted ([`prompt-injection-agent-defense`](../failure-modes/prompt-injection-agent-defense.md)).
 
 ## Sources
 

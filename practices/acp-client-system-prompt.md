@@ -9,7 +9,7 @@ when_to_use: Sending session-scoped system instructions over ACP, or replacing _
 
 ## Summary
 
-ACP **Client-Provided System Prompt** is **Completed** (stabilized 2026-11-06). Agents that advertise `systemPrompt` accept a `systemPrompt` object (`mode` + `content`) on session setup so clients deliver persona and platform instructions at **system** level instead of stuffing them into `session/prompt` user content. Protocol **v2 remains draft overall**; this field is stable on both v1 and v2. Not session notices (`acp-session-notices`) and not compaction (`acp-session-compaction`).
+ACP **Client-Provided System Prompt** is **Completed** (stabilized 2026-11-06). Agents that advertise `systemPrompt` accept a `systemPrompt` object (`mode` + `content`) on session setup so clients deliver persona and platform instructions at **system** level instead of stuffing them into `session/prompt` user content. Protocol **v2 remains draft overall**; this field is stable on both v1 and v2. Not session notices ([`acp-session-notices`](../practices/acp-session-notices.md)) and not compaction ([`acp-session-compaction`](../practices/acp-session-compaction.md)).
 
 ## Notes
 

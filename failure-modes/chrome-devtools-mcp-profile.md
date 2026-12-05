@@ -10,7 +10,7 @@ when_to_use: A coding agent can read cookies or act as you because Chrome DevToo
 
 ## Summary
 
-`chrome-devtools-mcp` exposes whatever Chrome it is attached to: pages, cookies, storage, and network. The default is a **persistent** profile under the server’s own cache directory, not a fresh browser every run. `--autoConnect` and a DevTools URL attach to a Chrome you already use. Treat that as the same class of leak as an unscoped Playwright profile (`playwright-mcp-containment`).
+[`chrome-devtools-mcp`](../practices/chrome-devtools-mcp.md) exposes whatever Chrome it is attached to: pages, cookies, storage, and network. The default is a **persistent** profile under the server’s own cache directory, not a fresh browser every run. `--autoConnect` and a DevTools URL attach to a Chrome you already use. Treat that as the same class of leak as an unscoped Playwright profile ([`playwright-mcp-containment`](../practices/playwright-mcp-containment.md)).
 
 ## Notes
 

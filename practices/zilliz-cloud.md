@@ -10,7 +10,7 @@ when_to_use: Storing vectors for an agent on managed Milvus, including a free cl
 
 ## Summary
 
-**Zilliz Cloud** is the managed Milvus service: Free and Serverless clusters bill in virtual compute units (vCUs), and Dedicated clusters bill in compute units (CUs). It is not Pinecone (`pinecone`), Qdrant Cloud (`qdrant-cloud`), Weaviate (`weaviate`), Chroma Cloud (`chroma-cloud`), or turbopuffer (`turbopuffer`). Open-source Milvus is the same engine you run yourself.
+**Zilliz Cloud** is the managed Milvus service: Free and Serverless clusters bill in virtual compute units (vCUs), and Dedicated clusters bill in compute units (CUs). It is not Pinecone ([`pinecone`](../practices/pinecone.md)), Qdrant Cloud ([`qdrant-cloud`](../practices/qdrant-cloud.md)), Weaviate ([`weaviate`](../practices/weaviate.md)), Chroma Cloud ([`chroma-cloud`](../practices/chroma-cloud.md)), or turbopuffer ([`turbopuffer`](../practices/turbopuffer.md)). Open-source Milvus is the same engine you run yourself.
 
 ## Notes
 
@@ -20,7 +20,7 @@ when_to_use: Storing vectors for an agent on managed Milvus, including a free cl
 - **Serverless price.** Reads and writes are **$4 per million vCUs**. Each read costs at least 6 vCUs and, unless you filter on a partition key, scans the whole collection. An insert is 0.25 vCU per KB of encoded data, rounded up so every write request costs at least 1 vCU. A delete is 1 vCU per entity, including a primary key that does not exist. An upsert pays both. Import and bulk insert do not add write vCUs. Insert rate caps are 2 MB/s on Free and 10 MB/s on Serverless. Search `nq` is at most 10 and `topK` at most 1,024. A search or query body is at most 64 MB. Serverless allows 100 collections and states no capacity cap. With a payment method, a project can hold 100 Serverless and 100 Dedicated clusters.
 - **Dedicated.** Dedicated capacity is sized in CUs, not vCUs. A Standard project’s console stops at 32 CUs per cluster. List prices depend on the plan and region on the pricing guide. Replicas need at least 8 CUs.
 - **Alternatives.** Pinecone, Qdrant Cloud, Weaviate, or Chroma Cloud for a different managed engine. turbopuffer when the unit of storage is a namespace billed on logical bytes. Self-hosted Milvus when the data cannot sit in Zilliz Cloud.
-- **Caveats.** A small search still pays the 6 vCU floor, and a missing-key delete still costs a vCU. Details: `zilliz-serverless-vcu-floor`.
+- **Caveats.** A small search still pays the 6 vCU floor, and a missing-key delete still costs a vCU. Details: [`zilliz-serverless-vcu-floor`](../failure-modes/zilliz-serverless-vcu-floor.md).
 
 ## Sources
 

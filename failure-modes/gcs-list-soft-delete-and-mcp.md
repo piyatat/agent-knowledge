@@ -10,7 +10,7 @@ when_to_use: A Cloud Storage bill grew after listings or deletes, Always Free di
 
 ## Summary
 
-Cloud Storage bills a list like a Class A write, keeps soft-deleted objects on the storage bill, and charges a retrieval fee plus a minimum duration on Nearline, Coldline, and Archive. Always Free covers three US regions only. The remote MCP server writes text up to 8 MiB and is allowed to delete buckets and objects (`google-cloud-storage`).
+Cloud Storage bills a list like a Class A write, keeps soft-deleted objects on the storage bill, and charges a retrieval fee plus a minimum duration on Nearline, Coldline, and Archive. Always Free covers three US regions only. The remote MCP server writes text up to 8 MiB and is allowed to delete buckets and objects ([`google-cloud-storage`](../practices/google-cloud-storage.md)).
 
 ## Notes
 

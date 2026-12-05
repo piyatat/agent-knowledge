@@ -10,7 +10,7 @@ when_to_use: Sentry stops accepting errors, an MCP call is in the wrong organiza
 
 ## Summary
 
-Sentry (`sentry`) drops events once reserved volume and the pay-as-you-go budget are gone. The free Developer plan cannot buy more. Until 8 December 2026, Seer bills $40 for every person with two or more pull requests on a Seer-enabled repository, which is separate from the plan price.
+Sentry ([`sentry`](../practices/sentry.md)) drops events once reserved volume and the pay-as-you-go budget are gone. The free Developer plan cannot buy more. Until 8 December 2026, Seer bills $40 for every person with two or more pull requests on a Seer-enabled repository, which is separate from the plan price.
 
 ## Notes
 

@@ -10,7 +10,7 @@ when_to_use: An Aura Free instance rejected queries after a few idle days, or an
 
 ## Summary
 
-AuraDB Free (`neo4j-aura`) pauses after 72 hours without activity, and a paused database accepts no sessions. If that pause lasts more than 30 days, Aura deletes the instance. The hosted MCP server’s read-write tool runs Cypher that can change data. Read-only Cypher is a different tool, and hiding the write tool per client is not available yet.
+AuraDB Free ([`neo4j-aura`](../practices/neo4j-aura.md)) pauses after 72 hours without activity, and a paused database accepts no sessions. If that pause lasts more than 30 days, Aura deletes the instance. The hosted MCP server’s read-write tool runs Cypher that can change data. Read-only Cypher is a different tool, and hiding the write tool per client is not available yet.
 
 ## Notes
 

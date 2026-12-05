@@ -17,7 +17,7 @@ MCP progress is **opt-in and request-scoped**. The client puts a unique `progres
 - Notification params: same `progressToken`, `progress` (MUST increase each time even if total is unknown), optional `total`, optional human `message`. Values MAY be floats.
 - Server MAY send nothing, MAY omit `total`, MAY pick any frequency. Clients/servers SHOULD rate-limit to avoid flooding.
 - Do not look for progress on `subscriptions/listen`. List/resource change events live there; progress and `notifications/message` stay on the originating RPC’s SSE/stdio stream.
-- Timeouts (see `mcp-cancellation`) MAY reset when a progress notification arrives, but implementations SHOULD still enforce a **maximum** timeout so a chatty misbehaving peer cannot hang forever.
+- Timeouts (see [`mcp-cancellation`](../practices/mcp-cancellation.md)) MAY reset when a progress notification arrives, but implementations SHOULD still enforce a **maximum** timeout so a chatty misbehaving peer cannot hang forever.
 - Not a Tasks extension substitute: progress is for one in-flight JSON-RPC request. Multi-hour work belongs in `io.modelcontextprotocol/tasks` plus poll/`tasks/get`.
 
 ## Sources

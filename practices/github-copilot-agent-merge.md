@@ -9,7 +9,7 @@ when_to_use: Enabling Watch and fix on a GitHub PR, or contrasting cloud Agent M
 
 ## Summary
 
-**Agent Merge** watches a pull request and starts work when a blocker you chose appears. On github.com (2026-10-28) the merge-box **Watch and fix** control can allow **fix failed Actions workflows**, **resolve merge conflicts**, or both. Fixes run in an **Actions-hosted** cloud environment (not a cloud sandbox). It does **not** merge unless you also enable GitHub auto-merge. Not Copilot code review (`github-copilot-code-review`) and not assigning the whole task to cloud agent (`github-copilot-coding-agent`).
+**Agent Merge** watches a pull request and starts work when a blocker you chose appears. On github.com (2026-10-28) the merge-box **Watch and fix** control can allow **fix failed Actions workflows**, **resolve merge conflicts**, or both. Fixes run in an **Actions-hosted** cloud environment (not a cloud sandbox). It does **not** merge unless you also enable GitHub auto-merge. Not Copilot code review ([`github-copilot-code-review`](../practices/github-copilot-code-review.md)) and not assigning the whole task to cloud agent ([`github-copilot-coding-agent`](../practices/github-copilot-coding-agent.md)).
 
 ## Notes
 

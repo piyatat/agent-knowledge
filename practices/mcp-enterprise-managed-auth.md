@@ -13,11 +13,11 @@ Official extension `io.modelcontextprotocol/enterprise-managed-authorization` (`
 
 ## Notes
 
-- Use for employees + org policy, onboarding/offboarding, audit. Use core OAuth code+PKCE for consumer/user-driven consent (`mcp-oauth-scopes`). Use client credentials for daemons (`mcp-oauth-client-credentials`).
+- Use for employees + org policy, onboarding/offboarding, audit. Use core OAuth code+PKCE for consumer/user-driven consent ([`mcp-oauth-scopes`](../practices/mcp-oauth-scopes.md)). Use client credentials for daemons ([`mcp-oauth-client-credentials`](../practices/mcp-oauth-client-credentials.md)).
 - Flow: user SSO to the MCP **client** → store ID Token / SAML assertion → on EMA-required server, request ID-JAG from the IdP (policy evaluated here) → POST ID-JAG to the MCP AS token endpoint → call the MCP resource with the access token.
 - Client: declare the extension in per-request `_meta` clientCapabilities; configure IdP endpoints at **org** scope, not per user; honor IdP scopes (they may differ from the MCP catalog).
 - MCP AS: verify ID-JAG signature (IdP JWKS), `aud` / `iss` / `exp`. Map claims to permissions. Link accounts with `sub` as the stable id; `email` only as a fallback for pre-EMA users.
-- Server: advertise EMA in authorization metadata so clients skip the interactive AS. Optional: publish a resource descriptor for IdP admin catalogs. Opt-in; never default-on (`mcp-extensions-framework`).
+- Server: advertise EMA in authorization metadata so clients skip the interactive AS. Optional: publish a resource descriptor for IdP admin catalogs. Opt-in; never default-on ([`mcp-extensions-framework`](../practices/mcp-extensions-framework.md)).
 
 ## Sources
 

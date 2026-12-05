@@ -9,7 +9,7 @@ when_to_use: Distinguishing AHP from ACP/MCP/A2A, or connecting a UI to a persis
 
 ## Summary
 
-**AHP** (Agent Host Protocol) **1.0.0** (2026-10-02) is the open JSON-RPC contract between a **sessions host** (source of truth) and one or more **clients** (IDE, Agents window, CLI, browser). The host owns agent sessions so they outlive any one editor. Not ACP (IDE ↔ coding-agent subprocess), not MCP (agent ↔ tools), not A2A (agent ↔ agent). VS Code’s Agent Host is the first-party implementation (`vscode-agent-host`).
+**AHP** (Agent Host Protocol) **1.0.0** (2026-10-02) is the open JSON-RPC contract between a **sessions host** (source of truth) and one or more **clients** (IDE, Agents window, CLI, browser). The host owns agent sessions so they outlive any one editor. Not ACP (IDE ↔ coding-agent subprocess), not MCP (agent ↔ tools), not A2A (agent ↔ agent). VS Code’s Agent Host is the first-party implementation ([`vscode-agent-host`](../practices/vscode-agent-host.md)).
 
 ## Notes
 

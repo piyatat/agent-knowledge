@@ -14,7 +14,7 @@ Managed Cloud Agent VMs expose a **preview** local metadata API on the same Unix
 ## Notes
 
 - Read: `GET /v1/meta-data/<key>` over the socket (`http://cursor-agent/…`; hostname is ignored). List prefixes (`agent/`, `owner/`, `turn/`, `workspace/`). Missing key → 404. Preview: breaking changes allowed.
-- Identity to AWS/GCP/Vault: mint an OIDC JWT (`cursor-cloud-oidc-identity`). Metadata can name the current turn’s submitter and serving model — claims a token should not carry and that can outlive a JWT’s usefulness if cached.
+- Identity to AWS/GCP/Vault: mint an OIDC JWT ([`cursor-cloud-oidc-identity`](../practices/cursor-cloud-oidc-identity.md)). Metadata can name the current turn’s submitter and serving model — claims a token should not carry and that can outlive a JWT’s usefulness if cached.
 - `turn/` exists only during a coding turn. Do not cache `turn/*` across turns. `workspace/branch-name` appears after a branch is recorded. `workspace/repo-url` is the **primary** repo (`host/path`, no scheme); `workspace/repo-urls` is the full set (missing ≠ single-repo).
 - `agent/source` examples: `WEBSITE`, `API`, `SLACK`, `AUTOMATIONS`. `workspace/automation-id` is set when source is automations. Prefer `owner/user-id` over email for allowlists.
 - Any process that can reach the socket (agent, generated code, hooks, install scripts) can read every key. Self-hosted workers do **not** serve this API yet.

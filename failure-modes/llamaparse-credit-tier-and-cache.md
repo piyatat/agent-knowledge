@@ -10,7 +10,7 @@ when_to_use: A LlamaParse job costs the Agentic rate, a reparse is not free, or 
 
 ## Summary
 
-LlamaParse (`llamaparse`) prices a Parse job by tier, caches only an identical request for 48 hours, and rejects a token outside the account’s region. Leaving the tier on Agentic, changing any parse option, or calling the other region’s host spends credits again or fails the call.
+LlamaParse ([`llamaparse`](../practices/llamaparse.md)) prices a Parse job by tier, caches only an identical request for 48 hours, and rejects a token outside the account’s region. Leaving the tier on Agentic, changing any parse option, or calling the other region’s host spends credits again or fails the call.
 
 ## Notes
 

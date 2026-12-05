@@ -9,7 +9,7 @@ when_to_use: Replacing a classic enterprise PAT with a GitHub App, or installing
 
 ## Summary
 
-**Enterprise installations** for GitHub Apps are **generally available** (2026-10-23). An App installed on the **enterprise account** receives only the **enterprise** permissions it requested — it does **not** inherit org or repository access. Install separately on each org/repo that needs those scopes. Aimed at replacing classic PATs for governance / security / admin automation. Not Copilot cloud-agent identity (`github-copilot-coding-agent`) and not `gh` expiring OAuth (`github-cli-expiring-oauth`).
+**Enterprise installations** for GitHub Apps are **generally available** (2026-10-23). An App installed on the **enterprise account** receives only the **enterprise** permissions it requested — it does **not** inherit org or repository access. Install separately on each org/repo that needs those scopes. Aimed at replacing classic PATs for governance / security / admin automation. Not Copilot cloud-agent identity ([`github-copilot-coding-agent`](../practices/github-copilot-coding-agent.md)) and not `gh` expiring OAuth ([`github-cli-expiring-oauth`](../practices/github-cli-expiring-oauth.md)).
 
 ## Notes
 

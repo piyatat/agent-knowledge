@@ -14,7 +14,7 @@ Type **`@`** in chat to attach known context. Official guidance: mention files w
 ## Notes
 
 - Attachable: **Files & Folders** (`@auth.ts`, `@src/components/` — type `/` after a folder to go deeper); **Terminals**; **Chats** (prior conversation); **Git diffs** (`@Commit` working-tree, `@Branch` vs main); **Browser** (built-in browser). Repeat `@` for multiple items.
-- **`#` PR picker** (3.23): type `#` in the prompt to pick from your pull requests, including ones the current agent opened. Also works in follow-up question inputs and when you edit a sent message. Dropping a local file onto a remote/cloud prompt is `cursor-remote-file-attach`, not `@`.
+- **`#` PR picker** (3.23): type `#` in the prompt to pick from your pull requests, including ones the current agent opened. Also works in follow-up question inputs and when you edit a sent message. Dropping a local file onto a remote/cloud prompt is [`cursor-remote-file-attach`](../practices/cursor-remote-file-attach.md), not `@`.
 - `.cursorignore` files cannot be `@`-mentioned (silent drop). Use `.cursorindexingignore` if you still need to attach a noisy generated file.
 - Images: drag-drop or paste (screenshots). Voice: microphone in the input; review the transcript before send.
 - Context ring next to the input breaks down tokens: system prompt, tools, rules, skills, MCP, subagents, summarized conversation, live conversation. Near-full windows compact older turns.

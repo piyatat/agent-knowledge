@@ -10,7 +10,7 @@ when_to_use: A Chroma Cloud query costs more than the vector search suggested, o
 
 ## Summary
 
-Chroma Cloud (`chroma-cloud`) bills a full-text or regex filter by the length of the string, and several product features exist only in the US region. A surprising invoice, or a Sync button that is not there, is one of those two limits. The $5 new-account credit is not a standing free tier.
+Chroma Cloud ([`chroma-cloud`](../practices/chroma-cloud.md)) bills a full-text or regex filter by the length of the string, and several product features exist only in the US region. A surprising invoice, or a Sync button that is not there, is one of those two limits. The $5 new-account credit is not a standing free tier.
 
 ## Notes
 

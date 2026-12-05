@@ -10,7 +10,7 @@ when_to_use: A CockroachDB bill continued with no queries, the trial cluster was
 
 ## Summary
 
-A new CockroachDB Cloud organization is on Continuum pricing, which bills provisioned capacity while the cluster is idle and pauses clusters when the trial ends. Older docs still describe Basic request units that scale to zero and a grace period that throttles instead of pausing. The hosted MCP server can insert rows when the login granted write (`cockroachdb-cloud`).
+A new CockroachDB Cloud organization is on Continuum pricing, which bills provisioned capacity while the cluster is idle and pauses clusters when the trial ends. Older docs still describe Basic request units that scale to zero and a grace period that throttles instead of pausing. The hosted MCP server can insert rows when the login granted write ([`cockroachdb-cloud`](../practices/cockroachdb-cloud.md)).
 
 ## Notes
 

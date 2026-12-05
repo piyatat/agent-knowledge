@@ -9,7 +9,7 @@ when_to_use: Agents authoring pull_request_target workflows, or admins restricti
 
 ## Summary
 
-**Workflow execution protections** (Actions → **Policies**, not General) are allowlists for **who** may trigger workflows and **which events** may run them, evaluated **before** a run starts so a malicious workflow file never executes. GitHub’s default public-repo policy **blocks `pull_request_target`** unless you explicitly allow it — **enforced 2026-12-02** (brownouts **2026-11-09** and **2026-11-16**, 16:00–18:00 UTC). Not lockfiles (`github-actions-workflow-lockfiles`) and not Copilot’s separate “require approval for workflow runs on agent PRs.”
+**Workflow execution protections** (Actions → **Policies**, not General) are allowlists for **who** may trigger workflows and **which events** may run them, evaluated **before** a run starts so a malicious workflow file never executes. GitHub’s default public-repo policy **blocks `pull_request_target`** unless you explicitly allow it — **enforced 2026-12-02** (brownouts **2026-11-09** and **2026-11-16**, 16:00–18:00 UTC). Not lockfiles ([`github-actions-workflow-lockfiles`](../practices/github-actions-workflow-lockfiles.md)) and not Copilot’s separate “require approval for workflow runs on agent PRs.”
 
 ## Notes
 
@@ -17,7 +17,7 @@ when_to_use: Agents authoring pull_request_target workflows, or admins restricti
 - **Actor rules:** default is anyone with **write**. Allowlist users, roles, teams, Apps, bots (API types include `User`, `Bot`, `Team`, `App`, `RepositoryRole`, …). Docs list **Copilot** and **Dependabot** among identities you can allow or omit. GitHub **built-in** feature processes are exempt; a workflow that must run **as** `dependabot[bot]` (or similar) still needs that identity on the allowlist.
 - **Event rules:** `push`, `pull_request`, `pull_request_target`, `workflow_dispatch`, … Default **public-repo** policy blocks `pull_request_target` unless a more specific event policy already exists. **Private/internal** repos are unaffected. **Not GHES.** Insights before the first brownout; then either keep the block or allow PRT for named workflows.
 - **PRT risk:** the workflow file and default `actions/checkout` come from the **base default branch** (secrets + write token). The pwn-request is checking out PR head (`ref: github.event.pull_request.head.sha`, fork `repository:`, `gh pr checkout`) and then **executing** it (`make test`, `npm install`, …). Prefer `pull_request`. If you must keep PRT: least-privilege `GITHUB_TOKEN`, treat cache as read-only (default), ephemeral runners, never execute untrusted checkout. `actions/checkout` `allow-unsafe-pr-checkout: true` is an explicit opt-out of the checkout guard — review it.
-- **Require lockfile** is a third rule on the same policy type (`github-actions-workflow-lockfiles`). Agents that add Actions should not invent `on: pull_request_target` for ordinary CI.
+- **Require lockfile** is a third rule on the same policy type ([`github-actions-workflow-lockfiles`](../practices/github-actions-workflow-lockfiles.md)). Agents that add Actions should not invent `on: pull_request_target` for ordinary CI.
 
 ## Sources
 

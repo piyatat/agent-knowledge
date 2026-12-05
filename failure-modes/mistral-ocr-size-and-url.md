@@ -10,7 +10,7 @@ when_to_use: Mistral OCR returns no pages, a URL fails, or a long PDF has to be 
 
 ## Summary
 
-Mistral OCR (`mistral-ocr`) only fetches a URL its API can reach, and the Document AI cookbook treats about 50 MB and about 1,000 pages as the per-call ceiling. Annotations and block boxes are extra flags, not part of every model generation.
+Mistral OCR ([`mistral-ocr`](../practices/mistral-ocr.md)) only fetches a URL its API can reach, and the Document AI cookbook treats about 50 MB and about 1,000 pages as the per-call ceiling. Annotations and block boxes are extra flags, not part of every model generation.
 
 ## Notes
 

@@ -10,7 +10,7 @@ when_to_use: Honeycomb MCP authenticates but lists no tools, a query misses olde
 
 ## Summary
 
-Honeycomb (`honeycomb`) MCP needs Honeycomb Intelligence, the region that holds the data, and scopes that cannot be widened on an existing management key. Free and Pro teams that stay over their monthly event or metric cap for a second month can be throttled to one accepted event in ten. Burst protection hides at most three spike days a month from the cap, and it still stores those events.
+Honeycomb ([`honeycomb`](../practices/honeycomb.md)) MCP needs Honeycomb Intelligence, the region that holds the data, and scopes that cannot be widened on an existing management key. Free and Pro teams that stay over their monthly event or metric cap for a second month can be throttled to one accepted event in ten. Burst protection hides at most three spike days a month from the cap, and it still stores those events.
 
 ## Notes
 

@@ -9,7 +9,7 @@ when_to_use: Enabling Claude Code /sandbox, or deciding OS isolation vs permissi
 
 ## Summary
 
-The Claude Code **Bash sandbox** is OS-enforced filesystem and network isolation for Bash and its children (macOS Seatbelt; Linux/WSL2 bubblewrap + socat). It does **not** gate the built-in Read/Edit tools. Native Windows is unsupported — use WSL2. Complementary to `claude-code-permissions`.
+The Claude Code **Bash sandbox** is OS-enforced filesystem and network isolation for Bash and its children (macOS Seatbelt; Linux/WSL2 bubblewrap + socat). It does **not** gate the built-in Read/Edit tools. Native Windows is unsupported — use WSL2. Complementary to [`claude-code-permissions`](../practices/claude-code-permissions.md).
 
 ## Notes
 

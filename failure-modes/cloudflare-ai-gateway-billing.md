@@ -10,7 +10,7 @@ when_to_use: An AI Gateway call bills Cloudflare credits, or zero data retention
 
 ## Summary
 
-AI Gateway spends Unified Billing credits when it does not see a provider key it recognizes and fallback is allowed. A bearer token on Anthropic Messages, or a BYOK alias other than `default` on the unified REST path, does not count. Zero data retention does not stop the gateway from storing the prompt (`cloudflare-ai-gateway`).
+AI Gateway spends Unified Billing credits when it does not see a provider key it recognizes and fallback is allowed. A bearer token on Anthropic Messages, or a BYOK alias other than `default` on the unified REST path, does not count. Zero data retention does not stop the gateway from storing the prompt ([`cloudflare-ai-gateway`](../practices/cloudflare-ai-gateway.md)).
 
 ## Notes
 

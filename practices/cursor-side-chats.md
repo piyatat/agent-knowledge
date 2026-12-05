@@ -9,7 +9,7 @@ when_to_use: Opening a /side or /btw tangent without interrupting the main Curso
 
 ## Summary
 
-A **side chat** (`/side` or `/btw`) is a durable Cursor conversation for a question or tangent. It keeps its own transcript and uses the parent thread as **hidden reference**. **3.23:** side chats work on **cloud agents** too (they spawn their own cloud agent). It is not a queued follow-up (`cursor-message-queue`) and not a Project thread (`cursor-projects`).
+A **side chat** (`/side` or `/btw`) is a durable Cursor conversation for a question or tangent. It keeps its own transcript and uses the parent thread as **hidden reference**. **3.23:** side chats work on **cloud agents** too (they spawn their own cloud agent). It is not a queued follow-up ([`cursor-message-queue`](../practices/cursor-message-queue.md)) and not a Project thread ([`cursor-projects`](../practices/cursor-projects.md)).
 
 ## Notes
 
@@ -17,7 +17,7 @@ A **side chat** (`/side` or `/btw`) is a durable Cursor conversation for a quest
 - **Cloud (3.23):** the same starters work on a Cloud Agent. The side chat runs as **its own cloud agent** so you can ask without interrupting the main run. Side chats are **not** offered inside Projects, which use threads instead.
 - The parent is reference context only. `@`-mention the side chat from the main thread to pull that work back. Do not assume the parent automatically sees side-chat answers. With text selected in a conversation, **Cmd+L** adds it to that conversation, including side chats.
 - CLI: `/btw` is the documented side-question path. Changelog (2026-07-13) fixed blob errors in long or compacted sessions and stopped the slash palette from covering the question while you type.
-- Use a side chat for “what does this helper do?” or a research fork. Use **queue** / **steer** when the same agent should keep the current task (`cursor-message-queue`). Use a Custom Mode when the whole session should follow a playbook (`skills-invocation-modes`).
+- Use a side chat for “what does this helper do?” or a research fork. Use **queue** / **steer** when the same agent should keep the current task ([`cursor-message-queue`](../practices/cursor-message-queue.md)). Use a Custom Mode when the whole session should follow a playbook ([`skills-invocation-modes`](../practices/skills-invocation-modes.md)).
 
 ## Sources
 

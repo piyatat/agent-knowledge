@@ -10,7 +10,7 @@ when_to_use: An Infisical MCP tool returned secret values, a write tool was expo
 
 ## Summary
 
-The official Infisical MCP server (`infisical`) defaults to exposing every tool and returning secret values. Agent Vault is a different product: the proxy attaches credentials so the agent process does not hold them. An organization admin is not a member of every Agent Vault project, and a session only works with a proxy in that same project.
+The official Infisical MCP server ([`infisical`](../practices/infisical.md)) defaults to exposing every tool and returning secret values. Agent Vault is a different product: the proxy attaches credentials so the agent process does not hold them. An organization admin is not a member of every Agent Vault project, and a session only works with a proxy in that same project.
 
 ## Notes
 

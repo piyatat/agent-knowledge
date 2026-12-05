@@ -10,7 +10,7 @@ when_to_use: A QStash retry changed the message count, a signature check failed 
 
 ## Summary
 
-QStash (`qstash`) retries any non-2xx response three times by default, and its pricing page disagrees with itself about whether those retries are billed. Signature checks fail when the verifier hashes a re-serialized JSON body, or when it expects the final URL after a redirect. A callback that runs longer than the plan’s HTTP limit is aborted and can be retried.
+QStash ([`qstash`](../practices/qstash.md)) retries any non-2xx response three times by default, and its pricing page disagrees with itself about whether those retries are billed. Signature checks fail when the verifier hashes a re-serialized JSON body, or when it expects the final URL after a redirect. A callback that runs longer than the plan’s HTTP limit is aborted and can be retried.
 
 ## Notes
 

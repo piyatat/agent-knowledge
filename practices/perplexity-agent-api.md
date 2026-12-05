@@ -10,7 +10,7 @@ when_to_use: Giving an agent a cited web answer, or calling several model provid
 
 ## Summary
 
-The **Perplexity Agent API** is a hosted research loop at `POST https://api.perplexity.ai/v1/agent` (`POST /v1/responses` is the same surface, which is what an OpenAI SDK hits). One call can search, fetch pages, run code, and call your functions, then return a trace plus answer text. It is the product to use when the agent should come back with a cited answer. The **Search API** returns ranked JSON and no generated answer. The **Orchestrator API** is the OpenAI- or Anthropic-shaped model router on the same key (`perplexity-agent-search-opt-in`).
+The **Perplexity Agent API** is a hosted research loop at `POST https://api.perplexity.ai/v1/agent` (`POST /v1/responses` is the same surface, which is what an OpenAI SDK hits). One call can search, fetch pages, run code, and call your functions, then return a trace plus answer text. It is the product to use when the agent should come back with a cited answer. The **Search API** returns ranked JSON and no generated answer. The **Orchestrator API** is the OpenAI- or Anthropic-shaped model router on the same key ([`perplexity-agent-search-opt-in`](../failure-modes/perplexity-agent-search-opt-in.md)).
 
 ## Notes
 
@@ -20,7 +20,7 @@ The **Perplexity Agent API** is a hosted research loop at `POST https://api.perp
 - **Effort.** `effort` is `fast`, `low`, `medium`, `high`, `xhigh`, or `ultra`. A bare name tracks Perplexity’s current bundle (model, tools, prompt). Pin a release with a version suffix, or copy the fields into the request and omit `effort`. A request cannot set both `effort` and `profile`. This is separate from the model’s `reasoning` effort.
 - **Limits.** Agent API request limits are per organization, shared by every key and by both URL paths: tier 0 is **1** query per second, then **3**, **8**, **17**, and **33** (tiers 4 and 5). Polls, cancels, resumes, and file downloads count. Token limits are per model (or per effort name when you send only an effort): tier 0 is **5M** tokens per minute and **300M** per hour. A `429` sets `Retry-After` and `error.type` of `request_rate_limit_exceeded`, `token_rate_limit_exceeded`, or `overloaded`.
 - **Alternatives.** Exa or Tavily when your own model should read search results. Firecrawl when the job is crawling one site. OpenRouter when you need a model router and no Perplexity search tools.
-- **Caveats.** A request that names only `model` and `input` does not search. Page text in the trace is untrusted (`prompt-injection-agent-defense`). Sonar chat completions remain live on their old paths while you migrate.
+- **Caveats.** A request that names only `model` and `input` does not search. Page text in the trace is untrusted ([`prompt-injection-agent-defense`](../failure-modes/prompt-injection-agent-defense.md)). Sonar chat completions remain live on their old paths while you migrate.
 
 ## Sources
 

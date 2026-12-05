@@ -9,7 +9,7 @@ when_to_use: Cutting TTFT on a long Messages API agent loop without changing tok
 
 ## Summary
 
-**Message threads** (public beta, header `message-threads-2026-08-12`) keep a short-lived conversation on Anthropic’s servers so later Messages API turns upload **only new messages**. Token usage and pricing stay the same — Claude still reads the full conversation. Not prompt caching (`prompt-caching-for-agents`), not Managed Agents sessions (`claude-managed-agents`), and not Claude Code `--resume` (`claude-code-sessions`). Claude Code turns this on by default for most users.
+**Message threads** (public beta, header `message-threads-2026-08-12`) keep a short-lived conversation on Anthropic’s servers so later Messages API turns upload **only new messages**. Token usage and pricing stay the same — Claude still reads the full conversation. Not prompt caching ([`prompt-caching-for-agents`](../practices/prompt-caching-for-agents.md)), not Managed Agents sessions ([`claude-managed-agents`](../practices/claude-managed-agents.md)), and not Claude Code `--resume` ([`claude-code-sessions`](../practices/claude-code-sessions.md)). Claude Code turns this on by default for most users.
 
 ## Notes
 

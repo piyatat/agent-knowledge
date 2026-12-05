@@ -10,7 +10,7 @@ when_to_use: Orb usage is missing from an invoice, a test key changed the wrong 
 
 ## Summary
 
-Orb (`orb`) live and test accounts share a login and share nothing else. A key created in one mode cannot read or change the other. Events older than the account grace period (usually 12 hours) are rejected, and a usage invoice waits out that same window before it can be issued. The MCP server can write subscriptions, credits, and invoices, and it cannot ingest or amend events.
+Orb ([`orb`](../practices/orb.md)) live and test accounts share a login and share nothing else. A key created in one mode cannot read or change the other. Events older than the account grace period (usually 12 hours) are rejected, and a usage invoice waits out that same window before it can be issued. The MCP server can write subscriptions, credits, and invoices, and it cannot ingest or amend events.
 
 ## Notes
 

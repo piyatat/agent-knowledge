@@ -10,7 +10,7 @@ when_to_use: An Airbyte sync kept running after credits hit zero, a manual sync 
 
 ## Summary
 
-Airbyte Cloud (`airbyte`) does not stop a sync when included credits run out. It keeps the schedule and bills the overage later, and it charges the card immediately after $10,000 of credit usage in the period. The default MCP URL can start that sync. The read-only URL cannot. A database credit is measured on serialized records, so it can exceed the size the warehouse reports. A full refresh bills every row.
+Airbyte Cloud ([`airbyte`](../practices/airbyte.md)) does not stop a sync when included credits run out. It keeps the schedule and bills the overage later, and it charges the card immediately after $10,000 of credit usage in the period. The default MCP URL can start that sync. The read-only URL cannot. A database credit is measured on serialized records, so it can exceed the size the warehouse reports. A full refresh bills every row.
 
 ## Notes
 

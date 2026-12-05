@@ -10,7 +10,7 @@ when_to_use: Logfire MCP returns no rows or 429, new spans stop arriving on the 
 
 ## Summary
 
-Logfire (`logfire`) MCP talks to one region. The usual plugin endpoint is US, so an EU project looks empty. MCP queries have their own daily budget and return 429 when it is spent, while the website and read-token API keep working. Personal ingest pauses at 10 million records a month. Write tools, including dashboard delete, stay available until an admin limits external clients to read-only.
+Logfire ([`logfire`](../practices/logfire.md)) MCP talks to one region. The usual plugin endpoint is US, so an EU project looks empty. MCP queries have their own daily budget and return 429 when it is spent, while the website and read-token API keep working. Personal ingest pauses at 10 million records a month. Write tools, including dashboard delete, stay available until an admin limits external clients to read-only.
 
 ## Notes
 

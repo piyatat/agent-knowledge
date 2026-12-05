@@ -10,7 +10,7 @@ when_to_use: An Auth0 FGA check or list returned a rate limit, the trial tuple o
 
 ## Summary
 
-Auth0 FGA (`auth0-fga`) lets a free trial evaluate relationship checks. That trial is not a production subscription: production is an enterprise contract with no published price. On a trial store, Check allows 20 requests a second and ListObjects allows 10 requests a minute, so a tool-list filter that calls ListObjects on every request throttles while Check still looks fine. Monthly active users include wildcard and userset strings, not only people.
+Auth0 FGA ([`auth0-fga`](../practices/auth0-fga.md)) lets a free trial evaluate relationship checks. That trial is not a production subscription: production is an enterprise contract with no published price. On a trial store, Check allows 20 requests a second and ListObjects allows 10 requests a minute, so a tool-list filter that calls ListObjects on every request throttles while Check still looks fine. Monthly active users include wildcard and userset strings, not only people.
 
 ## Notes
 

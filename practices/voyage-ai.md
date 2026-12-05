@@ -10,7 +10,7 @@ when_to_use: Embedding passages or reranking chunks with Voyage before they go i
 
 ## Summary
 
-**Voyage AI** (a MongoDB company) is an embedding and rerank API. An agent calls it to vectorize documents and queries, or to reorder retrieved chunks. It does not store the vectors. Pinecone, Qdrant, Weaviate, and Chroma do. Cohere (`cohere`) is the other common embed-and-rerank API. The docs logo reads “VoyageAI by MongoDB,” and voyageai.com links to MongoDB.
+**Voyage AI** (a MongoDB company) is an embedding and rerank API. An agent calls it to vectorize documents and queries, or to reorder retrieved chunks. It does not store the vectors. Pinecone, Qdrant, Weaviate, and Chroma do. Cohere ([`cohere`](../practices/cohere.md)) is the other common embed-and-rerank API. The docs logo reads “VoyageAI by MongoDB,” and voyageai.com links to MongoDB.
 
 ## Notes
 
@@ -19,8 +19,8 @@ when_to_use: Embedding passages or reranking chunks with Voyage before they go i
 - **Models (embeddings page, 2026-11-20).** Current text models `voyage-4-large`, `voyage-4`, `voyage-4-lite`, and `voyage-code-4` take 32,000 tokens. Default dimension is 1,024. They also accept 256, 512, and 2,048. The 4-series embeddings are compatible with each other. `voyage-law-2` is 16,000 tokens and 1,024 dimensions only. `voyage-4-nano` is an open-weight model on Hugging Face, not an API call. Set `input_type` to `query` or `document` for retrieval. `None` skips the retrieval prompt.
 - **Pricing (pricing page).** Usage is billed to the account on the key. The table gives the first **200 million** tokens free for `voyage-4-large` ($0.12/1M after), `voyage-4` ($0.06), `voyage-4-lite` ($0.02), `voyage-context-4` ($0.12), and `voyage-code-4` ($0.12). Domain models `voyage-finance-2`, `voyage-law-2`, and `voyage-code-2` get **50 million** free, then $0.12/1M. `rerank-3` is $0.05/1M and `rerank-3-lite` is $0.02/1M, each with 200 million free. Older models, including `voyage-3.5` and `voyage-code-3`, have **no** free tokens. Rerank tokens are `(query tokens × document count) + document tokens`.
 - **Rate limits.** Tier 1 requires a payment method and still keeps the free tokens. `voyage-4-large` and `voyage-context-4` are 3M tokens and 2,000 requests a minute. `voyage-4` and `voyage-code-4` are 8M / 2,000. `voyage-4-lite` is 16M / 2,000. Tier 2 (≥ $100 paid) doubles that. Tier 3 (≥ $1,000) triples it. A project cap cannot exceed the org cap. Past the limit the API returns **429**.
-- **Alternatives.** Cohere when you already have that key. Weaviate’s hosted embedders when the vectors should be written inside Weaviate Cloud. A local model (`ollama`, `vllm`) when the text cannot leave the host. `voyage-4-nano` when you can run the open weights yourself.
-- **Caveats.** Truncation defaults to on, so an over-long passage is cut with no error. Batch API usage does not draw down free tokens. Details: `voyage-embed-mismatch-and-batch`.
+- **Alternatives.** Cohere when you already have that key. Weaviate’s hosted embedders when the vectors should be written inside Weaviate Cloud. A local model ([`ollama`](../practices/ollama.md), [`vllm`](../practices/vllm.md)) when the text cannot leave the host. `voyage-4-nano` when you can run the open weights yourself.
+- **Caveats.** Truncation defaults to on, so an over-long passage is cut with no error. Batch API usage does not draw down free tokens. Details: [`voyage-embed-mismatch-and-batch`](../failure-modes/voyage-embed-mismatch-and-batch.md).
 
 ## Sources
 

@@ -10,7 +10,7 @@ when_to_use: Meilisearch MCP returns feature_not_enabled or a permission error, 
 
 ## Summary
 
-Meilisearch (`meilisearch-cloud`) MCP is off until the experimental route is enabled, and the default Search API key cannot list or sample indexes. `describeIndex` returns up to five stored documents. Full-text search silently ignores every word after the tenth. A resource-based project bills its machine while idle. Usage-based overage is invoiced at the end of the month rather than refused.
+Meilisearch ([`meilisearch-cloud`](../practices/meilisearch-cloud.md)) MCP is off until the experimental route is enabled, and the default Search API key cannot list or sample indexes. `describeIndex` returns up to five stored documents. Full-text search silently ignores every word after the tenth. A resource-based project bills its machine while idle. Usage-based overage is invoiced at the end of the month rather than refused.
 
 ## Notes
 

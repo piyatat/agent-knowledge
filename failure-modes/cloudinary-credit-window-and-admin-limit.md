@@ -10,7 +10,7 @@ when_to_use: A Cloudinary transform URL failed after heavy use, an Admin API cal
 
 ## Summary
 
-Cloudinary (`cloudinary`) does not hard-stop the base plan at the credit number. Free, Plus, Advanced, and Advanced Extra count transformations and bandwidth on a rolling 30 days, then warn and can disable the account if the overage continues. Add-ons stop when their own quota is gone. The Admin API’s hourly cap is separate and returns HTTP 420. Image generation through MCP does nothing useful until that add-on is turned on.
+Cloudinary ([`cloudinary`](../practices/cloudinary.md)) does not hard-stop the base plan at the credit number. Free, Plus, Advanced, and Advanced Extra count transformations and bandwidth on a rolling 30 days, then warn and can disable the account if the overage continues. Add-ons stop when their own quota is gone. The Admin API’s hourly cap is separate and returns HTTP 420. Image generation through MCP does nothing useful until that add-on is turned on.
 
 ## Notes
 

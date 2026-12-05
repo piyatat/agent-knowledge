@@ -10,7 +10,7 @@ when_to_use: A Polar test charge moved real money, a refund left the fee, or an 
 
 ## Summary
 
-Polar (`polar`) production and sandbox are different servers, different users, and different MCP URLs. A token or OAuth grant from one does not work on the other. `execute` on the production server can refund, revoke a subscription, or delete a customer. Transaction fees are not returned on a refund, and a dispute costs $15 either way. An organization an agent created stays unclaimed until a person enters the code.
+Polar ([`polar`](../practices/polar.md)) production and sandbox are different servers, different users, and different MCP URLs. A token or OAuth grant from one does not work on the other. `execute` on the production server can refund, revoke a subscription, or delete a customer. Transaction fees are not returned on a refund, and a dispute costs $15 either way. An organization an agent created stays unclaimed until a person enters the code.
 
 ## Notes
 

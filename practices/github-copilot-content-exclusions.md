@@ -9,7 +9,7 @@ when_to_use: Configuring Copilot to ignore paths, or checking whether CLI/app vs
 
 ## Summary
 
-**Content exclusions** tell Copilot not to use listed files as context (and to skip inline suggestions there). Repo admins, org owners, and enterprise owners configure them. **Copilot Business / Enterprise**. As of 2026-09-02, the **Copilot app and Copilot CLI** honor enterprise/org/repo exclusions. This is **not** `.cursorignore` (`cursor-ignore-files`) and **not** a sandbox.
+**Content exclusions** tell Copilot not to use listed files as context (and to skip inline suggestions there). Repo admins, org owners, and enterprise owners configure them. **Copilot Business / Enterprise**. As of 2026-09-02, the **Copilot app and Copilot CLI** honor enterprise/org/repo exclusions. This is **not** `.cursorignore` ([`cursor-ignore-files`](../practices/cursor-ignore-files.md)) and **not** a sandbox.
 
 ## Notes
 

@@ -10,7 +10,7 @@ when_to_use: Turso queries fail after a limit, a deleted database will not resto
 
 ## Summary
 
-Turso Cloud (`turso`) blocks databases when any one monthly quota is exceeded and overages are off. A database deleted on the Free plan is not guaranteed to return, even after an upgrade. Remote clients also have to match the engine: the Turso rewrite and libSQL do not share a driver.
+Turso Cloud ([`turso`](../practices/turso.md)) blocks databases when any one monthly quota is exceeded and overages are off. A database deleted on the Free plan is not guaranteed to return, even after an upgrade. Remote clients also have to match the engine: the Turso rewrite and libSQL do not share a driver.
 
 ## Notes
 

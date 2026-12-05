@@ -9,7 +9,7 @@ when_to_use: Asking Claude Code to tail logs or watch CI without a sleep loop, o
 
 ## Summary
 
-**Monitor** is a built-in Claude Code tool (v2.1.98+): it runs a background command (or opens a WebSocket) and feeds each event into the same conversation so Claude can react without holding the turn on `Bash` sleep. **v2.1.310** (2026-10-23) also enables Monitor and **plugin monitors** on Bedrock, Vertex, Foundry, and when telemetry / nonessential traffic is disabled. Not `/loop` polling (`claude-code-scheduled-tasks`), not channels (`claude-code-channels`), and not cloud routines (`claude-code-routines`).
+**Monitor** is a built-in Claude Code tool (v2.1.98+): it runs a background command (or opens a WebSocket) and feeds each event into the same conversation so Claude can react without holding the turn on `Bash` sleep. **v2.1.310** (2026-10-23) also enables Monitor and **plugin monitors** on Bedrock, Vertex, Foundry, and when telemetry / nonessential traffic is disabled. Not `/loop` polling ([`claude-code-scheduled-tasks`](../practices/claude-code-scheduled-tasks.md)), not channels ([`claude-code-channels`](../practices/claude-code-channels.md)), and not cloud routines ([`claude-code-routines`](../practices/claude-code-routines.md)).
 
 ## Notes
 

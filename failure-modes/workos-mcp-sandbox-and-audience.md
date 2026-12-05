@@ -10,7 +10,7 @@ when_to_use: A WorkOS agent changed the wrong environment, a delete did not run,
 
 ## Summary
 
-The WorkOS management MCP (`workos`) starts in a sandbox and uses the signed-in user’s role. AuthKit, used as the authorization server for an MCP server you host, leaves Client ID Metadata Documents off and will issue tokens whose audience is the environment client id until a Resource Indicator is configured.
+The WorkOS management MCP ([`workos`](../practices/workos.md)) starts in a sandbox and uses the signed-in user’s role. AuthKit, used as the authorization server for an MCP server you host, leaves Client ID Metadata Documents off and will issue tokens whose audience is the environment client id until a Resource Indicator is configured.
 
 ## Notes
 

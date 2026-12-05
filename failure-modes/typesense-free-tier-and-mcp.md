@@ -10,7 +10,7 @@ when_to_use: A Typesense Cloud cluster was deleted, the free hours ran out, or a
 
 ## Summary
 
-Typesense Cloud (`typesense-cloud`) bills a running cluster by the hour after a one-time free allowance, including idle hours. The default MCP preset can create collections and change documents. An unclaimed cluster is deleted 72 hours after it is created, and a management API key cannot run the data tools.
+Typesense Cloud ([`typesense-cloud`](../practices/typesense-cloud.md)) bills a running cluster by the hour after a one-time free allowance, including idle hours. The default MCP preset can create collections and change documents. An unclaimed cluster is deleted 72 hours after it is created, and a management API key cannot run the data tools.
 
 ## Notes
 

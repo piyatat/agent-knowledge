@@ -9,7 +9,7 @@ when_to_use: Delegating Copilot tasks from JetBrains Air (IDE or Air Teams cloud
 
 ## Summary
 
-**GitHub Copilot in JetBrains Air** (2026-11-03) is Copilot as an **ACP agent** inside Air’s task list. Local tasks run in a JetBrains IDE; **Air Teams** cloud tasks run Copilot in a **fresh VM Docker container** and bill the **Copilot plan**, not JetBrains AI credits. Wire protocol is Copilot CLI’s ACP server (`github-copilot-cli`). Not the Copilot plugin / AI Assistant ACP / CLI-in-terminal trio (`github-copilot-jetbrains`), not GitHub’s cloud sandbox (`github-copilot-sandbox`), and not Junie (`jetbrains-junie`).
+**GitHub Copilot in JetBrains Air** (2026-11-03) is Copilot as an **ACP agent** inside Air’s task list. Local tasks run in a JetBrains IDE; **Air Teams** cloud tasks run Copilot in a **fresh VM Docker container** and bill the **Copilot plan**, not JetBrains AI credits. Wire protocol is Copilot CLI’s ACP server ([`github-copilot-cli`](../practices/github-copilot-cli.md)). Not the Copilot plugin / AI Assistant ACP / CLI-in-terminal trio ([`github-copilot-jetbrains`](../practices/github-copilot-jetbrains.md)), not GitHub’s cloud sandbox ([`github-copilot-sandbox`](../practices/github-copilot-sandbox.md)), and not Junie ([`jetbrains-junie`](../practices/jetbrains-junie.md)).
 
 ## Notes
 

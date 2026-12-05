@@ -10,7 +10,7 @@ when_to_use: Speaking or transcribing with Cartesia Sonic or Ink, or letting an 
 
 ## Summary
 
-**Cartesia** is a speech API. Sonic turns text into audio, Ink transcribes audio, and hosted Line agents place voice calls. Credits pay for Sonic and Ink. Agent minutes are a separate dollar balance. The hosted MCP server is `https://mcp.cartesia.ai/mcp` and signs in through the Playground. Use Cartesia when the agent should speak or transcribe on this credit plan. Use Deepgram (`deepgram`) when the pipeline wants Nova or Flux and a per-minute speech bill. Use ElevenAgents (`elevenlabs-agents`) when the whole voice agent should be hosted by ElevenLabs. LiveKit Agents (`livekit-agents`) and Pipecat (`pipecat`) can call Cartesia and still own the room.
+**Cartesia** is a speech API. Sonic turns text into audio, Ink transcribes audio, and hosted Line agents place voice calls. Credits pay for Sonic and Ink. Agent minutes are a separate dollar balance. The hosted MCP server is `https://mcp.cartesia.ai/mcp` and signs in through the Playground. Use Cartesia when the agent should speak or transcribe on this credit plan. Use Deepgram ([`deepgram`](../practices/deepgram.md)) when the pipeline wants Nova or Flux and a per-minute speech bill. Use ElevenAgents ([`elevenlabs-agents`](../practices/elevenlabs-agents.md)) when the whole voice agent should be hosted by ElevenLabs. LiveKit Agents ([`livekit-agents`](../practices/livekit-agents.md)) and Pipecat ([`pipecat`](../practices/pipecat.md)) can call Cartesia and still own the room.
 
 ## Notes
 

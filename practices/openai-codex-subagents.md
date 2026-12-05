@@ -10,7 +10,7 @@ when_to_use: Delegating Codex or ChatGPT Work to parallel subagents, or authorin
 
 ## Summary
 
-**Codex subagents** (and ChatGPT Work) spawn specialized **agent threads**, then fold summaries back into the parent. Current local Codex releases enable this by default via **`agents.enabled`** (true). **`features.multi_agent` is deprecated**: Codex **0.168.0** (2026-11-13) warns when that flag is set and points at `agents.enabled` to turn subagent tools off. Not Claude `.claude/agents` (`claude-code-subagents`) and not Cursor `.cursor/agents` (`cursor-custom-subagents`).
+**Codex subagents** (and ChatGPT Work) spawn specialized **agent threads**, then fold summaries back into the parent. Current local Codex releases enable this by default via **`agents.enabled`** (true). **`features.multi_agent` is deprecated**: Codex **0.168.0** (2026-11-13) warns when that flag is set and points at `agents.enabled` to turn subagent tools off. Not Claude `.claude/agents` ([`claude-code-subagents`](../practices/claude-code-subagents.md)) and not Cursor `.cursor/agents` ([`cursor-custom-subagents`](../practices/cursor-custom-subagents.md)).
 
 ## Notes
 

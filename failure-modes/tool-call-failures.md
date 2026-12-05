@@ -26,7 +26,7 @@ Many “dumb agent” bugs are **tool-calling** bugs: wrong args, drifted schema
 
 - Schema validation is necessary but not sufficient — add **referent** checks (does this order/file/id exist?).
 - Prefer returning structured errors the agent can read over crashing the host or auto-correcting silently.
-- Keep tool surfaces small and descriptions crisp (see `tool-description-hygiene`, `mcp-progressive-disclosure`).
+- Keep tool surfaces small and descriptions crisp (see [`tool-description-hygiene`](../practices/tool-description-hygiene.md), [`mcp-progressive-disclosure`](../practices/mcp-progressive-disclosure.md)).
 
 ## Sources
 

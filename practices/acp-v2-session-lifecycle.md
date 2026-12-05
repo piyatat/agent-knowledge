@@ -10,7 +10,7 @@ when_to_use: Implementing or migrating an ACP client/agent to protocolVersion 2 
 
 ## Summary
 
-ACP **v2 is still draft**. Current protocol pages (2026-11-15) keep the turn split: `session/prompt` **acknowledges** the prompt; foreground progress and the stop reason arrive later as `state_update`. `session/load` is gone. Session methods are gated by **`capabilities.session`**, not unconditional. Check `cursor-acp-extensions` before assuming Cursor’s `agent acp` speaks v2. Client system prompts are a separate, stabilized field (`acp-client-system-prompt`).
+ACP **v2 is still draft**. Current protocol pages (2026-11-15) keep the turn split: `session/prompt` **acknowledges** the prompt; foreground progress and the stop reason arrive later as `state_update`. `session/load` is gone. Session methods are gated by **`capabilities.session`**, not unconditional. Check [`cursor-acp-extensions`](../practices/cursor-acp-extensions.md) before assuming Cursor’s `agent acp` speaks v2. Client system prompts are a separate, stabilized field ([`acp-client-system-prompt`](../practices/acp-client-system-prompt.md)).
 
 ## Notes
 

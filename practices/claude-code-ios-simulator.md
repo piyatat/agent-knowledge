@@ -9,7 +9,7 @@ when_to_use: Running or testing an iOS app from Claude Code Desktop, or contrast
 
 ## Summary
 
-Claude Code **Desktop** (macOS, public beta) opens an **iOS Simulator pane** beside chat when Claude builds, installs, launches, or checks an iOS app. The pane drives Apple’s simulator **directly** — no computer use, no Accessibility / Screen Recording, no takeover of other windows. The **CLI** still reaches the simulator only through computer use (`claude-code-computer-use`). Not a physical device, not Chrome (`claude-code-chrome`), and not Cowork.
+Claude Code **Desktop** (macOS, public beta) opens an **iOS Simulator pane** beside chat when Claude builds, installs, launches, or checks an iOS app. The pane drives Apple’s simulator **directly** — no computer use, no Accessibility / Screen Recording, no takeover of other windows. The **CLI** still reaches the simulator only through computer use ([`claude-code-computer-use`](../practices/claude-code-computer-use.md)). Not a physical device, not Chrome ([`claude-code-chrome`](../practices/claude-code-chrome.md)), and not Cowork.
 
 ## Notes
 

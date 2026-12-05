@@ -10,7 +10,7 @@ when_to_use: A Railway service slept or stopped, MCP rejected a token, or an age
 
 ## Summary
 
-Railway (`railway`) Free services sleep when they stop sending traffic, and they stop entirely once the monthly $1 is spent. The hosted MCP server refuses project tokens. The CLI’s local MCP server is a different tool list from `mcp.railway.com`, and Railway Agent tokens share the plan’s included usage with compute.
+Railway ([`railway`](../practices/railway.md)) Free services sleep when they stop sending traffic, and they stop entirely once the monthly $1 is spent. The hosted MCP server refuses project tokens. The CLI’s local MCP server is a different tool list from `mcp.railway.com`, and Railway Agent tokens share the plan’s included usage with compute.
 
 ## Notes
 

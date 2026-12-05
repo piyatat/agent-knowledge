@@ -10,7 +10,7 @@ when_to_use: A HubSpot search returned 400 past the first pages, a 429 arrived u
 
 ## Summary
 
-HubSpot (`hubspot`) MCP search follows the CRM search API: five requests a second, 200 rows a page, and 10,000 results per query. Paging past that is HTTP 400, even when the account is under its daily API cap. Create and update tools wait for an explicit confirmation. Sensitive Data blocks conversations and activities on MCP only. The developer usage guidelines and the product catalog disagree on Professional’s daily call cap.
+HubSpot ([`hubspot`](../practices/hubspot.md)) MCP search follows the CRM search API: five requests a second, 200 rows a page, and 10,000 results per query. Paging past that is HTTP 400, even when the account is under its daily API cap. Create and update tools wait for an explicit confirmation. Sensitive Data blocks conversations and activities on MCP only. The developer usage guidelines and the product catalog disagree on Professional’s daily call cap.
 
 ## Notes
 

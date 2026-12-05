@@ -14,9 +14,9 @@ On MCP 2026-07-28, W3C **`traceparent`**, **`tracestate`**, and **`baggage`** ar
 ## Notes
 
 - Example: `params._meta.traceparent` = `00-<trace-id>-<span-id>-<flags>`. Gateways that only see HTTP still need `traceparent` on the **HTTP** request; JSON-RPC `_meta` is for MCP hops that may not be the same HTTP span.
-- Other reserved `_meta` keys: `progressToken`, `io.modelcontextprotocol/protocolVersion`, `clientInfo`, `clientCapabilities`, `logLevel`, `subscriptionId`. Do not overload `traceparent` for app correlation ids — use `gen_ai.conversation.id` on spans (`agent-conversation-correlation-otel`).
+- Other reserved `_meta` keys: `progressToken`, `io.modelcontextprotocol/protocolVersion`, `clientInfo`, `clientCapabilities`, `logLevel`, `subscriptionId`. Do not overload `traceparent` for app correlation ids — use `gen_ai.conversation.id` on spans ([`agent-conversation-correlation-otel`](../practices/agent-conversation-correlation-otel.md)).
 - `clientInfo` / `serverInfo` are **self-reported** display strings. MUST NOT drive auth or routing.
-- Redact baggage and tool args before export (`telemetry-redaction-genai`). Trace context itself is not a secret, but baggage often carries tenant ids.
+- Redact baggage and tool args before export ([`telemetry-redaction-genai`](../practices/telemetry-redaction-genai.md)). Trace context itself is not a secret, but baggage often carries tenant ids.
 - Changelog: SEP-414 documents these `_meta` keys as the OTel propagation convention for 2026-07-28.
 
 ## Sources

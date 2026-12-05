@@ -10,7 +10,7 @@ when_to_use: A PlanetScale branch or resize charged more than expected, MCP quer
 
 ## Summary
 
-PlanetScale (`planetscale`) has no free database. A Postgres development branch is its own paid cluster, and creating one from an agent starts prorated billing. Tightening organization MCP query access does not revoke OAuth clients that already connected. Postgres queries from the hosted MCP server fail unless all four egress addresses are allowed.
+PlanetScale ([`planetscale`](../practices/planetscale.md)) has no free database. A Postgres development branch is its own paid cluster, and creating one from an agent starts prorated billing. Tightening organization MCP query access does not revoke OAuth clients that already connected. Postgres queries from the hosted MCP server fail unless all four egress addresses are allowed.
 
 ## Notes
 

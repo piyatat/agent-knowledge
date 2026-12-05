@@ -10,7 +10,7 @@ when_to_use: SendGrid API sends stopped after a trial, sandbox returned 200 and 
 
 ## Summary
 
-SendGrid (`sendgrid`) gives a new account one 60-day trial and then stops Email API and Marketing sends until each product is paid. Creating an API key without `scopes` grants Full Access. Sandbox mode returns HTTP 200, sends nothing, and does not spend credits. Twilio’s docs MCP cannot send mail.
+SendGrid ([`sendgrid`](../practices/sendgrid.md)) gives a new account one 60-day trial and then stops Email API and Marketing sends until each product is paid. Creating an API key without `scopes` grants Full Access. Sandbox mode returns HTTP 200, sends nothing, and does not spend credits. Twilio’s docs MCP cannot send mail.
 
 ## Notes
 

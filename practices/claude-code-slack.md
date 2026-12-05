@@ -9,7 +9,7 @@ when_to_use: Setting up @Claude in Slack, or choosing the earlier per-user Slack
 
 ## Summary
 
-**Claude Code in Slack** turns `@Claude` in a channel/thread into a **Claude Code on the web** session (GitHub clone, your plan limits). **Claude Tag** is the org-shared `@Claude` path (Team/Enterprise, admin-configured). The **legacy per-user bot retired 2026-10-05** in any workspace an organization has **connected to Claude Tag** — `@Claude` then posts a retirement notice instead of answering. Pro/Max keep the earlier path **only** in workspaces **not** connected to Tag. Not channels (push into a **local** session), not Remote Control, not Cursor Slack (`cursor-slack-cloud-agents`).
+**Claude Code in Slack** turns `@Claude` in a channel/thread into a **Claude Code on the web** session (GitHub clone, your plan limits). **Claude Tag** is the org-shared `@Claude` path (Team/Enterprise, admin-configured). The **legacy per-user bot retired 2026-10-05** in any workspace an organization has **connected to Claude Tag** — `@Claude` then posts a retirement notice instead of answering. Pro/Max keep the earlier path **only** in workspaces **not** connected to Tag. Not channels (push into a **local** session), not Remote Control, not Cursor Slack ([`cursor-slack-cloud-agents`](../practices/cursor-slack-cloud-agents.md)).
 
 ## Notes
 
@@ -18,7 +18,7 @@ when_to_use: Setting up @Claude in Slack, or choosing the earlier per-user Slack
 - Flow: detect coding intent → create claude.ai/code session → Slack status updates → completion @mention with View Session / Create PR / Change Repo. One PR per session. GitHub only. Sessions appear in your web history; Team/Enterprise Slack-started sessions are org-visible.
 - Access: each user on the earlier path runs under their own Claude account and repos they personally connected. First-use “Claude Code is not enabled” means that user has no cloud environment yet — finish web onboarding.
 - **Claude Tag** (Team/Enterprise): `@Claude` is the org identity; channel environments must be **organization-shared**, not a personal claude.ai/code environment, or sessions fail immediately. If the retirement notice appears, an Owner turns Tag on for the channel (or workspace / org default) in Claude admin settings. Existing Slack app and handle stay.
-- CLI **v2.1.300**: Tag supports **Slack Connect** channels; connector actions that need approval show a **private** Allow once / Deny card in the thread; Slack **voice clips** are transcribed and used as the prompt. Contrast: channels (`claude-code-channels`) keep work on your machine. Routines can post via Slack **connectors** without a mention (`claude-code-routines`).
+- CLI **v2.1.300**: Tag supports **Slack Connect** channels; connector actions that need approval show a **private** Allow once / Deny card in the thread; Slack **voice clips** are transcribed and used as the prompt. Contrast: channels ([`claude-code-channels`](../practices/claude-code-channels.md)) keep work on your machine. Routines can post via Slack **connectors** without a mention ([`claude-code-routines`](../practices/claude-code-routines.md)).
 
 ## Sources
 

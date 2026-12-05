@@ -10,7 +10,7 @@ when_to_use: Letting an agent pay for an HTTP, MCP, or A2A resource with the x40
 
 ## Summary
 
-**x402** (protocol **version 2**) is an open payment flow for clients, including agents. A resource server answers an unpaid request with a payment-required signal; the client retries with a signed payload; a **facilitator** verifies and settles. The core messages are independent of transport. HTTP, MCP, and A2A are transport mappings, not different protocols. It does not replace API keys for private APIs that are not for sale, and it is not A2A task delegation (`agent-to-agent-a2a-protocol`).
+**x402** (protocol **version 2**) is an open payment flow for clients, including agents. A resource server answers an unpaid request with a payment-required signal; the client retries with a signed payload; a **facilitator** verifies and settles. The core messages are independent of transport. HTTP, MCP, and A2A are transport mappings, not different protocols. It does not replace API keys for private APIs that are not for sale, and it is not A2A task delegation ([`agent-to-agent-a2a-protocol`](../practices/agent-to-agent-a2a-protocol.md)).
 
 ## Notes
 

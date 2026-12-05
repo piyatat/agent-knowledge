@@ -9,15 +9,15 @@ when_to_use: Coordinating Copilot work across repos or non-repo context from the
 
 ## Summary
 
-**Copilot Projects** (public preview, 2026-10-28) live in the **Copilot app**. You give Copilot a **standing goal**; it starts sessions, recurring automations, and artifacts toward that goal. Projects may span **several repositories** or **no repository**. Not a Copilot Space (`github-copilot-spaces`), not a repo **shared automation** (`github-copilot-automations`), not Cursor Projects (`cursor-projects`), and not a one-shot cloud-agent assign (`github-copilot-coding-agent`).
+**Copilot Projects** (public preview, 2026-10-28) live in the **Copilot app**. You give Copilot a **standing goal**; it starts sessions, recurring automations, and artifacts toward that goal. Projects may span **several repositories** or **no repository**. Not a Copilot Space ([`github-copilot-spaces`](../practices/github-copilot-spaces.md)), not a repo **shared automation** ([`github-copilot-automations`](../practices/github-copilot-automations.md)), not Cursor Projects ([`cursor-projects`](../practices/cursor-projects.md)), and not a one-shot cloud-agent assign ([`github-copilot-coding-agent`](../practices/github-copilot-coding-agent.md)).
 
 ## Notes
 
 - Create: app sidebar **Projects** → New. Optionally add repos (suggested or search owner/name). You can start with **zero** repos. Describe the goal, initial tasks, results, and constraints in the prompt. **Library** holds User files you add and Agent artifacts the sessions produce — tell Copilot which sources to use per task.
 - Overview groups work: **Needs input** (decisions, reviews, permission requests), **Open** (open PRs with session status + line counts), **Working**, **Done**. Open a session to read the conversation/plan/PR or **Steer this session**. Follow-ups stay on the **project** conversation so later batches can compare against earlier findings.
-- Recurring work: ask in the project prompt (schedule + expected result + sources). **Automations** tab shows next run; pause / edit schedule / delete from that tab. Standalone app automations remain a different list (`github-copilot-automations`). Changelog example: a promo video whenever a feature lands.
-- Connected tools (Slack, Figma, …) and image gen/edit are app-level context, not a substitute for pinning files in Library. For a **single-repo** task, start a session on that repo instead of a Project (`github-copilot-app`).
-- Preview: subject to change. Do not treat Copilot as a merge gate. Library files and Slack/Figma text are untrusted (`prompt-injection-agent-defense`).
+- Recurring work: ask in the project prompt (schedule + expected result + sources). **Automations** tab shows next run; pause / edit schedule / delete from that tab. Standalone app automations remain a different list ([`github-copilot-automations`](../practices/github-copilot-automations.md)). Changelog example: a promo video whenever a feature lands.
+- Connected tools (Slack, Figma, …) and image gen/edit are app-level context, not a substitute for pinning files in Library. For a **single-repo** task, start a session on that repo instead of a Project ([`github-copilot-app`](../practices/github-copilot-app.md)).
+- Preview: subject to change. Do not treat Copilot as a merge gate. Library files and Slack/Figma text are untrusted ([`prompt-injection-agent-defense`](../failure-modes/prompt-injection-agent-defense.md)).
 
 ## Sources
 

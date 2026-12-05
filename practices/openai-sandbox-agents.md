@@ -18,7 +18,7 @@ when_to_use: An openai-agents job needs a real filesystem, shell, mounts, or res
 - Manifest paths are workspace-relative — no `..` or absolute paths. Mounts (`S3Mount`, `GCSMount`, …) are ephemeral: snapshots skip remote storage. Put long task text in `AGENTS.md` / `repo/task.md`, not the prompt.
 - Clients: `UnixLocalSandboxClient` (fast local), `DockerSandboxClient` (image isolation; `networkMode: 'none'` cannot combine with `exposedPorts`), or a hosted client from `@openai/agents-extensions`. Same agent definition; swap only `sandbox.client`.
 - Secrets: inject via provider secret stores or marked-ephemeral `Manifest.environment` — never in instructions, task files, or committed manifests. Review artifacts before export. Passing a custom `capabilities` list **replaces** defaults; re-include filesystem/shell if you still need them.
-- Distinct from Codex thread sandboxes (`openai-codex-sdk`) and from generic Firecracker/gVisor advice (`agent-code-sandboxing`).
+- Distinct from Codex thread sandboxes ([`openai-codex-sdk`](../practices/openai-codex-sdk.md)) and from generic Firecracker/gVisor advice ([`agent-code-sandboxing`](../practices/agent-code-sandboxing.md)).
 
 ## Sources
 

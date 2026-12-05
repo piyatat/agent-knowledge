@@ -10,7 +10,7 @@ when_to_use: A Knock agent edited the live workflow, a test send appeared on the
 
 ## Summary
 
-A Knock (`knock`) service token skips the MCP consent screen and can change every environment, including production. Sandbox mode suppresses provider delivery and the message meter, but the in-app channel has no sandbox, and any environment can spend the same monthly allowance. Enabling environments does not copy production workflows into development.
+A Knock ([`knock`](../practices/knock.md)) service token skips the MCP consent screen and can change every environment, including production. Sandbox mode suppresses provider delivery and the message meter, but the in-app channel has no sandbox, and any environment can spend the same monthly allowance. Enabling environments does not copy production workflows into development.
 
 ## Notes
 

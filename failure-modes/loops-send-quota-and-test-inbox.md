@@ -10,7 +10,7 @@ when_to_use: A Loops transactional call returned success but no mail arrived, a 
 
 ## Summary
 
-Loops (`loops`) treats `@example.com` and `@test.com` as a dry run: the API succeeds and no email is sent. Free-plan marketing stops for contacts past the first 1,000 even while transactional mail continues. The MCP server can send and edit live campaigns, and it only signs in clients that present a Client ID Metadata Document.
+Loops ([`loops`](../practices/loops.md)) treats `@example.com` and `@test.com` as a dry run: the API succeeds and no email is sent. Free-plan marketing stops for contacts past the first 1,000 even while transactional mail continues. The MCP server can send and edit live campaigns, and it only signs in clients that present a Client ID Metadata Document.
 
 ## Notes
 

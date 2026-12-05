@@ -9,7 +9,7 @@ when_to_use: Publishing or fetching a static MCP Server Card before opening a tr
 
 ## Summary
 
-An **MCP Server Card** is a **public, static** HTTP document a client can fetch **without** opening MCP. **SEP-2127** is **Final** (Extensions Track, `io.modelcontextprotocol/server-card`). The normative schema still lives in `modelcontextprotocol/experimental-ext-server-card` (Python/Go SDK PRs are experimental) — **keep this note draft**. Not `server/discover` (`mcp-server-discover`), not Registry `server.json` (`mcp-registry-admission`), not OAuth `.well-known` (`mcp-authorization-discovery`).
+An **MCP Server Card** is a **public, static** HTTP document a client can fetch **without** opening MCP. **SEP-2127** is **Final** (Extensions Track, `io.modelcontextprotocol/server-card`). The normative schema still lives in `modelcontextprotocol/experimental-ext-server-card` (Python/Go SDK PRs are experimental) — **keep this note draft**. Not `server/discover` ([`mcp-server-discover`](../practices/mcp-server-discover.md)), not Registry `server.json` ([`mcp-registry-admission`](../practices/mcp-registry-admission.md)), not OAuth `.well-known` ([`mcp-authorization-discovery`](../practices/mcp-authorization-discovery.md)).
 
 ## Notes
 

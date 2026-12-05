@@ -10,7 +10,7 @@ when_to_use: A Confluent Cloud organization stopped serving data after the trial
 
 ## Summary
 
-Confluent Cloud’s trial credit expires 30 days after you receive it, and using it up suspends the organization so the data cannot be read. Launching a cluster still asks for a payment method or a promo code. The managed MCP servers can restart a connector and create or delete a Flink statement, and the confirmation is the client’s choice (`confluent-cloud`).
+Confluent Cloud’s trial credit expires 30 days after you receive it, and using it up suspends the organization so the data cannot be read. Launching a cluster still asks for a payment method or a promo code. The managed MCP servers can restart a connector and create or delete a Flink statement, and the confirmation is the client’s choice ([`confluent-cloud`](../practices/confluent-cloud.md)).
 
 ## Notes
 

@@ -10,7 +10,7 @@ when_to_use: A PagerDuty agent could not connect on Free, or a default connectio
 
 ## Summary
 
-PagerDuty (`pagerduty`) does not include MCP Integration on the free Incident Management plan. The hosted server’s default tool group is `full-tools`, which can create, acknowledge, and resolve incidents. Read-only is a URL parameter you opt into. The account region is chosen at signup and does not change later.
+PagerDuty ([`pagerduty`](../practices/pagerduty.md)) does not include MCP Integration on the free Incident Management plan. The hosted server’s default tool group is `full-tools`, which can create, acknowledge, and resolve incidents. Read-only is a URL parameter you opt into. The account region is chosen at signup and does not change later.
 
 ## Notes
 

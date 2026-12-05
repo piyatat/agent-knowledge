@@ -10,7 +10,7 @@ when_to_use: A Lambda invoke stopped at a few seconds, the bill counted extra re
 
 ## Summary
 
-An Event Function times out at 3 seconds unless that setting was raised, and a caller such as API Gateway can give up sooner than Lambda does. Asynchronous events larger than 256 KB are billed as more than one request. Provisioned Concurrency and a durable-function replay sit outside the simple “1 million free requests” story. The managed AWS MCP Server forwards every API call as the signed-in IAM principal (`aws-lambda`).
+An Event Function times out at 3 seconds unless that setting was raised, and a caller such as API Gateway can give up sooner than Lambda does. Asynchronous events larger than 256 KB are billed as more than one request. Provisioned Concurrency and a durable-function replay sit outside the simple “1 million free requests” story. The managed AWS MCP Server forwards every API call as the signed-in IAM principal ([`aws-lambda`](../practices/aws-lambda.md)).
 
 ## Notes
 

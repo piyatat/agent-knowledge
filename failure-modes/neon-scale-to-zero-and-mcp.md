@@ -10,7 +10,7 @@ when_to_use: The first Neon query is slow, compute never suspends, or an agent k
 
 ## Summary
 
-Neon (`neon`) suspends an idle compute, then spends a few hundred milliseconds waking it on the next connection. Computes larger than 16 CU never suspend. A key minted for the MCP server is account-wide unless the install pins a project, and a read-only URL does not shrink that key.
+Neon ([`neon`](../practices/neon.md)) suspends an idle compute, then spends a few hundred milliseconds waking it on the next connection. Computes larger than 16 CU never suspend. A key minted for the MCP server is account-wide unless the install pins a project, and a read-only URL does not shrink that key.
 
 ## Notes
 

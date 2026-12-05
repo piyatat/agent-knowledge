@@ -9,14 +9,14 @@ when_to_use: Enabling GitHub Copilot in Xcode Settings → Intelligence, or choo
 
 ## Summary
 
-**Xcode 27.3 beta** (2026-11-04, public preview) adds **GitHub Copilot** to Xcode’s built-in **coding assistant**. Setup is **Xcode → Settings → Intelligence**, not a Source Editor extension. All Copilot plans are supported. macOS **Tahoe 26.6+**. This is **not** the GitHub Copilot for Xcode extension (`github-copilot-xcode-eclipse`), not Cursor’s `xcrun mcpbridge` (`cursor-xcode`), and not JetBrains Air ACP (`github-copilot-jetbrains-air`).
+**Xcode 27.3 beta** (2026-11-04, public preview) adds **GitHub Copilot** to Xcode’s built-in **coding assistant**. Setup is **Xcode → Settings → Intelligence**, not a Source Editor extension. All Copilot plans are supported. macOS **Tahoe 26.6+**. This is **not** the GitHub Copilot for Xcode extension ([`github-copilot-xcode-eclipse`](../practices/github-copilot-xcode-eclipse.md)), not Cursor’s `xcrun mcpbridge` ([`cursor-xcode`](../practices/cursor-xcode.md)), and not JetBrains Air ACP ([`github-copilot-jetbrains-air`](../practices/github-copilot-jetbrains-air.md)).
 
 ## Notes
 
 - The GitHub Copilot for Xcode **extension remains a separate option**. Pick one workflow; do not assume agent mode, MCP, checkpoints, or custom agents from the extension matrix apply to the native assistant.
 - Enable Copilot under Intelligence **Agents** (Get / Install, then sign in). Apple’s Intelligence settings also host ChatGPT, Claude, and add-an-ACP-agent; Copilot here is a **provider in that picker**, not a second Copilot Chat window from `github/CopilotForXcode`.
 - Download Xcode 27.3 beta from Apple Developer Downloads. Official Xcode 27.3 notes: “GitHub Copilot is now available in the coding assistant” (185837709). Feedback: Copilot for Xcode repo **or** Apple Feedback Assistant.
-- Treat prompts and project files the assistant sends to Copilot as leaving the Mac (`prompt-injection-agent-defense`). Preview — expect gaps vs the extension’s feature matrix until GitHub documents this surface.
+- Treat prompts and project files the assistant sends to Copilot as leaving the Mac ([`prompt-injection-agent-defense`](../failure-modes/prompt-injection-agent-defense.md)). Preview — expect gaps vs the extension’s feature matrix until GitHub documents this surface.
 
 ## Sources
 

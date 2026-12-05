@@ -13,7 +13,7 @@ when_to_use: Planning sender-constrained OAuth for remote MCP — do not treat D
 
 ## Notes
 
-- Today’s remote MCP auth is still OAuth 2.1 + PKCE, audience-bound tokens, CIMD, and optional extensions (EMA, client credentials). Those stay the implementable path (`mcp-oauth-scopes`, `mcp-oauth-client-credentials`).
+- Today’s remote MCP auth is still OAuth 2.1 + PKCE, audience-bound tokens, CIMD, and optional extensions (EMA, client credentials). Those stay the implementable path ([`mcp-oauth-scopes`](../practices/mcp-oauth-scopes.md), [`mcp-oauth-client-credentials`](../practices/mcp-oauth-client-credentials.md)).
 - Roadmap intent: an Agent Identity WG owns DPoP adoption plus WIF (SEP-1933), ID-JAG / EMA, and RFC 8693 token exchange. Human-presence attestation is “under discussion,” not committed.
 - SDK work (opt-in, not a core 2026-07-28 feature): typescript-sdk `#2629` (client) implements `OAuthClientProvider.dpop()` → `DpopSession`, signs proofs on token + resource requests, retries once on `use_dpop_nonce`. `#2630` (server) validates RFC 9449 proofs and rejects a DPoP-bound token presented as Bearer. Hosts that omit `dpop()` stay Bearer-only.
 - Tier 1 TS SDK assessment still lists `auth/dpop` and `auth/dpop-nonce` as expected extension failures. Complementary (not competing) draft: SEP-2752 RFC 9421 HTTP Message Signatures for non-OAuth / API-key clients.

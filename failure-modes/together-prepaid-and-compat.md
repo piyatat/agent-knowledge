@@ -10,7 +10,7 @@ when_to_use: A Together request 404s, bills past zero, or an OpenAI sample fails
 
 ## Summary
 
-A Together organization can show a balance and still refuse to mint keys, and an OpenAI SDK pointed at `https://api.together.ai/v1` still fails on Assistants, embeddings, and flat model ids. Serverless ids also move: some old ids redirect, and some disappear (`together-ai`).
+A Together organization can show a balance and still refuse to mint keys, and an OpenAI SDK pointed at `https://api.together.ai/v1` still fails on Assistants, embeddings, and flat model ids. Serverless ids also move: some old ids redirect, and some disappear ([`together-ai`](../practices/together-ai.md)).
 
 ## Notes
 

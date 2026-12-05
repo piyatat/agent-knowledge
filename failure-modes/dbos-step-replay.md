@@ -10,7 +10,7 @@ when_to_use: A DBOS agent repeated a tool after a restart, or another worker nev
 
 ## Summary
 
-DBOS recovers a workflow by calling it again with the checkpointed input. Finished steps return their saved output. Model calls, tool side effects, and clocks that sit in the workflow body run again. A process that crashes on a machine with no Conductor connection stays pending until that process, or a coordinator, restarts it (`dbos`).
+DBOS recovers a workflow by calling it again with the checkpointed input. Finished steps return their saved output. Model calls, tool side effects, and clocks that sit in the workflow body run again. A process that crashes on a machine with no Conductor connection stays pending until that process, or a coordinator, restarts it ([`dbos`](../practices/dbos.md)).
 
 ## Notes
 

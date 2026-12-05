@@ -10,7 +10,7 @@ when_to_use: An Inference Providers call fails on a free token, bills the user, 
 
 ## Summary
 
-Hugging Face Inference Providers (`huggingface-inference-providers`) gives free accounts **no** monthly credits. PRO, Team, and Enterprise credits are **$2** a month, or **$2 per seat**, and they are shared with other Hugging Face compute. An organization pool applies only when the request sets `X-HF-Bill-To`.
+Hugging Face Inference Providers ([`huggingface-inference-providers`](../practices/huggingface-inference-providers.md)) gives free accounts **no** monthly credits. PRO, Team, and Enterprise credits are **$2** a month, or **$2 per seat**, and they are shared with other Hugging Face compute. An organization pool applies only when the request sets `X-HF-Bill-To`.
 
 ## Notes
 

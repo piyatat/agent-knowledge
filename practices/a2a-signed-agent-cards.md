@@ -17,7 +17,7 @@ A2A v1.0 Agent Cards **MAY** carry `signatures[]` (`AgentCardSignature`). Sign t
 - Canonicalize: omit unset optional fields; keep optionals that were explicitly set (even to defaults); keep REQUIRED fields; omit empty non-required repeated fields; lexicographic keys; no insignificant whitespace. Then JWS signing input = `BASE64URL(header) || '.' || BASE64URL(payload)`.
 - Verify: take a signature, resolve key via `kid`/`jku` or a trusted store, drop defaults + `signatures`, RFC 8785 again, check JWS. Multiple signatures support key rotation. Do not use expired/revoked keys.
 - Python SDK: `create_agent_card_signer` / `create_signature_verifier` (pass allowed `algorithms` to avoid alg confusion). `A2ACardResolver.get_agent_card(..., signature_verifier=…)`.
-- Signing ≠ authentication of RPC calls. Credentials stay in HTTP headers (`a2a-enterprise-auth`). Public cards still MUST NOT embed secrets; use GetExtendedAgentCard for private skills.
+- Signing ≠ authentication of RPC calls. Credentials stay in HTTP headers ([`a2a-enterprise-auth`](../practices/a2a-enterprise-auth.md)). Public cards still MUST NOT embed secrets; use GetExtendedAgentCard for private skills.
 
 ## Sources
 

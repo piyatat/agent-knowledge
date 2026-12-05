@@ -10,7 +10,7 @@ when_to_use: An Apify Actor stopped for usage, search missed a Store Actor, or c
 
 ## Summary
 
-Apify (`apify`) blocks a Free account after $5 of platform usage until the next billing cycle. Paid accounts suspend at the usage limit too, and that limit starts equal to the prepaid amount. MCP search omits rental, pay-per-result, and full-permission Actors. `call-actor` returns a run status and storage ids, and the rows are a later dataset read.
+Apify ([`apify`](../practices/apify.md)) blocks a Free account after $5 of platform usage until the next billing cycle. Paid accounts suspend at the usage limit too, and that limit starts equal to the prepaid amount. MCP search omits rental, pay-per-result, and full-permission Actors. `call-actor` returns a run status and storage ids, and the rows are a later dataset read.
 
 ## Notes
 

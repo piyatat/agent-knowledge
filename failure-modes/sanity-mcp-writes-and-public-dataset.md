@@ -10,7 +10,7 @@ when_to_use: A Sanity agent published a draft, opened a dataset to the public, o
 
 ## Summary
 
-The Sanity (`sanity`) server at `https://mcp.sanity.io` can publish documents, change dataset visibility, and create a project that comes with API tokens. Free-plan datasets are public, so unauthenticated clients can read them. Context MCP is a different, read-only server, and it rejects a project API token even when that token is valid for the dataset.
+The Sanity ([`sanity`](../practices/sanity.md)) server at `https://mcp.sanity.io` can publish documents, change dataset visibility, and create a project that comes with API tokens. Free-plan datasets are public, so unauthenticated clients can read them. Context MCP is a different, read-only server, and it rejects a project API token even when that token is valid for the dataset.
 
 ## Notes
 

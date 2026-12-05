@@ -10,7 +10,7 @@ when_to_use: A Replicate prediction returned 429, a failed run still cost money,
 
 ## Summary
 
-Replicate (`replicate`) deletes API prediction data after one hour, and a run that looks failed is not always free. A zero credit balance stops new work. The MCP token is a full account token, so a connected agent can create predictions until the balance is gone.
+Replicate ([`replicate`](../practices/replicate.md)) deletes API prediction data after one hour, and a run that looks failed is not always free. A zero credit balance stops new work. The MCP token is a full account token, so a connected agent can create predictions until the balance is gone.
 
 ## Notes
 

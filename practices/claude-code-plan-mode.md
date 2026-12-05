@@ -9,7 +9,7 @@ when_to_use: Starting Claude Code in plan mode, or reviewing the plan-approval f
 
 ## Summary
 
-**Plan mode** is a Claude Code permission mode: Claude reads and explores, writes a plan, and does **not** edit source until you approve. Enter with `Shift+Tab`, `/plan [task]`, or `claude --permission-mode plan`. This is the plan-specific surface of `claude-code-permissions`, not Cursor Plan mode (`cursor-agent-modes`).
+**Plan mode** is a Claude Code permission mode: Claude reads and explores, writes a plan, and does **not** edit source until you approve. Enter with `Shift+Tab`, `/plan [task]`, or `claude --permission-mode plan`. This is the plan-specific surface of [`claude-code-permissions`](../practices/claude-code-permissions.md), not Cursor Plan mode ([`cursor-agent-modes`](../practices/cursor-agent-modes.md)).
 
 ## Notes
 

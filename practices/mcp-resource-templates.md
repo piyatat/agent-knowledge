@@ -18,7 +18,7 @@ Fixed resources are `resources/list` + `resources/read`. Families too big to enu
 - Contents: `text` (UTF-8) or `blob` (base64). One read MAY return multiple contents (e.g. a directory). Unknown URI → JSON-RPC **−32602** (clients SHOULD still accept legacy −32002). Never empty `contents` for a miss.
 - Updates: `notifications/resources/list_changed` if advertised; per-URI `notifications/resources/updated` on the listen stream (`_meta` `subscriptionId`). Reads support `ttlMs` / `cacheScope` like other list/read RPCs.
 - Security: validate URIs, check authz, sanitize `file://` paths (no traversal). Annotations (`audience`, `priority`, `lastModified`) are host hints, not ACLs.
-- Completions are host UX for template variables, not a model tool. See `mcp-completions`.
+- Completions are host UX for template variables, not a model tool. See [`mcp-completions`](../practices/mcp-completions.md).
 
 ## Sources
 

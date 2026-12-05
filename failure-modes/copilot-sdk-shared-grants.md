@@ -10,7 +10,7 @@ when_to_use: A multi-tenant Copilot SDK server reused another user's tools, file
 
 ## Summary
 
-The Microsoft Copilot SDK can host many sessions in one runtime (`github-copilot-sdk`). The default client mode is built for a CLI-like agent. On a server that serves more than one user, that default can expose the host filesystem, and a shared session-filesystem namespace shares remembered approvals.
+The Microsoft Copilot SDK can host many sessions in one runtime ([`github-copilot-sdk`](../practices/github-copilot-sdk.md)). The default client mode is built for a CLI-like agent. On a server that serves more than one user, that default can expose the host filesystem, and a shared session-filesystem namespace shares remembered approvals.
 
 ## Notes
 

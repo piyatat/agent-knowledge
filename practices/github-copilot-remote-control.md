@@ -9,7 +9,7 @@ when_to_use: Enabling /remote or --remote on Copilot CLI, or contrasting it with
 
 ## Summary
 
-**Remote control** lets the same GitHub account monitor and steer a **running local Copilot CLI** session from github.com or GitHub Mobile. Tools, shell, and files stay on the host machine. It is **not** default session sync (view-only), not the Actions cloud agent (`github-copilot-coding-agent`), and not Claude Code Remote Control (`claude-code-remote-control`).
+**Remote control** lets the same GitHub account monitor and steer a **running local Copilot CLI** session from github.com or GitHub Mobile. Tools, shell, and files stay on the host machine. It is **not** default session sync (view-only), not the Actions cloud agent ([`github-copilot-coding-agent`](../practices/github-copilot-coding-agent.md)), and not Claude Code Remote Control ([`claude-code-remote-control`](../practices/claude-code-remote-control.md)).
 
 ## Notes
 
@@ -17,7 +17,7 @@ when_to_use: Enabling /remote or --remote on Copilot CLI, or contrasting it with
 - Interactive only — not `-p` / `--prompt`. The host must stay awake and online. `/keep-alive on|off|busy|30m|8h|1d` (bare number = minutes). Both the local TTY and the remote UI are live; the **first** answer to a prompt wins.
 - Remote can approve/deny tool, path, and URL permissions; answer questions; accept/reject plans; send new prompts; switch modes; cancel current work. **Slash commands** (e.g. `/allow-all`) are not available remotely.
 - Listing: GitHub-hosted repo → that repo’s Agents tab **and** github.com/copilot/agents. Non-GitHub or no-repo sessions appear only on the agents page as “no repository.” Unresolvable remotes disable remote control (“Remote session disabled”). Sessions are **user-specific**. QR: `/remote` then `Ctrl+O` (empty input).
-- Org/enterprise **“Store local sessions in the Cloud”** must be **View and control** (unconfigured = neither sync nor remote). Enterprise `remoteControl` managed setting can require SSO on the controlling client or disable remote of sessions **hosted on that device**. Pair with `github-copilot-managed-permissions`. Events stream to GitHub; remote commands are polled back into the local CLI.
+- Org/enterprise **“Store local sessions in the Cloud”** must be **View and control** (unconfigured = neither sync nor remote). Enterprise `remoteControl` managed setting can require SSO on the controlling client or disable remote of sessions **hosted on that device**. Pair with [`github-copilot-managed-permissions`](../practices/github-copilot-managed-permissions.md). Events stream to GitHub; remote commands are polled back into the local CLI.
 
 ## Sources
 

@@ -10,7 +10,7 @@ when_to_use: Airtable API calls returned 429, a base stopped accepting records, 
 
 ## Summary
 
-Airtable (`airtable`) gives a Free workspace one 30-day grace after 1,000 API calls in a month, then returns HTTP 429 until the next calendar month. Team workspaces past 100,000 calls slow to 2 requests a second. MCP uses that same quota, and a write-scoped connection can create records, change schema, and publish interfaces. New automations stay off until a person enables them.
+Airtable ([`airtable`](../practices/airtable.md)) gives a Free workspace one 30-day grace after 1,000 API calls in a month, then returns HTTP 429 until the next calendar month. Team workspaces past 100,000 calls slow to 2 requests a second. MCP uses that same quota, and a write-scoped connection can create records, change schema, and publish interfaces. New automations stay off until a person enables them.
 
 ## Notes
 

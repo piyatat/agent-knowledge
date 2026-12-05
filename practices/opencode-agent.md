@@ -9,13 +9,13 @@ when_to_use: Installing or configuring SST OpenCode (TUI, desktop, IDE), or addi
 
 ## Summary
 
-**OpenCode** (SST / anomalyco) is an open-source coding agent: **TUI**, desktop app, and IDE extension. `/init` writes a root **`AGENTS.md`**. Not Cursor CLI (`cursor-cli-headless`), not Codex (`openai-codex-sdk`). Zed can host it as an ACP External Agent (`zed-external-agents`).
+**OpenCode** (SST / anomalyco) is an open-source coding agent: **TUI**, desktop app, and IDE extension. `/init` writes a root **`AGENTS.md`**. Not Cursor CLI ([`cursor-cli-headless`](../practices/cursor-cli-headless.md)), not Codex ([`openai-codex-sdk`](../practices/openai-codex-sdk.md)). Zed can host it as an ACP External Agent ([`zed-external-agents`](../practices/zed-external-agents.md)).
 
 ## Notes
 
-- Modes: **Build** (default, all tools) vs **Plan** (Tab; writes ask). Custom primary/subagents live in `opencode.json` `agent` or `.opencode/agents/` markdown. Permission keys (`read`, `edit`, `bash`, `skill`, `task`, MCP wildcards like `mymcp_*`) are `allow` / `ask` / `deny` (`permission-modes-allow-ask-deny`).
+- Modes: **Build** (default, all tools) vs **Plan** (Tab; writes ask). Custom primary/subagents live in `opencode.json` `agent` or `.opencode/agents/` markdown. Permission keys (`read`, `edit`, `bash`, `skill`, `task`, MCP wildcards like `mymcp_*`) are `allow` / `ask` / `deny` ([`permission-modes-allow-ask-deny`](../practices/permission-modes-allow-ask-deny.md)).
 - Skills: `SKILL.md` under `.opencode/skills/<name>/`, `~/.config/opencode/skills/`, plus Claude/agent-compatible `.claude/skills` and `.agents/skills` (walks up to the git root). Required frontmatter: `name`, `description`. The native `skill` tool lists name+description and loads the body on call. `permission.skill` can hide or prompt.
-- MCP in `opencode.json` `mcp.servers`: local `command` or remote `url` (+ OAuth/PKCE unless `oauth: false`). `protocol`: `legacy` (default, initialize through 2025-11-25), `auto` (`server/discover` then fallback), or `2026-07-28`. **Code Mode is on by default** (`codemode: false` to put tools on the native list — `code-mode-tool-orchestration`). `/mcps` to connect/auth. Prefer few servers; MCP tools eat context (`mcp-progressive-disclosure`).
+- MCP in `opencode.json` `mcp.servers`: local `command` or remote `url` (+ OAuth/PKCE unless `oauth: false`). `protocol`: `legacy` (default, initialize through 2025-11-25), `auto` (`server/discover` then fallback), or `2026-07-28`. **Code Mode is on by default** (`codemode: false` to put tools on the native list — [`code-mode-tool-orchestration`](../practices/code-mode-tool-orchestration.md)). `/mcps` to connect/auth. Prefer few servers; MCP tools eat context ([`mcp-progressive-disclosure`](../practices/mcp-progressive-disclosure.md)).
 - V2 instructions: **`AGENTS.md` only** — no `CLAUDE.md` fallback. `opencode acp` is ACP v1 over stdio (private in-process server, no ACP port). Client `cwd` must match the session directory on load/resume. `additionalDirectories` (absolute paths, no globs) grant extra roots; read/edit/shell rules still apply. If the client advertises `elicitation.form`, questions use `elicitation/create` (no secret fields). MCP on `session/new` is stdio or HTTP (headers, no OAuth; no SSE). Auth is `opencode auth login` / `auth_required`, not ACP terminal-auth.
 
 ## Sources

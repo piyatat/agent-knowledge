@@ -10,7 +10,7 @@ when_to_use: A Cloud Run handler stopped after the response, a request returned 
 
 ## Summary
 
-On the default request-based bill, Cloud Run gives a service CPU only while a request is in progress, so work started after the response stalls. A 504 closes the client connection and leaves the container running. The product page’s free-tier table does not match the request-based rows on the pricing page. The remote MCP server can deploy a service when the token has the modify scope (`google-cloud-run`).
+On the default request-based bill, Cloud Run gives a service CPU only while a request is in progress, so work started after the response stalls. A 504 closes the client connection and leaves the container running. The product page’s free-tier table does not match the request-based rows on the pricing page. The remote MCP server can deploy a service when the token has the modify scope ([`google-cloud-run`](../practices/google-cloud-run.md)).
 
 ## Notes
 

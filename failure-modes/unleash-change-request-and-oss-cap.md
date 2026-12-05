@@ -10,7 +10,7 @@ when_to_use: An Unleash flag did not match what the agent reported, a release wa
 
 ## Summary
 
-Unleash (`unleash`) does not mean the same thing by “the agent changed production” on every plan. Enterprise can park the edit in a change request, including someone else’s open draft. Open Source has no approvals, so the same prompt replaces the environment’s targets. The remote MCP server does not exist on Open Source.
+Unleash ([`unleash`](../practices/unleash.md)) does not mean the same thing by “the agent changed production” on every plan. Enterprise can park the edit in a change request, including someone else’s open draft. Open Source has no approvals, so the same prompt replaces the environment’s targets. The remote MCP server does not exist on Open Source.
 
 ## Notes
 

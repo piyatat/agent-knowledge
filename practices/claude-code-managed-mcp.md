@@ -9,7 +9,7 @@ when_to_use: Deploying a fixed MCP set for Claude Code, providing HTTP servers v
 
 ## Summary
 
-**Managed MCP** is the org control plane for which MCP servers Claude Code will load. `managed-mcp.json` is an **exclusive** server map; **`managedMcpServers`** (v2.1.259+) **adds** remote HTTP/SSE servers beside what users configure; `allowedMcpServers` / `deniedMcpServers` filter the rest. Not per-user `.mcp.json` (`claude-code-mcp`) and not Cursor’s enterprise MCP policy (`cursor-enterprise-mcp-policy`).
+**Managed MCP** is the org control plane for which MCP servers Claude Code will load. `managed-mcp.json` is an **exclusive** server map; **`managedMcpServers`** (v2.1.259+) **adds** remote HTTP/SSE servers beside what users configure; `allowedMcpServers` / `deniedMcpServers` filter the rest. Not per-user `.mcp.json` ([`claude-code-mcp`](../practices/claude-code-mcp.md)) and not Cursor’s enterprise MCP policy ([`cursor-enterprise-mcp-policy`](../practices/cursor-enterprise-mcp-policy.md)).
 
 ## Notes
 
@@ -18,7 +18,7 @@ when_to_use: Deploying a fixed MCP set for Claude Code, providing HTTP servers v
 - **`managedMcpServers`**: object keyed by server name; each entry is HTTP/SSE (https only; no `command`/`env`/`${VAR}`). Deliver via server-managed settings, gateway policy, MDM, or `managed-settings.json`. Users cannot `claude mcp remove` them; `/mcp` lists them under Managed MCPs. Server-managed copies are **withheld until confirmed**; a failed refresh continues **without** provided servers. Do not paste Claude **Desktop**’s array-shaped setting.
 - Allow/deny: `serverUrl` / `serverCommand` / `serverName` (`serverName` is **not** a security control). Deny always wins. **v2.1.259+:** `allowedMcpServers` governs **user-added** servers; org `managed-mcp.json` entries **without** `${VAR}` skip the allowlist (they used to be filtered). Use `deniedMcpServers` to keep a managed server off after upgrade. `managedMcpServers` entries also skip the allowlist.
 - **v2.1.318:** `deniedMcpServers` **URL** entries also block **Anthropic-provided** servers whose **upstream URL** matches, plus **connectors** in cloud sessions and on self-hosted runners (the session is given the connector’s own URL). Otherwise deny a connector by **`serverName`**. Prefer `serverUrl` when the display name can grow a ` (N)` suffix.
-- `allowClaudeInChromeWithManagedMcp` (v2.1.282+, device-local managed settings only) restores Claude in Chrome beside an exclusive map. Pair with `mcp-server-trust-failures`.
+- `allowClaudeInChromeWithManagedMcp` (v2.1.282+, device-local managed settings only) restores Claude in Chrome beside an exclusive map. Pair with [`mcp-server-trust-failures`](../failure-modes/mcp-server-trust-failures.md).
 - **v2.1.326** (2026-11-16): a `managed-mcp.json` added **during** a session may apply at the next check, and Claude Code explains why servers stop loading. Restart open sessions for the file to apply in full.
 
 ## Sources

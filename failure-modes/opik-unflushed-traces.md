@@ -10,7 +10,7 @@ when_to_use: An Opik trace never shows up after a short script, or cloud and sel
 
 ## Summary
 
-Opik (`opik`) queues traces and sends them on a background batch. A script that exits first drops them. The cloud API also rejects a client that has the local URL, a missing key, or the wrong workspace, so the run looks untraced.
+Opik ([`opik`](../practices/opik.md)) queues traces and sends them on a background batch. A script that exits first drops them. The cloud API also rejects a client that has the local URL, a missing key, or the wrong workspace, so the run looks untraced.
 
 ## Notes
 

@@ -10,7 +10,7 @@ when_to_use: An AssemblyAI streaming bill included silence, a free account was c
 
 ## Summary
 
-AssemblyAI (`assemblyai`) bills a streaming session for the whole time the WebSocket is open. A session left open bills up to 3 hours. The $50 signup credits do not pay for LLM Gateway, and the account MCP server’s summary tool uses that gateway. `delete_transcript` removes the transcript permanently. An API key on that server needs a `Bearer` prefix.
+AssemblyAI ([`assemblyai`](../practices/assemblyai.md)) bills a streaming session for the whole time the WebSocket is open. A session left open bills up to 3 hours. The $50 signup credits do not pay for LLM Gateway, and the account MCP server’s summary tool uses that gateway. `delete_transcript` removes the transcript permanently. An API key on that server needs a `Bearer` prefix.
 
 ## Notes
 

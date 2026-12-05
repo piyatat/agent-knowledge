@@ -10,7 +10,7 @@ when_to_use: A Nango session failed to create, a connection was refused, or a to
 
 ## Summary
 
-Nango (`nango`) hard-caps the free plan, and a tool that looks failed can still have run. The session token is not an environment API key. Sending the environment key to the agent is the deprecated Connection MCP path.
+Nango ([`nango`](../practices/nango.md)) hard-caps the free plan, and a tool that looks failed can still have run. The session token is not an environment API key. Sending the environment key to the agent is the deprecated Connection MCP path.
 
 ## Notes
 

@@ -10,7 +10,7 @@ when_to_use: Checkly checks stopped on a free account, a browser check returned 
 
 ## Summary
 
-Checkly (`checkly`) Hobby stops synthetic checks when the included runs are used up. Starter and Team keep running and charge overage, which is higher than buying runs ahead of time. The MCP server can see every account on a user key unless the client sets `X-Checkly-Account`, and it can read and write account environment variables and secrets. Codex has no Checkly OAuth client.
+Checkly ([`checkly`](../practices/checkly.md)) Hobby stops synthetic checks when the included runs are used up. Starter and Team keep running and charge overage, which is higher than buying runs ahead of time. The MCP server can see every account on a user key unless the client sets `X-Checkly-Account`, and it can read and write account environment variables and secrets. Codex has no Checkly OAuth client.
 
 ## Notes
 

@@ -9,7 +9,7 @@ when_to_use: Reading Copilot usage-metrics totals_by_client for OpenCode, Claude
 
 ## Summary
 
-Copilot **usage metrics** (2026-10-23) add a **`totals_by_client`** array that counts **server-side model traffic** from tools that use Copilot as the model provider, including ones that never sent editor telemetry. This is not named-customization arrays (`github-copilot-usage-metrics-customizations`), not the impact-dashboard industry widget (`github-copilot-impact-industry`), and not client OTel (`github-copilot-otel`). Policy **Copilot usage metrics** must be on.
+Copilot **usage metrics** (2026-10-23) add a **`totals_by_client`** array that counts **server-side model traffic** from tools that use Copilot as the model provider, including ones that never sent editor telemetry. This is not named-customization arrays ([`github-copilot-usage-metrics-customizations`](../practices/github-copilot-usage-metrics-customizations.md)), not the impact-dashboard industry widget ([`github-copilot-impact-industry`](../practices/github-copilot-impact-industry.md)), and not client OTel ([`github-copilot-otel`](../practices/github-copilot-otel.md)). Policy **Copilot usage metrics** must be on.
 
 ## Notes
 

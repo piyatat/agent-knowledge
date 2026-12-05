@@ -10,7 +10,7 @@ when_to_use: A Deepgram transcript used the wrong model, returned 429, or reject
 
 ## Summary
 
-Deepgram (`deepgram`) defaults `model` to `base-general`, not Nova-3. Concurrency belongs to the project. Another API key does not raise it, and a second self-serve project is capped at one concurrent stream. The auth header is `Authorization: Token`, not Bearer. Over the cap, the API returns `429`.
+Deepgram ([`deepgram`](../practices/deepgram.md)) defaults `model` to `base-general`, not Nova-3. Concurrency belongs to the project. Another API key does not raise it, and a second self-serve project is capped at one concurrent stream. The auth header is `Authorization: Token`, not Bearer. Over the cap, the API returns `429`.
 
 ## Notes
 

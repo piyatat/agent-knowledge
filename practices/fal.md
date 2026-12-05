@@ -10,7 +10,7 @@ when_to_use: Generating or editing images, video, or audio through fal Model API
 
 ## Summary
 
-**fal** hosts generative models behind one API: image, video, audio, and 3D on Model APIs, and Python apps you deploy on fal Serverless. Model APIs draw a prepaid credit balance and bill per output, or per GPU-second when a model has no output price. The hosted MCP server at `https://mcp.fal.ai/mcp-relay` lets a coding agent search and run those models after a browser sign-in. Use fal when the job is media. Use Replicate (`replicate`) for a community model billed by hardware time. Use Mux (`mux`) when the video must be stored and played. Use Hugging Face Inference Providers (`huggingface-inference-providers`) when the job is chat or embeddings across open models. Serverless is a separate product and needs fal to approve the account.
+**fal** hosts generative models behind one API: image, video, audio, and 3D on Model APIs, and Python apps you deploy on fal Serverless. Model APIs draw a prepaid credit balance and bill per output, or per GPU-second when a model has no output price. The hosted MCP server at `https://mcp.fal.ai/mcp-relay` lets a coding agent search and run those models after a browser sign-in. Use fal when the job is media. Use Replicate ([`replicate`](../practices/replicate.md)) for a community model billed by hardware time. Use Mux ([`mux`](../practices/mux.md)) when the video must be stored and played. Use Hugging Face Inference Providers ([`huggingface-inference-providers`](../practices/huggingface-inference-providers.md)) when the job is chat or embeddings across open models. Serverless is a separate product and needs fal to approve the account.
 
 ## Notes
 

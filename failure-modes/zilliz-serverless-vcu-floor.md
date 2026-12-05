@@ -10,7 +10,7 @@ when_to_use: A Zilliz Cloud search costs more than the rows scanned, a batched q
 
 ## Summary
 
-Zilliz Cloud (`zilliz-cloud`) bills every Free or Serverless read at least 6 vCUs and scans the whole collection unless the filter uses a partition key. A trial without a payment method later deletes Serverless and Dedicated clusters. An agent that probes with tiny searches, or that keeps memory only on a trial cluster, hits one of these.
+Zilliz Cloud ([`zilliz-cloud`](../practices/zilliz-cloud.md)) bills every Free or Serverless read at least 6 vCUs and scans the whole collection unless the filter uses a partition key. A trial without a payment method later deletes Serverless and Dedicated clusters. An agent that probes with tiny searches, or that keeps memory only on a trial cluster, hits one of these.
 
 ## Notes
 

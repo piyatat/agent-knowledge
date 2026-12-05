@@ -10,7 +10,7 @@ when_to_use: A Pinecone query starts returning 429, or a search right after upse
 
 ## Summary
 
-Pinecone (`pinecone`) blocks reads on Starter and Builder once the monthly egress allowance is gone, and it indexes document writes asynchronously. An empty search a few seconds after upsert is lag. A 429 on read with writes still succeeding is the flat-plan egress cap.
+Pinecone ([`pinecone`](../practices/pinecone.md)) blocks reads on Starter and Builder once the monthly egress allowance is gone, and it indexes document writes asynchronously. An empty search a few seconds after upsert is lag. A 429 on read with writes still succeeding is the flat-plan egress cap.
 
 ## Notes
 

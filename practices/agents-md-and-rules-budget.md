@@ -9,7 +9,7 @@ when_to_use: Writing project steering files or debugging instruction bloat
 
 ## Summary
 
-Standing instructions are useful; **always-on walls of text** tax every turn. Keep a thin portable `AGENTS.md` (AAIF format — `agents-md-open-format`), scope Cursor `.mdc` rules with globs, and link out to deep docs (including this knowledge repo) instead of inlining manuals.
+Standing instructions are useful; **always-on walls of text** tax every turn. Keep a thin portable `AGENTS.md` (AAIF format — [`agents-md-open-format`](../practices/agents-md-open-format.md)), scope Cursor `.mdc` rules with globs, and link out to deep docs (including this knowledge repo) instead of inlining manuals.
 
 ## Notes
 

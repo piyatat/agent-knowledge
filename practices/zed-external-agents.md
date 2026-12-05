@@ -15,7 +15,7 @@ Zed hosts **External Agents** over **ACP** in the Agent Panel / Threads Sidebar.
 
 - Curated registry agents include Claude, Codex, Gemini CLI, OpenCode, Copilot, Cursor, Pi, Poolside — list is not exhaustive. Custom: `agent_servers` in `settings.json` (`type: "custom"`, command/args/env). Zed does **not** bill External Agents; terms are with the agent vendor. A Zed-configured Anthropic/OpenAI key does **not** log in Claude Agent or Codex.
 - Config boundary: External threads usually ignore Zed profiles and Zed Skills. MCP **may** be forwarded over ACP **and** the agent may read its own MCP files — if a tool is missing, check both. Tool permissions can be Zed ACP forwarding plus the agent’s native gates. Use `dev: open acp logs` when debugging.
-- Import existing agent sessions from Thread History → Import Threads (needs a working directory; re-import skips dupes). Remote/SSH projects: credentials may be local, remote, or agent-native — do not assume the local keychain applies. Pair with `agent-client-protocol-acp`; Cursor’s `agent acp` is the inverse (Cursor as the agent, `cursor-acp-extensions`).
+- Import existing agent sessions from Thread History → Import Threads (needs a working directory; re-import skips dupes). Remote/SSH projects: credentials may be local, remote, or agent-native — do not assume the local keychain applies. Pair with [`agent-client-protocol-acp`](../glossary/agent-client-protocol-acp.md); Cursor’s `agent acp` is the inverse (Cursor as the agent, [`cursor-acp-extensions`](../practices/cursor-acp-extensions.md)).
 
 ## Sources
 

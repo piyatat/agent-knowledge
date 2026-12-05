@@ -10,7 +10,7 @@ when_to_use: Caching or rate-limiting with hosted Redis, or letting an agent run
 
 ## Summary
 
-**Upstash Redis** is hosted Redis with a REST API for runtimes that cannot hold a TCP connection, plus the Redis protocol. The account MCP server at `https://mcp.upstash.com/mcp` manages Redis and the rest of the account (QStash, Workflow, Vector, Search, Box, and Blob) over Streamable HTTP. A separate local MCP runs commands against one database whose REST token sits in the client. Use this for cache, counters, and short-lived state. Use Upstash Vector (`upstash-vector`) for embeddings, QStash (`qstash`) to schedule or retry an HTTP call, and Neon (`neon`) or Supabase (`supabase`) for relational data.
+**Upstash Redis** is hosted Redis with a REST API for runtimes that cannot hold a TCP connection, plus the Redis protocol. The account MCP server at `https://mcp.upstash.com/mcp` manages Redis and the rest of the account (QStash, Workflow, Vector, Search, Box, and Blob) over Streamable HTTP. A separate local MCP runs commands against one database whose REST token sits in the client. Use this for cache, counters, and short-lived state. Use Upstash Vector ([`upstash-vector`](../practices/upstash-vector.md)) for embeddings, QStash ([`qstash`](../practices/qstash.md)) to schedule or retry an HTTP call, and Neon ([`neon`](../practices/neon.md)) or Supabase ([`supabase`](../practices/supabase.md)) for relational data.
 
 ## Notes
 
@@ -19,7 +19,7 @@ when_to_use: Caching or rate-limiting with hosted Redis, or letting an agent run
 - **Plans (pricing page, 2026-11-21).** Free is $0, with 250 MB of data and 10 GB of bandwidth. Pay as you go is **$0.20 per 100,000 commands**, storage at $0.25 per GB after the first 1 GB, bandwidth free through 200 GB then $0.03 per GB, and a 100 GB data cap. Max request size is 10 MB and max record size is 100 MB. The first 10 databases are free, then $0.50 each, up to 100. Fixed plans start at $10/month for 250 MB and do not charge per command. Prod Pack is an optional **$200/month per database**. REST requests use the same command price. `AUTH`, `HELLO`, `SELECT`, `COMMAND`, `CONFIG`, `INFO`, `PING`, `RESET`, and `QUIT` are not charged. Plan and budget tools do not quote prices; they link the pricing page and expect a confirmation. The MCP server cannot move a database back to Free or onto Enterprise.
 - **Branches.** `redis_create_branch` makes a copy with its own endpoint and password, billed as pay-as-you-go. A database that still has branches cannot be deleted.
 - **Alternatives.** Upstash Vector when the payload is embeddings. The vector, Qdrant, and Pinecone notes when search is by meaning rather than by key.
-- **Caveats.** A standard token in the local MCP config can flush the database, and a branch starts a paid database. Details: `upstash-redis-token-and-plan`.
+- **Caveats.** A standard token in the local MCP config can flush the database, and a branch starts a paid database. Details: [`upstash-redis-token-and-plan`](../failure-modes/upstash-redis-token-and-plan.md).
 
 ## Sources
 

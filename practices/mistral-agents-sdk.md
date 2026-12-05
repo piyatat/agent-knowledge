@@ -10,7 +10,7 @@ when_to_use: Building a Python agent that runs locally, on your servers, or host
 
 ## Summary
 
-The **Mistral Agents SDK** (`mistralai-agents`, import `mistralai.agents`) is the Python harness for Managed Agents. You define the model, instructions, tools, connectors, skills, and which calls need approval. The same agent runs in your process, on servers you host (`agents serve`), or on Mistral (`agents deploy`). Managed Agents and the SDK are in **public preview**. This is the harness, not the Vibe coding CLI (`mistral-vibe`).
+The **Mistral Agents SDK** (`mistralai-agents`, import `mistralai.agents`) is the Python harness for Managed Agents. You define the model, instructions, tools, connectors, skills, and which calls need approval. The same agent runs in your process, on servers you host (`agents serve`), or on Mistral (`agents deploy`). Managed Agents and the SDK are in **public preview**. This is the harness, not the Vibe coding CLI ([`mistral-vibe`](../practices/mistral-vibe.md)).
 
 ## Notes
 
@@ -20,7 +20,7 @@ The **Mistral Agents SDK** (`mistralai-agents`, import `mistralai.agents`) is th
 - **Authz.** Deploy needs a workspace role with Workflows access: Developer, Developer Contributor, Workspace Contributor, Observability Viewer, or Admin. A `MistralSandbox` also needs the `cloud_user` role. An agent that acts as the user who starts the session deploys hardened: only an authorized worker can take those sessions. `--no-hardened` on that agent means the worker cannot register and the deployment does not start. Hardening stays until `agents shutdown` and a new deploy.
 - **Sessions and traces.** A deployed session ends after **4 hours** idle or **24 hours** total unless the image raises `AGENTS_SDK_IDLE_TIMEOUT_SECONDS` and `AGENTS_SDK_LIFETIME_LIMIT_SECONDS` (caps: 24 hours idle, one week total, and the execution timeout has to move with the week). Studio tracing is on by default and includes prompt and completion content. Redaction is pattern-based and can miss a secret. `AGENTS_SDK_STUDIO_TRACING_INCLUDE_CONTENT=0` drops content; `AGENTS_SDK_STUDIO_TRACING_ENABLED=0` drops spans. An org that disabled Studio observability gets no traces either way.
 - **Subagents.** A subagent reports back to its parent. It keeps its own history and does not take over the user conversation the way an Agents API handoff did. `session.run()` returns when the parent's turn ends, which can be before subagent results arrive.
-- **Alternatives.** Vibe (`mistral-vibe`) when the job is the coding CLI. The OpenAI Agents SDK (`openai-agents-sdk`) or Pydantic AI (`pydantic-ai`) when the model provider is not Mistral. Inngest (`inngest`) when you want durable steps on infrastructure you already run.
+- **Alternatives.** Vibe ([`mistral-vibe`](../practices/mistral-vibe.md)) when the job is the coding CLI. The OpenAI Agents SDK ([`openai-agents-sdk`](../practices/openai-agents-sdk.md)) or Pydantic AI ([`pydantic-ai`](../practices/pydantic-ai.md)) when the model provider is not Mistral. Inngest ([`inngest`](../practices/inngest.md)) when you want durable steps on infrastructure you already run.
 - **Caveats.** Preview changes can break callers. An in-process session dies with the process, including across an approval wait. A managed deploy's shell environment is the image, not the laptop that ran `agents deploy`.
 
 ## Sources

@@ -10,7 +10,7 @@ when_to_use: A small BigQuery query scanned far more than the rows returned, the
 
 ## Summary
 
-BigQuery on-demand billing follows bytes scanned, not rows returned. A query has a 10 MB minimum per referenced table, a `LIMIT` does not reduce it, and the remote MCP tool `execute_sql` can run DML and DDL. The sandbox’s 10 GiB is a lifetime cap that deletes do not refill, which is a different rule from the monthly free tier (`google-bigquery`).
+BigQuery on-demand billing follows bytes scanned, not rows returned. A query has a 10 MB minimum per referenced table, a `LIMIT` does not reduce it, and the remote MCP tool `execute_sql` can run DML and DDL. The sandbox’s 10 GiB is a lifetime cap that deletes do not refill, which is a different rule from the monthly free tier ([`google-bigquery`](../practices/google-bigquery.md)).
 
 ## Notes
 

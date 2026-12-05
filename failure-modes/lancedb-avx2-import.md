@@ -10,7 +10,7 @@ when_to_use: A LanceDB import dies with Illegal instruction, or an embedded tabl
 
 ## Summary
 
-The default `lancedb` wheel (`lancedb`) targets `x86-64-haswell` (AVX2, FMA, and F16C). On older x86_64 CPUs, `import lancedb` crashes with `Illegal instruction`. SQL and Functions in the same quickstart exist on LanceDB Enterprise, and Embedded is told to skip those steps.
+The default `lancedb` wheel ([`lancedb`](../practices/lancedb.md)) targets `x86-64-haswell` (AVX2, FMA, and F16C). On older x86_64 CPUs, `import lancedb` crashes with `Illegal instruction`. SQL and Functions in the same quickstart exist on LanceDB Enterprise, and Embedded is told to skip those steps.
 
 ## Notes
 

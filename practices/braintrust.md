@@ -10,7 +10,7 @@ when_to_use: Tracing agent runs and scoring experiments in Braintrust instead of
 
 ## Summary
 
-**Braintrust** is a hosted platform for agent traces, datasets, experiments, and online scores. You instrument with an SDK or the `bt` CLI, then compare runs in the UI. It is not Langfuse (`langfuse`), which you can self-host, and not Inspect (`inspect-ai`), which runs evals as local Python tasks. Use Logfire (`logfire`) when the meter is OpenTelemetry records next to Pydantic AI.
+**Braintrust** is a hosted platform for agent traces, datasets, experiments, and online scores. You instrument with an SDK or the `bt` CLI, then compare runs in the UI. It is not Langfuse ([`langfuse`](../practices/langfuse.md)), which you can self-host, and not Inspect ([`inspect-ai`](../practices/inspect-ai.md)), which runs evals as local Python tasks. Use Logfire ([`logfire`](../practices/logfire.md)) when the meter is OpenTelemetry records next to Pydantic AI.
 
 ## Notes
 
@@ -18,8 +18,8 @@ when_to_use: Tracing agent runs and scoring experiments in Braintrust instead of
 - **Install.** Python SDK needs Python 3.10+: `pip install braintrust` (and `autoevals` for built-in scorers). TypeScript: `npm install braintrust autoevals`. The `bt` CLI is a separate binary: the docs provide macOS/Linux and Windows installer scripts and `npm install -g @braintrust/bt`. `bt eval` is documented for Linux and macOS only. Go, Ruby, Java, and C# SDKs exist for instrumentation.
 - **Evals.** An experiment is a project name, a dataset of inputs and expected outputs, a task function, and scorers (`Eval` in TypeScript, the Python equivalent). Run from code or `bt eval`. Remote evals keep that task on your machine or server and let the playground trigger it. Sandboxes (public preview) run a pushed bundle in AWS Lambda by default, or on Modal for TypeScript only, and require **Pro or Enterprise**. The preview warning says the sandbox API can change.
 - **Plans.** Starter is $0 platform fee: 1 GB processed data per month ($4/GB after), 10k scores ($2.50 per 1k), 14-day retention for logs and playground data, $10 of model credits. Pro is $249/month: 5 GB ($3/GB), 50k scores ($1.50 per 1k), 30-day retention, $100 credits. Enterprise is custom and includes bring-your-own-cloud. Experiments keep up to 365-day retention on every plan. Processed bytes are counted at ingestion; deleting data does not give the gigabytes back. Built-in models need a work-email owner or a payment method on Starter; calling them through the gateway needs Pro or Enterprise.
-- **Alternatives.** Langfuse when the trace store must run in your VPC on the open-source server. Promptfoo (`promptfoo`) for CI regression and red-team config in git. Inspect when the eval is a Python task with a sandbox and no Braintrust project.
-- **Caveats.** A leaked key is that user. Short-lived scripts still need the SDK to flush, same as other trace exporters (`agent-observability-otel`). Sandbox evals are preview. Starter retention is 14 days for logs — export anything you must keep longer.
+- **Alternatives.** Langfuse when the trace store must run in your VPC on the open-source server. Promptfoo ([`promptfoo`](../practices/promptfoo.md)) for CI regression and red-team config in git. Inspect when the eval is a Python task with a sandbox and no Braintrust project.
+- **Caveats.** A leaked key is that user. Short-lived scripts still need the SDK to flush, same as other trace exporters ([`agent-observability-otel`](../practices/agent-observability-otel.md)). Sandbox evals are preview. Starter retention is 14 days for logs — export anything you must keep longer.
 
 ## Sources
 

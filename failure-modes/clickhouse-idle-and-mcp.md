@@ -10,7 +10,7 @@ when_to_use: A ClickHouse Cloud bill grew while nobody queried, a paused query t
 
 ## Summary
 
-ClickHouse Cloud (`clickhouse-cloud`) stops compute billing while a service is paused, and keeps billing storage and backups. The default IP allow list is the whole internet, and scanners can move an idle service back to active. The managed MCP server is read-only even after you enable it, and the Postgres query tools refuse API keys.
+ClickHouse Cloud ([`clickhouse-cloud`](../practices/clickhouse-cloud.md)) stops compute billing while a service is paused, and keeps billing storage and backups. The default IP allow list is the whole internet, and scanners can move an idle service back to active. The managed MCP server is read-only even after you enable it, and the Postgres query tools refuse API keys.
 
 ## Notes
 

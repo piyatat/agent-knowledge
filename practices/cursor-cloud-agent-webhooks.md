@@ -15,8 +15,8 @@ Cursor can POST a signed **`statusChange`** when a Cloud Agent hits `FINISHED` o
 
 - Headers: `X-Webhook-Signature` (`sha256=<hex>` HMAC-SHA256 of the **raw** body), `X-Webhook-ID` (delivery id), `X-Webhook-Event` (`statusChange`), `User-Agent: Cursor-Agent-Webhook/1.0`. Verify before parse; compare the full `sha256=…` string.
 - JSON fields (some omitted when unknown): `event`, `timestamp`, `id` (`bc_…`), `status`, `source.repository` / `source.ref`, `target.url` / `branchName` / `prUrl`, `summary`. Do not assume `summary` is always present.
-- Receiver: HTTPS in prod, return 2xx quickly, tolerate retries, dedupe on `X-Webhook-ID`. Store the raw body if you may re-verify later. Pair with `webhook-receiver-freshness` if silence is a failure mode.
-- v1 `POST /v1/agents` has no webhook field — follow with `GET` on the agent/run or a later official webhook once shipped (`cursor-cloud-agents-api`). Issue/PR text that triggered the agent is still untrusted (`prompt-injection-agent-defense`).
+- Receiver: HTTPS in prod, return 2xx quickly, tolerate retries, dedupe on `X-Webhook-ID`. Store the raw body if you may re-verify later. Pair with [`webhook-receiver-freshness`](../practices/webhook-receiver-freshness.md) if silence is a failure mode.
+- v1 `POST /v1/agents` has no webhook field — follow with `GET` on the agent/run or a later official webhook once shipped ([`cursor-cloud-agents-api`](../practices/cursor-cloud-agents-api.md)). Issue/PR text that triggered the agent is still untrusted ([`prompt-injection-agent-defense`](../failure-modes/prompt-injection-agent-defense.md)).
 
 ## Sources
 

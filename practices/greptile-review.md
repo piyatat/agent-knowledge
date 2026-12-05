@@ -10,7 +10,7 @@ when_to_use: Adding a hosted reviewer on GitHub, GitLab, Bitbucket, or Cursor Or
 
 ## Summary
 
-**Greptile** reviews pull requests with codebase context and can comment, score confidence, and (in beta) approve. Cloud connects GitHub, GitLab.com, Bitbucket Cloud, and **Cursor Origin** (beta). Enterprise adds GitHub Enterprise Server, GitHub Enterprise Cloud with data residency, self-managed GitLab, Bitbucket Data Center, and Gitea. Perforce is on-premises only. Not CodeRabbit (`coderabbit-review`), Copilot review (`github-copilot-code-review`), or Bugbot (`cursor-bugbot-review`).
+**Greptile** reviews pull requests with codebase context and can comment, score confidence, and (in beta) approve. Cloud connects GitHub, GitLab.com, Bitbucket Cloud, and **Cursor Origin** (beta). Enterprise adds GitHub Enterprise Server, GitHub Enterprise Cloud with data residency, self-managed GitLab, Bitbucket Data Center, and Gitea. Perforce is on-premises only. Not CodeRabbit ([`coderabbit-review`](../practices/coderabbit-review.md)), Copilot review ([`github-copilot-code-review`](../practices/github-copilot-code-review.md)), or Bugbot ([`cursor-bugbot-review`](../practices/cursor-bugbot-review.md)).
 
 ## Notes
 
@@ -20,7 +20,7 @@ when_to_use: Adding a hosted reviewer on GitHub, GitLab, Bitbucket, or Cursor Or
 - **Auto-approve (beta):** only a clean **5/5** review, and only at or below a risk cap you set. With no cap the ceiling is Critical. Risk is judged from what the change does, **not the path** — a file under a sensitive directory can still look Low. Use `excludePaths` when a path must stay human-reviewed. GitHub, GitLab, Bitbucket Cloud, and Gitea only. Drafts, new commits after the review started, and `do-not-merge` / `manual-review` labels block it. Human “requested changes” do **not**. Policy is read from the **base** branch, so a PR cannot loosen `.greptile` for itself. A later push dismisses the approval. It is one host approval, not a merge.
 - **Filters:** `excludeAuthors` **replaces** the default bot list (`dependabot[bot]`, `renovate[bot]`). Keep the bots in the array if you still want them skipped.
 - **Alternatives:** CodeRabbit when you want seat pricing and IDE/CLI review on the free tier’s terms. Copilot review when the org already pays for Copilot. `greptile review` before push when you want the same reviewer locally.
-- **Caveats:** `--include` skips the secret-file check. Auto-approve is a beta signal, not required reviewers or code owners. Origin support is beta on Greptile Cloud (`cursor-origin`).
+- **Caveats:** `--include` skips the secret-file check. Auto-approve is a beta signal, not required reviewers or code owners. Origin support is beta on Greptile Cloud ([`cursor-origin`](../practices/cursor-origin.md)).
 
 ## Sources
 

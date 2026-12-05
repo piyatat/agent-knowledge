@@ -9,7 +9,7 @@ when_to_use: Running /code-review or ultrareview, or enabling Claude GitHub PR r
 
 ## Summary
 
-Claude Code has **three** review surfaces: local **`/code-review`** (background subagent on your diff), cloud **`/code-review ultra`** / `claude ultrareview` (multi-agent sandbox on Claude Code on the web), and org **Code Review** (GitHub App posts inline comments + a **neutral** check run). Not Bugbot (`cursor-bugbot-review`), not Copilot review (`github-copilot-code-review`), not Codex `/review` (`openai-codex-review`).
+Claude Code has **three** review surfaces: local **`/code-review`** (background subagent on your diff), cloud **`/code-review ultra`** / `claude ultrareview` (multi-agent sandbox on Claude Code on the web), and org **Code Review** (GitHub App posts inline comments + a **neutral** check run). Not Bugbot ([`cursor-bugbot-review`](../practices/cursor-bugbot-review.md)), not Copilot review ([`github-copilot-code-review`](../practices/github-copilot-code-review.md)), not Codex `/review` ([`openai-codex-review`](../practices/openai-codex-review.md)).
 
 ## Notes
 

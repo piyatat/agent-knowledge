@@ -9,7 +9,7 @@ when_to_use: Debugging missing Codex next-message suggestions, or turning Show p
 
 ## Summary
 
-**Composer predictions** (beta, 2026-10-09) suggest a **complete next message** in the Codex **desktop app** after Codex finishes a turn. Tab accepts an editable draft; it does **not** send. This is not CLI mid-turn steer (`openai-codex-sessions`), not new-conversation starter chips, and not Cursor’s follow-up queue (`cursor-message-queue`).
+**Composer predictions** (beta, 2026-10-09) suggest a **complete next message** in the Codex **desktop app** after Codex finishes a turn. Tab accepts an editable draft; it does **not** send. This is not CLI mid-turn steer ([`openai-codex-sessions`](../practices/openai-codex-sessions.md)), not new-conversation starter chips, and not Cursor’s follow-up queue ([`cursor-message-queue`](../practices/cursor-message-queue.md)).
 
 ## Notes
 

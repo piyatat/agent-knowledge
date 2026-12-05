@@ -10,7 +10,7 @@ when_to_use: A Temporal agent calls a tool that does I/O, or a replay repeats a 
 
 ## Summary
 
-On Temporal's OpenAI Agents integration, the plugin turns each model call into an Activity, so replay does not call the model again. A `@function_tool` does not get that treatment. It runs inside the Workflow. Network, database, or filesystem work there is replayed, and a different result fails the Workflow (`temporal`).
+On Temporal's OpenAI Agents integration, the plugin turns each model call into an Activity, so replay does not call the model again. A `@function_tool` does not get that treatment. It runs inside the Workflow. Network, database, or filesystem work there is replayed, and a different result fails the Workflow ([`temporal`](../practices/temporal.md)).
 
 ## Notes
 
@@ -18,7 +18,7 @@ On Temporal's OpenAI Agents integration, the plugin turns each model call into a
 - **Registration.** `activity_as_tool` tells the agent how to invoke the Activity. It does not register that function on the Worker. Pass the Activity to the Worker's `activities` list as well, or the tool has nowhere to run.
 - **Context.** An Activity-backed tool may run in another process. It receives a copy of the agent context and cannot mutate it. A tool that runs in the Workflow can.
 - **Package move.** Version **1.0.0** of the integration leaves the Temporal Python SDK. Depend on `temporalio-openai-agents` and import `temporalio.openai_agents`, not `temporalio.contrib.openai_agents`. It needs Python **3.10+** and Temporal Python SDK **1.33.0+**. Editable installs, layered deploys, and other split `site-packages` layouts need SDK **1.34** or later. `OpenAIAgentsPlugin` goes on both the Client and the Worker.
-- **What replay is.** The Worker rebuilds Workflow state from Event History. Activities are side effects recorded once. Workflow code runs again. Clocks, randomness, and I/O in that code are a new result on the second pass. Replay itself is not a billed Cloud Action (`temporal`).
+- **What replay is.** The Worker rebuilds Workflow state from Event History. Activities are side effects recorded once. Workflow code runs again. Clocks, randomness, and I/O in that code are a new result on the second pass. Replay itself is not a billed Cloud Action ([`temporal`](../practices/temporal.md)).
 
 ## Sources
 

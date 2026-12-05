@@ -10,7 +10,7 @@ when_to_use: query(), startup(), or prewarm() refuses an option, or a hook match
 
 ## Summary
 
-TypeScript Claude Agent SDK **0.3.327** (parity with Claude Code **2.1.327**, published 2026-11-17) refuses options that cannot be sent to Claude Code, and it requires hook lists to be arrays. It also undoes two 0.3.326 transport changes. The library is `claude-agent-sdk`.
+TypeScript Claude Agent SDK **0.3.327** (parity with Claude Code **2.1.327**, published 2026-11-17) refuses options that cannot be sent to Claude Code, and it requires hook lists to be arrays. It also undoes two 0.3.326 transport changes. The library is [`claude-agent-sdk`](../practices/claude-agent-sdk.md).
 
 ## Notes
 

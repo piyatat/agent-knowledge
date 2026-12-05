@@ -10,7 +10,7 @@ when_to_use: A Perplexity Agent API answer has no citations, tools set to an emp
 
 ## Summary
 
-Sonar chat completions searched by default and returned `choices[0].message.content` plus top-level citations. The Agent API does neither. A model-only request is ungrounded, an empty `tools` array does not turn off an effort level’s tools, and a sign-up credit cannot call the Agent API until you purchase credits (`perplexity-agent-api`).
+Sonar chat completions searched by default and returned `choices[0].message.content` plus top-level citations. The Agent API does neither. A model-only request is ungrounded, an empty `tools` array does not turn off an effort level’s tools, and a sign-up credit cannot call the Agent API until you purchase credits ([`perplexity-agent-api`](../practices/perplexity-agent-api.md)).
 
 ## Notes
 

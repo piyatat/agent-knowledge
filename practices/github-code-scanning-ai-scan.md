@@ -10,7 +10,7 @@ when_to_use: Enabling AI Scan on PRs or a repo backlog, budgeting Code Security 
 
 ## Summary
 
-**AI Scan** is GitHub’s AI code-scanning engine. **AI Scan for pull requests** is GA (2026-10-15): advisory annotations on PR diffs for languages/frameworks CodeQL skips (PHP, Shell, Terraform HCL, Dockerfiles, JSP, Blazor, …). **AI Scan for repositories** is **public preview** (2026-10-28): an on-demand default-branch scan that writes **backlog alerts** beside CodeQL. REST can now set both `pr_scan` and `repository_scan` (2026-11-13). Not Copilot cloud agent (`github-copilot-coding-agent`) and not agentic autofix (`github-agentic-autofix`). No Copilot license is required.
+**AI Scan** is GitHub’s AI code-scanning engine. **AI Scan for pull requests** is GA (2026-10-15): advisory annotations on PR diffs for languages/frameworks CodeQL skips (PHP, Shell, Terraform HCL, Dockerfiles, JSP, Blazor, …). **AI Scan for repositories** is **public preview** (2026-10-28): an on-demand default-branch scan that writes **backlog alerts** beside CodeQL. REST can now set both `pr_scan` and `repository_scan` (2026-11-13). Not Copilot cloud agent ([`github-copilot-coding-agent`](../practices/github-copilot-coding-agent.md)) and not agentic autofix ([`github-agentic-autofix`](../practices/github-agentic-autofix.md)). No Copilot license is required.
 
 ## Notes
 

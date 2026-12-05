@@ -10,7 +10,7 @@ when_to_use: A Doppler agent printed secret values, changed the wrong project, o
 
 ## Summary
 
-The Doppler (`doppler`) MCP server is experimental. Its login stores a CLI token that can read and write every resource on the account, and its tools include reading secret values. Hiding write tools or pinning a project on the command line does not change what that token can do. A restricted secret stays hidden from that CLI token and is returned to a service token. Developer includes 3 users on the pricing page and caps the workplace at 25 on the limits table.
+The Doppler ([`doppler`](../practices/doppler.md)) MCP server is experimental. Its login stores a CLI token that can read and write every resource on the account, and its tools include reading secret values. Hiding write tools or pinning a project on the command line does not change what that token can do. A restricted secret stays hidden from that CLI token and is returned to a service token. Developer includes 3 users on the pricing page and caps the workplace at 25 on the limits table.
 
 ## Notes
 

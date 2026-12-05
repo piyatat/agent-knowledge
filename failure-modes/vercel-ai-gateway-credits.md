@@ -10,7 +10,7 @@ when_to_use: A Vercel AI Gateway purchase, budget, or BYOK key does not cap spen
 
 ## Summary
 
-Purchasing any AI Gateway Credits moves the team to the paid tier, and the monthly free credit no longer applies. A budget still does not cap bring-your-own-key token spend. With fallback left on, a failed provider key is retried on Vercel's keys and billed to your credit balance (`vercel-ai-gateway`).
+Purchasing any AI Gateway Credits moves the team to the paid tier, and the monthly free credit no longer applies. A budget still does not cap bring-your-own-key token spend. With fallback left on, a failed provider key is retried on Vercel's keys and billed to your credit balance ([`vercel-ai-gateway`](../practices/vercel-ai-gateway.md)).
 
 ## Notes
 

@@ -9,7 +9,7 @@ when_to_use: Opening an Amp Portal tab for a dev server, declaring .amp/services
 
 ## Summary
 
-**Amp Portals** are authenticated URLs that expose web servers from a thread’s execution environment so you can open a dev server or preview from the **Portal tab**. **Orb** portals (default `*.onamp.dev`) can be reviewed in-page and optionally made public for a limited time. **Runner** portals (2026-11-09) need `amp --no-tui --remote-control-portals` (or macOS **Allow Portals**); they cannot be made public and have no review button. Not the thread voice/video Space tab (`amp-spaces`), not Cursor live apps (`cursor-cloud-apps`), and not the runner **Desktop** tab (`--desktop`).
+**Amp Portals** are authenticated URLs that expose web servers from a thread’s execution environment so you can open a dev server or preview from the **Portal tab**. **Orb** portals (default `*.onamp.dev`) can be reviewed in-page and optionally made public for a limited time. **Runner** portals (2026-11-09) need `amp --no-tui --remote-control-portals` (or macOS **Allow Portals**); they cannot be made public and have no review button. Not the thread voice/video Space tab ([`amp-spaces`](../practices/amp-spaces.md)), not Cursor live apps ([`cursor-cloud-apps`](../practices/cursor-cloud-apps.md)), and not the runner **Desktop** tab (`--desktop`).
 
 ## Notes
 

@@ -10,7 +10,7 @@ when_to_use: A new DynamoDB table was billed immediately, a put was rejected, or
 
 ## Summary
 
-A default DynamoDB table is on-demand, so it does not consume the 25 write and 25 read capacity units in the free allowance. Those units apply to provisioned Standard tables. An item over 400 KB is rejected, a local secondary index stops accepting growth at 10 GB for one partition key, and an eventually consistent read can miss a write that already returned HTTP 200 (`amazon-dynamodb`).
+A default DynamoDB table is on-demand, so it does not consume the 25 write and 25 read capacity units in the free allowance. Those units apply to provisioned Standard tables. An item over 400 KB is rejected, a local secondary index stops accepting growth at 10 GB for one partition key, and an eventually consistent read can miss a write that already returned HTTP 200 ([`amazon-dynamodb`](../practices/amazon-dynamodb.md)).
 
 ## Notes
 

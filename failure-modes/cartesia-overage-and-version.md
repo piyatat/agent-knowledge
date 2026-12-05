@@ -10,7 +10,7 @@ when_to_use: A Cartesia request returned 429 or 400, a key was rejected, or spee
 
 ## Summary
 
-Cartesia (`cartesia`) spends credits only on successful Sonic and Ink calls, and it spends dollars on voice-agent minutes. With overages left off, a zero balance stops the next request. A Free plan also returns 429 immediately when its small concurrency pool is full. A standard key and an admin key are not substitutes, and sending both `language` and `locale` is a 400.
+Cartesia ([`cartesia`](../practices/cartesia.md)) spends credits only on successful Sonic and Ink calls, and it spends dollars on voice-agent minutes. With overages left off, a zero balance stops the next request. A Free plan also returns 429 immediately when its small concurrency pool is full. A standard key and an admin key are not substitutes, and sending both `language` and `locale` is a 400.
 
 ## Notes
 

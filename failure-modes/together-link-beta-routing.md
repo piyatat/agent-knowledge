@@ -10,7 +10,7 @@ when_to_use: A Together Link session billed Anthropic, ignored a model flag, or 
 
 ## Summary
 
-Together Link is beta. The model flag has to come before the tool name, a hard Claude Code turn can bill a different company, and one id in the Link model table is already past its serverless removal date on the deprecations page (`together-link`).
+Together Link is beta. The model flag has to come before the tool name, a hard Claude Code turn can bill a different company, and one id in the Link model table is already past its serverless removal date on the deprecations page ([`together-link`](../practices/together-link.md)).
 
 ## Notes
 

@@ -10,7 +10,7 @@ when_to_use: A Haystack agent stopped on plain text before calling the finish to
 
 ## Summary
 
-A Haystack (`haystack`) agent treats a tool-free reply as success even when `exit_conditions` names a finish tool. Confirmation code written against the old constructor argument never registers, so the tool runs with no human check.
+A Haystack ([`haystack`](../practices/haystack.md)) agent treats a tool-free reply as success even when `exit_conditions` names a finish tool. Confirmation code written against the old constructor argument never registers, so the tool runs with no human check.
 
 ## Notes
 

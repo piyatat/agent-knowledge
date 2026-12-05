@@ -10,7 +10,7 @@ when_to_use: A MotherDuck agent changed tables it was only supposed to read, a S
 
 ## Summary
 
-MotherDuck’s remote MCP server (`motherduck`) exposes a read-write tool next to the read-only one. Blocking that tool in the client does not stop a caller who can still invoke it. A read scaling token is the server-side read-only path, and the plan table does not include it on Lite. An organization an agent creates on its own is deleted, with its data, 72 hours after creation if nobody claims it.
+MotherDuck’s remote MCP server ([`motherduck`](../practices/motherduck.md)) exposes a read-write tool next to the read-only one. Blocking that tool in the client does not stop a caller who can still invoke it. A read scaling token is the server-side read-only path, and the plan table does not include it on Lite. An organization an agent creates on its own is deleted, with its data, 72 hours after creation if nobody claims it.
 
 ## Notes
 

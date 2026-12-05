@@ -10,7 +10,7 @@ when_to_use: An R2 bill spiked after listings or Infrequent Access, or an object
 
 ## Summary
 
-Cloudflare R2 (`cloudflare-r2`) bills `ListObjects` as a Class A operation, and the free tier applies only to Standard storage. Infrequent Access has a 30-day minimum charge and a retrieval fee. An object-scoped token that works with S3 fails against `api.cloudflare.com`.
+Cloudflare R2 ([`cloudflare-r2`](../practices/cloudflare-r2.md)) bills `ListObjects` as a Class A operation, and the free tier applies only to Standard storage. Infrequent Access has a 30-day minimum charge and a retrieval fee. An object-scoped token that works with S3 fails against `api.cloudflare.com`.
 
 ## Notes
 

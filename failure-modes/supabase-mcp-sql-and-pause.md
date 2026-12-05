@@ -10,7 +10,7 @@ when_to_use: A Supabase agent query followed instructions in a row, a project wi
 
 ## Summary
 
-Supabase MCP (`supabase`) runs SQL with the developer’s permissions unless the URL opts into read-only mode. Rows can contain prompt injection, and the destructive-SQL prompt does not see every dangerous statement. A free project also pauses after a week without traffic, which looks like a connection failure.
+Supabase MCP ([`supabase`](../practices/supabase.md)) runs SQL with the developer’s permissions unless the URL opts into read-only mode. Rows can contain prompt injection, and the destructive-SQL prompt does not see every dangerous statement. A free project also pauses after a week without traffic, which looks like a connection failure.
 
 ## Notes
 

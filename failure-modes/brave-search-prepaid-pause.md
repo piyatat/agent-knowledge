@@ -10,7 +10,7 @@ when_to_use: Brave Search starts rejecting calls after the credits run out, or a
 
 ## Summary
 
-Brave Search (`brave-search-api`) on a prepaid plan stops when the balance hits $0. The pay-per-request host sells only some paths. Saving the JSON into your own store is outside the default terms.
+Brave Search ([`brave-search-api`](../practices/brave-search-api.md)) on a prepaid plan stops when the balance hits $0. The pay-per-request host sells only some paths. Saving the JSON into your own store is outside the default terms.
 
 ## Notes
 

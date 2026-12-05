@@ -9,7 +9,7 @@ when_to_use: Reading Enterprise Conversation Insights (or the Analytics API slic
 
 ## Summary
 
-**Conversation Insights** classifies Enterprise agent sessions into work categories so admins can see **what kind of work** the team is doing, without reading transcripts. On by default for Enterprise; disable with **Disable Conversation Insights**. Not OTLP usage export (`cursor-otel-export`) and not Grok Bot’s separate job/automation dimensions.
+**Conversation Insights** classifies Enterprise agent sessions into work categories so admins can see **what kind of work** the team is doing, without reading transcripts. On by default for Enterprise; disable with **Disable Conversation Insights**. Not OTLP usage export ([`cursor-otel-export`](../practices/cursor-otel-export.md)) and not Grok Bot’s separate job/automation dimensions.
 
 ## Notes
 

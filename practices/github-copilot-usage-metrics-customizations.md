@@ -9,7 +9,7 @@ when_to_use: Reading Copilot usage-metrics API arrays for internal skills, custo
 
 ## Summary
 
-Copilot **usage metrics** (2026-10-22) now emit the **configured name** of customer-defined skills, custom agents, MCP servers, slash commands, and plugins instead of grouping them as `other` / `custom`. This is the **API / NDJSON** surface, not the impact-dashboard industry widget (`github-copilot-impact-industry`) and not client OTel (`github-copilot-otel`). Policy **Copilot usage metrics** must be on.
+Copilot **usage metrics** (2026-10-22) now emit the **configured name** of customer-defined skills, custom agents, MCP servers, slash commands, and plugins instead of grouping them as `other` / `custom`. This is the **API / NDJSON** surface, not the impact-dashboard industry widget ([`github-copilot-impact-industry`](../practices/github-copilot-impact-industry.md)) and not client OTel ([`github-copilot-otel`](../practices/github-copilot-otel.md)). Policy **Copilot usage metrics** must be on.
 
 ## Notes
 

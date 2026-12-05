@@ -10,7 +10,7 @@ when_to_use: A Mixpanel report stopped, MCP hit the wrong region, or a service a
 
 ## Summary
 
-Mixpanel (`mixpanel`) keeps ingesting after a Free org passes 1 million events in a month and pauses querying until the org moves to Growth. That upgrade bills from the first of the current month. The US, EU, and India MCP hosts are different servers. A service-account header can run the same write tools as OAuth.
+Mixpanel ([`mixpanel`](../practices/mixpanel.md)) keeps ingesting after a Free org passes 1 million events in a month and pauses querying until the org moves to Growth. That upgrade bills from the first of the current month. The US, EU, and India MCP hosts are different servers. A service-account header can run the same write tools as OAuth.
 
 ## Notes
 

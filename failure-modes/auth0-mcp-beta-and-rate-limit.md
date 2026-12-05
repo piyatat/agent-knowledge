@@ -10,7 +10,7 @@ when_to_use: An Auth0 agent changed a live login flow, a private-cloud tenant wi
 
 ## Summary
 
-The Auth0 (`auth0`) MCP server is beta and runs locally as the dashboard user who completed the device login. It can create applications and APIs and deploy an Action onto a real login flow. The project README’s read-only flag only hides write tools; it does not narrow the Management API token. On the Free plan that API allows a burst of 2 and 2 requests a second, so a burst of tool calls is refused.
+The Auth0 ([`auth0`](../practices/auth0.md)) MCP server is beta and runs locally as the dashboard user who completed the device login. It can create applications and APIs and deploy an Action onto a real login flow. The project README’s read-only flag only hides write tools; it does not narrow the Management API token. On the Free plan that API allows a burst of 2 and 2 requests a second, so a burst of tool calls is refused.
 
 ## Notes
 

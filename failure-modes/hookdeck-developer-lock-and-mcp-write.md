@@ -10,7 +10,7 @@ when_to_use: Hookdeck stopped showing the dashboard, a paused connection dropped
 
 ## Summary
 
-Hookdeck (`hookdeck`) Developer keeps accepting events after 10,000 in the month and locks the dashboard until you upgrade or the next period starts. Excessive overage can stop processing entirely. A bearer key on the remote MCP server includes write tools; OAuth defaults to read-only but can still pause a connection, which holds events until resume. Queued events older than the plan’s retention are removed and not delivered.
+Hookdeck ([`hookdeck`](../practices/hookdeck.md)) Developer keeps accepting events after 10,000 in the month and locks the dashboard until you upgrade or the next period starts. Excessive overage can stop processing entirely. A bearer key on the remote MCP server includes write tools; OAuth defaults to read-only but can still pause a connection, which holds events until resume. Queued events older than the plan’s retention are removed and not delivered.
 
 ## Notes
 

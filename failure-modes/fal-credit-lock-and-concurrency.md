@@ -10,7 +10,7 @@ when_to_use: A fal request returned 429, the account locked, or an MCP run bille
 
 ## Summary
 
-A fal (`fal`) Model API call can fail because the credit balance crossed the lock threshold, or it can sit in a queue because only two generations run at once on a new account. Those are different stops. The hosted MCP server bills whichever account is marked active, which starts as the personal account, and an API key pasted into an old MCP config is rejected.
+A fal ([`fal`](../practices/fal.md)) Model API call can fail because the credit balance crossed the lock threshold, or it can sit in a queue because only two generations run at once on a new account. Those are different stops. The hosted MCP server bills whichever account is marked active, which starts as the personal account, and an API key pasted into an old MCP config is rejected.
 
 ## Notes
 

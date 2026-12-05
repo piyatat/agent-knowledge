@@ -10,7 +10,7 @@ when_to_use: An S3 bill jumped after listings or an aborted upload, a public obj
 
 ## Summary
 
-Amazon S3 charges a LIST like a Standard PUT, keeps incomplete multipart parts on the bill until they are aborted, and creates new buckets with public access blocked. The FAQ’s older 5 GB monthly allowance and the Free Tier credit plan describe different offers. Plan the new account against the Free Tier site (`amazon-s3`).
+Amazon S3 charges a LIST like a Standard PUT, keeps incomplete multipart parts on the bill until they are aborted, and creates new buckets with public access blocked. The FAQ’s older 5 GB monthly allowance and the Free Tier credit plan describe different offers. Plan the new account against the Free Tier site ([`amazon-s3`](../practices/amazon-s3.md)).
 
 ## Notes
 

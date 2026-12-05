@@ -10,7 +10,7 @@ when_to_use: Enabling MCP for one ElevenAgents agent, or connecting the hosted M
 
 ## Summary
 
-ElevenAgents MCP is off until a person accepts terms for the whole workspace. That acceptance is not an admin-only control, and it does not turn MCP on for Zero Retention or HIPAA workspaces. Edits made through the hosted MCP server publish to the live branch immediately (`elevenlabs-agents`).
+ElevenAgents MCP is off until a person accepts terms for the whole workspace. That acceptance is not an admin-only control, and it does not turn MCP on for Zero Retention or HIPAA workspaces. Edits made through the hosted MCP server publish to the live branch immediately ([`elevenlabs-agents`](../practices/elevenlabs-agents.md)).
 
 ## Notes
 

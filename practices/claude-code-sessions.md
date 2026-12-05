@@ -9,7 +9,7 @@ when_to_use: Resuming a Claude Code CLI conversation, branching it, or locating 
 
 ## Summary
 
-A Claude Code **session** is a saved conversation tied to a project directory (JSONL under `~/.claude/projects/<dir>/`). Resume with `--continue` (most recent in this cwd), `--resume` / `/resume` (picker or name/ID/path), or `--from-pr`. Desktop, web, and VS Code keep **their own** history (`claude-code-desktop`, `claude-code-on-the-web`). Not Gemini `--resume` (`gemini-cli-sessions`) and not `/rewind` checkpoints (`claude-code-checkpointing`).
+A Claude Code **session** is a saved conversation tied to a project directory (JSONL under `~/.claude/projects/<dir>/`). Resume with `--continue` (most recent in this cwd), `--resume` / `/resume` (picker or name/ID/path), or `--from-pr`. Desktop, web, and VS Code keep **their own** history ([`claude-code-desktop`](../practices/claude-code-desktop.md), [`claude-code-on-the-web`](../practices/claude-code-on-the-web.md)). Not Gemini `--resume` ([`gemini-cli-sessions`](../practices/gemini-cli-sessions.md)) and not `/rewind` checkpoints ([`claude-code-checkpointing`](../practices/claude-code-checkpointing.md)).
 
 ## Notes
 

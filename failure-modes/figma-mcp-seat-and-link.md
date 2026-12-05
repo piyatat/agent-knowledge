@@ -10,7 +10,7 @@ when_to_use: A Figma MCP read fails after a few calls, or a canvas write is refu
 
 ## Summary
 
-Figma MCP (`figma-mcp`) reads are capped by seat, and canvas writes need the remote server, a paid plan, edit access, and a Full seat outside drafts. A client that is not in Figma’s MCP catalog cannot connect at all.
+Figma MCP ([`figma-mcp`](../practices/figma-mcp.md)) reads are capped by seat, and canvas writes need the remote server, a paid plan, edit access, and a Full seat outside drafts. A client that is not in Figma’s MCP catalog cannot connect at all.
 
 ## Notes
 

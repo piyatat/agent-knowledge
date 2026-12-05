@@ -16,9 +16,9 @@ Mem0's agent signup mints a Platform account and API key with no email and no ow
 
 - **What the CLI does.** `mem0 init --agent` creates an account, writes the key to `~/.mem0/config.json` (mode `0600`), and picks a default `user_id`. Later `mem0 add` and `mem0 search` use that scope when flags are omitted. The account works before anyone owns it. Each command with that key prints a reminder to pass the claim instructions to a person.
 - **Claim.** `mem0 init --email <address>` sends a verification code and upgrades the same account. The API key does not change. Memories move with the account, and dashboard, billing, and team features turn on. `--code` supplies the code without a prompt.
-- **Quota.** Five agent signups per day per IP. The CLI names the cap and says to wait until midnight UTC. The same rejection through the API is `403 Forbidden` with no explanation and no `Retry-After`. Until someone claims it, the account uses the free-tier quotas (`mem0`).
+- **Quota.** Five agent signups per day per IP. The CLI names the cap and says to wait until midnight UTC. The same rejection through the API is `403 Forbidden` with no explanation and no `Retry-After`. Until someone claims it, the account uses the free-tier quotas ([`mem0`](../practices/mem0.md)).
 - **Caller name.** `--agent-caller` is an attribution label for Mem0's own metrics. `mem0 identify` fills it in later and keeps the key.
-- **Caveats.** A second machine gets a second account. A shared shell or a copied `~/.mem0` shares the key. Leave that file out of git. Text written through the account is durable memory (`agent-memory-poisoning`).
+- **Caveats.** A second machine gets a second account. A shared shell or a copied `~/.mem0` shares the key. Leave that file out of git. Text written through the account is durable memory ([`agent-memory-poisoning`](../failure-modes/agent-memory-poisoning.md)).
 
 ## Sources
 

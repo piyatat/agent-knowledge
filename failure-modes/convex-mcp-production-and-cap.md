@@ -10,7 +10,7 @@ when_to_use: A Convex agent cannot read production rows, or a free-plan mutation
 
 ## Summary
 
-Convex MCP (`convex`) refuses production writes and environment values unless the process is started with production access enabled. A default login can still open every project that account belongs to. On the Free plan, usage past the included amounts fails instead of billing.
+Convex MCP ([`convex`](../practices/convex.md)) refuses production writes and environment values unless the process is started with production access enabled. A default login can still open every project that account belongs to. On the Free plan, usage past the included amounts fails instead of billing.
 
 ## Notes
 

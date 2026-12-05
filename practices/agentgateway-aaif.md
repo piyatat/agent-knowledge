@@ -16,7 +16,7 @@ when_to_use: Putting a policy/observability proxy in front of MCP servers, A2A a
 - AAIF stack (their split): AGENTS.md = instructions; goose = local runtime; MCP = tools/data; **agentgateway** = routing/policy/observability; A2A = peer tasks. Same foundation does not merge the wires.
 - Why not a generic API gateway: MCP/A2A are JSON-RPC with long-lived streams, server-initiated messages, and fan-out (`tools/list` across many backends). Traditional Envoy-style HTTP hops are short-lived and session-unaware. agentgateway adds MCP virtualization (one client endpoint, many backends, per-client tool policy), protocol upgrade/fallback, JWT/RBAC, CEL policies, and built-in metrics/tracing.
 - Deploy **standalone** (binary / Docker / single Helm; editable config + `agctl`) or **Kubernetes** (CRDs + Gateway API control plane). Same proxy can front ordinary REST/gRPC so you do not run a separate “AI gateway.”
-- Security: JWT, API keys, MCP authn/authz, extAuthz, mTLS, CORS, local/remote rate limits, prompt/budget guards. Treat federated tools as untrusted until policy says otherwise (`mcp-server-trust-failures`).
+- Security: JWT, API keys, MCP authn/authz, extAuthz, mTLS, CORS, local/remote rate limits, prompt/budget guards. Treat federated tools as untrusted until policy says otherwise ([`mcp-server-trust-failures`](../failure-modes/mcp-server-trust-failures.md)).
 - Conformant to Kubernetes Gateway API; config can update via xDS without downtime. Docs: agentgateway.dev (standalone vs kubernetes sections).
 
 ## Sources

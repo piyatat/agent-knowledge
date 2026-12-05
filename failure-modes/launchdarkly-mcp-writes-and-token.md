@@ -10,7 +10,7 @@ when_to_use: A LaunchDarkly agent turned a flag on, a hosted MCP call returned 4
 
 ## Summary
 
-LaunchDarkly’s hosted MCP server (`launchdarkly`) shows every tool by default, including updates and deletes. The `writes` query parameter only hides tools from that client. The same docs page both tells a headless agent to send an API access token and says the hosted server rejects those tokens. A 401 on a Bearer token means the reject sentence is the one that applied.
+LaunchDarkly’s hosted MCP server ([`launchdarkly`](../practices/launchdarkly.md)) shows every tool by default, including updates and deletes. The `writes` query parameter only hides tools from that client. The same docs page both tells a headless agent to send an API access token and says the hosted server rejects those tokens. A 401 on a Bearer token means the reject sentence is the one that applied.
 
 ## Notes
 

@@ -10,7 +10,7 @@ when_to_use: A Datadog MCP tool is missing, a write is hidden, or the client is 
 
 ## Summary
 
-Datadog MCP (`datadog`) is off for an entire site when the org lives on GovCloud, and it is a different host for every other site. Write tools stay hidden until an admin turns on organization MCP Write Access, even for a Standard user who already has MCP Write.
+Datadog MCP ([`datadog`](../practices/datadog.md)) is off for an entire site when the org lives on GovCloud, and it is a different host for every other site. Write tools stay hidden until an admin turns on organization MCP Write Access, even for a Standard user who already has MCP Write.
 
 ## Notes
 

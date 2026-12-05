@@ -9,7 +9,7 @@ when_to_use: Enabling spoken agent sessions in VS Code, or contrasting Voice Mod
 
 ## Summary
 
-VS Code **Voice Mode** is a spoken conversation loop with the active chat or Agents-window session (listens, speaks replies, can interrupt). **Dictation** only inserts text and does not submit. Voice Mode is rolling out and needs an **eligible individual Copilot plan** — not Copilot Business/Enterprise. Not Cursor’s input mic (`cursor-at-mentions`) and not Codex `/voice`.
+VS Code **Voice Mode** is a spoken conversation loop with the active chat or Agents-window session (listens, speaks replies, can interrupt). **Dictation** only inserts text and does not submit. Voice Mode is rolling out and needs an **eligible individual Copilot plan** — not Copilot Business/Enterprise. Not Cursor’s input mic ([`cursor-at-mentions`](../practices/cursor-at-mentions.md)) and not Codex `/voice`.
 
 ## Notes
 

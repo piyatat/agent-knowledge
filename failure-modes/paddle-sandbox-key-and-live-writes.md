@@ -10,7 +10,7 @@ when_to_use: A Paddle MCP call returned an auth error, a sandbox test moved a li
 
 ## Summary
 
-Paddle (`paddle`) sandbox and live are different accounts, different MCP hosts, and different credentials. A sandbox key cannot sign in to the live server, and a default live OAuth grant cannot change the catalog until someone turns writes on. `execute` is the write path, and the server does not refuse a destructive call on its own.
+Paddle ([`paddle`](../practices/paddle.md)) sandbox and live are different accounts, different MCP hosts, and different credentials. A sandbox key cannot sign in to the live server, and a default live OAuth grant cannot change the catalog until someone turns writes on. `execute` is the write path, and the server does not refuse a destructive call on its own.
 
 ## Notes
 

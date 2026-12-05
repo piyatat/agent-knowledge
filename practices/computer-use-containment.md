@@ -9,7 +9,7 @@ when_to_use: Granting agents desktop, GUI, or browser control beyond scoped APIs
 
 ## Summary
 
-Contain computer-use agents by hard environment boundaries (VM/sandbox, filesystem mounts, egress controls) plus approval gates for high-impact actions — model training alone will not stop prompt injection through the screen. Product-specific wiring: Cursor self-hosted workers (`cursor-self-hosted-computer-use`), managed Cloud Agent artifacts (`cursor-cloud-pr-artifacts`), Claude Code desktop/CLI (`claude-code-computer-use`), Copilot CLI/app (`github-copilot-computer-use`), Claude API toolsets (`claude-computer-browser-toolsets`), OpenAI computer (`openai-computer-tool`).
+Contain computer-use agents by hard environment boundaries (VM/sandbox, filesystem mounts, egress controls) plus approval gates for high-impact actions — model training alone will not stop prompt injection through the screen. Product-specific wiring: Cursor self-hosted workers ([`cursor-self-hosted-computer-use`](../practices/cursor-self-hosted-computer-use.md)), managed Cloud Agent artifacts ([`cursor-cloud-pr-artifacts`](../practices/cursor-cloud-pr-artifacts.md)), Claude Code desktop/CLI ([`claude-code-computer-use`](../practices/claude-code-computer-use.md)), Copilot CLI/app ([`github-copilot-computer-use`](../practices/github-copilot-computer-use.md)), Claude API toolsets ([`claude-computer-browser-toolsets`](../practices/claude-computer-browser-toolsets.md)), OpenAI computer ([`openai-computer-tool`](../practices/openai-computer-tool.md)).
 
 ## Notes
 

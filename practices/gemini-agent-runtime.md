@@ -10,7 +10,7 @@ when_to_use: Deploying an ADK, LangGraph, or containerized agent on Google Cloud
 
 ## Summary
 
-**Agent Runtime** is the managed deploy target on **Gemini Enterprise Agent Platform** (the product formerly documented as Vertex AI Agent Engine). You ship an agent and Google runs, scales, and traces it. The API resource is still named **`ReasoningEngine`**. It is not the ADK library (`google-adk`), not Jules (`google-jules`), and not Gemini CLI.
+**Agent Runtime** is the managed deploy target on **Gemini Enterprise Agent Platform** (the product formerly documented as Vertex AI Agent Engine). You ship an agent and Google runs, scales, and traces it. The API resource is still named **`ReasoningEngine`**. It is not the ADK library ([`google-adk`](../practices/google-adk.md)), not Jules ([`google-jules`](../practices/google-jules.md)), and not Gemini CLI.
 
 ## Notes
 
@@ -19,7 +19,7 @@ when_to_use: Deploying an ADK, LangGraph, or containerized agent on Google Cloud
 - **Identity.** Set a custom service account by **email only** (not the full `projects/…/serviceAccounts/…` URI), or use agent identity / the default identity. Secret Manager access needs `roles/secretmanager.secretAccessor` on that identity. VPC Service Controls and a Private Service Connect interface are supported. **CMEK** on a deployed runtime works on **single-region** endpoints only, not multi-region `us` or `eu`.
 - **Size.** `min_instances` is **0–75**, default **1**. `max_instances` is **1–1000**, default **100** (capped at **100** when VPC-SC or PSC-I is on). `cpu` is one of **1, 2, 4, 6, 8**; `memory` is **1Gi–32Gi**. Defaults are **4 CPU** and **4Gi**. `container_concurrency` defaults to **9**. Build scripts under `installation_scripts` run as **root**.
 - **Pricing (list page, 2026-11-16).** Runtime and sandboxes (including Code Execution and Computer Use) bill **Agent Compute at $0.085 per vCPU-hour** and **Agent Memory at $0.009 per GiB-hour**, rounded to the nearest second. Idle time **between prompt turns is not billed**. While minimum-instance controls are in Preview, a higher `min_instances` still does not bill idle time; the deploy doc says that behavior can change. Model tokens are a separate SKU. Memory Bank storage and operations are billed on their own (the pricing page dates that metering from 2026-09-01).
-- **Alternatives.** Run ADK yourself on Cloud Run or GKE when you want the process. LangSmith Agent Server (`langsmith-agent-server`) for a LangGraph thread host. Foundry Agent Service or Bedrock AgentCore for the other clouds.
+- **Alternatives.** Run ADK yourself on Cloud Run or GKE when you want the process. LangSmith Agent Server ([`langsmith-agent-server`](../practices/langsmith-agent-server.md)) for a LangGraph thread host. Foundry Agent Service or Bedrock AgentCore for the other clouds.
 - **Caveats.** Pickle deploy of an in-memory agent fails on objects that do not serialize. Pin `requirements` (`google-cloud-aiplatform`, `cloudpickle`, framework packages). Do not look up new code samples under the old Agent Engine module name.
 
 ## Sources

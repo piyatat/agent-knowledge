@@ -18,7 +18,7 @@ A2A does not invent an identity protocol. Production traffic is **TLS**; credent
 - In-task extra credentials: `TASK_STATE_AUTH_REQUIRED` hands the OAuth/human-approval hop back to the client; do not stuff secondary tokens into message parts.
 - Opaque agents: no shared memory/tools. Treat the peer as a normal HTTP app. HTTPS in production; clients SHOULD verify server certs (TLS 1.2+; spec recommends 1.3).
 - Extended cards: `capabilities.extendedAgentCard` + **GetExtendedAgentCard** (renamed from `agent/getAuthenticatedExtendedCard`). Keep sensitive skills off the public well-known card.
-- Observability rides HTTP (W3C Trace Context). Pair with signed cards (`a2a-signed-agent-cards`) so the advertised schemes themselves are authentic.
+- Observability rides HTTP (W3C Trace Context). Pair with signed cards ([`a2a-signed-agent-cards`](../practices/a2a-signed-agent-cards.md)) so the advertised schemes themselves are authentic.
 
 ## Sources
 

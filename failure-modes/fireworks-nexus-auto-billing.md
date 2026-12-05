@@ -10,7 +10,7 @@ when_to_use: A Nexus Auto turn billed the wrong account, firerouter 404s, or a F
 
 ## Summary
 
-Nexus and the Fireworks platform are different accounts. `auto` can spend a Fireworks included-usage balance on open models and, in the same session, spend an Anthropic or OpenAI account on a later turn. Cursor and the Copilot app ignore a key you saved locally (`fireworks-nexus`).
+Nexus and the Fireworks platform are different accounts. `auto` can spend a Fireworks included-usage balance on open models and, in the same session, spend an Anthropic or OpenAI account on a later turn. Cursor and the Copilot app ignore a key you saved locally ([`fireworks-nexus`](../practices/fireworks-nexus.md)).
 
 ## Notes
 

@@ -10,7 +10,7 @@ when_to_use: A Stytch login returned billing_not_verified, a magic link never ar
 
 ## Summary
 
-Stytch (`stytch`) keeps Test and Live on different hosts, and a success from the sandbox address does not mean an email was sent. Until a card is on the account, live endpoints that require billing return HTTP 400, and email is limited to the signup domain. Test SMS OTP is capped at 60 sends an hour per project, and the hour resets on the clock, not from the first send.
+Stytch ([`stytch`](../practices/stytch.md)) keeps Test and Live on different hosts, and a success from the sandbox address does not mean an email was sent. Until a card is on the account, live endpoints that require billing return HTTP 400, and email is limited to the signup domain. Test SMS OTP is capped at 60 sends an hour per project, and the hour resets on the clock, not from the first send.
 
 ## Notes
 

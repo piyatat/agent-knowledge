@@ -13,12 +13,12 @@ SEP-2596 gives **each core MCP feature** its own lifecycle, separate from spec-d
 
 ## Notes
 
-- Scope: protocol messages, capabilities, transports, schema types, normative behavior. Not SDK APIs, registry policy, or extension repos (`mcp-extensions-framework`).
+- Scope: protocol messages, capabilities, transports, schema types, normative behavior. Not SDK APIs, registry policy, or extension repos ([`mcp-extensions-framework`](../practices/mcp-extensions-framework.md)).
 - Deprecated still ships in the Current spec with a documented migration. New servers/clients should not adopt it. Removed is deleted from `draft` and absent from the next Current revision; it remains in the last Final that included it.
 - Window is measured from the **revision that first marks the feature Deprecated**, not from the date the deprecation SEP reached Final. Features may stay Deprecated longer than the floor. Restoration to Active needs a superseding SEP; a later re-deprecation restarts the clock.
 - Canonical list: the deprecated registry (`docs/specification/draft/deprecated.mdx`) plus the revision changelog “Deprecated” / “Removed” headings. Do not reconstruct timelines from scattered SEP comments.
 - Tier 1 SDKs must mark corresponding APIs deprecated in the next SDK release and SHOULD emit a runtime warning. Dropping the API from the SDK is the SDK’s own support policy — spec removal does not force an immediate SDK delete.
-- 2026-07-28 already used this policy for Roots, Sampling, Logging (SEP-2577), HTTP+SSE, and DCR (`mcp-deprecated-roots-sampling`, `mcp-oauth-scopes`).
+- 2026-07-28 already used this policy for Roots, Sampling, Logging (SEP-2577), HTTP+SSE, and DCR ([`mcp-deprecated-roots-sampling`](../glossary/mcp-deprecated-roots-sampling.md), [`mcp-oauth-scopes`](../practices/mcp-oauth-scopes.md)).
 
 ## Sources
 

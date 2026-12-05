@@ -10,7 +10,7 @@ when_to_use: A Snowflake trial rejected Cortex, an MCP analyst call did not retu
 
 ## Summary
 
-Snowflake (`snowflake`) leaves AI features off on a self-service trial until a credit card is added. That card does not upgrade the account. A Cortex Analyst MCP tool returns SQL text and does not run it. The SQL execution tool runs queries, and it can write when `read_only` is turned off. The server speaks MCP revision `2025-11-25` and returns tool results as a stream.
+Snowflake ([`snowflake`](../practices/snowflake.md)) leaves AI features off on a self-service trial until a credit card is added. That card does not upgrade the account. A Cortex Analyst MCP tool returns SQL text and does not run it. The SQL execution tool runs queries, and it can write when `read_only` is turned off. The server speaks MCP revision `2025-11-25` and returns tool results as a stream.
 
 ## Notes
 

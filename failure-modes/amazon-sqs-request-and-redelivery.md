@@ -10,7 +10,7 @@ when_to_use: An SQS bill grew from empty receives or large payloads, a message c
 
 ## Summary
 
-Amazon SQS bills every API action, splits a payload into 64 KB requests, and can charge a fair-queue call twice. A message that is not deleted before the visibility timeout returns to the queue, and a standard queue can deliver it more than once even during that timeout. The features page still describes a 256 KB body; the quotas page and the FAQ allow 1 MiB (`amazon-sqs`).
+Amazon SQS bills every API action, splits a payload into 64 KB requests, and can charge a fair-queue call twice. A message that is not deleted before the visibility timeout returns to the queue, and a standard queue can deliver it more than once even during that timeout. The features page still describes a 256 KB body; the quotas page and the FAQ allow 1 MiB ([`amazon-sqs`](../practices/amazon-sqs.md)).
 
 ## Notes
 

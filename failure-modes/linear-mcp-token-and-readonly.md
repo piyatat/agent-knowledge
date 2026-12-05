@@ -10,7 +10,7 @@ when_to_use: Linear MCP returns 401, a write is refused, or a client is still po
 
 ## Summary
 
-Linear MCP (`linear-mcp`) binds one OAuth session to one workspace and starts with a 25-day refresh window. A read-only endpoint or a Read-only API key rejects writes. The `/sse` URL is a deprecated fallback; current clients use Streamable HTTP.
+Linear MCP ([`linear-mcp`](../practices/linear-mcp.md)) binds one OAuth session to one workspace and starts with a 25-day refresh window. A read-only endpoint or a Read-only API key rejects writes. The `/sse` URL is a deprecated fallback; current clients use Streamable HTTP.
 
 ## Notes
 

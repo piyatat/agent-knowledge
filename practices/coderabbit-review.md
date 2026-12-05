@@ -10,7 +10,7 @@ when_to_use: Adding a hosted pull-request reviewer on GitHub, GitLab, Bitbucket,
 
 ## Summary
 
-**CodeRabbit** is a hosted reviewer that comments on pull requests and merge requests (summary, findings, one-click fixes) and can approve when you opt in. It is not GitHub Copilot code review (`github-copilot-code-review`), Cursor Bugbot (`cursor-bugbot-review`), or Codex `/review` (`openai-codex-review`). **CodeRabbit Agent** (Slack/Discord investigate-and-open-a-PR) is a separate on-demand product.
+**CodeRabbit** is a hosted reviewer that comments on pull requests and merge requests (summary, findings, one-click fixes) and can approve when you opt in. It is not GitHub Copilot code review ([`github-copilot-code-review`](../practices/github-copilot-code-review.md)), Cursor Bugbot ([`cursor-bugbot-review`](../practices/cursor-bugbot-review.md)), or Codex `/review` ([`openai-codex-review`](../practices/openai-codex-review.md)). **CodeRabbit Agent** (Slack/Discord investigate-and-open-a-PR) is a separate on-demand product.
 
 ## Notes
 

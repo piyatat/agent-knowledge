@@ -17,7 +17,7 @@ Partner **Integrations** are Team Pool workers on infrastructure you already run
 - Cursor also documents Kubernetes (Helm + `WorkerDeployment` operator) and Google Cloud Run Worker Pools (static count + a second pool that polls `/v0/private-workers/summary` to autoscale).
 - Caps: **200 workers per user**, **1000 per team** (contact Cursor above that). Cost is model pricing **plus** your host bill — managed Cloud Agents include the VM.
 - Outbound only: `api2.cursor.sh`, `api2direct.cursor.sh` (session); `downloads.cursor.com` (CLI / macOS Computer Use); `cloud-agent-artifacts.s3.us-east-1.amazonaws.com` (PR/dashboard artifacts). Blocking artifacts does not stop the agent. No inbound ports or VPN required; `HTTPS_PROXY` is supported.
-- Prefer managed Cloud Agents + PrivateLink/Tunnel/Tailscale when the only need is private Git. Use a partner host for custom OS/hardware, existing sandbox fleets, or policy that keeps the checkout off Cursor VMs (`cursor-self-hosted-agents`).
+- Prefer managed Cloud Agents + PrivateLink/Tunnel/Tailscale when the only need is private Git. Use a partner host for custom OS/hardware, existing sandbox fleets, or policy that keeps the checkout off Cursor VMs ([`cursor-self-hosted-agents`](../practices/cursor-self-hosted-agents.md)).
 - Any-repo pools pair well with ephemeral sandboxes: point `--worker-dir` at an empty workspace and optionally `--clone-git-repos`. Do not co-locate multiple credential-enabled workers under one OS user (`--clone-git-repos` / `--mint-github-token` / `--sync-dashboard-secrets`).
 
 ## Sources

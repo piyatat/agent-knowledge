@@ -10,7 +10,7 @@ when_to_use: An Ably connection returned 40111 or 40167, publishes returned 4011
 
 ## Summary
 
-Ably (`ably`) does not stop the app when monthly active users pass the allowance. It does stop the account when the message volume or the concurrent-connection ceiling is hit. A server that authenticates with a token and omits the signed `server` client type is rejected, and a REST call that never declares itself as a server is billed as a user.
+Ably ([`ably`](../practices/ably.md)) does not stop the app when monthly active users pass the allowance. It does stop the account when the message volume or the concurrent-connection ceiling is hit. A server that authenticates with a token and omits the signed `server` client type is rejected, and a REST call that never declares itself as a server is billed as a user.
 
 ## Notes
 

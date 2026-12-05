@@ -10,7 +10,7 @@ when_to_use: Fetching current library documentation into a coding agent instead 
 
 ## Summary
 
-**Context7** (Upstash) is a hosted documentation index with an MCP server, a CLI, and a REST API. An agent resolves a library id, then pulls reranked snippets for a question. It is not a site index you publish yourself (`llms-txt`) and not OpenAI’s docs MCP (`openai-docs-mcp`).
+**Context7** (Upstash) is a hosted documentation index with an MCP server, a CLI, and a REST API. An agent resolves a library id, then pulls reranked snippets for a question. It is not a site index you publish yourself ([`llms-txt`](../practices/llms-txt.md)) and not OpenAI’s docs MCP ([`openai-docs-mcp`](../practices/openai-docs-mcp.md)).
 
 ## Notes
 
@@ -19,7 +19,7 @@ when_to_use: Fetching current library documentation into a coding agent instead 
 - **Plans.** Free is $0: 1,000 calls a month across MCP, CLI, Search, and REST, then requests stop until the next UTC month, with 20 bonus calls a day. Pro is $10 per seat per month, 2,000 calls per seat, then $5 per 1,000. Private repositories are Pro or Enterprise at $5 per 1 million parsed tokens. Enterprise adds SSO and a self-hosted deployment. The usage API also names a `payg` plan that includes no requests and bills every call. One search-plus-context pair is two calls; `GET /api/v2/usage` does not count.
 - **Cursor Cloud Agents.** They do not read `~/.cursor/mcp.json` or a repo `.cursor/mcp.json`. Add an HTTP server in the Cloud Agent UI. Header names with underscores can be dropped by the proxy; use `Context7-API-Key`. A green “ready” status does not prove the key was sent — query a private library that belongs to that key.
 - **Alternatives.** `llms.txt` when you control the site and the agent can fetch one index. A vendor docs MCP when you only need that vendor. Context7 when the agent needs many public libraries and version pins.
-- **Caveats.** Public chunks are classified for prompt injection and malware patterns before indexing; flagged chunks are not indexed. Treat returned snippets as untrusted anyway (`prompt-injection-agent-defense`). Do not commit the API key. Free accounts hard-stop at the monthly cap.
+- **Caveats.** Public chunks are classified for prompt injection and malware patterns before indexing; flagged chunks are not indexed. Treat returned snippets as untrusted anyway ([`prompt-injection-agent-defense`](../failure-modes/prompt-injection-agent-defense.md)). Do not commit the API key. Free accounts hard-stop at the monthly cap.
 
 ## Sources
 

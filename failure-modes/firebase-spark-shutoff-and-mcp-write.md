@@ -10,7 +10,7 @@ when_to_use: A Firebase product stopped on Spark, Storage returned 402, or an ag
 
 ## Summary
 
-Firebase (`firebase`) Spark turns a product off for the rest of the calendar month once that product’s no-cost quota is gone. Cloud Storage is stricter: on Spark it is unavailable, and calls return HTTP 402 or 403. The local MCP server uses the CLI user’s power. Core tools, including deploy and Firestore delete, stay available even when other feature groups are hidden.
+Firebase ([`firebase`](../practices/firebase.md)) Spark turns a product off for the rest of the calendar month once that product’s no-cost quota is gone. Cloud Storage is stricter: on Spark it is unavailable, and calls return HTTP 402 or 403. The local MCP server uses the CLI user’s power. Core tools, including deploy and Firestore delete, stay available even when other feature groups are hidden.
 
 ## Notes
 

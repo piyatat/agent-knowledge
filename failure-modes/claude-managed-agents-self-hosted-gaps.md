@@ -10,7 +10,7 @@ when_to_use: Moving a Claude Managed Agents app onto a server you host, or debug
 
 ## Summary
 
-Self-hosted Claude Managed Agents runs the same API as the hosted service, with a fixed list of exceptions. Nothing is copied across, including session history. A cloud environment, a file resource, an OAuth vault credential, and the Messages API on that server fail immediately. An image or document sent as a URL is accepted and then never shown to the model (`claude-managed-agents`).
+Self-hosted Claude Managed Agents runs the same API as the hosted service, with a fixed list of exceptions. Nothing is copied across, including session history. A cloud environment, a file resource, an OAuth vault credential, and the Messages API on that server fail immediately. An image or document sent as a URL is accepted and then never shown to the model ([`claude-managed-agents`](../practices/claude-managed-agents.md)).
 
 ## Notes
 

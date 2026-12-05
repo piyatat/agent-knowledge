@@ -10,13 +10,13 @@ when_to_use: A Gemini CLI allow or deny rule for a shell command stops matching,
 
 ## Summary
 
-Gemini CLI **v0.70.0** (2026-11-19) changed two shell-policy behaviors in `gemini-cli-policy-engine`. `commandPrefix` and `commandRegex` match only the top-level `command` argument, and a command that still contains unexpanded shell syntax keeps `ask_user` even when it looks read-only.
+Gemini CLI **v0.70.0** (2026-11-19) changed two shell-policy behaviors in [`gemini-cli-policy-engine`](../practices/gemini-cli-policy-engine.md). `commandPrefix` and `commandRegex` match only the top-level `command` argument, and a command that still contains unexpanded shell syntax keeps `ask_user` even when it looks read-only.
 
 ## Notes
 
 - **Top-level command only.** Tool arguments are serialized with a `\x00` delimiter on each top-level key. That delimiter is omitted inside nested objects and array items. v0.70 prefixes the generated `commandPrefix` and `commandRegex` patterns with `\x00"command":`, so a `"command"` string buried in another argument no longer matches. `commandRegex` is also wrapped in `(?:...)`. An alternation such as `ls|pwd` matches only at the start of the command value, not later in the JSON. A rule that used to match because the text appeared somewhere in the argument JSON can stop matching after this release. `commandPrefix` and `commandRegex` still cannot share one rule.
 - **Unexpanded shell syntax stays a prompt.** Before the known-safe upgrade, the policy engine now checks the unexpanded command text. Brace expansion, parameter expansion, ANSI-C quoting, arithmetic expansion, command or process substitution, and unquoted globs (`*`, `?`, `[...]`) keep the default `ask_user`. Quoted or escaped forms such as `ls '*.md'`, `echo "{a,b}"`, and `\*.md` do not. If the bash parser is missing, times out, or returns a tree with errors, the check also keeps `ask_user`. PowerShell is unchanged. Explicit `allow` rules, including rules that set `commandPrefix` or `argsPattern`, still allow the call. YOLO, plan mode, and non-interactive mode are unchanged, and non-interactive `ask_user` is still `deny`.
-- **Docs lag.** The policy page on geminicli.com (page date 30 April 2026, read 2026-11-21) still describes `commandPrefix` as “the command argument starts with” and does not mention the `\x00` anchor. The v0.70 changelog and the merged pull requests are the current behavior. The same page’s worked priority examples still use older tier bases than its tier table (`gemini-cli-policy-engine`).
+- **Docs lag.** The policy page on geminicli.com (page date 30 April 2026, read 2026-11-21) still describes `commandPrefix` as “the command argument starts with” and does not mention the `\x00` anchor. The v0.70 changelog and the merged pull requests are the current behavior. The same page’s worked priority examples still use older tier bases than its tier table ([`gemini-cli-policy-engine`](../practices/gemini-cli-policy-engine.md)).
 
 ## Sources
 

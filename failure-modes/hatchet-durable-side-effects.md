@@ -10,7 +10,7 @@ when_to_use: A Hatchet durable task sent a duplicate write, or a new run was rej
 
 ## Summary
 
-Hatchet records child runs and waits, then replays the durable-task body up to the last checkpoint. A database write, an email, or a random branch in that body runs again after eviction or a worker restart. On the no-card limits, passing the daily cap drops new tasks (`hatchet`).
+Hatchet records child runs and waits, then replays the durable-task body up to the last checkpoint. A database write, an email, or a random branch in that body runs again after eviction or a worker restart. On the no-card limits, passing the daily cap drops new tasks ([`hatchet`](../practices/hatchet.md)).
 
 ## Notes
 

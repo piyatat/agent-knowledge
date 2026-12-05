@@ -10,7 +10,7 @@ when_to_use: A Liveblocks feature paused, a new room was refused, or an MCP secr
 
 ## Summary
 
-Liveblocks (`liveblocks`) Free pauses the feature that crossed a hard cap until the next calendar month. Pro and Team do not pause metered use. They bill it. The MCP server uses the project secret and can delete rooms, so a production secret in an agent is a write credential. The pricing FAQ also disagrees with itself about whether a commercial app may stay on Free.
+Liveblocks ([`liveblocks`](../practices/liveblocks.md)) Free pauses the feature that crossed a hard cap until the next calendar month. Pro and Team do not pause metered use. They bill it. The MCP server uses the project secret and can delete rooms, so a production secret in an agent is a write credential. The pricing FAQ also disagrees with itself about whether a commercial app may stay on Free.
 
 ## Notes
 

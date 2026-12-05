@@ -10,7 +10,7 @@ when_to_use: A Cloudflare Workflow died waiting for approval, or a woken instanc
 
 ## Summary
 
-`step.waitForEvent` on Cloudflare Workflows (`cloudflare-workflows`) pauses an instance until a matching event arrives. The default wait is 24 hours. When that timer fires, the instance throws and fails. A waiting instance does not hold a concurrency slot, but waking it can land in the queue if the account is already full.
+`step.waitForEvent` on Cloudflare Workflows ([`cloudflare-workflows`](../practices/cloudflare-workflows.md)) pauses an instance until a matching event arrives. The default wait is 24 hours. When that timer fires, the instance throws and fails. A waiting instance does not hold a concurrency slot, but waking it can land in the queue if the account is already full.
 
 ## Notes
 

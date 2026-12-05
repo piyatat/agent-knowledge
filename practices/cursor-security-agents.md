@@ -9,7 +9,7 @@ when_to_use: Wiring Cursor-managed security review on PRs or a scheduled codebas
 
 ## Summary
 
-**Security Agents** are Cursor-managed Automations that hunt vulnerabilities. **Security Reviewer** (GA 2026-09-23, Teams/Enterprise) runs on git PR/MR events; **Vulnerability Scanner** runs on cron against the repo at rest. Both need Cloud Agents **except** a team Security Reviewer triggered by a PR event, which runs on Cursor-managed hosting. They are not Bugbot (`cursor-bugbot-review`), not Rollouts (`cursor-rollouts`), and they do not auto-approve PRs (`cursor-pr-routing-approval`).
+**Security Agents** are Cursor-managed Automations that hunt vulnerabilities. **Security Reviewer** (GA 2026-09-23, Teams/Enterprise) runs on git PR/MR events; **Vulnerability Scanner** runs on cron against the repo at rest. Both need Cloud Agents **except** a team Security Reviewer triggered by a PR event, which runs on Cursor-managed hosting. They are not Bugbot ([`cursor-bugbot-review`](../practices/cursor-bugbot-review.md)), not Rollouts ([`cursor-rollouts`](../practices/cursor-rollouts.md)), and they do not auto-approve PRs ([`cursor-pr-routing-approval`](../practices/cursor-pr-routing-approval.md)).
 
 ## Notes
 

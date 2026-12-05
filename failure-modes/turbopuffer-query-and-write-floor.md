@@ -10,7 +10,7 @@ when_to_use: An agent’s turbopuffer memory lookup costs like a large scan, or 
 
 ## Summary
 
-turbopuffer (`turbopuffer`) bills every query as if it read at least 1.28 GB, and every write as at least 10 KB. A namespace of agent memories that is much smaller than that floor, or a loop that upserts one row at a time, pays the floor rather than the bytes moved.
+turbopuffer ([`turbopuffer`](../practices/turbopuffer.md)) bills every query as if it read at least 1.28 GB, and every write as at least 10 KB. A namespace of agent memories that is much smaller than that floor, or a loop that upserts one row at a time, pays the floor rather than the bytes moved.
 
 ## Notes
 

@@ -10,7 +10,7 @@ when_to_use: A Resend send returns 429 or 403, mail only arrives for the account
 
 ## Summary
 
-Resend (`resend`) does not queue a send that hits a quota or the per-team rate limit. The shared test sender delivers only to the account owner. A Bearer API key in a headless MCP client is a real key: `full_access` can create more keys.
+Resend ([`resend`](../practices/resend.md)) does not queue a send that hits a quota or the per-team rate limit. The shared test sender delivers only to the account owner. A Bearer API key in a headless MCP client is a real key: `full_access` can create more keys.
 
 ## Notes
 

@@ -9,7 +9,7 @@ when_to_use: Authoring a .md + .lock.yml agentic workflow with gh aw, or contras
 
 ## Summary
 
-**GitHub Agentic Workflows** compile a Markdown file (YAML frontmatter + natural-language instructions) via `gh aw` into a hardened GitHub Actions `.lock.yml`. An AI engine (Copilot default, or Claude / Codex / Gemini) runs in a firewalled Actions job. Changelog **2026-10-28** called this **generally available** on github.com (Free / Team / Enterprise; Copilot license needed only for the default Copilot CLI engine). Docs pages still labeled **public preview** as of 2026-10-30 — treat GA as the changelog claim and re-check docs before relying on support. Not a Copilot cloud-agent automation (`github-copilot-automations`), not a CLI dynamic workflow (`github-copilot-dynamic-workflows`), and not `copilot -p` inside a hand-written Actions step.
+**GitHub Agentic Workflows** compile a Markdown file (YAML frontmatter + natural-language instructions) via `gh aw` into a hardened GitHub Actions `.lock.yml`. An AI engine (Copilot default, or Claude / Codex / Gemini) runs in a firewalled Actions job. Changelog **2026-10-28** called this **generally available** on github.com (Free / Team / Enterprise; Copilot license needed only for the default Copilot CLI engine). Docs pages still labeled **public preview** as of 2026-10-30 — treat GA as the changelog claim and re-check docs before relying on support. Not a Copilot cloud-agent automation ([`github-copilot-automations`](../practices/github-copilot-automations.md)), not a CLI dynamic workflow ([`github-copilot-dynamic-workflows`](../practices/github-copilot-dynamic-workflows.md)), and not `copilot -p` inside a hand-written Actions step.
 
 ## Notes
 

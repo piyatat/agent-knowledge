@@ -10,7 +10,7 @@ when_to_use: An Algolia MCP URL leaked index data, a search bill jumped, or repl
 
 ## Summary
 
-Algolia Public MCP (`algolia`) does not authenticate the client. Anyone who has the server URL searches with the Search API key stored on that instance. The server is read-only, so it cannot fix a bad record. On Grow, standard replicas are extra records, and each MCP tool call typically spends one of the included search requests.
+Algolia Public MCP ([`algolia`](../practices/algolia.md)) does not authenticate the client. Anyone who has the server URL searches with the Search API key stored on that instance. The server is read-only, so it cannot fix a bad record. On Grow, standard replicas are extra records, and each MCP tool call typically spends one of the included search requests.
 
 ## Notes
 

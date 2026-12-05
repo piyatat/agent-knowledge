@@ -10,7 +10,7 @@ when_to_use: Voyage retrieval ranks the wrong chunks, or a batch embed job bills
 
 ## Summary
 
-Voyage (`voyage-ai`) truncates over-long inputs by default, embeds a query and a document in different spaces when `input_type` is omitted, and does not spend free tokens on the Batch API. A bad ranking or an early invoice is usually one of those, not a broken index.
+Voyage ([`voyage-ai`](../practices/voyage-ai.md)) truncates over-long inputs by default, embeds a query and a document in different spaces when `input_type` is omitted, and does not spend free tokens on the Batch API. A bad ranking or an early invoice is usually one of those, not a broken index.
 
 ## Notes
 

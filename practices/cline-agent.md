@@ -9,14 +9,14 @@ when_to_use: Configuring Cline (VS Code / Desktop / CLI) rules or skills, or add
 
 ## Summary
 
-**Cline** is an open coding agent (IDE extension, Desktop, CLI). Always-on **rules** vs on-demand **skills** (`SKILL.md`). Reads **AGENTS.md** and `~/.agents/AGENTS.md`. MCP is `mcpServers` JSON (stdio or remote). Not Continue (`continue-agents`) and not Cursor plugins.
+**Cline** is an open coding agent (IDE extension, Desktop, CLI). Always-on **rules** vs on-demand **skills** (`SKILL.md`). Reads **AGENTS.md** and `~/.agents/AGENTS.md`. MCP is `mcpServers` JSON (stdio or remote). Not Continue ([`continue-agents`](../practices/continue-agents.md)) and not Cursor plugins.
 
 ## Notes
 
-- Rules: workspace `.clinerules/` or `.cline/rules/` (VS Code “New rule” still writes `.clinerules/`); global `~/Documents/Cline/Rules`, `~/.cline/rules`, `~/Cline/Rules` (Windows also OneDrive Documents). Also auto-detects `.cursorrules` and `.windsurfrules`. Workspace beats global on conflict. Toggle per file. No frontmatter = always on. `paths:` globs = activate from open/visible/edited/mentioned files; `paths: []` never; invalid YAML **fails open**. Rules are context, not enforcement (`memory-files-vs-enforcement-hooks`).
-- Skills: dir + `SKILL.md`; `name` must equal folder; `description` ≤1024. Progressive load (metadata / body / `docs|templates|scripts`). Trigger: description match via `use_skill`, or `/skill-name`. Workspace `.cline/skills/` (also `.clinerules/skills/`, `.claude/skills/`); global `~/.cline/skills/`. **Same name: global wins** (opposite of Kiro). Keep body under ~5k tokens (`skills-dispatch-hygiene`).
+- Rules: workspace `.clinerules/` or `.cline/rules/` (VS Code “New rule” still writes `.clinerules/`); global `~/Documents/Cline/Rules`, `~/.cline/rules`, `~/Cline/Rules` (Windows also OneDrive Documents). Also auto-detects `.cursorrules` and `.windsurfrules`. Workspace beats global on conflict. Toggle per file. No frontmatter = always on. `paths:` globs = activate from open/visible/edited/mentioned files; `paths: []` never; invalid YAML **fails open**. Rules are context, not enforcement ([`memory-files-vs-enforcement-hooks`](../practices/memory-files-vs-enforcement-hooks.md)).
+- Skills: dir + `SKILL.md`; `name` must equal folder; `description` ≤1024. Progressive load (metadata / body / `docs|templates|scripts`). Trigger: description match via `use_skill`, or `/skill-name`. Workspace `.cline/skills/` (also `.clinerules/skills/`, `.claude/skills/`); global `~/.cline/skills/`. **Same name: global wins** (opposite of Kiro). Keep body under ~5k tokens ([`skills-dispatch-hygiene`](../practices/skills-dispatch-hygiene.md)).
 - MCP: extension settings JSON or project `.cline/mcp.json`. CLI: `cline mcp` wizard; `cline config mcp [--json]`. Omit `type` → legacy **SSE**; set `"type": "streamableHttp"` for current remote. `autoApprove` only for safe tools. Docs note MCP in CLI/SDK/Kanban; confirm IDE-host coverage for your build.
-- Other project dirs: `.cline/hooks`, `agents.yaml` / `.cline/agents`, plugins, cron. `cline doctor`, `cline schedule`, `cline kanban`. Only install rules/hooks/skills/plugins you trust (`malicious-skills-supply-chain`).
+- Other project dirs: `.cline/hooks`, `agents.yaml` / `.cline/agents`, plugins, cron. `cline doctor`, `cline schedule`, `cline kanban`. Only install rules/hooks/skills/plugins you trust ([`malicious-skills-supply-chain`](../failure-modes/malicious-skills-supply-chain.md)).
 
 ## Sources
 

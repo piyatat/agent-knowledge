@@ -10,7 +10,7 @@ when_to_use: Notion MCP returns rate_limited, drops a search filter, or a client
 
 ## Summary
 
-Notion MCP (`notion-mcp`) is on every plan, but several tools and the request budget are not. A client still pointed at the legacy SSE URL stops working on **23 February 2027**.
+Notion MCP ([`notion-mcp`](../practices/notion-mcp.md)) is on every plan, but several tools and the request budget are not. A client still pointed at the legacy SSE URL stops working on **23 February 2027**.
 
 ## Notes
 

@@ -9,13 +9,13 @@ when_to_use: Running a VS Code Agents window session inside a project Dev Contai
 
 ## Summary
 
-VS Code **1.138** (2026-09-16) can run an **Agents window** Agent Host session **inside a local Dev Container**. **1.139** (2026-09-23) extends that to **SSH, Tunnel, and WSL** remote folders so tools/deps match the remote `devcontainer.json`. Agents-window only. Not Copilot CLI `--cloud` (`github-copilot-sandbox`), not Actions cloud agent, and not “Reopen in Container” for the editor window.
+VS Code **1.138** (2026-09-16) can run an **Agents window** Agent Host session **inside a local Dev Container**. **1.139** (2026-09-23) extends that to **SSH, Tunnel, and WSL** remote folders so tools/deps match the remote `devcontainer.json`. Agents-window only. Not Copilot CLI `--cloud` ([`github-copilot-sandbox`](../practices/github-copilot-sandbox.md)), not Actions cloud agent, and not “Reopen in Container” for the editor window.
 
 ## Notes
 
 - Setting: `chat.agentHost.devContainer.enabled` (Agents window). Rollout is gradual — enable it manually if missing. Folders with a **supported** Dev Container config then show **Use Dev Container**. **Docker** must be installed (**on the remote host** for SSH/Tunnel/WSL). The agent uses the container toolchain, not the laptop’s or the bare remote’s.
-- Isolation: a Dev Container is a fuller boundary than the agent sandbox (sandbox covers `runInTerminal` subprocesses, not VS Code file tools). Pair them when you need both OS-level and permission-level limits (`github-copilot-sandbox`, trust-and-safety docs). Workspace Trust still applies before a session starts.
-- Do not treat this as “Reopen Folder in Container” for the editor UI. Cloud harness + GitHub repo remains a different execution target (`github-copilot-ide-agent`).
+- Isolation: a Dev Container is a fuller boundary than the agent sandbox (sandbox covers `runInTerminal` subprocesses, not VS Code file tools). Pair them when you need both OS-level and permission-level limits ([`github-copilot-sandbox`](../practices/github-copilot-sandbox.md), trust-and-safety docs). Workspace Trust still applies before a session starts.
+- Do not treat this as “Reopen Folder in Container” for the editor UI. Cloud harness + GitHub repo remains a different execution target ([`github-copilot-ide-agent`](../practices/github-copilot-ide-agent.md)).
 
 ## Sources
 

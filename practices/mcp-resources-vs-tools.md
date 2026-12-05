@@ -16,7 +16,7 @@ Pick the MCP primitive by **who controls** it: tools are model-controlled action
 - **Tools** — side effects or judgment calls the model should decide (`tools/call`); require schemas and often human deny rights.
 - **Resources** — read-only data the **host** pulls by URI (`resources/list|read`); do not register every read as a tool "just because."
 - **Prompts** — user-triggered workflows (`prompts/get`), often slash-command shaped.
-- **Completions** — optional server capability for typing suggestions on prompt arguments and resource URI templates only (see `mcp-completions`).
+- **Completions** — optional server capability for typing suggestions on prompt arguments and resource URI templates only (see [`mcp-completions`](../practices/mcp-completions.md)).
 - Mis-registering reads as tools burns tokens, adds needless approval friction, and blurs the trust model.
 - Tool results **may** embed resources for later subscribe/refetch; still keep the control split clear.
 - Hosts should show which tools are exposed and confirm risky invocations.

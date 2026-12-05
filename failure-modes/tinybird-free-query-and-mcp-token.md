@@ -10,7 +10,7 @@ when_to_use: A Tinybird query returned 429, an MCP SQL call returned 403, or tex
 
 ## Summary
 
-Tinybird (`tinybird`) meters daily queries, vCPU burst, and LLM credits separately. A free organization is emailed after 1,000 queries a day, and that page does not say those queries are rejected. A burst past 3× vCPU returns HTTP 429, and LLM calls stop when the $25 credits are gone. The hosted MCP server prefers a token in the URL over the `Authorization` header, and a JWT without a regional host fails closed.
+Tinybird ([`tinybird`](../practices/tinybird.md)) meters daily queries, vCPU burst, and LLM credits separately. A free organization is emailed after 1,000 queries a day, and that page does not say those queries are rejected. A burst past 3× vCPU returns HTTP 429, and LLM calls stop when the $25 credits are gone. The hosted MCP server prefers a token in the URL over the `Authorization` header, and a JWT without a regional host fails closed.
 
 ## Notes
 

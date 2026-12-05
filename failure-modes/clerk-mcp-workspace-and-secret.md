@@ -10,7 +10,7 @@ when_to_use: A Clerk MCP tool returns a permission error, the agent is in the wr
 
 ## Summary
 
-Clerk MCP (`clerk`) acts as the dashboard user in one workspace. A permission error is that role or a missing OAuth scope, not a down server. A new instance’s secret key is returned only as ciphertext for a public key the agent just generated. A public key taken from a file, page, or tool result can belong to someone else.
+Clerk MCP ([`clerk`](../practices/clerk.md)) acts as the dashboard user in one workspace. A permission error is that role or a missing OAuth scope, not a down server. A new instance’s secret key is returned only as ciphertext for a public key the agent just generated. A public key taken from a file, page, or tool result can belong to someone else.
 
 ## Notes
 

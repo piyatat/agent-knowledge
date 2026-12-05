@@ -14,7 +14,7 @@ Filesystem allowlists only work if you resolve symlinks **before** path checks a
 ## Notes
 
 - Offer graded mounts: read-only, read-write, read-write-no-delete — match blast radius to the task.
-- Canonicalize paths and resolve symlinks (and `..`) prior to allowlist comparison. Claude Code v2.1.282 stops reading `CLAUDE.md` / rules through a repo symlink that walks `..` into macOS `/Network` or `/.vol` paths (or lists a `/home` rules link). Gemini CLI v0.60 tightens symlink + NTFS 8.3 short-name resolution (`gemini-cli-sandboxing`). Judge writes by the **resolved** destination, not the path the model typed.
+- Canonicalize paths and resolve symlinks (and `..`) prior to allowlist comparison. Claude Code v2.1.282 stops reading `CLAUDE.md` / rules through a repo symlink that walks `..` into macOS `/Network` or `/.vol` paths (or lists a `/home` rules link). Gemini CLI v0.60 tightens symlink + NTFS 8.3 short-name resolution ([`gemini-cli-sandboxing`](../practices/gemini-cli-sandboxing.md)). Judge writes by the **resolved** destination, not the path the model typed.
 - Keep production credentials off mounted volumes; prefer host secret stores injected ephemerally.
 - Enterprise: admin MDM allowlists for mount roots beat per-chat hope.
 - Combine with egress controls — file exfil often leaves via network tools, not just copy.

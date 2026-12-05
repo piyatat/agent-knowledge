@@ -10,7 +10,7 @@ when_to_use: An ACME order failed with a rate-limit error, a duplicate hostname 
 
 ## Summary
 
-Let’s Encrypt limits new ACME orders with a token bucket. Revoking a certificate does not refill the bucket. Renewals that use ACME Renewal Information skip every issuance limit. A renewal that only repeats the same names still counts against the five-certificate exact-set limit. Test against staging, and do not put staging roots in a normal trust store (`acme`).
+Let’s Encrypt limits new ACME orders with a token bucket. Revoking a certificate does not refill the bucket. Renewals that use ACME Renewal Information skip every issuance limit. A renewal that only repeats the same names still counts against the five-certificate exact-set limit. Test against staging, and do not put staging roots in a normal trust store ([`acme`](../practices/acme.md)).
 
 ## Notes
 

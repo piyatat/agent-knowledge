@@ -10,7 +10,7 @@ when_to_use: A Customer.io trial or new Essentials account dropped mail, or an a
 
 ## Summary
 
-Customer.io (`customer-io`) reviews a new account before any outbound message goes out, caps a trial at 5,000 messages, and starts Essentials email at 500 a day. MCP `write` edits drafts. Publishing or sending needs `write:live` and, for items already in use, an admin toggle that is off by default. The US and EU MCP hosts are not interchangeable for every client.
+Customer.io ([`customer-io`](../practices/customer-io.md)) reviews a new account before any outbound message goes out, caps a trial at 5,000 messages, and starts Essentials email at 500 a day. MCP `write` edits drafts. Publishing or sending needs `write:live` and, for items already in use, an admin toggle that is off by default. The US and EU MCP hosts are not interchangeable for every client.
 
 ## Notes
 

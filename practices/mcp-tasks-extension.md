@@ -9,7 +9,7 @@ when_to_use: MCP tools that run minutes-to-hours (CI, batch, human approval) and
 
 ## Summary
 
-The `io.modelcontextprotocol/tasks` extension (SEP-2663, `ext-tasks`) lets a server answer `tools/call` with a durable **task handle** instead of a blocking result. The client polls `tasks/get`, supplies mid-flight input via `tasks/update`, and may request `tasks/cancel`. Task creation is **server-directed**; never return a task to a client that did not advertise the extension. **SEP-3392** classifies Tasks as **Beta** — breaking changes under the same id are still allowed (`mcp-extension-lifecycle`).
+The `io.modelcontextprotocol/tasks` extension (SEP-2663, `ext-tasks`) lets a server answer `tools/call` with a durable **task handle** instead of a blocking result. The client polls `tasks/get`, supplies mid-flight input via `tasks/update`, and may request `tasks/cancel`. Task creation is **server-directed**; never return a task to a client that did not advertise the extension. **SEP-3392** classifies Tasks as **Beta** — breaking changes under the same id are still allowed ([`mcp-extension-lifecycle`](../practices/mcp-extension-lifecycle.md)).
 
 ## Notes
 

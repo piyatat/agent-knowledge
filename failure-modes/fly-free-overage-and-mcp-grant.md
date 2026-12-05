@@ -10,7 +10,7 @@ when_to_use: Fly usage crossed the free allowance, a stopped Machine still costs
 
 ## Summary
 
-Fly.io (`fly-io`) Free usage above $5 moves the personal organization to Pay As You Go and bills that whole month from the first cent. Stopped Machines and detached volumes still cost money. Fly MCP will not invent a missing scope, and a retried `create_machine` can start a second billable Machine.
+Fly.io ([`fly-io`](../practices/fly-io.md)) Free usage above $5 moves the personal organization to Pay As You Go and bills that whole month from the first cent. Stopped Machines and detached volumes still cost money. Fly MCP will not invent a missing scope, and a retried `create_machine` can start a second billable Machine.
 
 ## Notes
 

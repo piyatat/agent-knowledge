@@ -10,7 +10,7 @@ when_to_use: A webhook signature check fails on a body that parsed as JSON, or a
 
 ## Summary
 
-Standard Webhooks (`standard-webhooks`) signs the raw request body, the message id, and the attempt timestamp. Parsing JSON and writing it back out changes bytes, so the signature no longer matches. `webhook-id` stays the same across retries. `webhook-timestamp` does not. `v2a` also signs an endpoint id that is not in the request.
+Standard Webhooks ([`standard-webhooks`](../practices/standard-webhooks.md)) signs the raw request body, the message id, and the attempt timestamp. Parsing JSON and writing it back out changes bytes, so the signature no longer matches. `webhook-id` stays the same across retries. `webhook-timestamp` does not. `v2a` also signs an endpoint id that is not in the request.
 
 ## Notes
 
@@ -18,7 +18,7 @@ Standard Webhooks (`standard-webhooks`) signs the raw request body, the message 
 - **Asymmetric endpoint id.** `v2a` signs `endpoint_id.msg_id.timestamp.payload`. The producer gave you the endpoint id with the public key. Using an id from a header or from the payload lets a webhook signed for another endpoint verify. `v1a` is deprecated. It signed the content without an endpoint id and expected a unique key pair per endpoint. Producers should send `v2a`.
 - **Replay and duplicates.** Reject a `webhook-timestamp` outside the tolerance you chose. The spec requires a tolerance and does not name the number of seconds. The id is the idempotency key: store it and skip a repeat. The attempt timestamp changes on every retry, so it is the wrong dedupe key, and it is not the event time inside the payload.
 - **Status codes.** Return `2xx` only after you have accepted the event. A redirect (`3xx`) is a failure, not a successful handoff. `410` tells a compliant producer to disable the endpoint. Do not trust a public key that arrived in the same request as the signature.
-- **Svix aliases.** Svix (`svix`) sends `svix-id`, `svix-timestamp`, and `svix-signature` as branded names for the same three headers. A Standard Webhooks library accepts either set. Svix does not insert `type` into the payload, so a verifier that expects the spec’s recommended shape still has to use the raw bytes the sender actually signed.
+- **Svix aliases.** Svix ([`svix`](../practices/svix.md)) sends `svix-id`, `svix-timestamp`, and `svix-signature` as branded names for the same three headers. A Standard Webhooks library accepts either set. Svix does not insert `type` into the payload, so a verifier that expects the spec’s recommended shape still has to use the raw bytes the sender actually signed.
 
 ## Sources
 

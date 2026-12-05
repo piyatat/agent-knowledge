@@ -9,7 +9,7 @@ when_to_use: Returning RFC 6750 insufficient_scope from an MCP tool/resource/pro
 
 ## Summary
 
-**Request-time scope challenges** let an MCP server reject a call **before** the handler (or SSE stream) runs, with HTTP **403** `insufficient_scope` and the **exact** scopes that operation needs. TypeScript SDK **2.1.0** (2026-09-23) adds per-primitive `scopeChallenge` plus `requireScopes(...)`. This is the step-up flow already described in MCP auth — now as SDK preflight, not ad-hoc checks inside tools. Complementary to DPoP (`mcp-dpop-extension`); not a replacement for audience-bound OAuth (`mcp-oauth-scopes`).
+**Request-time scope challenges** let an MCP server reject a call **before** the handler (or SSE stream) runs, with HTTP **403** `insufficient_scope` and the **exact** scopes that operation needs. TypeScript SDK **2.1.0** (2026-09-23) adds per-primitive `scopeChallenge` plus `requireScopes(...)`. This is the step-up flow already described in MCP auth — now as SDK preflight, not ad-hoc checks inside tools. Complementary to DPoP ([`mcp-dpop-extension`](../practices/mcp-dpop-extension.md)); not a replacement for audience-bound OAuth ([`mcp-oauth-scopes`](../practices/mcp-oauth-scopes.md)).
 
 ## Notes
 

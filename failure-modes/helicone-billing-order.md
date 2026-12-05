@@ -10,7 +10,7 @@ when_to_use: A Helicone gateway request is billed to the wrong account, or a 429
 
 ## Summary
 
-Helicone's provider-routing page and its error-handling page describe the opposite order for credits versus your own provider keys. A **429** from the gateway can mean the Helicone wallet is empty, and a retry will not create capacity. Treat either page as incomplete until a live request shows which account was charged (`helicone`).
+Helicone's provider-routing page and its error-handling page describe the opposite order for credits versus your own provider keys. A **429** from the gateway can mean the Helicone wallet is empty, and a retry will not create capacity. Treat either page as incomplete until a live request shows which account was charged ([`helicone`](../practices/helicone.md)).
 
 ## Notes
 

@@ -10,7 +10,7 @@ when_to_use: A Groq sample or old model id returns an error, or two Groq docs di
 
 ## Summary
 
-Groq's own quickstart still calls `llama-3.3-70b-versatile`. That id, and several others the deprecation page once recommended as replacements, are shut down for free and developer accounts. The models page and the rate-limits page also publish different developer limits for the same id. Read the account Limits page and `GET /openai/v1/models` before pinning an id (`groq-cloud`).
+Groq's own quickstart still calls `llama-3.3-70b-versatile`. That id, and several others the deprecation page once recommended as replacements, are shut down for free and developer accounts. The models page and the rate-limits page also publish different developer limits for the same id. Read the account Limits page and `GET /openai/v1/models` before pinning an id ([`groq-cloud`](../practices/groq-cloud.md)).
 
 ## Notes
 

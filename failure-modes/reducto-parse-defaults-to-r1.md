@@ -10,7 +10,7 @@ when_to_use: A Reducto Parse call changes model on 7 December 2026, or r-1 ignor
 
 ## Summary
 
-On the Reducto (`reducto`) V3 Parse API, a request that omits `settings.model` uses the legacy pipeline until 2026-12-07 and r-1 after that date. r-1 ignores several legacy OCR and agentic settings, rejects others, and bills a different page rate. A V2 request does not follow this switch: V2 always stays on legacy.
+On the Reducto ([`reducto`](../practices/reducto.md)) V3 Parse API, a request that omits `settings.model` uses the legacy pipeline until 2026-12-07 and r-1 after that date. r-1 ignores several legacy OCR and agentic settings, rejects others, and bills a different page rate. A V2 request does not follow this switch: V2 always stays on legacy.
 
 ## Notes
 

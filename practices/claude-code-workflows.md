@@ -9,7 +9,7 @@ when_to_use: Running /deep-research or a saved .claude/workflows script, or choo
 
 ## Summary
 
-A Claude Code **dynamic workflow** is a JavaScript script the runtime executes **outside** the conversation. Claude writes it; `agent()` / `pipeline()` / `parallel()` spawn subagents; intermediate results stay in script variables. Use when one chat cannot coordinate dozens-to-hundreds of workers, or when the orchestration itself must be rerunnable. Not a subagent (`.claude/agents`, `claude-code-subagents`), not an experimental agent team (`claude-code-agent-teams`), and not Cursor `/goal`.
+A Claude Code **dynamic workflow** is a JavaScript script the runtime executes **outside** the conversation. Claude writes it; `agent()` / `pipeline()` / `parallel()` spawn subagents; intermediate results stay in script variables. Use when one chat cannot coordinate dozens-to-hundreds of workers, or when the orchestration itself must be rerunnable. Not a subagent (`.claude/agents`, [`claude-code-subagents`](../practices/claude-code-subagents.md)), not an experimental agent team ([`claude-code-agent-teams`](../practices/claude-code-agent-teams.md)), and not Cursor `/goal`.
 
 ## Notes
 

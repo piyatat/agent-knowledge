@@ -10,7 +10,7 @@ when_to_use: An xAI Responses follow-up lost its thread after 30 days, or store:
 
 ## Summary
 
-The xAI Responses API (`xai-api`) stores the prompt, reasoning, and model output on xAI’s servers by default so a later call can continue from the response id. That copy lasts 30 days. Turning storage off, or enabling Zero Data Retention for the team, removes the features that depend on it.
+The xAI Responses API ([`xai-api`](../practices/xai-api.md)) stores the prompt, reasoning, and model output on xAI’s servers by default so a later call can continue from the response id. That copy lasts 30 days. Turning storage off, or enabling Zero Data Retention for the team, removes the features that depend on it.
 
 ## Notes
 

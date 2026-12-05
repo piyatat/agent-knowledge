@@ -10,7 +10,7 @@ when_to_use: A Pipecat Cloud deploy billed overnight with no calls, or a session
 
 ## Summary
 
-Pipecat Cloud bills reserved minutes for warm instances and active minutes from `/start` until the pipeline shuts down. The quickstart deploy file sets `min_agents = 1`, and one warm instance accrues 1,440 reserved minutes a day with zero calls. A pool at its cap returns HTTP 429. A cold start that is not ready in about two minutes drops the session (`pipecat`).
+Pipecat Cloud bills reserved minutes for warm instances and active minutes from `/start` until the pipeline shuts down. The quickstart deploy file sets `min_agents = 1`, and one warm instance accrues 1,440 reserved minutes a day with zero calls. A pool at its cap returns HTTP 429. A cold start that is not ready in about two minutes drops the session ([`pipecat`](../practices/pipecat.md)).
 
 ## Notes
 

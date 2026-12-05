@@ -9,7 +9,7 @@ when_to_use: Returning mixed media from tools/call or choosing resource_link vs 
 
 ## Summary
 
-Unstructured MCP tool results live in **`content[]`**. Mix **text**, **image**, **audio**, **resource_link**, and embedded **resource** blocks. Typed JSON for programs belongs in `structuredContent` (`mcp-output-schema`). Cursor attaches returned images to chat when the model can see them.
+Unstructured MCP tool results live in **`content[]`**. Mix **text**, **image**, **audio**, **resource_link**, and embedded **resource** blocks. Typed JSON for programs belongs in `structuredContent` ([`mcp-output-schema`](../practices/mcp-output-schema.md)). Cursor attaches returned images to chat when the model can see them.
 
 ## Notes
 

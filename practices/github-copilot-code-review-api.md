@@ -9,7 +9,7 @@ when_to_use: Reading or updating Copilot code-review enablement, effort, runner,
 
 ## Summary
 
-As of **2026-11-06** you can **manage Copilot code review settings** through REST and GraphQL, from **enterprise policy** down to a **repository**, and **identify Copilot’s reviews/comments** (effort, skills, MCP, custom instructions) on the review objects. This is not how to **request** a review (`github-copilot-code-review`) and not usage-metrics addressed rate (`github-copilot-usage-metrics-review`). Plans: Pro / Pro+ / Max / Business / Enterprise.
+As of **2026-11-06** you can **manage Copilot code review settings** through REST and GraphQL, from **enterprise policy** down to a **repository**, and **identify Copilot’s reviews/comments** (effort, skills, MCP, custom instructions) on the review objects. This is not how to **request** a review ([`github-copilot-code-review`](../practices/github-copilot-code-review.md)) and not usage-metrics addressed rate ([`github-copilot-usage-metrics-review`](../practices/github-copilot-usage-metrics-review.md)). Plans: Pro / Pro+ / Max / Business / Enterprise.
 
 ## Notes
 
@@ -18,7 +18,7 @@ As of **2026-11-06** you can **manage Copilot code review settings** through RES
 - **Repository:** review effort (`INHERIT` clears to org/enterprise/GitHub default), whether reviews use **custom instructions** and **MCP tools**, and a **severity filter** (`NO_FILTER` / `LOW` / `LOW_AND_MEDIUM`) via `updateRepositoryCopilotCodeReviewSettings`. These tune reviews; they do **not** enable the product. Responses list `availableReviewEfforts` in display order. REST effort levels match the web UI.
 - **Not in the API:** maximum review effort, billing (“member vs organization” AI credits), and approval-counts-toward-merge. Keep those on the web settings pages.
 - **Auth:** changelog — enterprise and organization settings endpoints (including org runner) **do not** support GitHub Apps or fine-grained PATs. Repository settings endpoints do, with `Administration: read` / `write`. Classic PATs need repository administrator access.
-- Review **objects** now expose explicit attribution, the effort used when known, and which skills / MCP servers / custom instructions Copilot reported as sources for a comment. Pair with `github-copilot-skills` / `github-copilot-mcp` — treat those sources as untrusted (`prompt-injection-agent-defense`).
+- Review **objects** now expose explicit attribution, the effort used when known, and which skills / MCP servers / custom instructions Copilot reported as sources for a comment. Pair with [`github-copilot-skills`](../practices/github-copilot-skills.md) / [`github-copilot-mcp`](../practices/github-copilot-mcp.md) — treat those sources as untrusted ([`prompt-injection-agent-defense`](../failure-modes/prompt-injection-agent-defense.md)).
 
 ## Sources
 

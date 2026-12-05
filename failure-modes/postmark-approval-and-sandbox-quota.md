@@ -10,7 +10,7 @@ when_to_use: Postmark refused a recipient, a test send used the monthly allowanc
 
 ## Summary
 
-A new Postmark (`postmark`) account can send only to domains it has verified until a person approves it. Sandbox servers look delivered and still count toward the monthly email allowance, including the free plan’s hard stop at 100. The bulk broadcast API is a second approval, and creating a server without a type creates a live server.
+A new Postmark ([`postmark`](../practices/postmark.md)) account can send only to domains it has verified until a person approves it. Sandbox servers look delivered and still count toward the monthly email allowance, including the free plan’s hard stop at 100. The bulk broadcast API is a second approval, and creating a server without a type creates a live server.
 
 ## Notes
 

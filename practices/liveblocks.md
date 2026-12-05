@@ -10,7 +10,7 @@ when_to_use: Adding shared rooms, comments, or presence so people and agents edi
 
 ## Summary
 
-**Liveblocks** hosts the realtime layer for a shared room: document sync, comments, notifications, and file storage. A minute is billed only when at least two people or agents are in the room. Free is $0 with a hard cap on each meter and a “Powered by Liveblocks” badge. Pro is $30 a month with $30 of credits, then the same metered rates. A secret-key MCP server can create and delete rooms. Use Liveblocks when the product is concurrent editing. Use Convex (`convex`) when functions and data should live in one hosted backend instead of a collaboration room.
+**Liveblocks** hosts the realtime layer for a shared room: document sync, comments, notifications, and file storage. A minute is billed only when at least two people or agents are in the room. Free is $0 with a hard cap on each meter and a “Powered by Liveblocks” badge. Pro is $30 a month with $30 of credits, then the same metered rates. A secret-key MCP server can create and delete rooms. Use Liveblocks when the product is concurrent editing. Use Convex ([`convex`](../practices/convex.md)) when functions and data should live in one hosted backend instead of a collaboration room.
 
 ## Notes
 

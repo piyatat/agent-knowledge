@@ -10,7 +10,7 @@ when_to_use: A Netlify URL says Site not available, a deploy is refused, or MCP 
 
 ## Summary
 
-Netlify (`netlify`) spends one credit balance for every project on the team. When it hits zero, every project pauses, including ones the agent did not touch. Free cannot buy more credits. A personal access token or OAuth grant is the user who approved it, and a password reset invalidates the ones created earlier.
+Netlify ([`netlify`](../practices/netlify.md)) spends one credit balance for every project on the team. When it hits zero, every project pauses, including ones the agent did not touch. Free cannot buy more credits. A personal access token or OAuth grant is the user who approved it, and a password reset invalidates the ones created earlier.
 
 ## Notes
 

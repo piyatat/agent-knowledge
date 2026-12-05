@@ -9,7 +9,7 @@ when_to_use: Dispatching or monitoring background Claude Code sessions with clau
 
 ## Summary
 
-**Agent view** (`claude agents`) is a research-preview terminal table for **full background sessions** you dispatch and leave. Each row is an independent conversation with its own quota, not a subagent or teammate. A supervisor keeps sessions running after you close the UI. Contrast: `/agents` in a chat lists **subagents** (`claude-code-subagents`); `/workflows` lists dynamic workflow runs (`claude-code-workflows`); agent teams are a lead + mailbox (`claude-code-agent-teams`).
+**Agent view** (`claude agents`) is a research-preview terminal table for **full background sessions** you dispatch and leave. Each row is an independent conversation with its own quota, not a subagent or teammate. A supervisor keeps sessions running after you close the UI. Contrast: `/agents` in a chat lists **subagents** ([`claude-code-subagents`](../practices/claude-code-subagents.md)); `/workflows` lists dynamic workflow runs ([`claude-code-workflows`](../practices/claude-code-workflows.md)); agent teams are a lead + mailbox ([`claude-code-agent-teams`](../practices/claude-code-agent-teams.md)).
 
 ## Notes
 

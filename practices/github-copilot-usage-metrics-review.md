@@ -9,7 +9,7 @@ when_to_use: Reading copilot_code_review on repos-1-day usage-metrics rows, or c
 
 ## Summary
 
-Copilot **usage metrics** (2026-11-05) add a **`copilot_code_review`** object on every enterprise and organization **`repos-1-day`** row: how many Copilot review comments developers **acted on**, and how many Copilot-reviewed PRs merged with **no later human change request**. This is the API/NDJSON surface, not the impact-dashboard industry widget (`github-copilot-impact-industry`) and not how to **run** reviews (`github-copilot-code-review`). Policy **Copilot usage metrics** must be on.
+Copilot **usage metrics** (2026-11-05) add a **`copilot_code_review`** object on every enterprise and organization **`repos-1-day`** row: how many Copilot review comments developers **acted on**, and how many Copilot-reviewed PRs merged with **no later human change request**. This is the API/NDJSON surface, not the impact-dashboard industry widget ([`github-copilot-impact-industry`](../practices/github-copilot-impact-industry.md)) and not how to **run** reviews ([`github-copilot-code-review`](../practices/github-copilot-code-review.md)). Policy **Copilot usage metrics** must be on.
 
 ## Notes
 

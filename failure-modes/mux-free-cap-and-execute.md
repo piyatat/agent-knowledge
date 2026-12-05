@@ -10,7 +10,7 @@ when_to_use: A Mux upload failed on a free account, a list showed 10 assets, or 
 
 ## Summary
 
-Mux (`mux`) Free, as documented in the free-plan changelog and post, stores 10 on-demand assets. The first page of a list is also 10 records, which is the page size. Hosted MCP `execute` can change whatever the token allows, in the one environment chosen at sign-in. A read-only token is the limit. The tool is not.
+Mux ([`mux`](../practices/mux.md)) Free, as documented in the free-plan changelog and post, stores 10 on-demand assets. The first page of a list is also 10 records, which is the page size. Hosted MCP `execute` can change whatever the token allows, in the one environment chosen at sign-in. A read-only token is the limit. The tool is not.
 
 ## Notes
 

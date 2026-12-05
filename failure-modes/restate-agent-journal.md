@@ -10,7 +10,7 @@ when_to_use: A Restate agent double-called a tool, sent a suspension error to th
 
 ## Summary
 
-Restate replays a handler from its journal. Completed `ctx.run` steps return the recorded result. Tool calls that finish in a different order, a streamed model response inside a step, or an agent SDK that catches Restate's suspension error and feeds it to the model make that replay diverge. Each step also spends a Cloud action (`restate`).
+Restate replays a handler from its journal. Completed `ctx.run` steps return the recorded result. Tool calls that finish in a different order, a streamed model response inside a step, or an agent SDK that catches Restate's suspension error and feeds it to the model make that replay diverge. Each step also spends a Cloud action ([`restate`](../practices/restate.md)).
 
 ## Notes
 
