@@ -1,0 +1,170 @@
+{
+  "description": "Controlled category list for tool, service and protocol entries. Every such entry in manifest.json must set `category` to one slug below. Pick where an agent would look when choosing; product family (Cursor, Claude, Copilot) is not a category.",
+  "categories": [
+    {
+      "slug": "coding-agents",
+      "title": "Coding agents (CLI, desktop, IDE)",
+      "description": "Agents a developer runs to write code: terminal agents, desktop apps and agent-first editors."
+    },
+    {
+      "slug": "ide-integrations",
+      "title": "IDE integrations for coding agents",
+      "description": "Running a coding agent inside JetBrains, VS Code, Visual Studio, Xcode, Eclipse or Zed, and IDE-side agent registries."
+    },
+    {
+      "slug": "cloud-coding-agents",
+      "title": "Cloud coding agents and triggers",
+      "description": "Hosted coding agents and the ways to start them from GitHub, Slack, Jira, Linear, incidents or schedules."
+    },
+    {
+      "slug": "code-review",
+      "title": "Code review and code security",
+      "description": "Pull-request review bots, AI code scanning, secret detection and autofix."
+    },
+    {
+      "slug": "agent-frameworks",
+      "title": "Agent frameworks and SDKs",
+      "description": "Libraries for building your own agent loop, tools, graphs or multi-agent flows."
+    },
+    {
+      "slug": "agent-hosting",
+      "title": "Agent hosting runtimes",
+      "description": "Managed platforms that run agents you built (sessions, deploys, gateways for agents)."
+    },
+    {
+      "slug": "agent-skills",
+      "title": "Skills, plugins and packages",
+      "description": "Packaging and distributing skills, plugins, extensions and agent dependencies."
+    },
+    {
+      "slug": "sandboxes",
+      "title": "Sandboxes and isolated compute",
+      "description": "VMs and containers for running untrusted or agent-written code."
+    },
+    {
+      "slug": "browser-automation",
+      "title": "Browser automation for agents",
+      "description": "Hosted or local browsers and browser-control tools/MCP for agents."
+    },
+    {
+      "slug": "mcp-tooling",
+      "title": "MCP building, testing and gateways",
+      "description": "SDKs, inspectors, registries, gateways and tool platforms for MCP servers."
+    },
+    {
+      "slug": "agent-protocols",
+      "title": "Agent protocols and formats",
+      "description": "Open specs for agent wiring: MCP, A2A, ACP, AHP, AGENTS.md, skills, llms.txt, UI protocols."
+    },
+    {
+      "slug": "web-standards",
+      "title": "Web and API standards",
+      "description": "General internet standards agents build on: OAuth, OpenAPI, webhooks, events, telemetry, TLS."
+    },
+    {
+      "slug": "models-inference",
+      "title": "Models and inference APIs",
+      "description": "Model providers, inference hosts, local model servers and routing across them."
+    },
+    {
+      "slug": "model-gateways",
+      "title": "Model gateways and proxies",
+      "description": "Proxies in front of model APIs for keys, routing, caching, logs and guardrails."
+    },
+    {
+      "slug": "llm-observability-evals",
+      "title": "LLM tracing and evals",
+      "description": "Tracing, scoring, evals and red-teaming for LLM apps and agents."
+    },
+    {
+      "slug": "app-observability",
+      "title": "Application monitoring",
+      "description": "Errors, logs, metrics, traces, uptime and incident tooling for the app itself."
+    },
+    {
+      "slug": "workflows-queues",
+      "title": "Durable workflows and queues",
+      "description": "Durable execution, schedulers, queues, streams and event buses."
+    },
+    {
+      "slug": "vector-retrieval",
+      "title": "Vector databases and retrieval",
+      "description": "Vector stores, embeddings and rerank APIs for retrieval."
+    },
+    {
+      "slug": "app-search",
+      "title": "Search engines and code search",
+      "description": "Hosted full-text/catalog search and code search."
+    },
+    {
+      "slug": "web-data",
+      "title": "Web search, scraping and docs context",
+      "description": "APIs that give agents live web results, page content or current library docs."
+    },
+    {
+      "slug": "documents",
+      "title": "Document parsing and OCR",
+      "description": "Turning PDFs, scans and office files into text or structured data."
+    },
+    {
+      "slug": "agent-memory",
+      "title": "Agent memory",
+      "description": "Long-term memory stores and context graphs for agents."
+    },
+    {
+      "slug": "voice-realtime",
+      "title": "Voice, speech and realtime",
+      "description": "Speech-to-text, text-to-speech, voice agents, realtime rooms and pub/sub."
+    },
+    {
+      "slug": "databases",
+      "title": "Databases and backends",
+      "description": "Operational databases, backend-as-a-service and caches."
+    },
+    {
+      "slug": "data-warehouses",
+      "title": "Analytics warehouses and data pipelines",
+      "description": "Columnar analytics, warehouses and ETL/sync."
+    },
+    {
+      "slug": "storage-media",
+      "title": "Object storage and media",
+      "description": "Object storage, image and video processing and delivery."
+    },
+    {
+      "slug": "hosting",
+      "title": "App hosting and compute",
+      "description": "Deploying web apps, containers and functions; forges that host code."
+    },
+    {
+      "slug": "auth-identity",
+      "title": "Auth, identity and authorization",
+      "description": "Sign-in, SSO, user management, API keys and permission engines."
+    },
+    {
+      "slug": "secrets-security",
+      "title": "Secrets and supply-chain security",
+      "description": "Secret managers, dependency firewalls and scanners for agent setups."
+    },
+    {
+      "slug": "payments-billing",
+      "title": "Payments, billing and agent commerce",
+      "description": "Payments, merchant of record, usage billing and agent payment protocols."
+    },
+    {
+      "slug": "messaging",
+      "title": "Email, SMS, notifications and webhooks",
+      "description": "Sending messages to people and delivering or receiving webhooks."
+    },
+    {
+      "slug": "product-analytics",
+      "title": "Product analytics and feature flags",
+      "description": "Analytics, experiments and feature flags."
+    },
+    {
+      "slug": "saas-integrations",
+      "title": "SaaS apps and their agent connectors",
+      "description": "Business apps (CRM, support, issues, docs, design, CMS) mainly reached through their MCP or API."
+    }
+  ]
+}
