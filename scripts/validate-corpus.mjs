@@ -36,9 +36,12 @@ const KINDS = new Set(["knowledge", "tool", "service", "protocol"]);
 const LINK_KEYS = new Set(["get", "docs", "home"]);
 const DIRECTORY_KINDS = new Set(["tool", "service", "protocol"]);
 const categoriesPath = join(root, "categories.json");
-const CATEGORIES = existsSync(categoriesPath)
-  ? new Set(JSON.parse(readFileSync(categoriesPath, "utf8")).categories.map((c) => c.slug))
-  : new Set();
+const SLUG = /^[a-z0-9]+(-[a-z0-9]+)*$/;
+const STATUSES = new Set(["active", "draft", "deprecated"]);
+const categorySlugs = existsSync(categoriesPath)
+  ? JSON.parse(readFileSync(categoriesPath, "utf8")).categories.map((c) => c.slug)
+  : [];
+const CATEGORIES = new Set(categorySlugs);
 
 const HIDDEN_UNICODE = /[\u{E0000}-\u{E007F}\u202A-\u202E\u2066-\u2069\u200B-\u200D\u2060\uFEFF]/u;
 const INJECTION =
@@ -170,6 +173,10 @@ const manifest = JSON.parse(readFileSync(manifestPath, "utf8"));
 const entries = manifest.entries ?? [];
 
 const seenIds = new Map();
+if (CATEGORIES.size !== categorySlugs.length) fail("categories.json has duplicate slugs");
+for (const slug of categorySlugs) {
+  if (!SLUG.test(slug)) fail(`categories.json slug "${slug}" must be lowercase kebab-case`);
+}
 const packageInstallNotes = [];
 const missingGet = [];
 const staleEntries = [];
@@ -189,6 +196,9 @@ for (const entry of entries) {
   if (!entry.path) {
     fail(`Manifest entry ${entry.id} missing path`);
     continue;
+  }
+  if (!/^(practices|failure-modes|glossary|runbooks|decisions)\/[a-z0-9-]+\.md$/.test(entry.path)) {
+    fail(`Manifest entry ${entry.id}: path "${entry.path}" must be <folder>/<kebab-case>.md`);
   }
   if (manifestPaths.has(entry.path)) {
     fail(`Duplicate path in manifest: ${entry.path}`);
@@ -217,10 +227,14 @@ for (const entry of entries) {
   } else if ("category" in entry) {
     fail(`Manifest entry ${entry.id}: category is only for tool, service and protocol entries`);
   }
+  if (!SLUG.test(entry.id)) fail(`Manifest entry id "${entry.id}" must be lowercase kebab-case`);
+  if ("status" in entry && !STATUSES.has(entry.status)) {
+    fail(`Manifest entry ${entry.id}: status must be one of ${[...STATUSES].join(", ")} (got "${entry.status}")`);
+  }
   const whenToUse = entry.when_to_use ?? "";
-  if (!whenToUse) {
+  if (typeof whenToUse !== "string" || !whenToUse.trim()) {
     fail(`Manifest entry ${entry.id} missing when_to_use`);
-  } else if (/https?:|`/.test(whenToUse) || whenToUse.length > 220) {
+  } else if (/https?:|`|[\r\n]/.test(whenToUse) || whenToUse.length > 220) {
     fail(`Manifest entry ${entry.id}: when_to_use must be one plain line (no URLs or backticks, max 220 chars)`);
   }
   for (const field of ["title", "when_to_use"]) {
