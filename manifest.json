@@ -3412,7 +3412,7 @@
         "supply-chain"
       ],
       "status": "active",
-      "updated": "2026-12-04",
+      "updated": "2026-12-05",
       "when_to_use": "Packaging or installing Claude Code skills/hooks/MCP/LSP/mods as a plugin, or pinning engines[\"claude-code\"] in plugin.json",
       "links": {
         "get": "https://code.claude.com/docs/en/plugins/install",
@@ -3431,7 +3431,8 @@
         "claude-code-mods",
         "claude-code-monitor",
         "claude-plugin-marketplace-autoupdate",
-        "claude-code-336-org-url-and-cloud-hook"
+        "claude-code-336-org-url-and-cloud-hook",
+        "claude-code-337-background-skill-and-unchecked-exit"
       ]
     },
     {
@@ -3877,7 +3878,7 @@
         "safety"
       ],
       "status": "active",
-      "updated": "2026-12-04",
+      "updated": "2026-12-05",
       "when_to_use": "Authoring .claude/settings.json hooks, including MCP elicitation gates, or choosing command/http/prompt hooks instead of CLAUDE.md advice",
       "links": {
         "get": "https://code.claude.com/docs/en/setup",
@@ -3895,7 +3896,8 @@
         "claude-agent-sdk",
         "claude-code-mode-hook-fail-open",
         "claude-code-332-model-alias",
-        "claude-code-336-org-url-and-cloud-hook"
+        "claude-code-336-org-url-and-cloud-hook",
+        "claude-code-337-background-skill-and-unchecked-exit"
       ]
     },
     {
@@ -3975,7 +3977,7 @@
         "auth"
       ],
       "status": "active",
-      "updated": "2026-12-04",
+      "updated": "2026-12-05",
       "when_to_use": "Adding HTTP/stdio MCP to Claude Code, or debugging .mcp.json approvals vs Cursor mcp.json",
       "related": [
         "cursor-mcp-json",
@@ -3987,7 +3989,9 @@
         "mcp-stateless-core",
         "mcp-tasks-extension",
         "claude-code-gateway",
-        "claude-code-336-org-url-and-cloud-hook"
+        "claude-code-336-org-url-and-cloud-hook",
+        "claude-code-337-background-skill-and-unchecked-exit",
+        "oauth-2-1"
       ]
     },
     {
@@ -4211,14 +4215,20 @@
         "orchestration"
       ],
       "status": "active",
-      "updated": "2026-09-16",
+      "updated": "2026-12-05",
       "when_to_use": "Scripting Claude Code in CI, or choosing --bare vs --permission-prompts none",
+      "links": {
+        "get": "https://code.claude.com/docs/en/setup",
+        "docs": "https://code.claude.com/docs/en/headless",
+        "home": "https://claude.com/product/claude-code"
+      },
       "related": [
         "claude-agent-sdk",
         "cursor-cli-headless",
         "claude-code-mcp",
         "claude-code-github-action",
-        "claude-code-permissions"
+        "claude-code-permissions",
+        "claude-code-337-background-skill-and-unchecked-exit"
       ]
     },
     {
@@ -4803,7 +4813,7 @@
         "tokens"
       ],
       "status": "active",
-      "updated": "2026-11-25",
+      "updated": "2026-12-05",
       "when_to_use": "Authoring .claude/skills SKILL.md, migrating .claude/commands into skills, or using a skill an MCP server publishes",
       "related": [
         "claude-code-plugins",
@@ -4811,7 +4821,8 @@
         "agent-skills-open-standard",
         "openai-codex-skills",
         "skills-invocation-modes",
-        "claude-code-332-model-alias"
+        "claude-code-332-model-alias",
+        "claude-code-337-background-skill-and-unchecked-exit"
       ]
     },
     {
@@ -14803,14 +14814,14 @@
       "tags": ["clerk", "auth", "mcp", "users"],
       "kind": "service",
       "status": "active",
-      "updated": "2026-11-24",
+      "updated": "2026-12-05",
       "when_to_use": "Adding sign-up, sessions, and organizations to an app, or letting an agent manage a Clerk workspace",
       "links": {
         "get": "https://dashboard.clerk.com/sign-up",
         "docs": "https://clerk.com/docs/guides/ai/mcp/clerk-mcp-server",
         "home": "https://clerk.com/"
       },
-      "related": ["clerk-mcp-workspace-and-secret", "supabase", "composio", "neon", "workos", "better-auth", "auth0", "stytch"]
+      "related": ["clerk-mcp-workspace-and-secret", "supabase", "composio", "neon", "workos", "better-auth", "auth0", "stytch", "oauth-2-1"]
     },
     {
       "id": "clerk-mcp-workspace-and-secret",
@@ -15262,14 +15273,14 @@
       "tags": ["cloudflare", "r2", "storage", "s3"],
       "kind": "service",
       "status": "active",
-      "updated": "2026-12-04",
+      "updated": "2026-12-05",
       "when_to_use": "Storing agent artifacts, uploads, or public files in object storage without an egress fee",
       "links": {
         "get": "https://dash.cloudflare.com/sign-up",
         "docs": "https://developers.cloudflare.com/r2/",
         "home": "https://www.cloudflare.com/products/r2/"
       },
-      "related": ["cloudflare-r2-ia-and-class-a", "cloudflare-agents", "cloudflare-workflows", "supabase", "fly-io", "cloudinary", "amazon-s3"]
+      "related": ["cloudflare-r2-ia-and-class-a", "cloudflare-agents", "cloudflare-workflows", "supabase", "fly-io", "cloudinary", "amazon-s3", "google-cloud-storage"]
     },
     {
       "id": "cloudflare-r2-ia-and-class-a",
@@ -15942,14 +15953,14 @@
       "tags": ["auth0", "auth", "mcp", "users"],
       "kind": "service",
       "status": "active",
-      "updated": "2026-11-25",
+      "updated": "2026-12-05",
       "when_to_use": "Adding Auth0 sign-in to an app, or letting an agent change that tenant through the Auth0 MCP server",
       "links": {
         "get": "https://auth0.com/signup",
         "docs": "https://auth0.com/docs/get-started/auth0-mcp-server/getting-started-with-auth0-mcp-server",
         "home": "https://auth0.com/"
       },
-      "related": ["auth0-mcp-beta-and-rate-limit", "clerk", "workos", "better-auth", "auth0-fga"]
+      "related": ["auth0-mcp-beta-and-rate-limit", "clerk", "workos", "better-auth", "auth0-fga", "oauth-2-1"]
     },
     {
       "id": "auth0-mcp-beta-and-rate-limit",
@@ -17086,14 +17097,14 @@
       "tags": ["aws", "s3", "storage", "objects"],
       "kind": "service",
       "status": "active",
-      "updated": "2026-12-04",
+      "updated": "2026-12-05",
       "when_to_use": "Storing blobs in Amazon S3, or choosing S3 when the rest of the stack is already on AWS",
       "links": {
         "get": "https://signup.aws.amazon.com/billing/signup",
         "docs": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html",
         "home": "https://aws.amazon.com/s3/"
       },
-      "related": ["amazon-s3-list-and-public-block", "cloudflare-r2", "supabase", "cloudinary"]
+      "related": ["amazon-s3-list-and-public-block", "cloudflare-r2", "google-cloud-storage", "supabase", "cloudinary"]
     },
     {
       "id": "amazon-s3-list-and-public-block",
@@ -17188,14 +17199,14 @@
       "tags": ["aws", "sqs", "queues", "messaging"],
       "kind": "service",
       "status": "active",
-      "updated": "2026-12-04",
+      "updated": "2026-12-05",
       "when_to_use": "Decoupling AWS workers with a pull queue, or choosing SQS instead of an HTTP callback queue",
       "links": {
         "get": "https://signup.aws.amazon.com/billing/signup",
         "docs": "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/welcome.html",
         "home": "https://aws.amazon.com/sqs/"
       },
-      "related": ["amazon-sqs-request-and-redelivery", "qstash", "inngest", "trigger-dev", "svix", "google-cloud-pubsub"]
+      "related": ["amazon-sqs-request-and-redelivery", "qstash", "inngest", "trigger-dev", "svix", "google-cloud-pubsub", "confluent-cloud"]
     },
     {
       "id": "amazon-sqs-request-and-redelivery",
@@ -17296,14 +17307,14 @@
       "tags": ["gcp", "pubsub", "messaging", "mcp"],
       "kind": "service",
       "status": "active",
-      "updated": "2026-12-04",
+      "updated": "2026-12-05",
       "when_to_use": "Fanning messages out to Google Cloud workers, or letting an agent publish and manage Pub/Sub topics",
       "links": {
         "get": "https://console.cloud.google.com/freetrial",
         "docs": "https://docs.cloud.google.com/pubsub/docs/use-pubsub-mcp",
         "home": "https://cloud.google.com/pubsub"
       },
-      "related": ["pubsub-redelivery-and-mcp-publish", "amazon-sqs", "qstash", "google-bigquery", "cloudevents"]
+      "related": ["pubsub-redelivery-and-mcp-publish", "amazon-sqs", "qstash", "google-bigquery", "cloudevents", "confluent-cloud", "google-cloud-storage"]
     },
     {
       "id": "pubsub-redelivery-and-mcp-publish",
@@ -17341,6 +17352,97 @@
       "updated": "2026-12-04",
       "when_to_use": "An HTTP body parsed as a CloudEvent had no id or type, a duplicate was processed twice, or a large event was dropped",
       "related": ["cloudevents", "google-cloud-pubsub", "standard-webhooks"]
+    },
+    {
+      "id": "google-cloud-storage",
+      "path": "practices/google-cloud-storage.md",
+      "title": "Google Cloud Storage — objects, classes, and a remote MCP",
+      "tags": ["gcp", "storage", "objects", "mcp"],
+      "kind": "service",
+      "status": "active",
+      "updated": "2026-12-05",
+      "when_to_use": "Storing blobs in Google Cloud, or letting an agent read and write a Cloud Storage bucket",
+      "links": {
+        "get": "https://console.cloud.google.com/freetrial?redirectPath=/storage",
+        "docs": "https://docs.cloud.google.com/storage/docs/use-cloud-storage-mcp",
+        "home": "https://cloud.google.com/storage"
+      },
+      "related": ["gcs-list-soft-delete-and-mcp", "amazon-s3", "cloudflare-r2", "google-bigquery", "google-cloud-pubsub"]
+    },
+    {
+      "id": "gcs-list-soft-delete-and-mcp",
+      "path": "failure-modes/gcs-list-soft-delete-and-mcp.md",
+      "title": "A Cloud Storage list or soft delete billed, or MCP wrote or deleted an object",
+      "tags": ["gcp", "storage", "billing", "mcp"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-05",
+      "when_to_use": "A Cloud Storage bill grew after listings or deletes, Always Free did not cover the bucket, or an agent wrote or removed an object",
+      "related": ["google-cloud-storage", "amazon-s3", "cloudflare-r2"]
+    },
+    {
+      "id": "confluent-cloud",
+      "path": "practices/confluent-cloud.md",
+      "title": "Confluent Cloud — managed Kafka, a trial credit, and MCP",
+      "tags": ["confluent", "kafka", "streaming", "mcp"],
+      "kind": "service",
+      "status": "active",
+      "updated": "2026-12-05",
+      "when_to_use": "Streaming events on managed Kafka, or letting an agent inspect topics and change a connector or Flink statement",
+      "links": {
+        "get": "https://confluent.cloud/signup",
+        "docs": "https://docs.confluent.io/cloud/current/ai/ai-tools/managed-mcp-server.html",
+        "home": "https://www.confluent.io/confluent-cloud/"
+      },
+      "related": ["confluent-trial-suspend-and-mcp-write", "amazon-sqs", "google-cloud-pubsub", "cloudevents"]
+    },
+    {
+      "id": "confluent-trial-suspend-and-mcp-write",
+      "path": "failure-modes/confluent-trial-suspend-and-mcp-write.md",
+      "title": "A Confluent trial suspended the cluster, or MCP changed Flink or a connector",
+      "tags": ["confluent", "kafka", "billing", "mcp"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-05",
+      "when_to_use": "A Confluent Cloud organization stopped serving data after the trial, or an agent restarted a connector or deleted a Flink statement",
+      "related": ["confluent-cloud", "amazon-sqs", "google-cloud-pubsub"]
+    },
+    {
+      "id": "oauth-2-1",
+      "path": "practices/oauth-2-1.md",
+      "title": "OAuth 2.1 — PKCE, exact redirects, and no implicit grant",
+      "tags": ["oauth", "oidc", "auth", "pkce"],
+      "kind": "protocol",
+      "status": "active",
+      "updated": "2026-12-05",
+      "when_to_use": "Choosing an OAuth grant for an app or MCP client, or checking whether a token request still matches OAuth 2.1",
+      "links": {
+        "docs": "https://datatracker.ietf.org/doc/html/draft-ietf-oauth-v2-1/",
+        "home": "https://oauth.net/2.1/"
+      },
+      "related": ["oauth-21-pkce-and-query-token", "clerk", "auth0", "workos", "stytch", "better-auth"]
+    },
+    {
+      "id": "oauth-21-pkce-and-query-token",
+      "path": "failure-modes/oauth-21-pkce-and-query-token.md",
+      "title": "An OAuth 2.1 code grant failed PKCE, or a query token was ignored",
+      "tags": ["oauth", "oidc", "auth", "pkce"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-05",
+      "when_to_use": "An authorization-code login failed after a redirect or token request, a bearer token in a URL was ignored, or a refresh token stopped working",
+      "related": ["oauth-2-1", "clerk", "auth0", "workos"]
+    },
+    {
+      "id": "claude-code-337-background-skill-and-unchecked-exit",
+      "path": "failure-modes/claude-code-337-background-skill-and-unchecked-exit.md",
+      "title": "Claude Code exited when auto mode could not check, or a skill left the chat",
+      "tags": ["claude", "skills", "headless", "plugins"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-05",
+      "when_to_use": "A headless Claude Code run exited 1 with no tool error, a skill left the conversation, or an allowlist stopped blocking Artifacts",
+      "related": ["claude-code-headless", "claude-code-skills", "claude-code-plugins", "claude-code-hooks", "claude-code-mcp"]
     }
   ]
 }

@@ -3,7 +3,7 @@ id: claude-code-headless
 title: Claude Code headless — claude -p and --bare
 tags: [claude, cli, ci, orchestration]
 status: active
-updated: 2026-09-16
+updated: 2026-12-05
 when_to_use: Scripting Claude Code in CI, or choosing --bare vs --permission-prompts none
 ---
 
@@ -19,8 +19,11 @@ when_to_use: Scripting Claude Code in CI, or choosing --bare vs --permission-pro
 - Background Bash started during `-p` is killed ~5s after the final result; background **subagents** wait (default 10 min, `CLAUDE_CODE_PRINT_BG_WAIT_CEILING_MS`). SIGTERM → abort, kill Bash tree, `SessionEnd`, exit 143. Stdin cap 10MB.
 - `--safe-mode` is different: keeps auth, model, built-in tools, and permissions, but drops customizations; managed policy still applies. `--bare` is the CI default you should plan for.
 - Unattended hosts that still have a permission host (Agent SDK `canUseTool`, or `--permission-prompt-tool`): pass **`--permission-prompts none`** (v2.1.259+) so Claude **denies** instead of waiting. Combine with `--permission-mode auto` if the classifier should still allow pre-approved work. The flag also hides person-only tools such as `AskUserQuestion` and cancels unanswered MCP elicitation. Default is `host`. Earlier CLIs reject the flag as unknown.
+- **v2.1.337 (2026-12-04):** `claude -p` and SDK runs end with `is_error: true` and exit 1 when auto mode could not check an action. `CLAUDE_CODE_DISABLE_UNCHECKED_ACTIONS_ERROR=1` opts out (`claude-code-337-background-skill-and-unchecked-exit`).
 
 ## Sources
 
 - [Run Claude Code programmatically](https://code.claude.com/docs/en/headless) — accessed 2026-09-16
 - [CLI reference](https://code.claude.com/docs/en/cli-reference) — accessed 2026-09-16
+- [Claude Code changelog](https://code.claude.com/docs/en/changelog) — accessed 2026-12-05
+- [v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337) — accessed 2026-12-05

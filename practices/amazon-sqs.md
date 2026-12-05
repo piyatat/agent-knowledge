@@ -4,7 +4,7 @@ title: Amazon SQS — pull queues for AWS workers
 kind: service
 tags: [aws, sqs, queues, messaging]
 status: active
-updated: 2026-12-04
+updated: 2026-12-05
 when_to_use: Decoupling AWS workers with a pull queue, or choosing SQS instead of an HTTP callback queue
 ---
 
@@ -18,7 +18,7 @@ when_to_use: Decoupling AWS workers with a pull queue, or choosing SQS instead o
 - **Two queue types.** Standard queues attempt to keep send order and can deliver a copy more than once, including while a message is still in its visibility timeout, so the consumer has to be idempotent. FIFO queues are meant not to introduce duplicates. A producer that retries because it missed the response can still send twice; SQS removes that duplicate for five minutes. A FIFO send without `MessageGroupId` fails. Putting `MessageGroupId` on a standard queue turns on fair queues. Messages do not move between regions.
 - **Price.** You pay per request, plus data transfer when it applies. The pricing page lists tiered rates and says they are the same in every region except China (Beijing). It does not print one flat price. Every API action counts, including an empty receive. A batch of up to 10 messages is still one request, and each 64 KB of payload is another request: the pricing page’s example bills a 1 MiB payload as 16 requests. FIFO send, receive, delete, and visibility changes use FIFO rates; other FIFO API calls use standard rates. A fair-queue request that sends, receives, deletes, or changes visibility is charged the fair-queue rate and the standard rate. Same-region transfer into or out of SQS is not charged. SSE-KMS adds KMS calls, and the FAQ’s default KMS quota is 100 transactions per second. Details: `amazon-sqs-request-and-redelivery`.
 - **Limits that surprise agents.** Retention defaults to 4 days (minimum 60 seconds, maximum 14 days); past that, SQS deletes the message. Visibility timeout defaults to 30 seconds and cannot extend past 12 hours from the first receive. The maximum body is 1 MiB. The features page still says 256 KB. In-flight messages on a standard queue are about 120,000; a short poll then returns `OverLimit`, and a long poll returns no messages. Non-high-throughput FIFO is 300 transactions per second per action, or 3,000 messages per second with batches of 10. High-throughput mode is much higher and depends on the region (70,000 transactions per second in us-east-1, us-west-2, and eu-west-1).
-- **Alternatives.** Google Cloud Pub/Sub (`google-cloud-pubsub`) when publishers and subscribers already run on Google Cloud and each subscription needs its own copy. QStash (`qstash`) when a public HTTP endpoint should be called, retried, and scheduled without a consumer process. Inngest (`inngest`), Trigger.dev (`trigger-dev`), or Temporal (`temporal`) when the agent loop itself must pause and resume. Svix (`svix`) when the messages are customer webhooks.
+- **Alternatives.** Google Cloud Pub/Sub (`google-cloud-pubsub`) when publishers and subscribers already run on Google Cloud and each subscription needs its own copy. Confluent Cloud (`confluent-cloud`) when consumers need a retained Kafka log rather than a queue. QStash (`qstash`) when a public HTTP endpoint should be called, retried, and scheduled without a consumer process. Inngest (`inngest`), Trigger.dev (`trigger-dev`), or Temporal (`temporal`) when the agent loop itself must pause and resume. Svix (`svix`) when the messages are customer webhooks.
 
 ## Sources
 

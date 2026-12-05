@@ -4,7 +4,7 @@ title: Claude Code hooks — settings.json lifecycle gates
 kind: tool
 tags: [claude, hooks, permissions, safety]
 status: active
-updated: 2026-12-04
+updated: 2026-12-05
 when_to_use: Authoring .claude/settings.json hooks, including MCP elicitation gates, or choosing command/http/prompt hooks instead of CLAUDE.md advice
 ---
 
@@ -22,6 +22,7 @@ Claude Code **hooks** run at named lifecycle events (CLI, IDE, Desktop, and Clau
 - **v2.1.331 (2026-11-23):** A `PermissionDenied` hook that returns `retry: true` tells Claude to make the refused call again only when you asked for that call.
 - **v2.1.332 (2026-11-25):** `PreSkillShellCommand` can refuse the inline shell commands in a skill or command as that skill loads. A settings file that names this event on 2.1.331 or older opens a dialog at start (`claude-code-332-model-alias`).
 - **v2.1.335 (2026-12-03):** an `Interrupt` hook fires when a turn is stopped and says whether a person, another session, or the system stopped it. In a cloud session, a hook that leaves its plugin folder with `../` fails and can block shell commands (`claude-code-336-org-url-and-cloud-hook`).
+- **v2.1.337 (2026-12-04):** hook input includes `built_in` on each MCP server. Claude Desktop sets it on its own servers, and some of those run commands or control the computer (`claude-code-337-background-skill-and-unchecked-exit`).
 - `/hooks` is **read-only**. `defaultMode: "bypassPermissions"` in project/local settings is ignored (set it in user/managed settings or `--permission-mode`). Cursor can map `PreToolUse` → `preToolUse` when third-party skills are on; keep a native `.cursor/hooks.json` for Cloud Agents.
 
 ## Sources
@@ -32,7 +33,8 @@ Claude Code **hooks** run at named lifecycle events (CLI, IDE, Desktop, and Clau
 - [CHANGELOG.md](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md) — accessed 2026-10-09
 - [Agent SDK hooks](https://code.claude.com/docs/en/agent-sdk/hooks) — accessed 2026-11-03
 - [v2.1.317](https://github.com/anthropics/claude-code/releases/tag/v2.1.317) — accessed 2026-11-03
-- [Claude Code changelog](https://code.claude.com/docs/en/changelog) — accessed 2026-12-04
+- [Claude Code changelog](https://code.claude.com/docs/en/changelog) — accessed 2026-12-05
+- [v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337) — accessed 2026-12-05
 - [v2.1.331](https://github.com/anthropics/claude-code/releases/tag/v2.1.331) — accessed 2026-11-23
 - [v2.1.332](https://github.com/anthropics/claude-code/releases/tag/v2.1.332) — accessed 2026-11-25
 - [v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335) — accessed 2026-12-04

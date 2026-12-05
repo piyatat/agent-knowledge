@@ -3,7 +3,7 @@ id: claude-code-plugins
 title: Claude Code plugins and marketplaces
 tags: [plugins, skills, claude, supply-chain]
 status: active
-updated: 2026-12-04
+updated: 2026-12-05
 when_to_use: Packaging or installing Claude Code skills/hooks/MCP/LSP/mods as a plugin, or pinning engines["claude-code"] in plugin.json
 ---
 
@@ -24,6 +24,7 @@ A **Claude Code plugin** is a directory (optional `.claude-plugin/plugin.json`) 
 - **v2.1.325** (2026-11-13): plugin MCP bundles (`.mcpb`, `.dxt`) unpack under the **plugins directory**, not `.mcpb-cache` inside the plugin folder (read-only plugin trees load; a URL-fetched bundle downloads again once). Plugins from a remote marketplace that managed settings declare/enable/`prependPlugins`/`appendPlugins` count as the **organization’s**; `pluginDigests` is **deprecated and ignored**. `claude plugin validate` reports unsafe paths/links; nested `.claude/skills` in `--plugin-dir` plugins no longer load from a session started **above** them. Marketplace `ref` may be a full commit id (older clients cannot clone that pin).
 - **v2.1.331** (2026-11-23): `optionalDependencies` in a plugin manifest installs those plugins along with the one that lists them. Each can be disabled or uninstalled on its own. On or after **30 November 2026**, marketplaces in managed `extraKnownMarketplaces` auto-update by default. `"autoUpdate": false` on an entry keeps that marketplace from moving (`claude-plugin-marketplace-autoupdate`).
 - **v2.1.335–2.1.336** (2026-12-03): a cloud session loads plugins and mods from the repository’s `.claude/skills`. A hook that reaches outside its plugin folder with `../` fails there and can block shell commands. Plugins fetched on a headless first start (`-p` or the Agent SDK) may not load until a later start or an SDK reload. `claude plugin validate` warns when `bin/` contains files, which claude.ai refuses; `--strict` fails (`claude-code-336-org-url-and-cloud-hook`).
+- **v2.1.337** (2026-12-04): `/plugin install` accepts a `git@` address, an `https://` URL, or an `owner/repo` name and the plugin is usable immediately. `claude plugin configure`, `claude plugin install --config`, and `/plugin install` refuse options for a plugin the organization blocks. A plugin installed from another terminal, or by a SessionStart hook, can load in an open session without `/reload-plugins` (`claude-code-337-background-skill-and-unchecked-exit`).
 
 ## Sources
 
@@ -40,3 +41,5 @@ A **Claude Code plugin** is a directory (optional `.claude-plugin/plugin.json`) 
 - [v2.1.325 release notes](https://github.com/anthropics/claude-code/releases/tag/v2.1.325) — accessed 2026-11-14
 - [v2.1.331](https://github.com/anthropics/claude-code/releases/tag/v2.1.331) — accessed 2026-11-23
 - [v2.1.336](https://github.com/anthropics/claude-code/releases/tag/v2.1.336) — accessed 2026-12-04
+- [Claude Code changelog](https://code.claude.com/docs/en/changelog) — accessed 2026-12-05
+- [v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337) — accessed 2026-12-05

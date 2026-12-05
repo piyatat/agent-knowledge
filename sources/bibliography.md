@@ -4180,4 +4180,28 @@ Sources consulted for initial seed (2026-08-06). Notes in this repo are summarie
 | CloudEvents HTTP protocol binding 1.0.2 | https://github.com/cloudevents/spec/blob/v1.0.2/cloudevents/bindings/http-protocol-binding.md |
 | CloudEvents releases | https://github.com/cloudevents/spec/blob/main/docs/RELEASES.md |
 
+## Daily ingest 2026-12-05 (Cloud Storage, Confluent Cloud, OAuth 2.1, Claude Code 2.1.337)
+
+| Topic | URL |
+| --- | --- |
+| Cloud Storage | https://cloud.google.com/storage |
+| Cloud Storage pricing | https://cloud.google.com/storage/pricing |
+| Soft delete | https://docs.cloud.google.com/storage/docs/soft-delete |
+| Public access prevention | https://docs.cloud.google.com/storage/docs/public-access-prevention |
+| Use the Cloud Storage MCP server | https://docs.cloud.google.com/storage/docs/use-cloud-storage-mcp |
+| Google Cloud free-trial sign-up | https://console.cloud.google.com/freetrial?redirectPath=/storage |
+| Confluent Cloud | https://www.confluent.io/confluent-cloud/ |
+| Confluent pricing | https://www.confluent.io/pricing/ |
+| Confluent Cloud free trial | https://docs.confluent.io/cloud/current/get-started/free-trial.html |
+| Quick start for Confluent Cloud | https://docs.confluent.io/cloud/current/get-started/index.html |
+| Managed MCP servers | https://docs.confluent.io/cloud/current/ai/ai-tools/managed-mcp-server.html |
+| Confluent Cloud sign-up | https://confluent.cloud/signup |
+| draft-ietf-oauth-v2-1-17 | https://datatracker.ietf.org/doc/html/draft-ietf-oauth-v2-1/ |
+| OAuth 2.1 | https://oauth.net/2.1/ |
+| RFC 9700 | https://www.rfc-editor.org/rfc/rfc9700 |
+| Claude Code changelog | https://code.claude.com/docs/en/changelog |
+| Claude Code 2.1.337 | https://github.com/anthropics/claude-code/releases/tag/v2.1.337 |
+| Run Claude Code programmatically | https://code.claude.com/docs/en/headless |
+| Claude Code setup | https://code.claude.com/docs/en/setup |
+
 

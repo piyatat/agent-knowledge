@@ -4,13 +4,13 @@ title: Auth0 — hosted sign-in and a local beta MCP server
 kind: service
 tags: [auth0, auth, mcp, users]
 status: active
-updated: 2026-11-25
+updated: 2026-12-05
 when_to_use: Adding Auth0 sign-in to an app, or letting an agent change that tenant through the Auth0 MCP server
 ---
 
 ## Summary
 
-**Auth0** is hosted application sign-in: social and passwordless login, organizations, and enterprise connections. Free is $0 for up to 25,000 monthly active users, with no card, and that Free plan is the same for consumer and business apps. B2C Essentials starts at $35 a month and B2B Essentials at $150 a month, both at 500 users. Agent access is a local beta MCP server that calls the Management API as the person who signed in. Use Auth0 when the app should stay on an Auth0 tenant. Use Clerk (`clerk`) or WorkOS (`workos`) when that vendor’s hosted MCP fits better. Use Better Auth (`better-auth`) when sign-in should run inside the app.
+**Auth0** is hosted application sign-in: social and passwordless login, organizations, and enterprise connections. Free is $0 for up to 25,000 monthly active users, with no card, and that Free plan is the same for consumer and business apps. B2C Essentials starts at $35 a month and B2B Essentials at $150 a month, both at 500 users. Agent access is a local beta MCP server that calls the Management API as the person who signed in. Use Auth0 when the app should stay on an Auth0 tenant. Authorization-code rules that tenant sits on are `oauth-2-1`. Use Clerk (`clerk`) or WorkOS (`workos`) when that vendor’s hosted MCP fits better. Use Better Auth (`better-auth`) when sign-in should run inside the app.
 
 ## Notes
 

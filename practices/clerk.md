@@ -4,13 +4,13 @@ title: Clerk — user auth and a dashboard MCP server
 kind: service
 tags: [clerk, auth, mcp, users]
 status: active
-updated: 2026-11-24
+updated: 2026-12-05
 when_to_use: Adding sign-up, sessions, and organizations to an app, or letting an agent manage a Clerk workspace
 ---
 
 ## Summary
 
-**Clerk** is a hosted product for application sign-up, sessions, organizations, and machine-to-machine tokens. A remote MCP server at `https://mcp.clerk.com/mcp` lets a coding agent manage the signed-in dashboard user’s workspace and fetch SDK snippets. The server uses Streamable HTTP only. Use Clerk when user auth should stay its own product. Use Supabase Auth (`supabase`) or Neon Auth (`neon`) when auth should live on that database.
+**Clerk** is a hosted product for application sign-up, sessions, organizations, and machine-to-machine tokens. A remote MCP server at `https://mcp.clerk.com/mcp` lets a coding agent manage the signed-in dashboard user’s workspace and fetch SDK snippets. The server uses Streamable HTTP only. Use Clerk when user auth should stay its own product. Authorization-code rules those products sit on are `oauth-2-1`. Use Supabase Auth (`supabase`) or Neon Auth (`neon`) when auth should live on that database.
 
 ## Notes
 
