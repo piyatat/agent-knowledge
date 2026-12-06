@@ -10,7 +10,7 @@ when_to_use: Building a typed Python agent with Pydantic AI, including MCP tools
 
 ## Summary
 
-**Pydantic AI** is a Python library for an agent loop with typed outputs, tools, and model providers. The full install is `pip install pydantic-ai` or `uv add pydantic-ai` (**Python 3.11+**), which pulls OpenAI, Anthropic, and Google clients plus CLI, MCP, evals, and Logfire. `pydantic-ai-slim[...]` installs one extra at a time. It is not the OpenAI Agents SDK ([`openai-agents-sdk`](../practices/openai-agents-sdk.md)) and not Strands ([`strands-agents`](../practices/strands-agents.md)). Hosted traces for that stack are Logfire ([`logfire`](../practices/logfire.md)).
+**Pydantic AI** is a Python library for an agent loop with typed outputs, tools, and model providers. The package name is pydantic-ai, for Python 3.11 or newer. The full install on the install page pulls OpenAI, Anthropic, and Google clients plus CLI, MCP, evals, and Logfire. The slim distribution pydantic-ai-slim installs one extra at a time. It is not the OpenAI Agents SDK ([`openai-agents-sdk`](../practices/openai-agents-sdk.md)) and not Strands ([`strands-agents`](../practices/strands-agents.md)). Hosted traces for that stack are Logfire ([`logfire`](../practices/logfire.md)).
 
 ## Notes
 

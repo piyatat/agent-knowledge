@@ -4400,4 +4400,33 @@ Sources consulted for initial seed (2026-08-06). Notes in this repo are summarie
 | Vault production hardening | https://developer.hashicorp.com/vault/docs/concepts/production-hardening |
 | Vault tokens | https://developer.hashicorp.com/vault/docs/concepts/tokens |
 
+## Daily ingest 2026-12-06 (Azure DevOps, Bitbucket, Teams, Jina, Vapi, Secrets Manager)
+
+| Topic | URL |
+| --- | --- |
+| Grok Build Azure DevOps | https://docs.grok.com/build/agents-window/integrations/azure-devops |
+| Grok Build Bitbucket | https://docs.grok.com/build/agents-window/integrations/bitbucket |
+| Grok Build Microsoft Teams | https://docs.grok.com/build/agents-window/integrations/microsoft-teams |
+| Grok Build Automations | https://docs.grok.com/build/agents-window/cloud-agent/automations |
+| Download Warp | https://www.warp.dev/download |
+| Download Zed | https://zed.dev/download |
+| Download Devin | https://devin.ai/download |
+| Download TRAE | https://www.trae.ai/download |
+| Crush docs | https://crush.charm.land/ |
+| CrewAI installation | https://docs.crewai.com/en/installation |
+| Jina AI | https://jina.ai/ |
+| Jina Reader | https://jina.ai/reader/ |
+| Jina Reader API | https://r.jina.ai/docs |
+| Jina API reference | https://docs.jina.ai/api.md |
+| Vapi sign-up | https://dashboard.vapi.ai/signup |
+| Vapi pricing | https://vapi.ai/pricing |
+| Vapi Success Packages | https://docs.vapi.ai/billing/pricing-and-success-packages |
+| Vapi call concurrency | https://docs.vapi.ai/calls/call-concurrency |
+| Vapi purchase concurrency | https://docs.vapi.ai/billing/purchase-call-concurrency |
+| AWS Secrets Manager intro | https://docs.aws.amazon.com/secretsmanager/latest/userguide/intro.html |
+| Secrets Manager secret versions | https://docs.aws.amazon.com/secretsmanager/latest/userguide/whats-in-a-secret.html |
+| Secrets Manager rotation | https://docs.aws.amazon.com/secretsmanager/latest/userguide/rotate-secrets_lambda.html |
+| Secrets Manager delete | https://docs.aws.amazon.com/secretsmanager/latest/userguide/manage_delete-restore-secret.html |
+| Secrets Manager pricing | https://aws.amazon.com/secrets-manager/pricing/ |
+
 

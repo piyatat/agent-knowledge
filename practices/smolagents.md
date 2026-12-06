@@ -10,7 +10,7 @@ when_to_use: Running a small Python agent that acts by writing code, or sandboxi
 
 ## Summary
 
-**smolagents** is Hugging Face’s Python library for short agent loops. **`CodeAgent`** writes actions as Python (loops, helpers, nested calls). **`ToolCallingAgent`** uses ordinary JSON tool calls when you do not want generated code. Install with `pip install 'smolagents[toolkit]'`. It is a library plus small CLIs (`smolagent`, `webagent`), not Claude Code Code Mode ([`claude-code-code-mode`](../practices/claude-code-code-mode.md)) and not a coding-agent IDE.
+**smolagents** is Hugging Face’s Python library for short agent loops. **`CodeAgent`** writes actions as Python (loops, helpers, nested calls). **`ToolCallingAgent`** uses ordinary JSON tool calls when you do not want generated code. The distribution name is smolagents. The toolkit extra on the library page is the one named toolkit. It is a library plus small CLIs (`smolagent`, `webagent`), not Claude Code Code Mode ([`claude-code-code-mode`](../practices/claude-code-code-mode.md)) and not a coding-agent IDE.
 
 ## Notes
 

@@ -6613,7 +6613,7 @@
     {
       "id": "cursor-microsoft-teams",
       "path": "practices/cursor-microsoft-teams.md",
-      "title": "Cursor Microsoft Teams — @Cursor Cloud Agents",
+      "title": "Cursor Microsoft Teams — @Build Cloud Agents",
       "kind": "service",
       "category": "cloud-coding-agents",
       "product": "Cursor",
@@ -6624,8 +6624,8 @@
         "ux"
       ],
       "status": "active",
-      "updated": "2026-09-16",
-      "when_to_use": "Starting or steering a Cloud Agent from Microsoft Teams, or contrasting @Cursor with Slack/Linear mentions",
+      "updated": "2026-12-06",
+      "when_to_use": "Starting a shared Cloud Agent from Microsoft Teams with @Build, on a team service account, while the app is still named Cursor",
       "related": [
         "cursor-slack-cloud-agents",
         "cursor-linear-cloud-agents",
@@ -6648,8 +6648,8 @@
         "orchestration"
       ],
       "status": "active",
-      "updated": "2026-09-16",
-      "when_to_use": "Connecting Bitbucket Cloud to Cloud Agents/Bugbot, or enabling Bugbot on Bitbucket Data Center",
+      "updated": "2026-12-06",
+      "when_to_use": "Connecting Bitbucket Cloud to Cloud Agents and Bugbot, or Bugbot on Data Center with a service account and application link",
       "related": [
         "cursor-github-cloud-agents",
         "cursor-gitlab-cloud-agents",
@@ -6672,8 +6672,8 @@
         "automations"
       ],
       "status": "active",
-      "updated": "2026-09-16",
-      "when_to_use": "Connecting Azure DevOps Services to Cloud Agents or Bugbot, or checking which Cursor features still require GitHub",
+      "updated": "2026-12-06",
+      "when_to_use": "Connecting Azure DevOps Services to Cloud Agents or Bugbot, where Automations and Security Review still need GitHub",
       "related": [
         "cursor-bugbot-review",
         "cursor-github-cloud-agents",
@@ -7943,7 +7943,7 @@
         "orchestration"
       ],
       "status": "active",
-      "updated": "2026-09-23",
+      "updated": "2026-12-06",
       "when_to_use": "Installing Claude/Codex/OpenCode/Cursor/Copilot in Zed via ACP, or deciding Zed Agent settings vs an External Agent",
       "related": [
         "agent-client-protocol-acp",
@@ -7952,7 +7952,12 @@
         "opencode-agent",
         "jetbrains-junie",
         "devin-desktop-acp"
-      ]
+      ],
+      "links": {
+        "get": "https://zed.dev/download",
+        "docs": "https://zed.dev/docs/ai/external-agents.html",
+        "home": "https://zed.dev/download"
+      }
     },
     {
       "id": "claude-cowork",
@@ -8018,7 +8023,7 @@
         "skills"
       ],
       "status": "active",
-      "updated": "2026-09-24",
+      "updated": "2026-12-06",
       "when_to_use": "Configuring Warp Agent (app or CLI) rules, skills, or MCP, or migrating WARP.md / third-party skill dirs",
       "related": [
         "agents-md-open-format",
@@ -8026,7 +8031,12 @@
         "mcp-server-trust-failures",
         "malicious-skills-supply-chain",
         "opencode-agent"
-      ]
+      ],
+      "links": {
+        "get": "https://www.warp.dev/download",
+        "docs": "https://docs.warp.dev/agents/capabilities/rules/",
+        "home": "https://www.warp.dev/agents/warp-agent"
+      }
     },
     {
       "id": "devin-cli",
@@ -8041,7 +8051,7 @@
         "agents-md"
       ],
       "status": "active",
-      "updated": "2026-09-24",
+      "updated": "2026-12-06",
       "when_to_use": "Running Cognition Devin in the terminal, handing a session to Devin Cloud, or configuring .devin MCP / plugins / AGENTS.md",
       "related": [
         "windsurf-cascade",
@@ -8050,7 +8060,12 @@
         "cursor-cli-cloud-handoff",
         "mcp-oauth-scopes",
         "devin-desktop-acp"
-      ]
+      ],
+      "links": {
+        "get": "https://devin.ai/download",
+        "docs": "https://docs.devin.ai/cli/extensibility",
+        "home": "https://devin.ai/cli"
+      }
     },
     {
       "id": "qwen-code",
@@ -8133,7 +8148,7 @@
         "skills"
       ],
       "status": "active",
-      "updated": "2026-09-25",
+      "updated": "2026-12-06",
       "when_to_use": "Configuring ByteDance Trae IDE or traecli rules/skills/MCP, or distinguishing them from the OSS trae-agent repo",
       "related": [
         "agents-md-open-format",
@@ -8141,7 +8156,12 @@
         "mcp-server-trust-failures",
         "kimi-code",
         "kilo-code"
-      ]
+      ],
+      "links": {
+        "get": "https://www.trae.ai/download",
+        "docs": "https://docs.trae.ai/ide/agent",
+        "home": "https://www.trae.ai/download"
+      }
     },
     {
       "id": "kilo-code",
@@ -8234,7 +8254,7 @@
         "agents-md"
       ],
       "status": "active",
-      "updated": "2026-09-25",
+      "updated": "2026-12-06",
       "when_to_use": "Running Charm Crush in a repo, or configuring crush.json context paths and MCP",
       "related": [
         "agents-md-open-format",
@@ -8243,7 +8263,12 @@
         "mcp-server-trust-failures",
         "aider-agent",
         "hermes-agent"
-      ]
+      ],
+      "links": {
+        "get": "https://crush.charm.land/",
+        "docs": "https://crush.charm.land/",
+        "home": "https://github.com/charmbracelet/crush/"
+      }
     },
     {
       "id": "antigravity-cli",
@@ -12363,7 +12388,7 @@
       "kind": "tool",
       "category": "agent-frameworks",
       "status": "active",
-      "updated": "2026-11-15",
+      "updated": "2026-12-06",
       "when_to_use": "Building a Python multi-agent crew with Flows, or scaffolding one with the crewai CLI",
       "related": [
         "langgraph",
@@ -12371,7 +12396,12 @@
         "mastra",
         "google-adk",
         "openai-agents-sdk"
-      ]
+      ],
+      "links": {
+        "get": "https://docs.crewai.com/en/installation",
+        "docs": "https://docs.crewai.com/en/introduction",
+        "home": "https://docs.crewai.com/en/installation"
+      }
     },
     {
       "id": "smolagents",
@@ -13201,7 +13231,8 @@
         "playwright-mcp",
         "prompt-injection-agent-defense",
         "x402-payments",
-        "apify"
+        "apify",
+        "jina"
       ]
     },
     {
@@ -13225,7 +13256,8 @@
         "context7",
         "openai-docs-mcp",
         "x402-payments",
-        "prompt-injection-agent-defense"
+        "prompt-injection-agent-defense",
+        "jina"
       ]
     },
     {
@@ -13769,7 +13801,8 @@
         "mem0",
         "browserbase",
         "prompt-injection-agent-defense",
-        "openai-realtime-api"
+        "openai-realtime-api",
+        "vapi"
       ]
     },
     {
@@ -13995,7 +14028,8 @@
         "livekit-agents",
         "zep",
         "prompt-injection-agent-defense",
-        "openai-realtime-api"
+        "openai-realtime-api",
+        "vapi"
       ]
     },
     {
@@ -15337,7 +15371,8 @@
         "cohere",
         "pinecone",
         "weaviate",
-        "chroma-cloud"
+        "chroma-cloud",
+        "jina"
       ]
     },
     {
@@ -17423,7 +17458,8 @@
         "clerk",
         "workos",
         "doppler",
-        "hashicorp-vault"
+        "hashicorp-vault",
+        "aws-secrets-manager"
       ]
     },
     {
@@ -18926,7 +18962,8 @@
         "doppler-mcp-cli-token",
         "infisical",
         "unkey",
-        "hashicorp-vault"
+        "hashicorp-vault",
+        "aws-secrets-manager"
       ]
     },
     {
@@ -21793,7 +21830,8 @@
         "bedrock-agentcore",
         "anthropic-messages-api",
         "google-gemini-api",
-        "openrouter"
+        "openrouter",
+        "aws-secrets-manager"
       ]
     },
     {
@@ -21839,7 +21877,8 @@
       "related": [
         "hashicorp-vault-dev-and-root-token",
         "infisical",
-        "doppler"
+        "doppler",
+        "aws-secrets-manager"
       ]
     },
     {
@@ -21860,6 +21899,154 @@
         "hashicorp-vault",
         "infisical",
         "doppler"
+      ]
+    },
+    {
+      "id": "jina",
+      "path": "practices/jina.md",
+      "title": "Jina — reader, search, embeddings, and rerank on one key",
+      "tags": [
+        "jina",
+        "web",
+        "embeddings",
+        "rerank"
+      ],
+      "kind": "service",
+      "category": "web-data",
+      "status": "active",
+      "updated": "2026-12-06",
+      "when_to_use": "Reading a URL or a web search into text for an agent, or embedding and reranking on the same Jina key, including the no-key limit",
+      "links": {
+        "get": "https://jina.ai/",
+        "docs": "https://r.jina.ai/docs",
+        "home": "https://jina.ai/"
+      },
+      "related": [
+        "jina-keyless-and-embed-task",
+        "firecrawl",
+        "exa",
+        "voyage-ai",
+        "tavily",
+        "prompt-injection-agent-defense"
+      ]
+    },
+    {
+      "id": "jina-keyless-and-embed-task",
+      "path": "failure-modes/jina-keyless-and-embed-task.md",
+      "title": "Jina calls with no key, or embeddings on the wrong task",
+      "tags": [
+        "jina",
+        "rate-limit",
+        "embeddings",
+        "retrieval"
+      ],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-06",
+      "when_to_use": "Calling Jina with no key, or embedding queries and documents on the default text-matching task",
+      "related": [
+        "jina",
+        "firecrawl",
+        "voyage-ai",
+        "exa"
+      ]
+    },
+    {
+      "id": "vapi",
+      "path": "practices/vapi.md",
+      "title": "Vapi — hosted phone and voice agents billed per minute",
+      "tags": [
+        "vapi",
+        "voice",
+        "phone",
+        "concurrency"
+      ],
+      "kind": "service",
+      "category": "voice-realtime",
+      "status": "active",
+      "updated": "2026-12-06",
+      "when_to_use": "Hosting phone or voice calls on Vapi, where a shared concurrency cap blocks extra calls and hosting is per minute plus the voice and model vendors",
+      "links": {
+        "get": "https://dashboard.vapi.ai/signup",
+        "docs": "https://docs.vapi.ai/billing/pricing-and-success-packages",
+        "home": "https://vapi.ai/pricing"
+      },
+      "related": [
+        "vapi-concurrency-and-retention",
+        "elevenlabs-agents",
+        "livekit-agents",
+        "deepgram",
+        "pipecat"
+      ]
+    },
+    {
+      "id": "vapi-concurrency-and-retention",
+      "path": "failure-modes/vapi-concurrency-and-retention.md",
+      "title": "Vapi calls stop at the concurrency cap, and recordings follow the plan",
+      "tags": [
+        "vapi",
+        "voice",
+        "concurrency",
+        "retention"
+      ],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-06",
+      "when_to_use": "Placing more Vapi calls than the subscription concurrency cap, or assuming recordings outlive the plan",
+      "related": [
+        "vapi",
+        "elevenlabs-agents",
+        "livekit-agents",
+        "deepgram"
+      ]
+    },
+    {
+      "id": "aws-secrets-manager",
+      "path": "practices/aws-secrets-manager.md",
+      "title": "AWS Secrets Manager — rotated secrets inside an AWS account",
+      "tags": [
+        "aws",
+        "secrets",
+        "rotation",
+        "iam"
+      ],
+      "kind": "service",
+      "category": "secrets-security",
+      "status": "active",
+      "updated": "2026-12-06",
+      "when_to_use": "Storing and rotating credentials in AWS Secrets Manager, instead of a self-hosted Vault or a hosted config product outside AWS",
+      "links": {
+        "get": "https://signup.aws.amazon.com/billing/signup",
+        "docs": "https://docs.aws.amazon.com/secretsmanager/latest/userguide/intro.html",
+        "home": "https://aws.amazon.com/secrets-manager/pricing/"
+      },
+      "related": [
+        "aws-secrets-manager-version-and-delete",
+        "hashicorp-vault",
+        "infisical",
+        "doppler",
+        "amazon-bedrock"
+      ]
+    },
+    {
+      "id": "aws-secrets-manager-version-and-delete",
+      "path": "failure-modes/aws-secrets-manager-version-and-delete.md",
+      "title": "An agent reads the wrong Secrets Manager version, or a secret that was deleted",
+      "tags": [
+        "aws",
+        "secrets",
+        "rotation",
+        "deletion"
+      ],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-06",
+      "when_to_use": "Reading a Secrets Manager secret during rotation or after a delete, or recreating a secret and expecting the old ARN",
+      "related": [
+        "aws-secrets-manager",
+        "hashicorp-vault",
+        "doppler",
+        "infisical"
       ]
     }
   ]

@@ -21,7 +21,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 
 - [agno](../practices/agno.md) (tool) · Building a Python agent, team, or workflow and serving it as an API or MCP server you host · updated 2026-11-17
 - [claude-agent-sdk](../practices/claude-agent-sdk.md) (tool) · Embedding Claude Code’s agent loop in Python/TypeScript instead of driving the CLI or calling the Messages API yourself · get: https://code.claude.com/docs/en/agent-sdk/overview · docs: https://code.claude.com/docs/en/agent-sdk/overview · updated 2026-11-19
-- [crewai](../practices/crewai.md) (tool) · Building a Python multi-agent crew with Flows, or scaffolding one with the crewai CLI · updated 2026-11-15
+- [crewai](../practices/crewai.md) (tool) · Building a Python multi-agent crew with Flows, or scaffolding one with the crewai CLI · get: https://docs.crewai.com/en/installation · docs: https://docs.crewai.com/en/introduction · updated 2026-12-06
 - [dspy](../practices/dspy.md) (tool) · Building a Python LM program as signatures and modules, then compiling it against a metric · updated 2026-11-17
 - [github-copilot-sdk](../practices/github-copilot-sdk.md) (tool) · Embedding the Copilot harness in an app, including one runtime for many sessions, instead of spawning the CLI · get: https://github.com/microsoft/copilot-sdk · docs: https://docs.github.com/en/copilot/how-tos/copilot-sdk/setup/multi-tenancy · updated 2026-11-19
 - [google-adk](../practices/google-adk.md) (tool) · Building a production Gemini or Google Cloud agent in code instead of Gemini CLI or Jules · get: https://adk.dev/get-started/installation/ · docs: https://adk.dev/get-started/python/ · updated 2026-12-06

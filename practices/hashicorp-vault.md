@@ -10,7 +10,7 @@ when_to_use: Running a self-hosted secrets store for agent credentials, instead 
 
 ## Summary
 
-**Vault** (the install page calls the build **IBM Vault Community Edition**) stores secrets and issues short-lived credentials from a server you run. Agents authenticate to it and receive a token, instead of holding a long-lived cloud key. This is the self-hosted store. Infisical ([`infisical`](../practices/infisical.md)) and Doppler ([`doppler`](../practices/doppler.md)) are hosted secrets services. Enterprise features such as HSM support, namespaces, and Sentinel policies are a separate install, not this Community Edition page.
+**Vault** (the install page calls the build **IBM Vault Community Edition**) stores secrets and issues short-lived credentials from a server you run. Agents authenticate to it and receive a token, instead of holding a long-lived cloud key. This is the self-hosted store. Infisical ([`infisical`](../practices/infisical.md)) and Doppler ([`doppler`](../practices/doppler.md)) are hosted secrets services. AWS Secrets Manager ([`aws-secrets-manager`](../practices/aws-secrets-manager.md)) is the hosted store inside an AWS account. Enterprise features such as HSM support, namespaces, and Sentinel policies are a separate install, not this Community Edition page.
 
 ## Notes
 

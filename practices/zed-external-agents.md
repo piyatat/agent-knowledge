@@ -3,13 +3,13 @@ id: zed-external-agents
 title: Zed External Agents — ACP Registry vs Zed Agent
 tags: [zed, acp, mcp, orchestration]
 status: active
-updated: 2026-09-23
+updated: 2026-12-06
 when_to_use: Installing Claude/Codex/OpenCode/Cursor/Copilot in Zed via ACP, or deciding Zed Agent settings vs an External Agent
 ---
 
 ## Summary
 
-Zed hosts **External Agents** over **ACP** in the Agent Panel / Threads Sidebar. The agent process owns auth, models, billing, and most config. **Zed Agent** (Zed-hosted models, profiles, Zed Skills) is a different surface. Install from the **ACP Registry** (`zed: acp registry`); **ACP extensions are deprecated** and migrate to registry entries.
+Zed hosts **External Agents** over **ACP** in the Agent Panel / Threads Sidebar. The agent process owns auth, models, billing, and most config. **Zed Agent** (Zed-hosted models, profiles, Zed Skills) is a different surface. Install from the **ACP Registry** (`zed: acp registry`); **ACP extensions are deprecated** and migrate to registry entries. External Agents run inside the Zed app. On 2026-12-06 the download page offered Zed 1.31.0, dated 2026-12-02, for macOS, Windows, and Linux.
 
 ## Notes
 
@@ -20,5 +20,6 @@ Zed hosts **External Agents** over **ACP** in the Agent Panel / Threads Sidebar.
 ## Sources
 
 - [Zed External Agents](https://zed.dev/docs/ai/external-agents.html) — accessed 2026-09-23
+- [Download Zed](https://zed.dev/download) — accessed 2026-12-06
 - [Zed Agent Settings](https://zed.dev/docs/ai/agent-settings.html) — accessed 2026-09-23
 - [ACP Registry is live](https://zed.dev/blog/acp-registry) — accessed 2026-09-23

@@ -48,17 +48,17 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [opencode-agent](practices/opencode-agent.md) | Installing the Anomaly OpenCode desktop or terminal agent, or wiring its MCP, skills, and AGENTS.md | [link](https://opencode.ai/) | opencode, mcp, skills, agents-md | active |
 | [factory-droid](practices/factory-droid.md) | Running Factory’s Droid (CLI, desktop/web App, droid exec), or authoring AGENTS.md / .factory skills, hooks,… | — | factory, cli, skills, agents-md | active |
 | [amp-agent](practices/amp-agent.md) | Using Sourcegraph Amp (web, macOS/iOS, CLI), configuring MCP / AGENTS.md / orbs / GitLab, or picking a model… | — | amp, mcp, agents-md, orchestration | active |
-| [zed-external-agents](practices/zed-external-agents.md) | Installing Claude/Codex/OpenCode/Cursor/Copilot in Zed via ACP, or deciding Zed Agent settings vs an External… | — | zed, acp, mcp, orchestration | active |
+| [zed-external-agents](practices/zed-external-agents.md) | Installing Claude/Codex/OpenCode/Cursor/Copilot in Zed via ACP, or deciding Zed Agent settings vs an External… | [link](https://zed.dev/download) | zed, acp, mcp, orchestration | active |
 | [claude-cowork](practices/claude-cowork.md) | Distinguishing Claude Cowork from Claude Code, or configuring Cowork cloud tasks, browser, or permissions | — | claude, orchestration, browser, automations | active |
 | [aider-agent](practices/aider-agent.md) | Running Aider in a git repo, or loading AGENTS.md / conventions instead of a skills/MCP host | [link](https://aider.chat/docs/install.html) | aider, agents-md, cli, git | active |
-| [warp-agent](practices/warp-agent.md) | Configuring Warp Agent (app or CLI) rules, skills, or MCP, or migrating WARP.md / third-party skill dirs | — | warp, mcp, agents-md, skills | active |
-| [devin-cli](practices/devin-cli.md) | Running Cognition Devin in the terminal, handing a session to Devin Cloud, or configuring .devin MCP / plugin… | — | devin, cli, mcp, agents-md | active |
+| [warp-agent](practices/warp-agent.md) | Configuring Warp Agent (app or CLI) rules, skills, or MCP, or migrating WARP.md / third-party skill dirs | [link](https://www.warp.dev/download) | warp, mcp, agents-md, skills | active |
+| [devin-cli](practices/devin-cli.md) | Running Cognition Devin in the terminal, handing a session to Devin Cloud, or configuring .devin MCP / plugin… | [link](https://devin.ai/download) | devin, cli, mcp, agents-md | active |
 | [qwen-code](practices/qwen-code.md) | Running the Qwen Code terminal agent, or authoring QWEN.md / .qwen skills / mcpServers | — | qwen, cli, mcp, skills | active |
 | [replit-agent](practices/replit-agent.md) | Configuring Replit Agent project context, workspace skills, or MCP servers (not AGENTS.md hosts) | — | replit, skills, mcp, memory | active |
-| [trae-agent](practices/trae-agent.md) | Configuring ByteDance Trae IDE or traecli rules/skills/MCP, or distinguishing them from the OSS trae-agent re… | — | trae, cli, mcp, skills | active |
+| [trae-agent](practices/trae-agent.md) | Configuring ByteDance Trae IDE or traecli rules/skills/MCP, or distinguishing them from the OSS trae-agent re… | [link](https://www.trae.ai/download) | trae, cli, mcp, skills | active |
 | [kilo-code](practices/kilo-code.md) | Installing Kilo Code (VS Code/CLI/cloud) or migrating archived Roo Code rules, modes, and MCP | [link](https://kilo.ai/docs/getting-started/installing) | kilo, cli, mcp, skills | active |
 | [kimi-code](practices/kimi-code.md) | Running Moonshot Kimi Code CLI, or authoring .kimi-code AGENTS.md / skills / mcp.json | — | kimi, cli, mcp, skills | active |
-| [crush-agent](practices/crush-agent.md) | Running Charm Crush in a repo, or configuring crush.json context paths and MCP | — | crush, cli, mcp, agents-md | active |
+| [crush-agent](practices/crush-agent.md) | Running Charm Crush in a repo, or configuring crush.json context paths and MCP | [link](https://crush.charm.land/) | crush, cli, mcp, agents-md | active |
 | [antigravity-cli](practices/antigravity-cli.md) | Configuring Antigravity (2.0 / CLI / IDE) rules, skills, MCP, or plugins instead of Gemini CLI settings.json | [link](https://antigravity.google/download) | antigravity, gemini, cli, mcp | active |
 | [minimax-code](practices/minimax-code.md) | Running MiniMax Code (desktop or mcode CLI), or authoring AGENTS.md / MCP / plugins for it | — | minimax, cli, mcp, agents-md | active |
 | [github-copilot-xcode-eclipse](practices/github-copilot-xcode-eclipse.md) | Enabling Copilot agent/chat/MCP in Xcode or Eclipse, or checking which features those IDEs still lack vs VS C… | — | github, ux, mcp, interoperability | active |
@@ -86,7 +86,7 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [pydantic-ai](practices/pydantic-ai.md) | Building a typed Python agent with Pydantic AI, including MCP tools and approval gates | [link](https://pydantic.dev/docs/ai/overview/install/) | pydantic, sdk, orchestration, mcp | active |
 | [langgraph](practices/langgraph.md) | Building a Python or TypeScript agent as an explicit graph that can pause, resume, and survive a crash | — | langgraph, sdk, orchestration, durability | active |
 | [mastra](practices/mastra.md) | Building a TypeScript agent with tools, approval gates, and workflows in one framework | — | mastra, sdk, orchestration, mcp | active |
-| [crewai](practices/crewai.md) | Building a Python multi-agent crew with Flows, or scaffolding one with the crewai CLI | — | crewai, sdk, orchestration, python | active |
+| [crewai](practices/crewai.md) | Building a Python multi-agent crew with Flows, or scaffolding one with the crewai CLI | [link](https://docs.crewai.com/en/installation) | crewai, sdk, orchestration, python | active |
 | [smolagents](practices/smolagents.md) | Running a small Python agent that acts by writing code, or sandboxing that code off the host | — | smolagents, sdk, sandbox, python | active |
 | [letta-code](practices/letta-code.md) | Running a terminal coding agent that keeps memory across machines, or calling Letta agents from another MCP c… | — | letta, cli, memory, skills | active |
 | [fastmcp](practices/fastmcp.md) | Building a Python MCP server or client that must speak the 2026-07-28 revision and older clients | [link](https://gofastmcp.com/docs/getting-started/installation) | fastmcp, mcp, sdk, python | active |
@@ -126,7 +126,7 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [cerbos](practices/cerbos.md) | Deciding allow or deny from a versioned policy instead of relationship tuples | [link](https://docs.cerbos.dev/cerbos/latest/installation/binary.html) | cerbos, authorization, policy, pdp | active |
 | [hashicorp-vault](practices/hashicorp-vault.md) | Running a self-hosted secrets store for agent credentials, instead of a hosted secrets manager | [link](https://developer.hashicorp.com/vault/install) | vault, secrets, hashicorp, tokens | active |
 
-## Services (225)
+## Services (228)
 
 Hosted platforms, cloud agents, integrations and managed features.
 
@@ -161,9 +161,9 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [openai-codex-gitlab](practices/openai-codex-gitlab.md) | Connecting GitLab.com or self-managed GitLab to Codex cloud, or requesting @codex review on a merge request | [link](https://learn.chatgpt.com/docs/third-party/gitlab) | openai, gitlab, review, orchestration | active |
 | [openai-codex-security](practices/openai-codex-security.md) | Installing Codex Security for a local scan, a diff scan in CI, or Codex Security Cloud on a GitHub repo | — | openai, plugins, security, review | active |
 | [cursor-gitlab-cloud-agents](practices/cursor-gitlab-cloud-agents.md) | Connecting GitLab.com or self-hosted GitLab to Cursor Cloud Agents, Bugbot, or Automations | — | cursor, gitlab, automations, orchestration | active |
-| [cursor-microsoft-teams](practices/cursor-microsoft-teams.md) | Starting or steering a Cloud Agent from Microsoft Teams, or contrasting @Cursor with Slack/Linear mentions | — | cursor, automations, orchestration, ux | active |
-| [cursor-bitbucket-cloud-agents](practices/cursor-bitbucket-cloud-agents.md) | Connecting Bitbucket Cloud to Cloud Agents/Bugbot, or enabling Bugbot on Bitbucket Data Center | — | cursor, git, automations, orchestration | active |
-| [cursor-azure-devops](practices/cursor-azure-devops.md) | Connecting Azure DevOps Services to Cloud Agents or Bugbot, or checking which Cursor features still require G… | — | cursor, git, review, automations | active |
+| [cursor-microsoft-teams](practices/cursor-microsoft-teams.md) | Starting a shared Cloud Agent from Microsoft Teams with @Build, on a team service account, while the app is s… | — | cursor, automations, orchestration, ux | active |
+| [cursor-bitbucket-cloud-agents](practices/cursor-bitbucket-cloud-agents.md) | Connecting Bitbucket Cloud to Cloud Agents and Bugbot, or Bugbot on Data Center with a service account and ap… | — | cursor, git, automations, orchestration | active |
+| [cursor-azure-devops](practices/cursor-azure-devops.md) | Connecting Azure DevOps Services to Cloud Agents or Bugbot, where Automations and Security Review still need… | — | cursor, git, review, automations | active |
 | [github-copilot-jira](practices/github-copilot-jira.md) | Starting Copilot cloud agent from a Jira work item, or contrasting Jira assign vs Cursor @Cursor on Jira | — | github, automations, orchestration, ux | active |
 | [cursor-grok-bot](practices/cursor-grok-bot.md) | Creating or governing Cursor Grok Bots (named teammates, shared computer, skills/routines) instead of a one-s… | — | cursor, computer-use, orchestration, security | active |
 | [cursor-jira](practices/cursor-jira.md) | Starting a Cloud Agent from a Jira work item, or contrasting Cursor Jira with Copilot-for-Jira | — | cursor, automations, orchestration, ux | active |
@@ -357,6 +357,9 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [cloudflare-workers-ai](practices/cloudflare-workers-ai.md) | Running an open model on Cloudflare from a Worker binding or the REST API, billed in neurons, instead of a GP… | [link](https://dash.cloudflare.com/sign-up) | cloudflare, models, inference, workers | active |
 | [openai-realtime-api](practices/openai-realtime-api.md) | Building a speech-to-speech session on the OpenAI Realtime API, instead of a hosted phone agent or a voice pi… | [link](https://platform.openai.com/signup) | openai, realtime, voice, webrtc | active |
 | [amazon-bedrock](practices/amazon-bedrock.md) | Calling many vendors' models from one AWS account, instead of a direct provider key or a router outside AWS | [link](https://signup.aws.amazon.com/billing/signup) | aws, bedrock, models, inference | active |
+| [jina](practices/jina.md) | Reading a URL or a web search into text for an agent, or embedding and reranking on the same Jina key, includ… | [link](https://jina.ai/) | jina, web, embeddings, rerank | active |
+| [vapi](practices/vapi.md) | Hosting phone or voice calls on Vapi, where a shared concurrency cap blocks extra calls and hosting is per mi… | [link](https://dashboard.vapi.ai/signup) | vapi, voice, phone, concurrency | active |
+| [aws-secrets-manager](practices/aws-secrets-manager.md) | Storing and rotating credentials in AWS Secrets Manager, instead of a self-hosted Vault or a hosted config pr… | [link](https://signup.aws.amazon.com/billing/signup) | aws, secrets, rotation, iam | active |
 
 ## Protocols and standards (28)
 

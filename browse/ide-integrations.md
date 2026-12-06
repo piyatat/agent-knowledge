@@ -31,7 +31,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 - [jetbrains-junie](../practices/jetbrains-junie.md) (tool) · Using Junie inside a JetBrains IDE (AI Chat or Junie tool window), or contrasting it with Cursor / Copilot / Claude in the same repo · updated 2026-09-22
 - [openai-codex-ide](../practices/openai-codex-ide.md) (tool) · Installing Codex beside the editor, choosing Agent Host vs the Codex extension, or local IDE chat vs Codex cloud handoff · updated 2026-09-28
 - [vscode-agent-harnesses](../practices/vscode-agent-harnesses.md) (tool) · Choosing a VS Code Session Target, migrating off the deprecated Local harness before February 2027, or starting a cloud sandbox session · updated 2026-11-11
-- [zed-external-agents](../practices/zed-external-agents.md) (tool) · Installing Claude/Codex/OpenCode/Cursor/Copilot in Zed via ACP, or deciding Zed Agent settings vs an External Agent · updated 2026-09-23
+- [zed-external-agents](../practices/zed-external-agents.md) (tool) · Installing Claude/Codex/OpenCode/Cursor/Copilot in Zed via ACP, or deciding Zed Agent settings vs an External Agent · get: https://zed.dev/download · docs: https://zed.dev/docs/ai/external-agents.html · updated 2026-12-06
 
 ## Related practices
 

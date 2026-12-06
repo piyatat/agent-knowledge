@@ -18,8 +18,8 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 
 - [cursor-ios](../practices/cursor-ios.md) (tool) · Starting or steering a Cloud Agent from the iPhone/iPad app, or handing a desktop session to the phone · updated 2026-10-08
 - [cursor-automations](../practices/cursor-automations.md) (service) · Configuring scheduled or event-triggered Cursor cloud agents (not a running agent’s PR/Slack subscription) · updated 2026-10-27
-- [cursor-azure-devops](../practices/cursor-azure-devops.md) (service) · Connecting Azure DevOps Services to Cloud Agents or Bugbot, or checking which Cursor features still require GitHub · updated 2026-09-16
-- [cursor-bitbucket-cloud-agents](../practices/cursor-bitbucket-cloud-agents.md) (service) · Connecting Bitbucket Cloud to Cloud Agents/Bugbot, or enabling Bugbot on Bitbucket Data Center · updated 2026-09-16
+- [cursor-azure-devops](../practices/cursor-azure-devops.md) (service) · Connecting Azure DevOps Services to Cloud Agents or Bugbot, where Automations and Security Review still need GitHub · updated 2026-12-06
+- [cursor-bitbucket-cloud-agents](../practices/cursor-bitbucket-cloud-agents.md) (service) · Connecting Bitbucket Cloud to Cloud Agents and Bugbot, or Bugbot on Data Center with a service account and application link · updated 2026-12-06
 - [cursor-cloud-agents-api](../practices/cursor-cloud-agents-api.md) (service) · Launching Cloud Agents over HTTPS, or scripting saved environments via /v1/environments · updated 2026-10-25
 - [cursor-cloud-always-on](../practices/cursor-cloud-always-on.md) (service) · Designing always-on Cursor cloud agents that wake on PRs/Slack/cron or hold a long-lived objective · updated 2026-11-05
 - [cursor-github-cloud-agents](../practices/cursor-github-cloud-agents.md) (service) · Connecting the Cursor GitHub App, or starting a Cloud Agent with @cursor / @cursoragent on an issue or PR · get: https://docs.grok.com/build/agents-window/integrations/github · docs: https://docs.grok.com/build/agents-window/integrations/github · updated 2026-12-05
@@ -27,7 +27,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 - [cursor-grok-bot](../practices/cursor-grok-bot.md) (service) · Creating or governing Cursor Grok Bots (named teammates, shared computer, skills/routines) instead of a one-shot Cloud Agent · updated 2026-11-05
 - [cursor-jira](../practices/cursor-jira.md) (service) · Starting a Cloud Agent from a Jira work item, or contrasting Cursor Jira with Copilot-for-Jira · updated 2026-09-17
 - [cursor-linear-cloud-agents](../practices/cursor-linear-cloud-agents.md) (service) · Starting or steering a Cloud Agent from Linear, or configuring repo/model hints on issues · pitfalls: [linear-mcp-token-and-readonly](../failure-modes/linear-mcp-token-and-readonly.md) · updated 2026-10-26
-- [cursor-microsoft-teams](../practices/cursor-microsoft-teams.md) (service) · Starting or steering a Cloud Agent from Microsoft Teams, or contrasting @Cursor with Slack/Linear mentions · updated 2026-09-16
+- [cursor-microsoft-teams](../practices/cursor-microsoft-teams.md) (service) · Starting a shared Cloud Agent from Microsoft Teams with @Build, on a team service account, while the app is still named Cursor · updated 2026-12-06
 - [cursor-notion](../practices/cursor-notion.md) (service) · Delegating a Notion spec or task to a Cursor Cloud Agent, or debugging page-access / GitHub push from Notion · updated 2026-09-17
 - [cursor-pagerduty](../practices/cursor-pagerduty.md) (service) · Starting a Cursor Automation from PagerDuty incident events (not a mention-based Cloud Agent) · pitfalls: [pagerduty-free-plan-and-default-writes](../failure-modes/pagerduty-free-plan-and-default-writes.md) · updated 2026-11-27
 - [cursor-self-hosted-agents](../practices/cursor-self-hosted-agents.md) (service) · Deciding whether Cloud Agent tool calls stay on Cursor VMs or move to a worker you operate · updated 2026-11-03

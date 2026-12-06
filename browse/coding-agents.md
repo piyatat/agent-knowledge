@@ -29,9 +29,9 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 - [claude-cowork](../practices/claude-cowork.md) (tool) · Distinguishing Claude Cowork from Claude Code, or configuring Cowork cloud tasks, browser, or permissions · updated 2026-11-08
 - [claude-desktop-home](../practices/claude-desktop-home.md) (tool) · MDM/Admin Console for Claude Desktop Chat vs Cowork, or keeping Cowork off after 2026-11-10 · updated 2026-11-10
 - [cline-agent](../practices/cline-agent.md) (tool) · Configuring Cline (VS Code / Desktop / CLI) rules or skills, or adding MCP via cline mcp · get: https://docs.cline.bot/getting-started/installing-cline · docs: https://docs.cline.bot/mcp/mcp-overview · updated 2026-09-22
-- [crush-agent](../practices/crush-agent.md) (tool) · Running Charm Crush in a repo, or configuring crush.json context paths and MCP · updated 2026-09-25
+- [crush-agent](../practices/crush-agent.md) (tool) · Running Charm Crush in a repo, or configuring crush.json context paths and MCP · get: https://crush.charm.land/ · docs: https://crush.charm.land/ · updated 2026-12-06
 - [cursor-cli-headless](../practices/cursor-cli-headless.md) (tool) · Running the Cursor agent from a terminal, GitHub Action, or script without the editor UI · updated 2026-10-05
-- [devin-cli](../practices/devin-cli.md) (tool) · Running Cognition Devin in the terminal, handing a session to Devin Cloud, or configuring .devin MCP / plugins / AGENTS.md · updated 2026-09-24
+- [devin-cli](../practices/devin-cli.md) (tool) · Running Cognition Devin in the terminal, handing a session to Devin Cloud, or configuring .devin MCP / plugins / AGENTS.md · get: https://devin.ai/download · docs: https://docs.devin.ai/cli/extensibility · updated 2026-12-06
 - [factory-droid](../practices/factory-droid.md) (tool) · Running Factory’s Droid (CLI, desktop/web App, droid exec), or authoring AGENTS.md / .factory skills, hooks, or custom droids · updated 2026-11-08
 - [goose-aaif-agent](../practices/goose-aaif-agent.md) (tool) · Running the AAIF local agent goose on desktop or CLI, or connecting it over ACP from Zed, JetBrains, or VS Code · get: https://goose-docs.ai/docs/getting-started/installation/ · docs: https://goose-docs.ai/docs/getting-started/using-extensions · updated 2026-12-06
 - [grok-build](../practices/grok-build.md) (tool) · Running xAI's coding agent in a terminal, CI job, or ACP editor instead of Cursor Grok Bot · updated 2026-11-14
@@ -51,8 +51,8 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 - [qwen-code](../practices/qwen-code.md) (tool) · Running the Qwen Code terminal agent, or authoring QWEN.md / .qwen skills / mcpServers · updated 2026-09-24
 - [replit-agent](../practices/replit-agent.md) (tool) · Configuring Replit Agent project context, workspace skills, or MCP servers (not AGENTS.md hosts) · updated 2026-09-24
 - [rovo-dev-cli](../practices/rovo-dev-cli.md) (tool) · Running a terminal coding agent against Jira, Confluence, and Bitbucket on a paid Rovo Dev subscription · updated 2026-11-15
-- [trae-agent](../practices/trae-agent.md) (tool) · Configuring ByteDance Trae IDE or traecli rules/skills/MCP, or distinguishing them from the OSS trae-agent repo · updated 2026-09-25
-- [warp-agent](../practices/warp-agent.md) (tool) · Configuring Warp Agent (app or CLI) rules, skills, or MCP, or migrating WARP.md / third-party skill dirs · updated 2026-09-24
+- [trae-agent](../practices/trae-agent.md) (tool) · Configuring ByteDance Trae IDE or traecli rules/skills/MCP, or distinguishing them from the OSS trae-agent repo · get: https://www.trae.ai/download · docs: https://docs.trae.ai/ide/agent · updated 2026-12-06
+- [warp-agent](../practices/warp-agent.md) (tool) · Configuring Warp Agent (app or CLI) rules, skills, or MCP, or migrating WARP.md / third-party skill dirs · get: https://www.warp.dev/download · docs: https://docs.warp.dev/agents/capabilities/rules/ · updated 2026-12-06
 - [windsurf-cascade](../practices/windsurf-cascade.md) (tool) · Configuring Cascade or Devin Desktop rules/MCP, or distinguishing Cascade from Devin Local, CLI, Spaces, and ACP agents · updated 2026-10-03
 - [continue-agents](../practices/continue-agents.md) (tool, deprecated) · Encountering leftover Continue config.yaml / .continue/rules, or deciding not to start new work on Continue · updated 2026-10-04
 

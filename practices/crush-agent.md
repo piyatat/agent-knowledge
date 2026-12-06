@@ -3,13 +3,13 @@ id: crush-agent
 title: Crush — Charm terminal agent, context files, MCP
 tags: [crush, cli, mcp, agents-md]
 status: active
-updated: 2026-09-25
+updated: 2026-12-06
 when_to_use: Running Charm Crush in a repo, or configuring crush.json context paths and MCP
 ---
 
 ## Summary
 
-**Crush** is Charm’s multi-provider terminal coding agent (`crush`). Project instructions are **context files** (default init writes **`AGENTS.md`**). MCP lives in `crush.json`. LSP-aware. Not Warp ([`warp-agent`](../practices/warp-agent.md)) and not OpenCode ([`opencode-agent`](../practices/opencode-agent.md)).
+**Crush** is Charm’s multi-provider terminal coding agent (`crush`). Project instructions are **context files** (default init writes **`AGENTS.md`**). MCP lives in `crush.json`. LSP-aware. Not Warp ([`warp-agent`](../practices/warp-agent.md)) and not OpenCode ([`opencode-agent`](../practices/opencode-agent.md)). The docs home opened on 2026-12-06 is crush.charm.land, which points at the install index for the single binary.
 
 ## Notes
 
@@ -21,6 +21,7 @@ when_to_use: Running Charm Crush in a repo, or configuring crush.json context pa
 ## Sources
 
 - [charmbracelet/crush](https://github.com/charmbracelet/crush/) — accessed 2026-09-25
+- [Crush docs](https://crush.charm.land/) — accessed 2026-12-06
 - [Quick start](https://charmbracelet-crush.mintlify.app/quickstart) — accessed 2026-09-25
 - [Context files](https://charmbracelet-crush.mintlify.app/guides/context-files) — accessed 2026-09-25
 - [MCP configuration](https://charmbracelet-crush.mintlify.app/configuration/mcp) — accessed 2026-09-25

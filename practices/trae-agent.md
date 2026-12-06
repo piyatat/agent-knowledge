@@ -3,13 +3,13 @@ id: trae-agent
 title: Trae — IDE, traecli, AGENTS.md, skills, MCP
 tags: [trae, cli, mcp, skills]
 status: active
-updated: 2026-09-25
+updated: 2026-12-06
 when_to_use: Configuring ByteDance Trae IDE or traecli rules/skills/MCP, or distinguishing them from the OSS trae-agent repo
 ---
 
 ## Summary
 
-**Trae** (TraeCode) is ByteDance’s coding IDE plus official **`traecli`**. Always-on project memory is **`AGENTS.md`** plus `.trae/rules/`. Skills are `SKILL.md` folders. MCP is `.trae/mcp.json` / `trae_cli.yaml`. This is **not** the open-source `bytedance/trae-agent` Python repo. Not Cursor ([`cursor-agent-modes`](../practices/cursor-agent-modes.md)) and not Kiro ([`kiro-cli`](../practices/kiro-cli.md)).
+**Trae** (TraeCode) is ByteDance’s coding IDE plus official **`traecli`**. Always-on project memory is **`AGENTS.md`** plus `.trae/rules/`. Skills are `SKILL.md` folders. MCP is `.trae/mcp.json` / `trae_cli.yaml`. This is **not** the open-source `bytedance/trae-agent` Python repo. Not Cursor ([`cursor-agent-modes`](../practices/cursor-agent-modes.md)) and not Kiro ([`kiro-cli`](../practices/kiro-cli.md)). The download center offers desktop builds for macOS, Windows, and Linux, plus TraeWork.
 
 ## Notes
 
@@ -21,6 +21,7 @@ when_to_use: Configuring ByteDance Trae IDE or traecli rules/skills/MCP, or dist
 ## Sources
 
 - [Create and manage custom agents](https://docs.trae.ai/ide/agent) — accessed 2026-09-25
+- [Download TRAE](https://www.trae.ai/download) — accessed 2026-12-06
 - [Rules](https://docs.trae.ai/ide/rules?_lang=en) — accessed 2026-09-25
 - [Skills](https://docs.trae.ai/ide/skills) — accessed 2026-09-25
 - [Trae CLI memories (AGENTS.md)](https://docs.trae.cn/cli_memories) — accessed 2026-09-25

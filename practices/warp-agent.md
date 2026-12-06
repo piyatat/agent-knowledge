@@ -3,13 +3,13 @@ id: warp-agent
 title: Warp Agent — AGENTS.md, skills, MCP, CLI
 tags: [warp, mcp, agents-md, skills]
 status: active
-updated: 2026-09-24
+updated: 2026-12-06
 when_to_use: Configuring Warp Agent (app or CLI) rules, skills, or MCP, or migrating WARP.md / third-party skill dirs
 ---
 
 ## Summary
 
-**Warp Agent** is Warp’s terminal-native coding agent (app, CLI, cloud). Project rules are **`AGENTS.md`** (legacy **`WARP.md`**). Skills are `SKILL.md` folders. MCP is file- or UI-configured. Not Cursor Cloud Agents ([`cursor-cloud-always-on`](../practices/cursor-cloud-always-on.md)) and not Devin CLI ([`devin-cli`](../practices/devin-cli.md)). The **Warp app and Warp Agent CLI keep separate settings and MCP configs**.
+**Warp Agent** is Warp’s terminal-native coding agent (app, CLI, cloud). Project rules are **`AGENTS.md`** (legacy **`WARP.md`**). Skills are `SKILL.md` folders. MCP is file- or UI-configured. Not Cursor Cloud Agents ([`cursor-cloud-always-on`](../practices/cursor-cloud-always-on.md)) and not Devin CLI ([`devin-cli`](../practices/devin-cli.md)). The **Warp app and Warp Agent CLI keep separate settings and MCP configs**. The download page offers the terminal app and the Agent CLI for macOS, Linux, and Windows.
 
 ## Notes
 
@@ -21,6 +21,7 @@ when_to_use: Configuring Warp Agent (app or CLI) rules, skills, or MCP, or migra
 ## Sources
 
 - [Warp Agent](https://www.warp.dev/agents/warp-agent) — accessed 2026-09-24
+- [Download Warp](https://www.warp.dev/download) — accessed 2026-12-06
 - [Rules for agents](https://docs.warp.dev/agents/capabilities/rules/) — accessed 2026-09-24
 - [Skills for agents](https://docs.warp.dev/agents/capabilities/skills/) — accessed 2026-09-24
 - [Model Context Protocol (MCP)](https://docs.warp.dev/agents/capabilities/mcp/) — accessed 2026-09-24
