@@ -22,6 +22,7 @@ when_to_use: Configuring Antigravity (2.0 / CLI / IDE) rules, skills, MCP, or pl
 
 ## Sources
 
+- [Download Google Antigravity](https://antigravity.google/download) — accessed 2026-12-06
 - [Plugins](https://antigravity.google/docs/plugins) — accessed 2026-10-11
 - [Rules](https://antigravity.google/docs/rules/) — accessed 2026-09-25
 - [Agent Skills](https://antigravity.google/docs/skills/) — accessed 2026-09-25

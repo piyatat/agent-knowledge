@@ -4333,4 +4333,40 @@ Sources consulted for initial seed (2026-08-06). Notes in this repo are summarie
 | Descope pricing | https://www.descope.com/pricing |
 | Descope MCP server | https://docs.descope.com/mcp/mcp-server |
 
+## Daily ingest 2026-12-06 (goose, Copilot Spaces, Conductor, Gemini API, Claude API, Workers AI)
+
+| Topic | URL |
+| --- | --- |
+| goose home | https://goose-docs.ai/ |
+| Install goose | https://goose-docs.ai/docs/getting-started/installation/ |
+| goose extensions | https://goose-docs.ai/docs/getting-started/using-extensions/ |
+| goose ACP providers | https://goose-docs.ai/docs/guides/acp-providers/ |
+| goose Agent Skills | https://goose-docs.ai/docs/guides/context-engineering/using-skills/ |
+| goose recipe reference | https://goose-docs.ai/docs/guides/recipes/recipe-reference/ |
+| Open Intelligence Kit | https://goose-docs.ai/docs/oi-kit/ |
+| About GitHub Copilot Spaces | https://docs.github.com/en/copilot/concepts/prompting-and-context/spaces |
+| Creating GitHub Copilot Spaces | https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/copilot-spaces/create-copilot-spaces |
+| Copilot Spaces in the IDE | https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/customize-copilot/extend-copilot-with-tools-and-context/use-copilot-spaces |
+| Conductor repository | https://github.com/gemini-cli-extensions/conductor |
+| Gemini CLI Plan Mode | https://geminicli.com/docs/cli/plan-mode/ |
+| Gemini CLI Conductor codelab | https://codelabs.developers.google.com/next26/advanced-planning |
+| Google AI Studio | https://aistudio.google.com/ |
+| Gemini API docs | https://ai.google.dev/gemini-api/docs |
+| Gemini Interactions API | https://ai.google.dev/gemini-api/docs/interactions |
+| Choosing a Gemini model | https://aistudio.google.com/docs/choosing-a-model |
+| Gemini API rate limits | https://ai.google.dev/gemini-api/docs/rate-limits |
+| Claude Platform get started | https://platform.claude.com/docs/en/get-started |
+| Claude Platform sign-in | https://platform.claude.com/login |
+| Claude prompt caching | https://platform.claude.com/docs/en/build-with-claude/prompt-caching |
+| Workers AI overview | https://developers.cloudflare.com/workers-ai/ |
+| Workers AI pricing | https://developers.cloudflare.com/workers-ai/platform/pricing/ |
+| Workers AI bindings | https://developers.cloudflare.com/workers-ai/configuration/bindings/ |
+| Workers AI REST API | https://developers.cloudflare.com/workers-ai/get-started/rest-api/ |
+| Cloudflare sign-up | https://dash.cloudflare.com/sign-up |
+| Installing GitHub Copilot CLI | https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/install-copilot-cli |
+| Download Claude | https://claude.com/download |
+| OpenAI Agents SDK | https://openai.github.io/openai-agents-python/ |
+| Kiro installation | https://kiro.dev/docs/getting-started/installation/ |
+| Download Google Antigravity | https://antigravity.google/download |
+
 

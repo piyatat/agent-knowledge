@@ -21,6 +21,7 @@ The Claude **Desktop** app’s **Code** tab is a GUI on the same engine as the C
 
 ## Sources
 
+- [Download Claude](https://claude.com/download) — accessed 2026-12-06
 - [Desktop application](https://code.claude.com/docs/en/desktop) — accessed 2026-10-09
 - [CHANGELOG.md](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md) — accessed 2026-10-09
 - [Claude Code on the web](https://code.claude.com/docs/en/claude-code-on-the-web) — accessed 2026-09-12

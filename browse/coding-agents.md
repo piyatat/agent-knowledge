@@ -8,7 +8,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 
 ## Claude Code
 
-- [claude-code-desktop](../practices/claude-code-desktop.md) (tool) · Using the Claude Desktop Code tab, choosing Desktop vs CLI, or sending a CLI session with /desktop · updated 2026-11-08
+- [claude-code-desktop](../practices/claude-code-desktop.md) (tool) · Using the Claude Desktop Code tab, choosing Desktop vs CLI, or sending a CLI session with /desktop · get: https://claude.com/download · docs: https://code.claude.com/docs/en/desktop · updated 2026-11-08
 - [claude-code-headless](../practices/claude-code-headless.md) (tool) · Scripting Claude Code in CI, or choosing --bare vs --permission-prompts none · get: https://code.claude.com/docs/en/setup · docs: https://code.claude.com/docs/en/headless · updated 2026-12-05
 - [claude-code-hooks](../practices/claude-code-hooks.md) (tool) · Authoring .claude/settings.json hooks, including MCP elicitation gates, or choosing command/http/prompt hooks instead of CLAUDE.md advice · get: https://code.claude.com/docs/en/setup · docs: https://code.claude.com/docs/en/hooks · pitfalls: [claude-code-336-org-url-and-cloud-hook](../failure-modes/claude-code-336-org-url-and-cloud-hook.md), [claude-code-mode-hook-fail-open](../failure-modes/claude-code-mode-hook-fail-open.md) · updated 2026-12-05
 - [claude-code-subagents](../practices/claude-code-subagents.md) (tool) · Authoring .claude/agents markdown, setting subagent effort, or choosing isolation: worktree · updated 2026-10-31
@@ -16,7 +16,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 ## GitHub Copilot
 
 - [github-copilot-app](../practices/github-copilot-app.md) (tool) · Directing Copilot from the desktop app instead of VS Code, CLI, or github.com, or contrasting it with those surfaces · updated 2026-11-13
-- [github-copilot-cli](../practices/github-copilot-cli.md) (tool) · Running copilot in a terminal or -p script, rewinding a session, or contrasting it with Copilot cloud agent · updated 2026-11-14
+- [github-copilot-cli](../practices/github-copilot-cli.md) (tool) · Running copilot in a terminal or -p script, rewinding a session, or contrasting it with Copilot cloud agent · get: https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/install-copilot-cli · docs: https://docs.github.com/en/copilot/how-tos/copilot-cli/use-copilot-cli/overview · updated 2026-11-14
 - [github-copilot-fleet](../practices/github-copilot-fleet.md) (service) · Using /fleet or --fleet on Copilot CLI, or choosing it versus a dynamic workflow · updated 2026-10-02
 - [github-copilot-hydrafusion](../practices/github-copilot-hydrafusion.md) (service) · Choosing Copilot Fusion Standard/High/Max, or migrating from Auto or HydraFusion · updated 2026-10-28
 
@@ -24,7 +24,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 
 - [aider-agent](../practices/aider-agent.md) (tool) · Running Aider in a git repo, or loading AGENTS.md / conventions instead of a skills/MCP host · get: https://aider.chat/docs/install.html · docs: https://aider.chat/docs/ · updated 2026-09-23
 - [amp-agent](../practices/amp-agent.md) (tool) · Using Sourcegraph Amp (web, macOS/iOS, CLI), configuring MCP / AGENTS.md / orbs / GitLab, or picking a model after the Dial retired · updated 2026-11-12
-- [antigravity-cli](../practices/antigravity-cli.md) (tool) · Configuring Antigravity (2.0 / CLI / IDE) rules, skills, MCP, or plugins instead of Gemini CLI settings.json · updated 2026-11-14
+- [antigravity-cli](../practices/antigravity-cli.md) (tool) · Configuring Antigravity (2.0 / CLI / IDE) rules, skills, MCP, or plugins instead of Gemini CLI settings.json · get: https://antigravity.google/download · docs: https://antigravity.google/docs/plugins · updated 2026-11-14
 - [augment-auggie](../practices/augment-auggie.md) (tool) · Running Augment's coding agent in a terminal, CI job, or ACP editor instead of Cosmos cloud · get: https://docs.augmentcode.com/cli/setup-auggie/install-auggie-cli · docs: https://docs.augmentcode.com/cli/overview · updated 2026-11-18
 - [claude-cowork](../practices/claude-cowork.md) (tool) · Distinguishing Claude Cowork from Claude Code, or configuring Cowork cloud tasks, browser, or permissions · updated 2026-11-08
 - [claude-desktop-home](../practices/claude-desktop-home.md) (tool) · MDM/Admin Console for Claude Desktop Chat vs Cowork, or keeping Cowork off after 2026-11-10 · updated 2026-11-10
@@ -33,13 +33,13 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 - [cursor-cli-headless](../practices/cursor-cli-headless.md) (tool) · Running the Cursor agent from a terminal, GitHub Action, or script without the editor UI · updated 2026-10-05
 - [devin-cli](../practices/devin-cli.md) (tool) · Running Cognition Devin in the terminal, handing a session to Devin Cloud, or configuring .devin MCP / plugins / AGENTS.md · updated 2026-09-24
 - [factory-droid](../practices/factory-droid.md) (tool) · Running Factory’s Droid (CLI, desktop/web App, droid exec), or authoring AGENTS.md / .factory skills, hooks, or custom droids · updated 2026-11-08
-- [goose-aaif-agent](../practices/goose-aaif-agent.md) (tool) · Choosing or embedding the AAIF-hosted local agent (goose) versus Cursor/Claude Code/Codex · get: https://goose-docs.ai/docs/getting-started/installation/ · docs: https://goose-docs.ai/docs/getting-started/using-extensions · updated 2026-09-01
+- [goose-aaif-agent](../practices/goose-aaif-agent.md) (tool) · Running the AAIF local agent goose on desktop or CLI, or connecting it over ACP from Zed, JetBrains, or VS Code · get: https://goose-docs.ai/docs/getting-started/installation/ · docs: https://goose-docs.ai/docs/getting-started/using-extensions · updated 2026-12-06
 - [grok-build](../practices/grok-build.md) (tool) · Running xAI's coding agent in a terminal, CI job, or ACP editor instead of Cursor Grok Bot · updated 2026-11-14
 - [hermes-agent](../practices/hermes-agent.md) (tool) · Installing Nous Hermes Agent, attaching MCP/skills, or contrasting its single-gateway sessions with Cursor/Claude/Codex · updated 2026-11-06
 - [jetbrains-junie-cli](../practices/jetbrains-junie-cli.md) (tool) · Running Junie from a terminal or CI, or connecting Junie CLI to a JetBrains IDE over ACP · updated 2026-09-22
 - [kilo-code](../practices/kilo-code.md) (tool) · Installing Kilo Code (VS Code/CLI/cloud) or migrating archived Roo Code rules, modes, and MCP · get: https://kilo.ai/docs/getting-started/installing · docs: https://kilo.ai/docs/code-with-ai/platforms/cli · updated 2026-09-25
 - [kimi-code](../practices/kimi-code.md) (tool) · Running Moonshot Kimi Code CLI, or authoring .kimi-code AGENTS.md / skills / mcp.json · updated 2026-12-06
-- [kiro-cli](../practices/kiro-cli.md) (tool) · Installing kiro-cli, choosing V3 vs --v2, or replacing an Amazon Q Developer IDE plugin before its 2027-04-30 end of support · updated 2026-11-14
+- [kiro-cli](../practices/kiro-cli.md) (tool) · Installing kiro-cli, choosing V3 vs --v2, or replacing an Amazon Q Developer IDE plugin before its 2027-04-30 end of support · get: https://kiro.dev/docs/getting-started/installation/ · docs: https://kiro.dev/docs/cli/agent-harness/ · updated 2026-11-14
 - [letta-code](../practices/letta-code.md) (tool) · Running a terminal coding agent that keeps memory across machines, or calling Letta agents from another MCP client · pitfalls: [letta-agent-cap-and-mcp](../failure-modes/letta-agent-cap-and-mcp.md) · updated 2026-11-15
 - [minimax-code](../practices/minimax-code.md) (tool) · Running MiniMax Code (desktop or mcode CLI), or authoring AGENTS.md / MCP / plugins for it · updated 2026-12-06
 - [mistral-vibe](../practices/mistral-vibe.md) (tool) · Running Mistral's coding agent locally, in VS Code, over ACP, or as a GitHub sandbox session · updated 2026-11-14

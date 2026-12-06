@@ -8,7 +8,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 
 ## Gemini CLI
 
-- [gemini-cli-conductor](../practices/gemini-cli-conductor.md) (tool) · Installing the Conductor extension for spec-driven tracks, or contrasting it with built-in Plan mode · updated 2026-09-10
+- [gemini-cli-conductor](../practices/gemini-cli-conductor.md) (tool) · Checking in Conductor specs and plans for Gemini CLI, Antigravity, or Claude Code, instead of one-shot Plan mode · get: https://github.com/gemini-cli-extensions/conductor · docs: https://geminicli.com/docs/cli/plan-mode/ · updated 2026-12-06
 - [gemini-cli-extensions](../practices/gemini-cli-extensions.md) (tool) · Packaging or installing a Gemini CLI extension instead of loose settings.json MCP or skills · updated 2026-11-10
 
 ## Other products

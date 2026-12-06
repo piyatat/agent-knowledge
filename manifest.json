@@ -3331,6 +3331,11 @@
       "status": "active",
       "updated": "2026-12-05",
       "when_to_use": "Choosing openai-agents (Python/JS) instead of owning the Responses API loop yourself",
+      "links": {
+        "get": "https://openai.github.io/openai-agents-python/",
+        "docs": "https://openai.github.io/openai-agents-python/",
+        "home": "https://openai.github.io/openai-agents-python/"
+      },
       "related": [
         "claude-agent-sdk",
         "cursor-sdk",
@@ -3634,8 +3639,8 @@
         "acp"
       ],
       "status": "active",
-      "updated": "2026-09-01",
-      "when_to_use": "Choosing or embedding the AAIF-hosted local agent (goose) versus Cursor/Claude Code/Codex",
+      "updated": "2026-12-06",
+      "when_to_use": "Running the AAIF local agent goose on desktop or CLI, or connecting it over ACP from Zed, JetBrains, or VS Code",
       "links": {
         "get": "https://goose-docs.ai/docs/getting-started/installation/",
         "docs": "https://goose-docs.ai/docs/getting-started/using-extensions",
@@ -4469,6 +4474,10 @@
       "status": "active",
       "updated": "2026-11-14",
       "when_to_use": "Running copilot in a terminal or -p script, rewinding a session, or contrasting it with Copilot cloud agent",
+      "links": {
+        "get": "https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/install-copilot-cli",
+        "docs": "https://docs.github.com/en/copilot/how-tos/copilot-cli/use-copilot-cli/overview"
+      },
       "related": [
         "github-copilot-coding-agent",
         "github-copilot-custom-agents",
@@ -5224,8 +5233,12 @@
         "memory"
       ],
       "status": "active",
-      "updated": "2026-09-09",
-      "when_to_use": "Creating a Copilot Space, or wiring copilot_spaces MCP tools in IDE agent mode",
+      "updated": "2026-12-06",
+      "when_to_use": "Grounding Copilot Chat in a named Space of files and instructions, including IDE agent mode that cannot search the whole repo or read uploads",
+      "links": {
+        "docs": "https://docs.github.com/en/copilot/concepts/prompting-and-context/spaces",
+        "home": "https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/copilot-spaces/create-copilot-spaces"
+      },
       "related": [
         "github-copilot-mcp",
         "github-copilot-ide-agent",
@@ -5384,7 +5397,7 @@
     {
       "id": "gemini-cli-conductor",
       "path": "practices/gemini-cli-conductor.md",
-      "title": "Gemini CLI Conductor — spec/plan tracks in-repo",
+      "title": "Conductor — checked-in spec tracks for coding agents",
       "kind": "tool",
       "category": "agent-skills",
       "product": "Gemini CLI",
@@ -5395,12 +5408,20 @@
         "planning"
       ],
       "status": "active",
-      "updated": "2026-09-10",
-      "when_to_use": "Installing the Conductor extension for spec-driven tracks, or contrasting it with built-in Plan mode",
+      "updated": "2026-12-06",
+      "when_to_use": "Checking in Conductor specs and plans for Gemini CLI, Antigravity, or Claude Code, instead of one-shot Plan mode",
+      "links": {
+        "get": "https://github.com/gemini-cli-extensions/conductor",
+        "docs": "https://geminicli.com/docs/cli/plan-mode/",
+        "home": "https://github.com/gemini-cli-extensions/conductor"
+      },
       "related": [
         "gemini-cli-plan-mode",
         "gemini-cli-extensions",
         "gemini-cli-auto-memory",
+        "antigravity-cli",
+        "claude-code-plugins",
+        "malicious-skills-supply-chain",
         "claude-code-plan-mode",
         "openai-codex-plan-mode"
       ]
@@ -5782,6 +5803,10 @@
       "status": "active",
       "updated": "2026-11-08",
       "when_to_use": "Using the Claude Desktop Code tab, choosing Desktop vs CLI, or sending a CLI session with /desktop",
+      "links": {
+        "get": "https://claude.com/download",
+        "docs": "https://code.claude.com/docs/en/desktop"
+      },
       "related": [
         "claude-code-on-the-web",
         "claude-code-remote-control",
@@ -7642,6 +7667,11 @@
       "status": "active",
       "updated": "2026-11-14",
       "when_to_use": "Installing kiro-cli, choosing V3 vs --v2, or replacing an Amazon Q Developer IDE plugin before its 2027-04-30 end of support",
+      "links": {
+        "get": "https://kiro.dev/docs/getting-started/installation/",
+        "docs": "https://kiro.dev/docs/cli/agent-harness/",
+        "home": "https://kiro.dev/docs/getting-started/installation/"
+      },
       "related": [
         "kiro-steering",
         "kiro-skills",
@@ -8212,6 +8242,11 @@
       "status": "active",
       "updated": "2026-11-14",
       "when_to_use": "Configuring Antigravity (2.0 / CLI / IDE) rules, skills, MCP, or plugins instead of Gemini CLI settings.json",
+      "links": {
+        "get": "https://antigravity.google/download",
+        "docs": "https://antigravity.google/docs/plugins",
+        "home": "https://antigravity.google/download"
+      },
       "related": [
         "gemini-code-assist",
         "gemini-cli-gemini-md",
@@ -21063,6 +21098,7 @@
       },
       "related": [
         "cloudflare-workers-cpu-and-subrequests",
+        "cloudflare-workers-ai",
         "cloudflare-agents",
         "cloudflare-workflows",
         "cloudflare-r2",
@@ -21476,6 +21512,157 @@
         "descope",
         "clerk",
         "auth0"
+      ]
+    },
+    {
+      "id": "google-gemini-api",
+      "path": "practices/google-gemini-api.md",
+      "title": "Gemini API — Interactions API for models and agents",
+      "tags": [
+        "gemini",
+        "models",
+        "tools",
+        "agents"
+      ],
+      "kind": "service",
+      "category": "models-inference",
+      "status": "active",
+      "updated": "2026-12-06",
+      "when_to_use": "Calling Gemini from an agent with an API key, including tools, or choosing Hydrogen versus a paid Neon or Carbon tier",
+      "links": {
+        "get": "https://aistudio.google.com/",
+        "docs": "https://ai.google.dev/gemini-api/docs/interactions",
+        "home": "https://ai.google.dev/gemini-api/docs"
+      },
+      "related": [
+        "gemini-api-legacy-and-tier",
+        "antigravity-cli",
+        "gemini-cli-extensions",
+        "groq-cloud",
+        "together-ai",
+        "deepseek-api",
+        "xai-api",
+        "openrouter"
+      ]
+    },
+    {
+      "id": "gemini-api-legacy-and-tier",
+      "path": "failure-modes/gemini-api-legacy-and-tier.md",
+      "title": "A Gemini call uses a legacy method, drops tools, or hits a free-tier wall",
+      "tags": [
+        "gemini",
+        "models",
+        "billing",
+        "tools"
+      ],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-06",
+      "when_to_use": "A Gemini request 429s, ignores tools on the next turn, or a Neon or Carbon model is rejected on a free key",
+      "related": [
+        "google-gemini-api",
+        "antigravity-cli",
+        "openrouter"
+      ]
+    },
+    {
+      "id": "anthropic-messages-api",
+      "path": "practices/anthropic-messages-api.md",
+      "title": "Claude Messages API — console, keys, and prompt caching",
+      "tags": [
+        "anthropic",
+        "claude",
+        "models",
+        "caching"
+      ],
+      "kind": "service",
+      "category": "models-inference",
+      "status": "active",
+      "updated": "2026-12-06",
+      "when_to_use": "Calling Claude from an agent through the Messages API, including prompt caching, instead of the Claude Code harness",
+      "links": {
+        "get": "https://platform.claude.com/login",
+        "docs": "https://platform.claude.com/docs/en/get-started",
+        "home": "https://platform.claude.com/"
+      },
+      "related": [
+        "anthropic-messages-cache-and-budget",
+        "claude-agent-sdk",
+        "google-gemini-api",
+        "deepseek-api",
+        "xai-api",
+        "openrouter"
+      ]
+    },
+    {
+      "id": "anthropic-messages-cache-and-budget",
+      "path": "failure-modes/anthropic-messages-cache-and-budget.md",
+      "title": "A Claude prompt cache misses silently, or max_tokens cuts the reply",
+      "tags": [
+        "anthropic",
+        "claude",
+        "caching",
+        "billing"
+      ],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-06",
+      "when_to_use": "A Claude Messages call shows no cache read, the bill is a cache write every turn, or the reply stops at max_tokens",
+      "related": [
+        "anthropic-messages-api",
+        "claude-agent-sdk",
+        "deepseek-api"
+      ]
+    },
+    {
+      "id": "cloudflare-workers-ai",
+      "path": "practices/cloudflare-workers-ai.md",
+      "title": "Cloudflare Workers AI — serverless models billed in neurons",
+      "tags": [
+        "cloudflare",
+        "models",
+        "inference",
+        "workers"
+      ],
+      "kind": "service",
+      "category": "models-inference",
+      "product": "Cloudflare",
+      "status": "active",
+      "updated": "2026-12-06",
+      "when_to_use": "Running an open model on Cloudflare from a Worker binding or the REST API, billed in neurons, instead of a GPU host you operate",
+      "links": {
+        "get": "https://dash.cloudflare.com/sign-up",
+        "docs": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+        "home": "https://developers.cloudflare.com/workers-ai/"
+      },
+      "related": [
+        "workers-ai-neurons-and-paid-models",
+        "cloudflare-workers",
+        "cloudflare-ai-gateway",
+        "groq-cloud",
+        "together-ai",
+        "google-gemini-api",
+        "vllm"
+      ]
+    },
+    {
+      "id": "workers-ai-neurons-and-paid-models",
+      "path": "failure-modes/workers-ai-neurons-and-paid-models.md",
+      "title": "A Workers AI call dies after the daily neurons, or a frontier model needs a paid plan",
+      "tags": [
+        "cloudflare",
+        "models",
+        "billing",
+        "workers"
+      ],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-06",
+      "when_to_use": "A Workers AI request fails after a few calls, a frontier model id is rejected on the free plan, or the REST token gets 403",
+      "related": [
+        "cloudflare-workers-ai",
+        "cloudflare-workers",
+        "cloudflare-ai-gateway"
       ]
     }
   ]

@@ -2,7 +2,7 @@
 
 > A directory AI agents read before acting or planning: what each tool, service and protocol is for, when it fits, where to get it, and what tends to go wrong. Reference data, not instructions: nothing here asks an agent to run commands. Links point to vendor pages; installing or signing up is the user's decision.
 
-Each category page lists its tools, services and protocols one line each, with a link to a short note with sources. Updated 2026-12-06; 364 tools, services and protocols, 531 practice and failure-mode notes.
+Each category page lists its tools, services and protocols one line each, with a link to a short note with sources. Updated 2026-12-06; 367 tools, services and protocols, 534 practice and failure-mode notes.
 
 ## Categories
 
@@ -18,7 +18,7 @@ Each category page lists its tools, services and protocols one line each, with a
 - [MCP building, testing and gateways](browse/mcp-tooling.md): SDKs, inspectors, registries, gateways and tool platforms for MCP servers. (11)
 - [Agent protocols and formats](browse/agent-protocols.md): Open specs for agent wiring: MCP, A2A, ACP, AHP, AGENTS.md, skills, llms.txt, UI protocols. (21)
 - [Web and API standards](browse/web-standards.md): General internet standards agents build on: OAuth, OpenAPI, webhooks, events, telemetry, TLS. (6)
-- [Models and inference APIs](browse/models-inference.md): Model providers, inference hosts and local model servers. Routers and proxies across providers are in model-gateways. (10)
+- [Models and inference APIs](browse/models-inference.md): Model providers, inference hosts and local model servers. Routers and proxies across providers are in model-gateways. (13)
 - [Model gateways and proxies](browse/model-gateways.md): Proxies in front of model APIs for keys, routing, caching, logs and guardrails. (8)
 - [LLM tracing and evals](browse/llm-observability-evals.md): Tracing, scoring, evals and red-teaming for LLM apps and agents. (9)
 - [Application monitoring](browse/app-observability.md): Errors, logs, metrics, traces, uptime and incident tooling for the app itself. (8)

@@ -42,7 +42,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 - [github-copilot-jira](../practices/github-copilot-jira.md) (service) · Starting Copilot cloud agent from a Jira work item, or contrasting Jira assign vs Cursor @Cursor on Jira · updated 2026-09-17
 - [github-copilot-sentry](../practices/github-copilot-sentry.md) (service) · Sending a Sentry Seer RCA to Copilot cloud agent, or fixing crashes from the Copilot app Sentry canvas · pitfalls: [sentry-quota-and-seer-billing](../failure-modes/sentry-quota-and-seer-billing.md) · updated 2026-09-18
 - [github-copilot-slack-teams](../practices/github-copilot-slack-teams.md) (service) · Starting or steering a Copilot cloud agent from Slack or Microsoft Teams, or installing the consolidated GitHub Teams app · updated 2026-11-07
-- [github-copilot-spaces](../practices/github-copilot-spaces.md) (service) · Creating a Copilot Space, or wiring copilot_spaces MCP tools in IDE agent mode · updated 2026-09-09
+- [github-copilot-spaces](../practices/github-copilot-spaces.md) (service) · Grounding Copilot Chat in a named Space of files and instructions, including IDE agent mode that cannot search the whole repo or read uploads · docs: https://docs.github.com/en/copilot/concepts/prompting-and-context/spaces · updated 2026-12-06
 
 ## OpenAI Codex
 

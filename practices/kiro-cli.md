@@ -24,6 +24,7 @@ when_to_use: Installing kiro-cli, choosing V3 vs --v2, or replacing an Amazon Q 
 
 ## Sources
 
+- [Installation](https://kiro.dev/docs/getting-started/installation/) — accessed 2026-12-06
 - [Choose an agent harness](https://kiro.dev/docs/cli/agent-harness/) — accessed 2026-11-10
 - [Upgrade from CLI 2.x](https://kiro.dev/docs/cli/v3/) — accessed 2026-11-10
 - [V3 by Default, Classic and Desktop App Retired](https://kiro.dev/changelog/cli/3-0/) — accessed 2026-11-10

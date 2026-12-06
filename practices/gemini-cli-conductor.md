@@ -1,26 +1,25 @@
 ---
 id: gemini-cli-conductor
-title: Gemini CLI Conductor — spec/plan tracks in-repo
+title: Conductor — checked-in spec tracks for coding agents
 tags: [gemini, extensions, orchestration, planning]
 status: active
-updated: 2026-09-10
-when_to_use: Installing the Conductor extension for spec-driven tracks, or contrasting it with built-in Plan mode
+updated: 2026-12-06
+when_to_use: Checking in Conductor specs and plans for Gemini CLI, Antigravity, or Claude Code, instead of one-shot Plan mode
 ---
 
 ## Summary
 
-**Conductor** is a Gemini CLI **extension** (preview) for context-driven development: product / stack / workflow context plus per-feature **tracks** whose specs and plans live as Markdown in the repo (`conductor/`). The agent implements from an approved `plan.md` you can pause and resume. Built-in **Plan mode** ([`gemini-cli-plan-mode`](../practices/gemini-cli-plan-mode.md)) is a read-only approval mode with `enter_plan_mode` / `exit_plan_mode`; Conductor is an extension that uses those planning tools and persistent artifacts. Not Claude `/plan` or Codex `/plan`.
+**Conductor** is a spec-driven planning plugin: product context plus per-feature **tracks** whose specs and plans live as Markdown under `conductor/`. Gemini CLI Plan mode ([`gemini-cli-plan-mode`](../practices/gemini-cli-plan-mode.md)) is still the read-only approval mode and names Conductor as the reference custom workflow (`enter_plan_mode`, `ask_user`, `exit_plan_mode`, artifacts in the project `conductor/` directory). The published repo is now an agent plugin for Antigravity and Claude Code, not only a Gemini CLI extension. Not Claude `/plan` or Codex `/plan`.
 
 ## Notes
 
-- Install: `gemini extensions install https://github.com/gemini-cli-extensions/conductor` (git URL — treat as [`malicious-skills-supply-chain`](../failure-modes/malicious-skills-supply-chain.md); enterprises use `security.allowedExtensions` / `blockGitExtensions`, [`gemini-cli-extensions`](../practices/gemini-cli-extensions.md)). Then `/conductor:setup` to write shared product, tech-stack, and workflow prefs (e.g. TDD) that every later track inherits.
-- New work: `/conductor:newTrack` creates a track — spec (what/why) and plan (phases, tasks, sub-tasks) before code. Review those files; `/conductor:implement` walks `plan.md` and checks off tasks. State in-repo means you can stop, switch machines, and resume. The extension documents checkpoints and mid-flight plan edits.
-- Plan-mode docs position Conductor as the reference custom planning workflow: it calls `enter_plan_mode` / `ask_user` / `exit_plan_mode` and stores artifacts under project `conductor/`. You can build a slimmer custom planner with the same tools plus `general.plan.directory` / policy files.
-- Use Conductor when the unit of work is larger than one chat and the team wants checked-in specs. Use stock Plan mode for a single research-then-approve turn without the extension. Brownfield: setup interviews you for architecture/guidelines, then updates that context as tracks land — still a human-reviewed Markdown layer, not implicit memory ([`gemini-cli-auto-memory`](../practices/gemini-cli-auto-memory.md)).
+- Install is documented on the repository README (`links.get`). Antigravity uses its plugin install from that git URL. Claude Code adds the `gemini-cli-extensions/conductor` marketplace and installs the `conductor` plugin. The repo root is `plugin.json` plus `skills/` and `rules/`; there is no `gemini-extension.json` on main as of this check. A Google codelab last updated 2026-07-22 still tells Gemini CLI users to install that same git URL as an extension and says the extension has grown to Antigravity CLI and Claude Code. Treat the git URL as a supply-chain choice ([`malicious-skills-supply-chain`](../failure-modes/malicious-skills-supply-chain.md), [`gemini-cli-extensions`](../practices/gemini-cli-extensions.md)).
+- README commands are `/conductor:conductor-setup`, `/conductor:conductor-new-track`, `/conductor:conductor-implement`, `/conductor:conductor-status`, `/conductor:conductor-revert`, and `/conductor:conductor-review`. Setup writes `conductor/product.md`, `product-guidelines.md`, `tech-stack.md`, `workflow.md`, and `tracks.md`. A track writes `conductor/tracks/<id>/spec.md`, `plan.md`, and `metadata.json`. The codelab still shows the shorter Gemini CLI names `/conductor:setup`, `/conductor:newTrack`, `/conductor:implement`, and `/conductor:review`, and also an `index.md` in the track folder. Match the files the install actually wrote.
+- Plan mode (page updated 2026-10-20) still describes Conductor as the workflow that switches to read-only planning, asks architectural questions, stores artifacts in `conductor/`, and hands off with `exit_plan_mode`. Stock Plan mode is one research-then-approve turn and stores its plan outside the repo unless you set a custom directory. Use Conductor when the unit of work should survive a new session as checked-in Markdown. Brownfield setup is still an interview that writes that context; it is not implicit memory ([`gemini-cli-auto-memory`](../practices/gemini-cli-auto-memory.md)).
+- The README warns that reading specs and plans spends more tokens than a single chat, and that a git-aware revert understands tracks, phases, and tasks rather than only commit hashes. Natural-language prompts can trigger the same protocol when the host maps them to those skills.
 
 ## Sources
 
-- [Plan Mode — Conductor](https://geminicli.com/docs/cli/plan-mode/) — accessed 2026-09-10
-- [Conductor announcement](https://developers.googleblog.com/conductor-introducing-context-driven-development-for-gemini-cli/) — accessed 2026-09-10
-- [Gemini CLI extensions catalog](https://geminicli.com/extensions/) — accessed 2026-09-10
-- [Extension reference](https://geminicli.com/docs/extensions/reference/) — accessed 2026-09-10
+- [Conductor repository](https://github.com/gemini-cli-extensions/conductor) — accessed 2026-12-06
+- [Plan Mode — Conductor](https://geminicli.com/docs/cli/plan-mode/) — accessed 2026-12-06
+- [Plan and Build Apps with Gemini CLI Conductor](https://codelabs.developers.google.com/next26/advanced-planning) — accessed 2026-12-06
