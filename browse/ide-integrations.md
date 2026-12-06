@@ -13,7 +13,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 
 ## Cursor
 
-- [cursor-jetbrains-acp](../practices/cursor-jetbrains-acp.md) (tool) · Running Cursor’s agent inside IntelliJ/PyCharm/WebStorm instead of the Cursor editor · updated 2026-09-06
+- [cursor-jetbrains-acp](../practices/cursor-jetbrains-acp.md) (tool) · Running the Grok Build agent inside a JetBrains IDE, where the ACP registry still lists that agent as Cursor · get: https://docs.grok.com/build/agents-window/integrations/jetbrains · docs: https://docs.grok.com/build/agents-window/integrations/jetbrains · updated 2026-12-06
 - [cursor-xcode](../practices/cursor-xcode.md) (tool) · Letting Cursor’s agent build, test, or preview an Xcode project via Apple’s MCP tools · updated 2026-09-17
 
 ## GitHub Copilot

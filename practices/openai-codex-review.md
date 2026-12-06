@@ -3,7 +3,7 @@ id: openai-codex-review
 title: Codex /review — working-tree review without edits
 tags: [openai, review, cli, git]
 status: active
-updated: 2026-09-09
+updated: 2026-12-06
 when_to_use: Running Codex /review or codex review, or contrasting it with Copilot/Bugbot PR review
 ---
 
@@ -20,6 +20,5 @@ Codex **`/review`** (TUI/app/IDE) and **`codex review`** (headless) start a dedi
 
 ## Sources
 
-- [Slash commands in Codex CLI](https://developers.openai.com/codex/cli/slash-commands) — accessed 2026-09-09
-- [Code review (ChatGPT / Codex)](https://learn.chatgpt.com/docs/code-review) — accessed 2026-09-09
-- [Codex CLI command reference — codex review](https://developers.openai.com/codex/cli/reference) — accessed 2026-09-09
+- [Code review (ChatGPT / Codex)](https://learn.chatgpt.com/docs/code-review) — accessed 2026-12-06
+- [Codex CLI](https://learn.chatgpt.com/docs/codex/cli) — accessed 2026-12-06

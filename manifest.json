@@ -2,7 +2,7 @@
   "name": "agent-knowledge",
   "version": "0.1.0",
   "description": "Directory for AI agents to look up knowledge, tools and services before acting or while planning — curated notes with sources",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "entries": [
     {
       "id": "mcp-progressive-disclosure",
@@ -1406,7 +1406,7 @@
         "architecture"
       ],
       "status": "active",
-      "updated": "2026-08-30",
+      "updated": "2026-12-06",
       "when_to_use": "Authoring portable SKILL.md packages or implementing skill discovery across Cursor/Claude/Codex-class agents",
       "related": [
         "skills-dispatch-hygiene",
@@ -2733,7 +2733,7 @@
         "security"
       ],
       "status": "active",
-      "updated": "2026-08-27",
+      "updated": "2026-12-06",
       "when_to_use": "Declaring or opting into an A2A extension (new RPC methods, profiles, or metadata) without forking core types",
       "related": [
         "a2a-agent-card-discovery",
@@ -2900,7 +2900,7 @@
         "interoperability"
       ],
       "status": "active",
-      "updated": "2026-08-28",
+      "updated": "2026-12-06",
       "when_to_use": "Choosing JSON-RPC vs gRPC vs REST for an A2A agent, or implementing A2A-Version / supportedInterfaces",
       "related": [
         "a2a-agent-card-discovery",
@@ -3607,14 +3607,19 @@
         "gateway"
       ],
       "status": "active",
-      "updated": "2026-09-01",
+      "updated": "2026-12-06",
       "when_to_use": "Putting a policy/observability proxy in front of MCP servers, A2A agents, or LLM backends instead of exposing them raw",
       "related": [
         "a2a-aaif-governance",
         "mcp-http-gateway-headers",
         "mcp-server-trust-failures",
         "goose-aaif-agent"
-      ]
+      ],
+      "links": {
+        "get": "https://agentgateway.dev/docs/standalone/latest/setup/install/binary/",
+        "docs": "https://agentgateway.dev/docs/standalone/latest/about/introduction/",
+        "home": "https://agentgateway.dev/docs/standalone/latest/"
+      }
     },
     {
       "id": "goose-aaif-agent",
@@ -4224,14 +4229,19 @@
         "permissions"
       ],
       "status": "active",
-      "updated": "2026-09-04",
+      "updated": "2026-12-06",
       "when_to_use": "Running Codex via codex exec in GitHub Actions instead of Claude Code or Cursor CLI",
       "related": [
         "claude-code-github-action",
         "openai-codex-permissions",
         "cursor-github-cloud-agents",
         "openai-codex-sdk"
-      ]
+      ],
+      "links": {
+        "get": "https://learn.chatgpt.com/docs/github-action",
+        "docs": "https://learn.chatgpt.com/docs/github-action",
+        "home": "https://github.com/openai/codex-action"
+      }
     },
     {
       "id": "github-copilot-coding-agent",
@@ -4746,15 +4756,19 @@
         "ux"
       ],
       "status": "active",
-      "updated": "2026-09-06",
-      "when_to_use": "Running Cursor’s agent inside IntelliJ/PyCharm/WebStorm instead of the Cursor editor",
+      "updated": "2026-12-06",
+      "when_to_use": "Running the Grok Build agent inside a JetBrains IDE, where the ACP registry still lists that agent as Cursor",
       "related": [
         "cursor-acp-extensions",
         "agent-client-protocol-acp",
         "gemini-cli-acp",
         "cursor-cli-headless",
         "github-copilot-jetbrains"
-      ]
+      ],
+      "links": {
+        "get": "https://docs.grok.com/build/agents-window/integrations/jetbrains",
+        "docs": "https://docs.grok.com/build/agents-window/integrations/jetbrains"
+      }
     },
     {
       "id": "openai-codex-sandbox",
@@ -4981,14 +4995,19 @@
         "security"
       ],
       "status": "active",
-      "updated": "2026-09-07",
-      "when_to_use": "Letting Cursor Agent drive a browser, or configuring enterprise origin allowlists",
+      "updated": "2026-12-06",
+      "when_to_use": "Letting the Grok Build desktop agent drive its built-in browser, or setting an enterprise origin allowlist",
       "related": [
         "computer-use-containment",
         "cursor-custom-subagents",
         "playwright-mcp-containment",
         "cursor-self-hosted-computer-use"
-      ]
+      ],
+      "links": {
+        "get": "https://cursor.com/download",
+        "docs": "https://docs.grok.com/build/agents-window/agent/tools/browser",
+        "home": "https://cursor.com/download"
+      }
     },
     {
       "id": "cursor-checkpoints",
@@ -5111,7 +5130,7 @@
         "git"
       ],
       "status": "active",
-      "updated": "2026-09-09",
+      "updated": "2026-12-06",
       "when_to_use": "Running Codex /review or codex review, or contrasting it with Copilot/Bugbot PR review",
       "related": [
         "openai-codex-sandbox",
@@ -5119,7 +5138,11 @@
         "github-copilot-code-review",
         "cursor-bugbot-review",
         "coderabbit-review"
-      ]
+      ],
+      "links": {
+        "get": "https://learn.chatgpt.com/docs/codex/cli",
+        "docs": "https://learn.chatgpt.com/docs/code-review"
+      }
     },
     {
       "id": "openai-codex-plan-mode",
@@ -8139,7 +8162,7 @@
         "skills"
       ],
       "status": "active",
-      "updated": "2026-09-25",
+      "updated": "2026-12-06",
       "when_to_use": "Running Moonshot Kimi Code CLI, or authoring .kimi-code AGENTS.md / skills / mcp.json",
       "related": [
         "agents-md-open-format",
@@ -8213,7 +8236,7 @@
         "agents-md"
       ],
       "status": "active",
-      "updated": "2026-09-26",
+      "updated": "2026-12-06",
       "when_to_use": "Running MiniMax Code (desktop or mcode CLI), or authoring AGENTS.md / MCP / plugins for it",
       "related": [
         "agents-md-open-format",
@@ -11848,7 +11871,7 @@
       "kind": "tool",
       "category": "coding-agents",
       "status": "active",
-      "updated": "2026-11-14",
+      "updated": "2026-12-06",
       "when_to_use": "Running a minimal terminal coding agent you extend with packages, or embedding the Pi SDK",
       "related": [
         "openclaw-agent",
@@ -16154,6 +16177,7 @@
       },
       "related": [
         "clerk-mcp-workspace-and-secret",
+        "descope",
         "supabase",
         "composio",
         "neon",
@@ -18230,6 +18254,7 @@
       },
       "related": [
         "auth0-mcp-beta-and-rate-limit",
+        "descope",
         "clerk",
         "workos",
         "better-auth",
@@ -19948,6 +19973,7 @@
       },
       "related": [
         "snowflake-trial-ai-and-mcp-sql",
+        "databricks",
         "clickhouse-cloud",
         "motherduck",
         "tinybird",
@@ -20237,6 +20263,7 @@
       },
       "related": [
         "amazon-s3-list-and-public-block",
+        "azure-blob-storage",
         "cloudflare-r2",
         "google-cloud-storage",
         "supabase",
@@ -20469,6 +20496,7 @@
       },
       "related": [
         "bigquery-scan-and-mcp-write",
+        "databricks",
         "snowflake",
         "clickhouse-cloud",
         "tinybird",
@@ -20714,6 +20742,7 @@
       },
       "related": [
         "gcs-list-soft-delete-and-mcp",
+        "azure-blob-storage",
         "amazon-s3",
         "cloudflare-r2",
         "google-bigquery",
@@ -21305,6 +21334,148 @@
         "langsmith-agent-server",
         "langfuse",
         "langgraph"
+      ]
+    },
+    {
+      "id": "azure-blob-storage",
+      "path": "practices/azure-blob-storage.md",
+      "title": "Azure Blob Storage — private-by-default object storage",
+      "tags": [
+        "azure",
+        "blob",
+        "storage",
+        "objects"
+      ],
+      "kind": "service",
+      "category": "storage-media",
+      "status": "active",
+      "updated": "2026-12-06",
+      "when_to_use": "Storing blobs in Azure when the rest of the stack is already there, with anonymous access off unless a container is opened on purpose",
+      "links": {
+        "get": "https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account",
+        "docs": "https://learn.microsoft.com/en-us/azure/storage/blobs/anonymous-read-access-prevent",
+        "home": "https://azure.microsoft.com/en-us/pricing/details/storage/blobs/"
+      },
+      "related": [
+        "azure-blob-storage-anonymous-and-list",
+        "amazon-s3",
+        "google-cloud-storage",
+        "cloudflare-r2",
+        "azure-functions"
+      ]
+    },
+    {
+      "id": "azure-blob-storage-anonymous-and-list",
+      "path": "failure-modes/azure-blob-storage-anonymous-and-list.md",
+      "title": "An Azure Blob list bills, or a public container still returns 401",
+      "tags": [
+        "azure",
+        "blob",
+        "storage",
+        "billing"
+      ],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-06",
+      "when_to_use": "A Blob bill jumped after listings, a container marked public still 401s, or a copied price does not match the pricing page",
+      "related": [
+        "azure-blob-storage",
+        "amazon-s3"
+      ]
+    },
+    {
+      "id": "databricks",
+      "path": "practices/databricks.md",
+      "title": "Databricks — SQL warehouses, Unity Catalog, and a SQL MCP server",
+      "tags": [
+        "databricks",
+        "warehouse",
+        "sql",
+        "mcp"
+      ],
+      "kind": "service",
+      "category": "data-warehouses",
+      "status": "active",
+      "updated": "2026-12-06",
+      "when_to_use": "Querying Unity Catalog with a Databricks SQL warehouse, or letting an agent run that SQL through the Databricks MCP",
+      "links": {
+        "get": "https://login.databricks.com/signup?l=en-US",
+        "docs": "https://docs.databricks.com/aws/en/agents/mcp-tools/databricks-sql",
+        "home": "https://www.databricks.com/product/pricing"
+      },
+      "related": [
+        "databricks-trial-and-mcp-write",
+        "snowflake",
+        "google-bigquery",
+        "clickhouse-cloud"
+      ]
+    },
+    {
+      "id": "databricks-trial-and-mcp-write",
+      "path": "failure-modes/databricks-trial-and-mcp-write.md",
+      "title": "A Databricks trial ends the workspace, or SQL MCP writes without a warehouse pin",
+      "tags": [
+        "databricks",
+        "warehouse",
+        "mcp",
+        "billing"
+      ],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-06",
+      "when_to_use": "A Databricks trial suspended or deleted notebooks, SQL MCP returned administratively suspended, or an agent wrote through execute_sql",
+      "related": [
+        "databricks",
+        "snowflake",
+        "google-bigquery"
+      ]
+    },
+    {
+      "id": "descope",
+      "path": "practices/descope.md",
+      "title": "Descope — visual sign-in flows and a regional project MCP",
+      "tags": [
+        "descope",
+        "auth",
+        "mcp",
+        "identity"
+      ],
+      "kind": "service",
+      "category": "auth-identity",
+      "status": "active",
+      "updated": "2026-12-06",
+      "when_to_use": "Adding drag-and-drop sign-in with a free plan that does not bill overages, or managing one Descope project from an agent",
+      "links": {
+        "get": "https://www.descope.com/sign-up",
+        "docs": "https://docs.descope.com/mcp/mcp-server",
+        "home": "https://www.descope.com/pricing"
+      },
+      "related": [
+        "descope-grace-and-mcp-elevation",
+        "clerk",
+        "auth0",
+        "stytch",
+        "workos"
+      ]
+    },
+    {
+      "id": "descope-grace-and-mcp-elevation",
+      "path": "failure-modes/descope-grace-and-mcp-elevation.md",
+      "title": "A Descope free plan stops after a grace, or MCP writes the wrong region",
+      "tags": [
+        "descope",
+        "auth",
+        "mcp",
+        "billing"
+      ],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-06",
+      "when_to_use": "Descope login stopped after the free cap, MCP could not see the project, or an agent changed flows after a write elevation",
+      "related": [
+        "descope",
+        "clerk",
+        "auth0"
       ]
     }
   ]

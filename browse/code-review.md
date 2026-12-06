@@ -14,7 +14,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 
 ## OpenAI Codex
 
-- [openai-codex-review](../practices/openai-codex-review.md) (service) · Running Codex /review or codex review, or contrasting it with Copilot/Bugbot PR review · updated 2026-09-09
+- [openai-codex-review](../practices/openai-codex-review.md) (service) · Running Codex /review or codex review, or contrasting it with Copilot/Bugbot PR review · get: https://learn.chatgpt.com/docs/codex/cli · docs: https://learn.chatgpt.com/docs/code-review · updated 2026-12-06
 - [openai-codex-security](../practices/openai-codex-security.md) (service) · Installing Codex Security for a local scan, a diff scan in CI, or Codex Security Cloud on a GitHub repo · updated 2026-09-30
 
 ## Other products

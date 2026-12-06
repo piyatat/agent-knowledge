@@ -4302,4 +4302,35 @@ Sources consulted for initial seed (2026-08-06). Notes in this repo are summarie
 | LangSmith API keys | https://docs.langchain.com/langsmith/create-account-api-key |
 | LangSmith sign-up | https://smith.langchain.com/ |
 
+## Daily ingest 2026-12-06 (A2A bindings, Agent Skills, Azure Blob, Databricks, Descope)
+
+| Topic | URL |
+| --- | --- |
+| A2A extensions | https://a2a-protocol.org/latest/topics/extensions/ |
+| A2A extension governance | https://a2a-protocol.org/latest/topics/extension-and-binding-governance/ |
+| A2A specification | https://a2a-protocol.org/latest/specification/ |
+| A2A custom protocol bindings | https://a2a-protocol.org/latest/topics/custom-protocol-bindings/ |
+| Agent Skills specification | https://agentskills.io/specification |
+| Agent Skills overview | https://agentskills.io/home |
+| agentgateway binary install | https://agentgateway.dev/docs/standalone/latest/setup/install/binary/ |
+| Codex GitHub Action | https://learn.chatgpt.com/docs/github-action |
+| Grok Build JetBrains | https://docs.grok.com/build/agents-window/integrations/jetbrains |
+| Grok Build browser | https://docs.grok.com/build/agents-window/agent/tools/browser |
+| Desktop download | https://cursor.com/download |
+| Codex code review | https://learn.chatgpt.com/docs/code-review |
+| Codex CLI | https://learn.chatgpt.com/docs/codex/cli |
+| Create your Azure account | https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account |
+| Azure free account | https://azure.microsoft.com/en-us/free/ |
+| Azure Blob Storage pricing | https://azure.microsoft.com/en-us/pricing/details/storage/blobs/ |
+| Azure Blob anonymous access | https://learn.microsoft.com/en-us/azure/storage/blobs/anonymous-read-access-prevent |
+| Databricks sign-up | https://login.databricks.com/signup?l=en-US |
+| Databricks free trial | https://docs.databricks.com/aws/en/getting-started/free-trial |
+| Databricks express setup | https://docs.databricks.com/aws/en/getting-started/express-setup |
+| Databricks pricing | https://www.databricks.com/product/pricing |
+| Databricks SQL MCP | https://docs.databricks.com/aws/en/agents/mcp-tools/databricks-sql |
+| Databricks resource limits | https://docs.databricks.com/aws/en/resources/limits |
+| Descope sign-up | https://www.descope.com/sign-up |
+| Descope pricing | https://www.descope.com/pricing |
+| Descope MCP server | https://docs.descope.com/mcp/mcp-server |
+
 

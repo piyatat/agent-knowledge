@@ -3,7 +3,7 @@ id: openai-codex-github-action
 title: Codex GitHub Action — openai/codex-action@v1
 tags: [openai, github, ci, permissions]
 status: active
-updated: 2026-09-04
+updated: 2026-12-06
 when_to_use: Running Codex via codex exec in GitHub Actions instead of Claude Code or Cursor CLI
 ---
 
@@ -21,6 +21,6 @@ when_to_use: Running Codex via codex exec in GitHub Actions instead of Claude Co
 
 ## Sources
 
-- [Codex GitHub Action](https://developers.openai.com/codex/github-action.md) — accessed 2026-09-04
+- [Codex GitHub Action](https://learn.chatgpt.com/docs/github-action) — accessed 2026-12-06
 - [openai/codex-action README](https://github.com/openai/codex-action/blob/main/README.md) — accessed 2026-09-04
 - [Permissions](https://learn.chatgpt.com/docs/permissions) — accessed 2026-09-04

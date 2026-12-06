@@ -11,8 +11,8 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 - [a2a-cli](../practices/a2a-cli.md) (tool) · Calling an A2A agent from a shell, CI job, or coding harness without writing SDK code · updated 2026-11-17
 - [a2a-python-sdk](../practices/a2a-python-sdk.md) (tool) · Embedding an Agent2Agent client or server in Python instead of shelling out to the a2a CLI · updated 2026-11-17
 - [a2a-agent-card-discovery](../practices/a2a-agent-card-discovery.md) (protocol) · Publishing or consuming an Agent2Agent Agent Card so peers can find skills and auth without a shared tool loop · updated 2026-09-20
-- [a2a-extensions](../practices/a2a-extensions.md) (protocol) · Declaring or opting into an A2A extension (new RPC methods, profiles, or metadata) without forking core types · updated 2026-08-27
-- [a2a-protocol-bindings](../practices/a2a-protocol-bindings.md) (protocol) · Choosing JSON-RPC vs gRPC vs REST for an A2A agent, or implementing A2A-Version / supportedInterfaces · updated 2026-08-28
+- [a2a-extensions](../practices/a2a-extensions.md) (protocol) · Declaring or opting into an A2A extension (new RPC methods, profiles, or metadata) without forking core types · updated 2026-12-06
+- [a2a-protocol-bindings](../practices/a2a-protocol-bindings.md) (protocol) · Choosing JSON-RPC vs gRPC vs REST for an A2A agent, or implementing A2A-Version / supportedInterfaces · updated 2026-12-06
 - [a2a-streaming-async](../practices/a2a-streaming-async.md) (protocol) · Choosing A2A message/stream vs webhook push for long tasks, or threat-modeling Agent Card pushNotifications · updated 2026-12-05
 - [a2a-task-lifecycle](../practices/a2a-task-lifecycle.md) (protocol) · Implementing A2A SendMessage results (Message vs Task) or continuing work after a terminal task · updated 2026-12-05
 - [a2a-vs-mcp](../glossary/a2a-vs-mcp.md) (protocol) · Choosing protocols for tools vs peer agents vs IDE↔agent embedding vs multi-client session hosts, including which ACP is meant · updated 2026-11-15
@@ -34,7 +34,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 
 - [ag-ui-vs-a2ui](../glossary/ag-ui-vs-a2ui.md) (protocol) · Choosing how an agent talks to a frontend vs declaring widgets vs shipping a sandboxed MCP iframe · updated 2026-10-25
 - [agent-host-protocol-ahp](../glossary/agent-host-protocol-ahp.md) (protocol) · Distinguishing AHP from ACP/MCP/A2A, or connecting a UI to a persistent agent-host process · updated 2026-11-02
-- [agent-skills-open-standard](../practices/agent-skills-open-standard.md) (protocol) · Authoring portable SKILL.md packages or implementing skill discovery across Cursor/Claude/Codex-class agents · pitfalls: [malicious-skills-supply-chain](../failure-modes/malicious-skills-supply-chain.md) · updated 2026-08-30
+- [agent-skills-open-standard](../practices/agent-skills-open-standard.md) (protocol) · Authoring portable SKILL.md packages or implementing skill discovery across Cursor/Claude/Codex-class agents · pitfalls: [malicious-skills-supply-chain](../failure-modes/malicious-skills-supply-chain.md) · updated 2026-12-06
 - [agents-md-open-format](../practices/agents-md-open-format.md) (protocol) · Authoring a portable AGENTS.md for multiple coding agents, or deciding filename vs CLAUDE.md / Cursor rules · updated 2026-11-20
 - [llms-txt](../practices/llms-txt.md) (protocol) · Publishing a site index agents can fetch before scraping HTML, or choosing which llms.txt covers a path · updated 2026-11-14
 - [webmcp-browser-tools](../practices/webmcp-browser-tools.md) (protocol, draft) · A website should expose structured tools to a browser agent instead of relying on DOM scraping · updated 2026-11-16

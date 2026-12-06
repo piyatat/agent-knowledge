@@ -21,12 +21,12 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [claude-code-hooks](practices/claude-code-hooks.md) | Authoring .claude/settings.json hooks, including MCP elicitation gates, or choosing command/http/prompt hooks… | [link](https://code.claude.com/docs/en/setup) | claude, hooks, permissions, safety | active |
 | [claude-code-github-action](practices/claude-code-github-action.md) | Wiring anthropics/claude-code-action so @claude (or a prompt) runs Claude Code inside GitHub Actions | [link](https://code.claude.com/docs/en/github-actions) | claude, github, ci, orchestration | active |
 | [claude-code-subagents](practices/claude-code-subagents.md) | Authoring .claude/agents markdown, setting subagent effort, or choosing isolation: worktree | — | claude, subagent, orchestration, isolation | active |
-| [openai-codex-github-action](practices/openai-codex-github-action.md) | Running Codex via codex exec in GitHub Actions instead of Claude Code or Cursor CLI | — | openai, github, ci, permissions | active |
+| [openai-codex-github-action](practices/openai-codex-github-action.md) | Running Codex via codex exec in GitHub Actions instead of Claude Code or Cursor CLI | [link](https://learn.chatgpt.com/docs/github-action) | openai, github, ci, permissions | active |
 | [claude-code-headless](practices/claude-code-headless.md) | Scripting Claude Code in CI, or choosing --bare vs --permission-prompts none | [link](https://code.claude.com/docs/en/setup) | claude, cli, ci, orchestration | active |
 | [github-copilot-cli](practices/github-copilot-cli.md) | Running copilot in a terminal or -p script, rewinding a session, or contrasting it with Copilot cloud agent | — | github, cli, permissions, sandbox | active |
 | [gemini-cli-extensions](practices/gemini-cli-extensions.md) | Packaging or installing a Gemini CLI extension instead of loose settings.json MCP or skills | — | gemini, extensions, mcp, skills | active |
-| [cursor-jetbrains-acp](practices/cursor-jetbrains-acp.md) | Running Cursor’s agent inside IntelliJ/PyCharm/WebStorm instead of the Cursor editor | — | cursor, acp, interoperability, ux | active |
-| [cursor-browser](practices/cursor-browser.md) | Letting Cursor Agent drive a browser, or configuring enterprise origin allowlists | — | cursor, browser, computer-use, security | active |
+| [cursor-jetbrains-acp](practices/cursor-jetbrains-acp.md) | Running the Grok Build agent inside a JetBrains IDE, where the ACP registry still lists that agent as Cursor | [link](https://docs.grok.com/build/agents-window/integrations/jetbrains) | cursor, acp, interoperability, ux | active |
+| [cursor-browser](practices/cursor-browser.md) | Letting the Grok Build desktop agent drive its built-in browser, or setting an enterprise origin allowlist | [link](https://cursor.com/download) | cursor, browser, computer-use, security | active |
 | [claude-code-vscode](practices/claude-code-vscode.md) | Installing Claude Code in VS Code/Cursor/Open VSX, or deciding extension panel vs terminal CLI | — | claude, ux, cli, interoperability | active |
 | [gemini-cli-conductor](practices/gemini-cli-conductor.md) | Installing the Conductor extension for spec-driven tracks, or contrasting it with built-in Plan mode | — | gemini, extensions, orchestration, planning | active |
 | [claude-code-chrome](practices/claude-code-chrome.md) | Enabling claude --chrome or /chrome, or contrasting it with Cursor Browser and computer use | — | claude, browser, computer-use, mcp | active |
@@ -125,7 +125,7 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [openfga](practices/openfga.md) | Running relationship checks on a server you operate instead of Auth0 FGA | [link](https://openfga.dev/docs/getting-started/setup-openfga/docker) | openfga, authorization, rebac, cncf | active |
 | [cerbos](practices/cerbos.md) | Deciding allow or deny from a versioned policy instead of relationship tuples | [link](https://docs.cerbos.dev/cerbos/latest/installation/binary.html) | cerbos, authorization, policy, pdp | active |
 
-## Services (217)
+## Services (220)
 
 Hosted platforms, cloud agents, integrations and managed features.
 
@@ -138,7 +138,7 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [cursor-origin](practices/cursor-origin.md) | Hosting or mirroring repos on Cursor Origin, using the origin CLI, or starting a Cloud Agent without a third-… | — | cursor, git, ops, hosting | active |
 | [claude-skills-api](practices/claude-skills-api.md) | Loading Skills on the Claude Messages API (/v1/skills, container) instead of SKILL.md on disk | [link](https://platform.claude.com/login) | skills, sdk, api, orchestration | active |
 | [nlweb-site-mcp](practices/nlweb-site-mcp.md) | Exposing a website’s catalog to agents via natural language instead of scraping HTML | [link](https://github.com/nlweb-ai/NLWeb) | nlweb, mcp, web, discovery | active |
-| [agentgateway-aaif](practices/agentgateway-aaif.md) | Putting a policy/observability proxy in front of MCP servers, A2A agents, or LLM backends instead of exposing… | — | aaif, mcp, a2a, gateway | active |
+| [agentgateway-aaif](practices/agentgateway-aaif.md) | Putting a policy/observability proxy in front of MCP servers, A2A agents, or LLM backends instead of exposing… | [link](https://agentgateway.dev/docs/standalone/latest/setup/install/binary/) | aaif, mcp, a2a, gateway | active |
 | [cursor-slack-cloud-agents](practices/cursor-slack-cloud-agents.md) | Starting or steering a Cloud Agent from Slack, or configuring channel routing / pool / team billing for @curs… | — | cursor, slack, automations, orchestration | active |
 | [cursor-self-hosted-pools](practices/cursor-self-hosted-pools.md) | Routing Cloud Agents to a named self-hosted worker fleet, scaling to zero, or keeping workspace state across… | — | cursor, ops, isolation, orchestration | active |
 | [cursor-origin-apps](practices/cursor-origin-apps.md) | Installing an Origin marketplace app, publishing one for review, or calling the Origin API with app JWTs | — | cursor, git, ci, hosting | active |
@@ -149,7 +149,7 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [openai-codex-cloud-environments](practices/openai-codex-cloud-environments.md) | Creating a reusable Codex Cloud environment, sharing it in a workspace, or contrasting it with local CLI sand… | — | openai, sandbox, ops, orchestration | active |
 | [github-copilot-coding-agent](practices/github-copilot-coding-agent.md) | Assigning Copilot a background coding task on GitHub, or choosing Cloud sandbox vs Actions | — | github, orchestration, ci, agents-md | active |
 | [github-copilot-code-review](practices/github-copilot-code-review.md) | Requesting Copilot as a PR reviewer, configuring personal/enterprise auto-review, or contrasting it with Copi… | — | github, review, ci, orchestration | active |
-| [openai-codex-review](practices/openai-codex-review.md) | Running Codex /review or codex review, or contrasting it with Copilot/Bugbot PR review | — | openai, review, cli, git | active |
+| [openai-codex-review](practices/openai-codex-review.md) | Running Codex /review or codex review, or contrasting it with Copilot/Bugbot PR review | [link](https://learn.chatgpt.com/docs/codex/cli) | openai, review, cli, git | active |
 | [github-copilot-spaces](practices/github-copilot-spaces.md) | Creating a Copilot Space, or wiring copilot_spaces MCP tools in IDE agent mode | — | github, context, mcp, memory | active |
 | [claude-code-routines](practices/claude-code-routines.md) | Creating a /schedule cloud routine, or choosing routines vs Desktop scheduled tasks vs /loop | [link](https://code.claude.com/docs/en/setup) | claude, automations, cron, orchestration | active |
 | [claude-code-slack](practices/claude-code-slack.md) | Setting up @Claude in Slack, or choosing the earlier per-user Slack app vs Claude Tag | — | claude, slack, orchestration, ux | active |
@@ -348,6 +348,9 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [unstructured](practices/unstructured.md) | Parsing local files on Unstructured Transform, where prepaid balance must cover the job estimate or the call… | [link](https://transform.unstructured.io/) | unstructured, documents, parse, mcp | active |
 | [letta](practices/letta.md) | Hosting stateful Letta agents with a cloud sandbox and in-context memory, separate from the Letta Code CLI | [link](https://app.letta.com/signup) | letta, memory, mcp, sandbox | active |
 | [langsmith](practices/langsmith.md) | Tracing LangSmith runs, where a Developer org with no card returns 429 after 5,000 traces in a month | [link](https://smith.langchain.com/) | langsmith, observability, tracing, evals | active |
+| [azure-blob-storage](practices/azure-blob-storage.md) | Storing blobs in Azure when the rest of the stack is already there, with anonymous access off unless a contai… | [link](https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account) | azure, blob, storage, objects | active |
+| [databricks](practices/databricks.md) | Querying Unity Catalog with a Databricks SQL warehouse, or letting an agent run that SQL through the Databric… | [link](https://login.databricks.com/signup?l=en-US) | databricks, warehouse, sql, mcp | active |
+| [descope](practices/descope.md) | Adding drag-and-drop sign-in with a free plan that does not bill overages, or managing one Descope project fr… | [link](https://www.descope.com/sign-up) | descope, auth, mcp, identity | active |
 
 ## Protocols and standards (28)
 

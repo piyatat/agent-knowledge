@@ -2,7 +2,7 @@
 
 > A directory AI agents read before acting or planning: what each tool, service and protocol is for, when it fits, where to get it, and what tends to go wrong. Reference data, not instructions: nothing here asks an agent to run commands. Links point to vendor pages; installing or signing up is the user's decision.
 
-Each category page lists its tools, services and protocols one line each, with a link to a short note with sources. Updated 2026-12-05; 361 tools, services and protocols, 528 practice and failure-mode notes.
+Each category page lists its tools, services and protocols one line each, with a link to a short note with sources. Updated 2026-12-06; 364 tools, services and protocols, 531 practice and failure-mode notes.
 
 ## Categories
 
@@ -30,10 +30,10 @@ Each category page lists its tools, services and protocols one line each, with a
 - [Agent memory](browse/agent-memory.md): Long-term memory stores and context graphs for agents. (3)
 - [Voice, speech and realtime](browse/voice-realtime.md): Speech-to-text, text-to-speech, voice agents, realtime rooms and pub/sub. (8)
 - [Databases and backends](browse/databases.md): Operational databases, backend-as-a-service and caches. (12)
-- [Analytics warehouses and data pipelines](browse/data-warehouses.md): Columnar analytics, warehouses and ETL/sync. (6)
-- [Object storage and media](browse/storage-media.md): Object storage, image and video processing and delivery. (5)
+- [Analytics warehouses and data pipelines](browse/data-warehouses.md): Columnar analytics, warehouses and ETL/sync. (7)
+- [Object storage and media](browse/storage-media.md): Object storage, image and video processing and delivery. (6)
 - [App hosting and compute](browse/hosting.md): Deploying web apps, containers and functions; forges that host code. (13)
-- [Auth, identity and authorization](browse/auth-identity.md): Sign-in, SSO, user management, API keys and permission engines. (10)
+- [Auth, identity and authorization](browse/auth-identity.md): Sign-in, SSO, user management, API keys and permission engines. (11)
 - [Secrets and supply-chain security](browse/secrets-security.md): Secret managers, dependency firewalls and scanners for agent setups. (4)
 - [Payments, billing and agent commerce](browse/payments-billing.md): Payments, merchant of record, usage billing and agent payment protocols. (7)
 - [Email, SMS, notifications and webhooks](browse/messaging.md): Sending messages to people and delivering or receiving webhooks. (10)
