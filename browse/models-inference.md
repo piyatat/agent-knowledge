@@ -8,6 +8,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 
 - [ollama](../practices/ollama.md) (tool) · Running a local model server for Codex --oss, Copilot BYOK, or an agent SDK, or calling Ollama cloud without a local install · updated 2026-11-16
 - [vllm](../practices/vllm.md) (tool) · Serving an open model with an OpenAI-compatible API for agents on a GPU host you control · get: https://docs.vllm.ai/en/stable/getting_started/installation/ · docs: https://docs.vllm.ai/en/stable/serving/online_serving/openai_compatible_server/ · pitfalls: [vllm-api-key-gaps](../failure-modes/vllm-api-key-gaps.md) · updated 2026-11-17
+- [amazon-bedrock](../practices/amazon-bedrock.md) (service) · Calling many vendors' models from one AWS account, instead of a direct provider key or a router outside AWS · get: https://signup.aws.amazon.com/billing/signup · docs: https://docs.aws.amazon.com/bedrock/latest/userguide/getting-started.html · pitfalls: [amazon-bedrock-model-access](../failure-modes/amazon-bedrock-model-access.md) · updated 2026-12-06
 - [anthropic-messages-api](../practices/anthropic-messages-api.md) (service) · Calling Claude from an agent through the Messages API, including prompt caching, instead of the Claude Code harness · get: https://platform.claude.com/login · docs: https://platform.claude.com/docs/en/get-started · pitfalls: [anthropic-messages-cache-and-budget](../failure-modes/anthropic-messages-cache-and-budget.md) · updated 2026-12-06
 - [cerebras-inference](../practices/cerebras-inference.md) (service) · Calling a fast OpenAI-compatible chat API for gpt-oss-120b or Qwen 3.8 27B · get: https://cloud.cerebras.ai/ · docs: https://inference-docs.cerebras.ai/quickstart · pitfalls: [cerebras-retired-model-ids](../failure-modes/cerebras-retired-model-ids.md) · updated 2026-11-18
 - [cloudflare-workers-ai](../practices/cloudflare-workers-ai.md) (service) · Running an open model on Cloudflare from a Worker binding or the REST API, billed in neurons, instead of a GPU host you operate · get: https://dash.cloudflare.com/sign-up · docs: https://developers.cloudflare.com/workers-ai/platform/pricing/ · pitfalls: [workers-ai-neurons-and-paid-models](../failure-modes/workers-ai-neurons-and-paid-models.md) · updated 2026-12-06
@@ -22,8 +23,9 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 
 ## Related practices
 
-- [huggingface-inference-bill-to](../failure-modes/huggingface-inference-bill-to.md) · An Inference Providers call fails on a free token, bills the user, or ignores a Team credit pool
 - [openai-codex-model-providers](../practices/openai-codex-model-providers.md) · Setting model_provider in Codex config.toml, or routing Codex through Bedrock, Vertex AI, Ollama, or LM Studio
+- [huggingface-inference-bill-to](../failure-modes/huggingface-inference-bill-to.md) · An Inference Providers call fails on a free token, bills the user, or ignores a Team credit pool
+- [amazon-bedrock-model-access](../failure-modes/amazon-bedrock-model-access.md) · A Bedrock call returns AccessDeniedException on the first invoke, or an Anthropic model stays blocked after the use-case form
 - [anthropic-messages-cache-and-budget](../failure-modes/anthropic-messages-cache-and-budget.md) · A Claude Messages call shows no cache read, the bill is a cache write every turn, or the reply stops at max_tokens
 - [cerebras-retired-model-ids](../failure-modes/cerebras-retired-model-ids.md) · A Cerebras model id from an old guide 404s, or reasoning_effort none still returns thinking tokens
 - [fal-credit-lock-and-concurrency](../failure-modes/fal-credit-lock-and-concurrency.md) · A fal request returned 429, the account locked, or an MCP run billed the wrong account

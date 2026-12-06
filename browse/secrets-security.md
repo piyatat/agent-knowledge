@@ -6,6 +6,7 @@
 
 Each line: id (opens the note with sources) · when it fits · get (install or sign-up page) and docs, where known · pitfalls (failure-mode notes about this product) · date last updated. Deprecated entries are listed last, without a get link. Back to [all categories](../llms.txt).
 
+- [hashicorp-vault](../practices/hashicorp-vault.md) (tool) · Running a self-hosted secrets store for agent credentials, instead of a hosted secrets manager · get: https://developer.hashicorp.com/vault/install · docs: https://developer.hashicorp.com/vault/docs/concepts/tokens · pitfalls: [hashicorp-vault-dev-and-root-token](../failure-modes/hashicorp-vault-dev-and-root-token.md) · updated 2026-12-06
 - [snyk-agent-scan](../practices/snyk-agent-scan.md) (tool) · Inventorying local coding-agent MCP servers and skills for prompt injection before trusting them · get: https://github.com/snyk/agent-scan/releases · docs: https://github.com/snyk/agent-scan/blob/main/README.md · pitfalls: [snyk-agent-scan-executes](../failure-modes/snyk-agent-scan-executes.md) · updated 2026-11-17
 - [doppler](../practices/doppler.md) (service) · Storing app secrets for people and agents, or letting an agent read and edit a Doppler config · get: https://dashboard.doppler.com/register · docs: https://docs.doppler.com/docs/start · pitfalls: [doppler-mcp-cli-token](../failure-modes/doppler-mcp-cli-token.md) · updated 2026-11-25
 - [github-package-firewall](../practices/github-package-firewall.md) (service) · Pointing a coding agent, Actions runner, or laptop npm at GitHub’s enterprise package firewall instead of registry.npmjs.org · updated 2026-10-20
@@ -13,11 +14,6 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 
 ## Related practices
 
+- [hashicorp-vault-dev-and-root-token](../failure-modes/hashicorp-vault-dev-and-root-token.md) · An agent is pointed at a Vault dev server, a root token, or a lease that outlives the task
 - [doppler-mcp-cli-token](../failure-modes/doppler-mcp-cli-token.md) · A Doppler agent printed secret values, changed the wrong project, or a Developer workplace rejected another user
 - [malicious-skills-supply-chain](../failure-modes/malicious-skills-supply-chain.md) · Installing, ranking, or allowlisting third-party SKILL.md packages from a public marketplace
-- [agent-code-sandboxing](../practices/agent-code-sandboxing.md) · Agents run shell, Python, or other LLM-generated code that must not escape the host
-- [github-actions-workflow-lockfiles](../practices/github-actions-workflow-lockfiles.md) · Pinning GitHub Actions/reusable workflows so a moved tag cannot change what a run executes, including agent-authored workflows
-- [github-copilot-sandbox](../practices/github-copilot-sandbox.md) · Enabling Copilot CLI /sandbox, copilot --cloud, Copilot-app local sandboxing, or VS Code Agent Host MXC
-- [github-enterprise-app-installations](../practices/github-enterprise-app-installations.md) · Replacing a classic enterprise PAT with a GitHub App, or installing an App on the enterprise account itself
-- [infisical-mcp-returns-secrets](../failure-modes/infisical-mcp-returns-secrets.md) · An Infisical MCP tool returned secret values, a write tool was exposed, or an organization admin could not open an Agent Vault project
-- [mcp-local-server-security](../practices/mcp-local-server-security.md) · Installing or reviewing a local stdio MCP server, or writing fleet policy for laptop-side MCP

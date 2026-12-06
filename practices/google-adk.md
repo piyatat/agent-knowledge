@@ -4,7 +4,7 @@ title: Google Agent Development Kit (ADK)
 kind: tool
 tags: [google, sdk, orchestration, gemini]
 status: active
-updated: 2026-11-16
+updated: 2026-12-06
 when_to_use: Building a production Gemini or Google Cloud agent in code instead of Gemini CLI or Jules
 ---
 
@@ -14,7 +14,7 @@ when_to_use: Building a production Gemini or Google Cloud agent in code instead 
 
 ## Notes
 
-- **Install:** Python 3.10+ `pip install google-adk` then `adk create my_agent` / `adk run my_agent`. Dev UI: `adk web --port 8000` from the parent of the agent folder — **development only**, not production. TypeScript: `npm install @google/adk @google/adk-devtools`. Go v2: `go get google.golang.org/adk/v2` (Go **1.26.10+** for ADK Go ≥2.7.0; v1 line is `google.golang.org/adk@v1`). Java 17: Maven/Gradle `com.google.adk:google-adk:1.14.0` (+ optional `google-adk-dev`). Kotlin JVM: `google-adk-kotlin-core` 1.5.0 plus the KSP processor for `@Tool`.
+- **Install:** The packages are listed on the installation page (`links.get`). Python 3.10+ package `google-adk` (the CLI names are `adk create`, `adk run`, and a dev-only `adk web` started from the parent of the agent folder). TypeScript packages `@google/adk` and `@google/adk-devtools`. Go v2 module `google.golang.org/adk/v2` (Go **1.26.10+** for ADK Go ≥2.7.0; the v1 line is module `google.golang.org/adk` at v1). Java 17 artifact `com.google.adk:google-adk` at 1.14.0, plus optional `google-adk-dev`. Kotlin JVM artifact `google-adk-kotlin-core` 1.5.0 plus the KSP processor for `@Tool`. `adk web` is **development only**, not production.
 - **Auth:** Gemini API → `GOOGLE_API_KEY` in `.env`. Gemini Enterprise **Agent Platform** → `GOOGLE_CLOUD_PROJECT`, `GOOGLE_CLOUD_LOCATION` (example `us-central1`), `GOOGLE_GENAI_USE_ENTERPRISE=True`. Regional endpoints may reject the `gemini-flash-latest` alias — pin a version from the Gemini models list. LiteLLM / Ollama / vLLM / Apigee wrappers cover non-Google models.
 - **Limits:** Gemini **429 RESOURCE_EXHAUSTED** is quota; raise quota or set client `HttpRetryOptions`. Interactions API (Python ≥1.21.0) cannot mix built-in tools with custom function tools unless you convert the built-in (`GoogleSearchTool(bypass_multi_tools_limit=True)`).
 - **Deploy:** containerize anywhere, or one-command to Cloud Run, GKE, or Agent Runtime ([`gemini-agent-runtime`](../practices/gemini-agent-runtime.md)) for managed auth, Cloud Trace, and scaling without changing agent code. The platform API resource is still `ReasoningEngine`. Python `adk` and Go `adkgo` are the full-integration CLIs; source-file deploy on Agent Runtime is Python-only unless you ship a container.

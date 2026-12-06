@@ -7,7 +7,7 @@
 Each line: id (opens the note with sources) · when it fits · get (install or sign-up page) and docs, where known · pitfalls (failure-mode notes about this product) · date last updated. Deprecated entries are listed last, without a get link. Back to [all categories](../llms.txt).
 
 - [daytona-sandboxes](../practices/daytona-sandboxes.md) (service) · Running agent code in a Daytona sandbox (container, VM, GPU, or macOS) you can stop, pause, or archive · updated 2026-11-15
-- [e2b-sandboxes](../practices/e2b-sandboxes.md) (service) · Running agent-generated code in an isolated Linux VM you can pause and resume · updated 2026-11-15
+- [e2b-sandboxes](../practices/e2b-sandboxes.md) (service) · Running agent-generated code in an isolated Linux VM you can pause and resume · get: https://console.e2b.dev/sign-up · docs: https://docs.e2b.dev/ · updated 2026-12-06
 - [modal-sandboxes](../practices/modal-sandboxes.md) (service) · Running agent-generated or user code in a Modal container that can burst CPU and memory · updated 2026-11-15
 - [vercel-sandbox](../practices/vercel-sandbox.md) (service) · Running untrusted or agent-generated code in a Vercel Firecracker microVM with Active CPU billing · get: https://vercel.com/signup · docs: https://vercel.com/docs/sandbox · pitfalls: [vercel-hobby-pause-and-mcp-write](../failure-modes/vercel-hobby-pause-and-mcp-write.md) · updated 2026-11-22
 

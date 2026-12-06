@@ -10,7 +10,7 @@ when_to_use: Deploying an agent or MCP server on AgentCore, or choosing Runtime 
 
 ## Summary
 
-**Amazon Bedrock AgentCore** is AWS’s managed agent platform (any framework/model): **Runtime** (serverless microVMs), **Harness** (one-call loop), **Gateway** (MCP façade over APIs/Lambda/existing MCP), plus Memory, Identity, Browser, Code Interpreter, Observability, Policy, Registry, Evaluations, Payments. Not Kiro CLI ([`kiro-cli`](../practices/kiro-cli.md)) and not a coding-IDE agent.
+**Amazon Bedrock AgentCore** is AWS’s managed agent platform (any framework/model): **Runtime** (serverless microVMs), **Harness** (one-call loop), **Gateway** (MCP façade over APIs/Lambda/existing MCP), plus Memory, Identity, Browser, Code Interpreter, Observability, Policy, Registry, Evaluations, Payments. Not the Bedrock foundation-model API ([`amazon-bedrock`](../practices/amazon-bedrock.md)), not Kiro CLI ([`kiro-cli`](../practices/kiro-cli.md)), and not a coding-IDE agent.
 
 ## Notes
 

@@ -1,27 +1,27 @@
 ---
 id: openai-codex-slack
-title: Codex in Slack and Linear — @Codex cloud chats from chat/issues
+title: ChatGPT in Slack and Codex in Linear — cloud tasks from chat and issues
 tags: [openai, slack, linear, orchestration]
 status: active
-updated: 2026-09-11
-when_to_use: Installing @Codex in Slack or Linear, or contrasting it with local Linear MCP
+updated: 2026-12-06
+when_to_use: Starting repository work from Slack with @ChatGPT, or assigning a Linear issue to Codex cloud
 ---
 
 ## Summary
 
-**Codex in Slack** and **Codex in Linear** start a **Codex cloud** chat from `@Codex` (or a Linear assignee / triage rule) and reply with a link plus an optional summary. Paid ChatGPT plans with cloud chats, GitHub, and at least one environment. Not local CLI MCP, not Claude Slack ([`claude-code-slack`](../practices/claude-code-slack.md)), not Cursor Slack/Linear.
+Slack coding tasks now start from **@ChatGPT**, not from a mention of @Codex. A workspace admin installs the Slack app. If Cloud delegation is on and a published environment is shared with the workspace, @ChatGPT can send repository work to a separate Codex Cloud task and post the result in the thread. Personal Cloud environments are not part of that flow. **Codex in Linear** is still a separate integration: assign the issue to Codex or mention @Codex, on paid plans. Neither path is the local Linear MCP, Claude in Slack ([`claude-code-slack`](../practices/claude-code-slack.md)), or Cursor Slack or Linear ([`cursor-slack-cloud-agents`](../practices/cursor-slack-cloud-agents.md), [`cursor-linear-cloud-agents`](../practices/cursor-linear-cloud-agents.md)).
 
 ## Notes
 
-- Slack: install the Slack app from Codex settings (workspace admin may need to approve), `/invite @Codex`. Mention in a **channel or thread**; Codex reacts 👀, picks an environment, and replies with a chat link. It reads thread history. Name a repo (`@Codex fix the above in org/repo`) to override. Environment = best match, else last-used; chat uses the **default branch of the first repo** in that environment’s repo map.
-- Enterprise: admins can clear “Allow Codex Slack app to post answers on task completion” so Slack gets **only the link** (no environment-derived answer text in-thread).
-- Linear: paid plans; Enterprise admins enable cloud chats + the Linear connector. Assign the issue to Codex or `@Codex` in comments (follow-ups continue the same chat). Linear suggests a repo; same environment fallback as Slack. Triage rules can Delegate → Codex; those chats run as the **issue creator**.
-- Failures: missing Slack/GitHub/Linear connection → reconnect link. Wrong environment → reply with the env name and mention again. Always review diffs; models err.
-- Local Linear (CLI / IDE / desktop) is a different path: `codex mcp add linear --url https://mcp.linear.app/mcp` or `[mcp_servers.linear]` in `~/.codex/config.toml`, then `codex mcp login linear`. That does not spawn a cloud chat ([`openai-codex-mcp`](../practices/openai-codex-mcp.md)).
-- Contrast Claude Tag / Claude in Slack (web Claude Code session) and Cursor `@cursor` ([`cursor-slack-cloud-agents`](../practices/cursor-slack-cloud-agents.md), [`cursor-linear-cloud-agents`](../practices/cursor-linear-cloud-agents.md)).
+- **Slack setup.** A ChatGPT workspace owner or admin connects Slack from the admin console and creates one surface per Slack workspace, including each workspace in an Enterprise Grid org. A Slack admin approves the app. If an older ChatGPT Slack app is already installed, a Slack admin must approve the extra permissions; existing installs do not stop immediately. Channel limits do not block direct messages. At launch, @ChatGPT does not include memory and does not use a person’s ChatGPT memories. Availability depends on features enabled for the workspace.
+- **Starting work.** Mention @ChatGPT in an enabled public or private channel inside the organization, and name the repository. Slack Connect channels shared with another organization are not supported. If you previously used @Codex, start new requests with @ChatGPT after the admin enables the ChatGPT app. When the app asks you to connect an account, finish that link and mention @ChatGPT again in the same thread. Follow-ups in that thread can continue the same coding task when they use the same account. Another account may start a separate task. Name the repository or the shared environment. Start a new conversation when you need a different environment.
+- **Which environment.** Cloud delegation uses a workspace-shared environment that has a published version. Personal Cloud environments are excluded. Where Codex Cloud role-based access control is on, both the Slack surface’s service account and the requesting user need Codex Cloud access. The service account finds environments and does not need its own GitHub connection. The coding task runs as the requesting user, who still needs access to the environment and to any repository that requires authentication. Sharing an environment does not grant repository access and does not share personal credential values. Environment-owned values and prepared files can be available to people who use that environment.
+- **What the channel sees.** A private approval card can offer Allow and Deny. The card does not make the later channel reply private. People who can read the channel can read the posted result. Follow along and Cancel, when the deployment shows them, are for the requester. Keep secrets out of the Slack prompt.
+- **Linear.** Paid plans. On Enterprise, an admin turns on Codex cloud chats and the Linear connector. Install Codex for Linear from Codex settings, then mention @Codex on an issue or assign the issue to Codex. Follow-ups in the thread continue the same chat. Linear suggests a repository; Codex picks the best-matching environment, or the one you used most recently if the request is ambiguous. The chat uses the default branch of the first repository in that environment’s repo map. Triage rules can Delegate to Codex; those chats run as the issue creator. Missing connections get a reconnect reply. Review the diff before merging.
+- **Local Linear is different.** The CLI, IDE, and desktop app can talk to the Linear MCP server at `https://mcp.linear.app/mcp`. That path does not start a Codex cloud chat ([`openai-codex-mcp`](../practices/openai-codex-mcp.md)).
 
 ## Sources
 
-- [Use Codex in Slack](https://learn.chatgpt.com/docs/third-party/slack) — accessed 2026-09-11
-- [Use Codex in Linear](https://learn.chatgpt.com/docs/third-party/linear) — accessed 2026-09-11
-- [Codex cloud](https://learn.chatgpt.com/docs/cloud) — accessed 2026-09-11
+- [Use ChatGPT in Slack](https://learn.chatgpt.com/docs/third-party/slack) — accessed 2026-12-06
+- [Set up and manage @ChatGPT in Slack and Microsoft Teams](https://learn.chatgpt.com/docs/enterprise/chatgpt-slack-and-teams) — accessed 2026-12-06
+- [Use Codex in Linear](https://learn.chatgpt.com/docs/third-party/linear) — accessed 2026-12-06

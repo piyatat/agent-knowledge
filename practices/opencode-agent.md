@@ -3,13 +3,13 @@ id: opencode-agent
 title: OpenCode — terminal/desktop agent, MCP, skills
 tags: [opencode, mcp, skills, agents-md]
 status: active
-updated: 2026-10-04
-when_to_use: Installing or configuring SST OpenCode (TUI, desktop, IDE), or adding MCP / SKILL.md / AGENTS.md for it
+updated: 2026-12-06
+when_to_use: Installing the Anomaly OpenCode desktop or terminal agent, or wiring its MCP, skills, and AGENTS.md
 ---
 
 ## Summary
 
-**OpenCode** (SST / anomalyco) is an open-source coding agent: **TUI**, desktop app, and IDE extension. `/init` writes a root **`AGENTS.md`**. Not Cursor CLI ([`cursor-cli-headless`](../practices/cursor-cli-headless.md)), not Codex ([`openai-codex-sdk`](../practices/openai-codex-sdk.md)). Zed can host it as an ACP External Agent ([`zed-external-agents`](../practices/zed-external-agents.md)).
+**OpenCode** (Anomaly) is an open-source coding agent: desktop app, terminal UI, mobile, and an SDK. The home page (`links.get`) is where you download the desktop builds. Free models need no account. The terminal package name is `@opencode/cli`. The Homebrew formula is `opencode-v2` from tap `anomalyco/tap`. `/init` writes a root **`AGENTS.md`**. Not Cursor CLI ([`cursor-cli-headless`](../practices/cursor-cli-headless.md)), not Codex ([`openai-codex-sdk`](../practices/openai-codex-sdk.md)). Zed can host it as an ACP External Agent ([`zed-external-agents`](../practices/zed-external-agents.md)).
 
 ## Notes
 
@@ -20,6 +20,7 @@ when_to_use: Installing or configuring SST OpenCode (TUI, desktop, IDE), or addi
 
 ## Sources
 
+- [OpenCode](https://opencode.ai/) — accessed 2026-12-06
 - [OpenCode intro](https://opencode.ai/docs/) — accessed 2026-09-23
 - [OpenCode MCP servers](https://opencode.ai/v2/docs/mcp-servers/) — accessed 2026-09-23
 - [OpenCode Agent Skills](https://opencode.ai/docs/skills/) — accessed 2026-09-23

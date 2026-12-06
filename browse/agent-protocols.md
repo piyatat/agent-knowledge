@@ -8,7 +8,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 
 ## A2A
 
-- [a2a-cli](../practices/a2a-cli.md) (tool) · Calling an A2A agent from a shell, CI job, or coding harness without writing SDK code · updated 2026-11-17
+- [a2a-cli](../practices/a2a-cli.md) (tool) · Calling an A2A agent from a shell, CI job, or coding harness without writing SDK code · get: https://github.com/a2aproject/a2a-cli · docs: https://a2a-protocol.org/latest/ · updated 2026-12-06
 - [a2a-python-sdk](../practices/a2a-python-sdk.md) (tool) · Embedding an Agent2Agent client or server in Python instead of shelling out to the a2a CLI · updated 2026-11-17
 - [a2a-agent-card-discovery](../practices/a2a-agent-card-discovery.md) (protocol) · Publishing or consuming an Agent2Agent Agent Card so peers can find skills and auth without a shared tool loop · updated 2026-09-20
 - [a2a-extensions](../practices/a2a-extensions.md) (protocol) · Declaring or opting into an A2A extension (new RPC methods, profiles, or metadata) without forking core types · updated 2026-12-06

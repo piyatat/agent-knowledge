@@ -48,8 +48,8 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 
 - [openai-codex-github-action](../practices/openai-codex-github-action.md) (tool) · Running Codex via codex exec in GitHub Actions instead of Claude Code or Cursor CLI · get: https://learn.chatgpt.com/docs/github-action · docs: https://learn.chatgpt.com/docs/github-action · updated 2026-12-06
 - [openai-codex-cloud-environments](../practices/openai-codex-cloud-environments.md) (service) · Creating a reusable Codex Cloud environment, sharing it in a workspace, or contrasting it with local CLI sandbox · updated 2026-09-30
-- [openai-codex-gitlab](../practices/openai-codex-gitlab.md) (service) · Connecting GitLab.com or self-managed GitLab to Codex cloud, or requesting @codex review on a merge request · updated 2026-09-15
-- [openai-codex-slack](../practices/openai-codex-slack.md) (service) · Installing @Codex in Slack or Linear, or contrasting it with local Linear MCP · updated 2026-09-11
+- [openai-codex-gitlab](../practices/openai-codex-gitlab.md) (service) · Connecting GitLab.com or self-managed GitLab to Codex cloud, or requesting @codex review on a merge request · get: https://learn.chatgpt.com/docs/third-party/gitlab · docs: https://learn.chatgpt.com/docs/third-party/gitlab · updated 2026-12-06
+- [openai-codex-slack](../practices/openai-codex-slack.md) (service) · Starting repository work from Slack with @ChatGPT, or assigning a Linear issue to Codex cloud · get: https://learn.chatgpt.com/docs/third-party/slack · docs: https://learn.chatgpt.com/docs/enterprise/chatgpt-slack-and-teams · updated 2026-12-06
 
 ## Other products
 

@@ -5721,7 +5721,7 @@
     {
       "id": "openai-codex-slack",
       "path": "practices/openai-codex-slack.md",
-      "title": "Codex in Slack and Linear — @Codex cloud chats from chat/issues",
+      "title": "ChatGPT in Slack and Codex in Linear — cloud tasks from chat and issues",
       "kind": "service",
       "category": "cloud-coding-agents",
       "product": "OpenAI Codex",
@@ -5732,15 +5732,20 @@
         "orchestration"
       ],
       "status": "active",
-      "updated": "2026-09-11",
-      "when_to_use": "Installing @Codex in Slack or Linear, or contrasting it with local Linear MCP",
+      "updated": "2026-12-06",
+      "when_to_use": "Starting repository work from Slack with @ChatGPT, or assigning a Linear issue to Codex cloud",
       "related": [
         "openai-codex-cloud-environments",
         "openai-codex-mcp",
         "claude-code-slack",
         "cursor-slack-cloud-agents",
         "cursor-linear-cloud-agents"
-      ]
+      ],
+      "links": {
+        "get": "https://learn.chatgpt.com/docs/third-party/slack",
+        "docs": "https://learn.chatgpt.com/docs/enterprise/chatgpt-slack-and-teams",
+        "home": "https://learn.chatgpt.com/docs/third-party/linear"
+      }
     },
     {
       "id": "cursor-design-mode",
@@ -5881,14 +5886,18 @@
         "ux"
       ],
       "status": "active",
-      "updated": "2026-09-12",
-      "when_to_use": "Installing Claude Code in IntelliJ/PyCharm/WebStorm, or allowlisting the hidden ide MCP tools",
+      "updated": "2026-12-06",
+      "when_to_use": "Installing the Claude Code JetBrains plugin plus the CLI, or allowlisting the hidden ide MCP tool",
       "related": [
         "cursor-jetbrains-acp",
         "claude-code-vscode",
         "claude-code-mcp",
         "claude-code-permissions"
-      ]
+      ],
+      "links": {
+        "get": "https://code.claude.com/docs/en/jetbrains",
+        "docs": "https://code.claude.com/docs/en/jetbrains"
+      }
     },
     {
       "id": "claude-code-scheduled-tasks",
@@ -6451,7 +6460,7 @@
         "orchestration"
       ],
       "status": "active",
-      "updated": "2026-09-15",
+      "updated": "2026-12-06",
       "when_to_use": "Connecting GitLab.com or self-managed GitLab to Codex cloud, or requesting @codex review on a merge request",
       "related": [
         "openai-codex-review",
@@ -6459,7 +6468,12 @@
         "openai-codex-cloud-environments",
         "openai-codex-security",
         "github-copilot-code-review"
-      ]
+      ],
+      "links": {
+        "get": "https://learn.chatgpt.com/docs/third-party/gitlab",
+        "docs": "https://learn.chatgpt.com/docs/third-party/gitlab",
+        "home": "https://learn.chatgpt.com/docs/third-party/gitlab"
+      }
     },
     {
       "id": "github-copilot-agent-merge",
@@ -7845,8 +7859,8 @@
         "agents-md"
       ],
       "status": "active",
-      "updated": "2026-10-04",
-      "when_to_use": "Installing or configuring SST OpenCode (TUI, desktop, IDE), or adding MCP / SKILL.md / AGENTS.md for it",
+      "updated": "2026-12-06",
+      "when_to_use": "Installing the Anomaly OpenCode desktop or terminal agent, or wiring its MCP, skills, and AGENTS.md",
       "related": [
         "agents-md-open-format",
         "agent-skills-open-standard",
@@ -7856,7 +7870,12 @@
         "permission-modes-allow-ask-deny",
         "acp-elicitation",
         "hermes-agent"
-      ]
+      ],
+      "links": {
+        "get": "https://opencode.ai/",
+        "docs": "https://opencode.ai/docs/",
+        "home": "https://opencode.ai/"
+      }
     },
     {
       "id": "factory-droid",
@@ -8424,7 +8443,8 @@
         "mcp-elicitation-modes",
         "mcp-http-gateway-headers",
         "agentgateway-aaif",
-        "kiro-cli"
+        "kiro-cli",
+        "amazon-bedrock"
       ]
     },
     {
@@ -10443,7 +10463,8 @@
         "openai-codex-app-server",
         "claude-code-gateway",
         "ollama",
-        "openrouter"
+        "openrouter",
+        "amazon-bedrock"
       ]
     },
     {
@@ -11544,7 +11565,7 @@
       "kind": "tool",
       "category": "agent-frameworks",
       "status": "active",
-      "updated": "2026-11-16",
+      "updated": "2026-12-06",
       "when_to_use": "Building a production Gemini or Google Cloud agent in code instead of Gemini CLI or Jules",
       "related": [
         "google-jules",
@@ -11559,7 +11580,12 @@
         "mastra",
         "ap2-payments",
         "gemini-agent-runtime"
-      ]
+      ],
+      "links": {
+        "get": "https://adk.dev/get-started/installation/",
+        "docs": "https://adk.dev/get-started/python/",
+        "home": "https://adk.dev/"
+      }
     },
     {
       "id": "microsoft-agent-framework",
@@ -11574,7 +11600,7 @@
       "kind": "tool",
       "category": "agent-frameworks",
       "status": "active",
-      "updated": "2026-11-14",
+      "updated": "2026-12-06",
       "when_to_use": "Building a .NET or Python agent after Semantic Kernel or AutoGen, or hosting one on Foundry",
       "related": [
         "openai-agents-sdk",
@@ -11583,7 +11609,12 @@
         "google-adk",
         "multi-agent-handoffs",
         "human-in-the-loop-approvals"
-      ]
+      ],
+      "links": {
+        "get": "https://learn.microsoft.com/en-us/agent-framework/get-started/your-first-agent",
+        "docs": "https://learn.microsoft.com/en-us/agent-framework/overview/agent-framework-overview",
+        "home": "https://learn.microsoft.com/en-us/agent-framework/"
+      }
     },
     {
       "id": "foundry-agent-service",
@@ -11656,7 +11687,7 @@
       "category": "agent-protocols",
       "product": "A2A",
       "status": "active",
-      "updated": "2026-11-17",
+      "updated": "2026-12-06",
       "when_to_use": "Calling an A2A agent from a shell, CI job, or coding harness without writing SDK code",
       "related": [
         "agent-to-agent-a2a-protocol",
@@ -11666,7 +11697,12 @@
         "gemini-cli-remote-subagents",
         "cursor-agent-sdk-peers",
         "prompt-injection-agent-defense"
-      ]
+      ],
+      "links": {
+        "get": "https://github.com/a2aproject/a2a-cli",
+        "docs": "https://a2a-protocol.org/latest/",
+        "home": "https://github.com/a2aproject/a2a-cli"
+      }
     },
     {
       "id": "gemini-code-assist",
@@ -11730,7 +11766,7 @@
       "kind": "service",
       "category": "code-review",
       "status": "active",
-      "updated": "2026-11-14",
+      "updated": "2026-12-06",
       "when_to_use": "Adding a hosted pull-request reviewer on GitHub, GitLab, Bitbucket, or Azure DevOps",
       "related": [
         "github-copilot-code-review",
@@ -11738,7 +11774,12 @@
         "openai-codex-review",
         "human-in-the-loop-approvals",
         "qodo-platform"
-      ]
+      ],
+      "links": {
+        "get": "https://app.coderabbit.ai/signup",
+        "docs": "https://docs.coderabbit.ai/platforms/overview",
+        "home": "https://www.coderabbit.ai/"
+      }
     },
     {
       "id": "mcp-official-registry",
@@ -11977,7 +12018,7 @@
       "kind": "service",
       "category": "sandboxes",
       "status": "active",
-      "updated": "2026-11-15",
+      "updated": "2026-12-06",
       "when_to_use": "Running agent-generated code in an isolated Linux VM you can pause and resume",
       "related": [
         "agent-code-sandboxing",
@@ -11988,7 +12029,12 @@
         "daytona-sandboxes",
         "vercel-sandbox",
         "modal-sandboxes"
-      ]
+      ],
+      "links": {
+        "get": "https://console.e2b.dev/sign-up",
+        "docs": "https://docs.e2b.dev/",
+        "home": "https://e2b.dev/"
+      }
     },
     {
       "id": "cloudflare-agents",
@@ -13722,7 +13768,8 @@
         "zep-memory-as-instructions",
         "mem0",
         "browserbase",
-        "prompt-injection-agent-defense"
+        "prompt-injection-agent-defense",
+        "openai-realtime-api"
       ]
     },
     {
@@ -13947,7 +13994,8 @@
         "cartesia",
         "livekit-agents",
         "zep",
-        "prompt-injection-agent-defense"
+        "prompt-injection-agent-defense",
+        "openai-realtime-api"
       ]
     },
     {
@@ -14671,7 +14719,8 @@
         "livekit-agents",
         "elevenlabs-agents",
         "e2b-sandboxes",
-        "vercel-sandbox"
+        "vercel-sandbox",
+        "openai-realtime-api"
       ]
     },
     {
@@ -17373,7 +17422,8 @@
         "modal-sandboxes",
         "clerk",
         "workos",
-        "doppler"
+        "doppler",
+        "hashicorp-vault"
       ]
     },
     {
@@ -18875,7 +18925,8 @@
       "related": [
         "doppler-mcp-cli-token",
         "infisical",
-        "unkey"
+        "unkey",
+        "hashicorp-vault"
       ]
     },
     {
@@ -21542,7 +21593,8 @@
         "together-ai",
         "deepseek-api",
         "xai-api",
-        "openrouter"
+        "openrouter",
+        "amazon-bedrock"
       ]
     },
     {
@@ -21591,7 +21643,8 @@
         "google-gemini-api",
         "deepseek-api",
         "xai-api",
-        "openrouter"
+        "openrouter",
+        "amazon-bedrock"
       ]
     },
     {
@@ -21663,6 +21716,150 @@
         "cloudflare-workers-ai",
         "cloudflare-workers",
         "cloudflare-ai-gateway"
+      ]
+    },
+    {
+      "id": "openai-realtime-api",
+      "path": "practices/openai-realtime-api.md",
+      "title": "OpenAI Realtime API — speech-to-speech sessions",
+      "tags": [
+        "openai",
+        "realtime",
+        "voice",
+        "webrtc"
+      ],
+      "kind": "service",
+      "category": "voice-realtime",
+      "product": "OpenAI",
+      "status": "active",
+      "updated": "2026-12-06",
+      "when_to_use": "Building a speech-to-speech session on the OpenAI Realtime API, instead of a hosted phone agent or a voice pipeline you run",
+      "links": {
+        "get": "https://platform.openai.com/signup",
+        "docs": "https://developers.openai.com/api/docs/guides/realtime",
+        "home": "https://developers.openai.com/api/docs/guides/realtime"
+      },
+      "related": [
+        "openai-realtime-session-and-audio-cost",
+        "elevenlabs-agents",
+        "livekit-agents",
+        "pipecat",
+        "deepgram"
+      ]
+    },
+    {
+      "id": "openai-realtime-session-and-audio-cost",
+      "path": "failure-modes/openai-realtime-session-and-audio-cost.md",
+      "title": "A Realtime session overruns its clock, its audio bill, or leaks the API key",
+      "tags": [
+        "openai",
+        "realtime",
+        "voice",
+        "billing"
+      ],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-06",
+      "when_to_use": "A Realtime session runs long, audio tokens dominate the bill, or a browser client is holding the main API key",
+      "related": [
+        "openai-realtime-api",
+        "elevenlabs-agents",
+        "pipecat"
+      ]
+    },
+    {
+      "id": "amazon-bedrock",
+      "path": "practices/amazon-bedrock.md",
+      "title": "Amazon Bedrock — many foundation models behind one AWS account",
+      "tags": [
+        "aws",
+        "bedrock",
+        "models",
+        "inference"
+      ],
+      "kind": "service",
+      "category": "models-inference",
+      "product": "AWS",
+      "status": "active",
+      "updated": "2026-12-06",
+      "when_to_use": "Calling many vendors' models from one AWS account, instead of a direct provider key or a router outside AWS",
+      "links": {
+        "get": "https://signup.aws.amazon.com/billing/signup",
+        "docs": "https://docs.aws.amazon.com/bedrock/latest/userguide/getting-started.html",
+        "home": "https://aws.amazon.com/bedrock/"
+      },
+      "related": [
+        "amazon-bedrock-model-access",
+        "bedrock-agentcore",
+        "anthropic-messages-api",
+        "google-gemini-api",
+        "openrouter"
+      ]
+    },
+    {
+      "id": "amazon-bedrock-model-access",
+      "path": "failure-modes/amazon-bedrock-model-access.md",
+      "title": "A Bedrock model call is AccessDenied on first use or after the Anthropic form",
+      "tags": [
+        "aws",
+        "bedrock",
+        "iam",
+        "models"
+      ],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-06",
+      "when_to_use": "A Bedrock call returns AccessDeniedException on the first invoke, or an Anthropic model stays blocked after the use-case form",
+      "related": [
+        "amazon-bedrock",
+        "bedrock-agentcore",
+        "anthropic-messages-api"
+      ]
+    },
+    {
+      "id": "hashicorp-vault",
+      "path": "practices/hashicorp-vault.md",
+      "title": "Vault — self-hosted secrets and short-lived credentials",
+      "tags": [
+        "vault",
+        "secrets",
+        "hashicorp",
+        "tokens"
+      ],
+      "kind": "tool",
+      "category": "secrets-security",
+      "status": "active",
+      "updated": "2026-12-06",
+      "when_to_use": "Running a self-hosted secrets store for agent credentials, instead of a hosted secrets manager",
+      "links": {
+        "get": "https://developer.hashicorp.com/vault/install",
+        "docs": "https://developer.hashicorp.com/vault/docs/concepts/tokens",
+        "home": "https://developer.hashicorp.com/vault/install"
+      },
+      "related": [
+        "hashicorp-vault-dev-and-root-token",
+        "infisical",
+        "doppler"
+      ]
+    },
+    {
+      "id": "hashicorp-vault-dev-and-root-token",
+      "path": "failure-modes/hashicorp-vault-dev-and-root-token.md",
+      "title": "An agent uses a Vault dev server, a root token, or a lease that outlives the task",
+      "tags": [
+        "vault",
+        "secrets",
+        "tokens",
+        "dev"
+      ],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-06",
+      "when_to_use": "An agent is pointed at a Vault dev server, a root token, or a lease that outlives the task",
+      "related": [
+        "hashicorp-vault",
+        "infisical",
+        "doppler"
       ]
     }
   ]

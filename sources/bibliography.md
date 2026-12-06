@@ -4369,4 +4369,35 @@ Sources consulted for initial seed (2026-08-06). Notes in this repo are summarie
 | Kiro installation | https://kiro.dev/docs/getting-started/installation/ |
 | Download Google Antigravity | https://antigravity.google/download |
 
+## Daily ingest 2026-12-06 (Codex Slack, JetBrains, GitLab, Realtime, Bedrock, Vault)
+
+| Topic | URL |
+| --- | --- |
+| Use ChatGPT in Slack | https://learn.chatgpt.com/docs/third-party/slack |
+| Set up @ChatGPT in Slack and Teams | https://learn.chatgpt.com/docs/enterprise/chatgpt-slack-and-teams |
+| Use Codex in Linear | https://learn.chatgpt.com/docs/third-party/linear |
+| Review GitLab merge requests with Codex | https://learn.chatgpt.com/docs/third-party/gitlab |
+| Claude Code JetBrains IDEs | https://code.claude.com/docs/en/jetbrains |
+| OpenCode | https://opencode.ai/ |
+| ADK installation | https://adk.dev/get-started/installation/ |
+| Agent Framework first agent | https://learn.microsoft.com/en-us/agent-framework/get-started/your-first-agent |
+| A2A CLI repository | https://github.com/a2aproject/a2a-cli |
+| E2B console sign-up | https://console.e2b.dev/sign-up |
+| CodeRabbit sign-up | https://app.coderabbit.ai/signup |
+| OpenAI Platform sign-up | https://platform.openai.com/signup |
+| Realtime API getting started | https://developers.openai.com/api/docs/guides/realtime |
+| Realtime conversations | https://developers.openai.com/api/docs/guides/realtime-conversations |
+| Realtime cost optimization | https://developers.openai.com/api/docs/guides/voice-latency-cost?voice-api=realtime |
+| Realtime client secrets | https://developers.openai.com/api/reference/resources/realtime/subresources/client_secrets/methods/create |
+| GPT-Realtime-2.1 | https://developers.openai.com/api/docs/models/gpt-realtime-2.1 |
+| GPT-Realtime-2 | https://developers.openai.com/api/docs/models/gpt-realtime-2 |
+| AWS account sign-up | https://signup.aws.amazon.com/billing/signup |
+| Amazon Bedrock | https://aws.amazon.com/bedrock/ |
+| Bedrock quickstart | https://docs.aws.amazon.com/bedrock/latest/userguide/getting-started.html |
+| Bedrock model access | https://docs.aws.amazon.com/bedrock/latest/userguide/model-access.html |
+| Install Vault | https://developer.hashicorp.com/vault/install |
+| Vault dev server | https://developer.hashicorp.com/vault/docs/concepts/dev-server |
+| Vault production hardening | https://developer.hashicorp.com/vault/docs/concepts/production-hardening |
+| Vault tokens | https://developer.hashicorp.com/vault/docs/concepts/tokens |
+
 

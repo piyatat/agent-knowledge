@@ -8,7 +8,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 
 ## Claude Code
 
-- [claude-code-jetbrains](../practices/claude-code-jetbrains.md) (tool) · Installing Claude Code in IntelliJ/PyCharm/WebStorm, or allowlisting the hidden ide MCP tools · updated 2026-09-12
+- [claude-code-jetbrains](../practices/claude-code-jetbrains.md) (tool) · Installing the Claude Code JetBrains plugin plus the CLI, or allowlisting the hidden ide MCP tool · get: https://code.claude.com/docs/en/jetbrains · docs: https://code.claude.com/docs/en/jetbrains · updated 2026-12-06
 - [claude-code-vscode](../practices/claude-code-vscode.md) (tool) · Installing Claude Code in VS Code/Cursor/Open VSX, or deciding extension panel vs terminal CLI · updated 2026-11-14
 
 ## Cursor

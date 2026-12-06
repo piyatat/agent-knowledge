@@ -4,7 +4,7 @@ title: Microsoft Agent Framework — .NET / Python successor to SK and AutoGen
 kind: tool
 tags: [microsoft, sdk, orchestration, foundry]
 status: active
-updated: 2026-11-14
+updated: 2026-12-06
 when_to_use: Building a .NET or Python agent after Semantic Kernel or AutoGen, or hosting one on Foundry
 ---
 
@@ -14,7 +14,7 @@ when_to_use: Building a .NET or Python agent after Semantic Kernel or AutoGen, o
 
 ## Notes
 
-- **Install:** Python `pip install agent-framework` (does **not** auto-load `.env` — call `load_dotenv()` or export vars). .NET `dotnet add package Microsoft.Agents.AI` or `Microsoft.Agents.AI.Foundry`. Coding-agent skill: `agent-framework-builder-python`. Releases observed 2026-11: Python **1.26.0** (2026-11-13), .NET **1.28.0** (2026-11-06).
+- **Install:** The first-agent page (`links.get`) names the packages. Python metapackage `agent-framework`. The Foundry integration package is `agent-framework-foundry` (it brings in `agent-framework-core`). .NET package `Microsoft.Agents.AI`, or `Microsoft.Agents.AI.Foundry` for the Foundry client. The framework does **not** auto-load `.env`. Coding-agent skill name: `agent-framework-builder-python`. Releases observed 2026-11: Python **1.26.0** (2026-11-13), .NET **1.28.0** (2026-11-06). The C# sample on the first-agent page still marks the Foundry package prerelease. Confirm the feed before you pin it.
 - **Auth:** Foundry samples use `AzureCliCredential` / `DefaultAzureCredential` against a project endpoint (`https://…services.ai.azure.com/api/projects/…`). First-party connectors: Microsoft Foundry, Azure OpenAI, OpenAI, Anthropic, Amazon Bedrock, Google Gemini, Ollama. MCP for tools; A2A for peer agents (docs still flag A2A 1.0 “coming soon” on some paths — confirm the package you pin).
 - **When agent vs workflow:** open-ended tool use → `Agent`; well-defined steps / fan-out → workflow (`WorkflowBuilder` on all SDKs; Python also has experimental `@workflow`). If a function can do the job, do not use an agent.
 - **Limits:** Go preview omits declarative agents, CodeAct, and functional workflows. Foundry computer-use GA is `FoundryAITool.CreateComputerTool()`; some non-hosted loops still hit OpenAI SDK serialization limits. Third-party servers/models are Non-Microsoft Products — you own cost, data residency, and safety filters.
@@ -24,6 +24,7 @@ when_to_use: Building a .NET or Python agent after Semantic Kernel or AutoGen, o
 ## Sources
 
 - [Agent Framework documentation](https://learn.microsoft.com/en-us/agent-framework/) — accessed 2026-11-14
+- [Your first agent](https://learn.microsoft.com/en-us/agent-framework/get-started/your-first-agent) — accessed 2026-12-06
 - [Microsoft Agent Framework Overview](https://learn.microsoft.com/en-us/agent-framework/overview/agent-framework-overview) — accessed 2026-11-14
 - [Microsoft Agent Framework Version 1.0](https://devblogs.microsoft.com/agent-framework/microsoft-agent-framework-version-1-0/) — accessed 2026-11-14
 - [python-1.26.0](https://github.com/microsoft/agent-framework/releases/tag/python-1.26.0) — accessed 2026-11-14

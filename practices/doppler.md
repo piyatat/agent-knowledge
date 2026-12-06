@@ -10,7 +10,7 @@ when_to_use: Storing app secrets for people and agents, or letting an agent read
 
 ## Summary
 
-**Doppler** is a hosted secrets manager for projects, configs, and syncs into infrastructure. The pricing page includes 3 users on Developer and charges $8 a month for each additional user; the platform-limits table caps that same plan at 25 users. Agents and other non-human identities are not an extra seat. The official MCP server is experimental, runs locally, and can read secret values. Its browser login stores a CLI token that can read and write the whole account. Use Doppler when the agent should work in Doppler itself. Use Infisical ([`infisical`](../practices/infisical.md)) Agent Vault when the agent should call an API without the credential entering the chat.
+**Doppler** is a hosted secrets manager for projects, configs, and syncs into infrastructure. The pricing page includes 3 users on Developer and charges $8 a month for each additional user; the platform-limits table caps that same plan at 25 users. Agents and other non-human identities are not an extra seat. The official MCP server is experimental, runs locally, and can read secret values. Its browser login stores a CLI token that can read and write the whole account. Use Doppler when the agent should work in Doppler itself. Use Infisical ([`infisical`](../practices/infisical.md)) Agent Vault when the agent should call an API without the credential entering the chat. Use Vault ([`hashicorp-vault`](../practices/hashicorp-vault.md)) when the store is self-hosted rather than Doppler’s hosted configs.
 
 ## Notes
 
