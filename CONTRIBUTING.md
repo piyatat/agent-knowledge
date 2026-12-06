@@ -88,11 +88,12 @@ npm run check      # link-ids && validate && index && directory && browse
 
 ## Releasing a snapshot
 
-External agents read from the `stable` tag, not `main`. After reviewing what the automation added since the last snapshot (`git log stable..main`, CI green on `main`):
+External agents read from the `stable` tag, not `main`. After every successful `check` run on a push to `main`, GitHub Actions moves `stable` (and the day's `snapshot-YYYY-MM-DD` tag) to that commit. No manual tag push is required.
+
+To pin a fixed version in an agent prompt, use a dated `snapshot-YYYY-MM-DD` tag instead of `stable`. To roll back `stable` after a bad promote:
 
 ```bash
-git tag snapshot-$(date +%F) main
-git tag -f stable main
-git push origin snapshot-$(date +%F)
-git push -f origin stable
+git fetch origin
+git tag -f stable <good-sha>
+git push -f origin refs/tags/stable
 ```
