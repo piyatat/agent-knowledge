@@ -10,7 +10,7 @@ when_to_use: Regression-testing prompts and agents in CI, or red-teaming an agen
 
 ## Summary
 
-**Promptfoo** is a local CLI and config (`promptfooconfig.yaml`) for prompt evals and red-team scans. Run it with `npx promptfoo@latest` (no global install), `npm install -g promptfoo`, or `brew install promptfoo`. It is not Cursor Agent SDK evals ([`cursor-agent-sdk-evals`](../practices/cursor-agent-sdk-evals.md)) and not Gemini CLI’s eval command ([`gemini-cli-evals`](../practices/gemini-cli-evals.md)).
+**Promptfoo** is a local CLI and config (`promptfooconfig.yaml`) for prompt evals and red-team scans. The npm package and the Homebrew formula are both named promptfoo. The getting-started page is where those channels, including a one-shot package run, are documented. It is not Cursor Agent SDK evals ([`cursor-agent-sdk-evals`](../practices/cursor-agent-sdk-evals.md)) and not Gemini CLI’s eval command ([`gemini-cli-evals`](../practices/gemini-cli-evals.md)).
 
 ## Notes
 

@@ -2,7 +2,7 @@
   "name": "agent-knowledge",
   "version": "0.1.0",
   "description": "Directory for AI agents to look up knowledge, tools and services before acting or while planning — curated notes with sources",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "entries": [
     {
       "id": "mcp-progressive-disclosure",
@@ -6697,7 +6697,7 @@
       ],
       "status": "active",
       "updated": "2026-09-17",
-      "when_to_use": "Starting Copilot cloud agent from a Jira work item, or contrasting Jira assign vs Cursor @Cursor on Jira",
+      "when_to_use": "Starting GitHub Copilot's cloud agent from Jira by assigning the issue, mentioning @GitHub Copilot, or a Jira Automation rule",
       "related": [
         "github-copilot-coding-agent",
         "github-copilot-automations",
@@ -6760,7 +6760,7 @@
     {
       "id": "cursor-jira",
       "path": "practices/cursor-jira.md",
-      "title": "Cursor Jira — assign or @Cursor Cloud Agents",
+      "title": "Grok Build on Jira — assign the Cursor app or mention @Cursor",
       "kind": "service",
       "category": "cloud-coding-agents",
       "product": "Cursor",
@@ -6771,8 +6771,8 @@
         "ux"
       ],
       "status": "active",
-      "updated": "2026-09-17",
-      "when_to_use": "Starting a Cloud Agent from a Jira work item, or contrasting Cursor Jira with Copilot-for-Jira",
+      "updated": "2026-12-07",
+      "when_to_use": "Starting a Grok Build Cloud Agent from a Jira work item on a Teams or Enterprise plan, by assigning the Cursor app or mentioning @Cursor",
       "related": [
         "cursor-linear-cloud-agents",
         "github-copilot-jira",
@@ -6784,7 +6784,7 @@
     {
       "id": "cursor-notion",
       "path": "practices/cursor-notion.md",
-      "title": "Cursor in Notion — agents from specs and task boards",
+      "title": "Grok Build in Notion — agents from specs and task boards",
       "kind": "service",
       "category": "cloud-coding-agents",
       "product": "Cursor",
@@ -6795,8 +6795,8 @@
         "ux"
       ],
       "status": "active",
-      "updated": "2026-09-17",
-      "when_to_use": "Delegating a Notion spec or task to a Cursor Cloud Agent, or debugging page-access / GitHub push from Notion",
+      "updated": "2026-12-07",
+      "when_to_use": "Delegating a Notion spec or task to a Grok Build agent that uses a personal API key, on a Notion Business or Enterprise plan",
       "related": [
         "cursor-sdk",
         "cursor-cloud-always-on",
@@ -6808,7 +6808,7 @@
     {
       "id": "cursor-xcode",
       "path": "practices/cursor-xcode.md",
-      "title": "Cursor + Xcode MCP bridge (xcrun mcpbridge)",
+      "title": "Grok Build and Xcode — MCP bridge (xcrun mcpbridge)",
       "kind": "tool",
       "category": "ide-integrations",
       "product": "Cursor",
@@ -6819,8 +6819,8 @@
         "interoperability"
       ],
       "status": "active",
-      "updated": "2026-09-17",
-      "when_to_use": "Letting Cursor’s agent build, test, or preview an Xcode project via Apple’s MCP tools",
+      "updated": "2026-12-07",
+      "when_to_use": "Letting the Grok Build agent build, test, or preview an open Xcode 26.3 project through Apple's mcpbridge",
       "related": [
         "cursor-mcp-json",
         "cursor-cli-mcp",
@@ -11997,7 +11997,7 @@
       "category": "coding-agents",
       "status": "active",
       "updated": "2026-11-14",
-      "when_to_use": "Running xAI's coding agent in a terminal, CI job, or ACP editor instead of Cursor Grok Bot",
+      "when_to_use": "Running xAI's local grok CLI in ask, auto, or always-approve mode, including headless CI and ACP, instead of hosted Grok Bot",
       "related": [
         "cursor-grok-bot",
         "agent-client-protocol-acp",
@@ -12441,6 +12441,11 @@
       "status": "active",
       "updated": "2026-11-16",
       "when_to_use": "Giving an agent a hosted browser, or using Search and Fetch before opening a full session",
+      "links": {
+        "get": "https://www.browserbase.com/sign-up",
+        "docs": "https://docs.browserbase.com/introduction/what-is-browserbase",
+        "home": "https://www.browserbase.com/pricing"
+      },
       "related": [
         "playwright-mcp-containment",
         "computer-use-containment",
@@ -12690,6 +12695,11 @@
       "status": "active",
       "updated": "2026-11-16",
       "when_to_use": "Running a local model server for Codex --oss, Copilot BYOK, or an agent SDK, or calling Ollama cloud without a local install",
+      "links": {
+        "get": "https://ollama.com/download",
+        "docs": "https://docs.ollama.com/api/introduction",
+        "home": "https://ollama.com/download"
+      },
       "related": [
         "openai-codex-model-providers",
         "openai-codex-exec",
@@ -12765,6 +12775,11 @@
       "status": "active",
       "updated": "2026-11-16",
       "when_to_use": "Routing an agent through many model providers with one OpenAI-compatible key, or failing over when a provider errors",
+      "links": {
+        "get": "https://openrouter.ai/sign-up",
+        "docs": "https://openrouter.ai/docs/api_reference/overview",
+        "home": "https://openrouter.ai/sign-up"
+      },
       "related": [
         "litellm-proxy",
         "openai-codex-model-providers",
@@ -13224,6 +13239,11 @@
       "status": "active",
       "updated": "2026-11-17",
       "when_to_use": "Turning a URL or a search into markdown for an agent, or driving a page after the scrape",
+      "links": {
+        "get": "https://www.firecrawl.dev/signin?view=signup",
+        "docs": "https://docs.firecrawl.dev/",
+        "home": "https://www.firecrawl.dev/pricing"
+      },
       "related": [
         "exa",
         "browserbase",
@@ -13250,6 +13270,11 @@
       "status": "active",
       "updated": "2026-11-17",
       "when_to_use": "Giving an agent token-efficient web search, page contents, or an async research run",
+      "links": {
+        "get": "https://dashboard.exa.ai/",
+        "docs": "https://exa.ai/docs/index.md",
+        "home": "https://dashboard.exa.ai/"
+      },
       "related": [
         "firecrawl",
         "exa-mcp-keyless",
@@ -14337,7 +14362,7 @@
       "category": "models-inference",
       "status": "active",
       "updated": "2026-11-18",
-      "when_to_use": "Calling a fast OpenAI-compatible chat API for gpt-oss-120b or Qwen 3.8 27B",
+      "when_to_use": "Calling Cerebras's shared gpt-oss-120b or Qwen catalog after a card unlocks a one-time credit, with no renewing free tier",
       "links": {
         "get": "https://cloud.cerebras.ai/",
         "docs": "https://inference-docs.cerebras.ai/quickstart",
@@ -22048,6 +22073,109 @@
         "doppler",
         "infisical"
       ]
+    },
+    {
+      "id": "cloudflare-d1",
+      "path": "practices/cloudflare-d1.md",
+      "title": "Cloudflare D1 — serverless SQLite on Workers",
+      "tags": ["cloudflare", "d1", "sqlite", "database"],
+      "kind": "service",
+      "category": "databases",
+      "status": "active",
+      "updated": "2026-12-07",
+      "when_to_use": "Giving a Worker or Pages app many small SQLite databases on Cloudflare, billed by rows read and written rather than by hours",
+      "links": {
+        "get": "https://dash.cloudflare.com/sign-up",
+        "docs": "https://developers.cloudflare.com/d1/",
+        "home": "https://developers.cloudflare.com/d1/"
+      },
+      "related": [
+        "cloudflare-d1-size-and-queue",
+        "cloudflare-workers",
+        "cloudflare-workers-cpu-and-subrequests",
+        "neon",
+        "turso",
+        "supabase"
+      ]
+    },
+    {
+      "id": "cloudflare-d1-size-and-queue",
+      "path": "failure-modes/cloudflare-d1-size-and-queue.md",
+      "title": "D1 queries stop on the daily row cap, the 10 GB ceiling, or a full queue",
+      "tags": ["cloudflare", "d1", "sqlite", "limits"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-07",
+      "when_to_use": "Planning D1 queries that scan a table, run many statements in one Worker, or expect one database to grow past 10 GB",
+      "related": ["cloudflare-d1", "turso", "neon"]
+    },
+    {
+      "id": "azure-openai",
+      "path": "practices/azure-openai.md",
+      "title": "Azure OpenAI — model deployments on a Foundry resource",
+      "tags": ["azure", "openai", "foundry", "inference"],
+      "kind": "service",
+      "category": "models-inference",
+      "status": "active",
+      "updated": "2026-12-07",
+      "when_to_use": "Calling a model on an Azure OpenAI endpoint, where the request names your deployment and Azure content filters can block the prompt or the completion",
+      "links": {
+        "get": "https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account",
+        "docs": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/endpoints",
+        "home": "https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account"
+      },
+      "related": [
+        "azure-openai-deployment-and-filter",
+        "foundry-agent-service",
+        "amazon-bedrock",
+        "anthropic-messages-api",
+        "google-gemini-api"
+      ]
+    },
+    {
+      "id": "azure-openai-deployment-and-filter",
+      "path": "failure-modes/azure-openai-deployment-and-filter.md",
+      "title": "Azure OpenAI calls the deployment name, and a filter can 400 the prompt",
+      "tags": ["azure", "openai", "content-filter", "deployment"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-07",
+      "when_to_use": "Pointing an OpenAI SDK at Azure and sending a public model id, or retrying a content-filter response as if it were a timeout",
+      "related": ["azure-openai", "foundry-agent-service", "amazon-bedrock", "anthropic-messages-api"]
+    },
+    {
+      "id": "onepassword",
+      "path": "practices/onepassword.md",
+      "title": "1Password service accounts — scoped tokens for scripts and CI",
+      "tags": ["1password", "secrets", "ci", "service-account"],
+      "kind": "service",
+      "category": "secrets-security",
+      "status": "active",
+      "updated": "2026-12-07",
+      "when_to_use": "Letting a script or CI job read 1Password vault items with a service-account token, instead of a person's sign-in or a self-hosted Connect server",
+      "links": {
+        "get": "https://1password.com/sign-up/",
+        "docs": "https://developer.1password.com/docs/service-accounts/get-started/",
+        "home": "https://1password.com/sign-up/"
+      },
+      "related": [
+        "onepassword-service-account-limits",
+        "doppler",
+        "infisical",
+        "hashicorp-vault",
+        "aws-secrets-manager"
+      ]
+    },
+    {
+      "id": "onepassword-service-account-limits",
+      "path": "failure-modes/onepassword-service-account-limits.md",
+      "title": "1Password service-account tokens are one-shot, and Connect or the daily cap can block them",
+      "tags": ["1password", "secrets", "rate-limit", "ci"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-07",
+      "when_to_use": "Loading 1Password secrets in CI with a service-account token, or listing every vault item by name",
+      "related": ["onepassword", "doppler", "infisical", "hashicorp-vault"]
     }
   ]
 }

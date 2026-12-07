@@ -12,7 +12,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 - [cursor-browser](../practices/cursor-browser.md) (tool) · Letting the Grok Build desktop agent drive its built-in browser, or setting an enterprise origin allowlist · get: https://cursor.com/download · docs: https://docs.grok.com/build/agents-window/agent/tools/browser · updated 2026-12-06
 - [playwright-mcp](../practices/playwright-mcp.md) (tool) · Giving a coding agent a local browser through @playwright/mcp instead of Stagehand or a hosted browser · updated 2026-11-16
 - [stagehand](../practices/stagehand.md) (tool) · Driving a browser from agent code with act, extract, and observe, locally or on Browserbase · updated 2026-11-16
-- [browserbase](../practices/browserbase.md) (service) · Giving an agent a hosted browser, or using Search and Fetch before opening a full session · updated 2026-11-16
+- [browserbase](../practices/browserbase.md) (service) · Giving an agent a hosted browser, or using Search and Fetch before opening a full session · get: https://www.browserbase.com/sign-up · docs: https://docs.browserbase.com/introduction/what-is-browserbase · updated 2026-11-16
 
 ## Related practices
 

@@ -4429,4 +4429,30 @@ Sources consulted for initial seed (2026-08-06). Notes in this repo are summarie
 | Secrets Manager delete | https://docs.aws.amazon.com/secretsmanager/latest/userguide/manage_delete-restore-secret.html |
 | Secrets Manager pricing | https://aws.amazon.com/secrets-manager/pricing/ |
 
+## Daily ingest 2026-12-07 (Jira, Notion, Xcode, D1, Azure OpenAI, 1Password)
+
+| Topic | URL |
+| --- | --- |
+| Grok Build Jira | https://docs.grok.com/build/agents-window/integrations/jira |
+| Grok Build Notion | https://docs.grok.com/build/agents-window/integrations/notion |
+| Grok Build Xcode | https://docs.grok.com/build/agents-window/integrations/xcode |
+| Download Ollama | https://ollama.com/download |
+| Browserbase sign-up | https://www.browserbase.com/sign-up |
+| OpenRouter sign-up | https://openrouter.ai/sign-up |
+| Firecrawl sign-up | https://www.firecrawl.dev/signin?view=signup |
+| Exa dashboard | https://dashboard.exa.ai/ |
+| Cloudflare D1 | https://developers.cloudflare.com/d1/ |
+| D1 pricing | https://developers.cloudflare.com/d1/platform/pricing/ |
+| D1 limits | https://developers.cloudflare.com/d1/platform/limits/ |
+| Cloudflare sign-up | https://dash.cloudflare.com/sign-up |
+| Create your Azure account | https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account |
+| Endpoints for Microsoft Foundry Models | https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/endpoints |
+| Switch between OpenAI and Azure OpenAI endpoints | https://learn.microsoft.com/en-us/azure/developer/ai/how-to/switching-endpoints |
+| Content filtering for Microsoft Foundry Models (classic) | https://learn.microsoft.com/en-us/azure/foundry-classic/foundry-models/concepts/content-filter |
+| 1Password personal plans | https://1password.com/sign-up/ |
+| 1Password Service Accounts | https://developer.1password.com/docs/service-accounts/ |
+| Get started with 1Password Service Accounts | https://developer.1password.com/docs/service-accounts/get-started/ |
+| Use service accounts with 1Password CLI | https://developer.1password.com/docs/service-accounts/use-with-1password-cli/ |
+| Service account rate limits | https://developer.1password.com/docs/service-accounts/rate-limits/ |
+
 

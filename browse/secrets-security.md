@@ -12,10 +12,12 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 - [doppler](../practices/doppler.md) (service) · Storing app secrets for people and agents, or letting an agent read and edit a Doppler config · get: https://dashboard.doppler.com/register · docs: https://docs.doppler.com/docs/start · pitfalls: [doppler-mcp-cli-token](../failure-modes/doppler-mcp-cli-token.md) · updated 2026-11-25
 - [github-package-firewall](../practices/github-package-firewall.md) (service) · Pointing a coding agent, Actions runner, or laptop npm at GitHub’s enterprise package firewall instead of registry.npmjs.org · updated 2026-10-20
 - [infisical](../practices/infisical.md) (service) · Giving an agent API access without placing credentials in its environment, or administering Infisical secrets · get: https://app.infisical.com/signup · docs: https://infisical.com/docs/documentation/platform/agent-vault/overview · pitfalls: [infisical-mcp-returns-secrets](../failure-modes/infisical-mcp-returns-secrets.md) · updated 2026-11-25
+- [onepassword](../practices/onepassword.md) (service) · Letting a script or CI job read 1Password vault items with a service-account token, instead of a person's sign-in or a self-hosted Connect server · get: https://1password.com/sign-up/ · docs: https://developer.1password.com/docs/service-accounts/get-started/ · pitfalls: [onepassword-service-account-limits](../failure-modes/onepassword-service-account-limits.md) · updated 2026-12-07
 
 ## Related practices
 
 - [aws-secrets-manager-version-and-delete](../failure-modes/aws-secrets-manager-version-and-delete.md) · Reading a Secrets Manager secret during rotation or after a delete, or recreating a secret and expecting the old ARN
+- [onepassword-service-account-limits](../failure-modes/onepassword-service-account-limits.md) · Loading 1Password secrets in CI with a service-account token, or listing every vault item by name
 - [hashicorp-vault-dev-and-root-token](../failure-modes/hashicorp-vault-dev-and-root-token.md) · An agent is pointed at a Vault dev server, a root token, or a lease that outlives the task
 - [doppler-mcp-cli-token](../failure-modes/doppler-mcp-cli-token.md) · A Doppler agent printed secret values, changed the wrong project, or a Developer workplace rejected another user
 - [malicious-skills-supply-chain](../failure-modes/malicious-skills-supply-chain.md) · Installing, ranking, or allowlisting third-party SKILL.md packages from a public marketplace

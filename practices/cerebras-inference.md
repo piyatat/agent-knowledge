@@ -5,7 +5,7 @@ kind: service
 tags: [cerebras, models, inference, openai]
 status: active
 updated: 2026-11-18
-when_to_use: Calling a fast OpenAI-compatible chat API for gpt-oss-120b or Qwen 3.8 27B
+when_to_use: Calling Cerebras's shared gpt-oss-120b or Qwen catalog after a card unlocks a one-time credit, with no renewing free tier
 ---
 
 ## Summary

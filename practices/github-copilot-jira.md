@@ -4,7 +4,7 @@ title: Copilot cloud agent from Jira — assign, @mention, automation
 tags: [github, automations, orchestration, ux]
 status: active
 updated: 2026-09-17
-when_to_use: Starting Copilot cloud agent from a Jira work item, or contrasting Jira assign vs Cursor @Cursor on Jira
+when_to_use: Starting GitHub Copilot's cloud agent from Jira by assigning the issue, mentioning @GitHub Copilot, or a Jira Automation rule
 ---
 
 ## Summary
