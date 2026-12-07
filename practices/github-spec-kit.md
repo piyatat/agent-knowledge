@@ -20,6 +20,6 @@ when_to_use: Installing specify-cli /speckit-* skills, or contrasting Spec Kit w
 
 ## Sources
 
-- [GitHub Spec Kit](https://github.github.com/spec-kit/) — accessed 2026-10-02
+- [GitHub Spec Kit](https://github.github.com/spec-kit/) — accessed 2026-12-07
 - [Spec-Driven Development Quickstart](https://github.github.com/spec-kit/quickstart.html) — accessed 2026-10-02
 - [github/spec-kit](https://github.com/github/spec-kit/) — accessed 2026-10-02

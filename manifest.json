@@ -5644,7 +5644,12 @@
         "claude-code-mcp",
         "claude-code-managed-mcp",
         "claude-code-computer-use"
-      ]
+      ],
+      "links": {
+        "get": "https://claude.com/download",
+        "docs": "https://code.claude.com/docs/en/chrome",
+        "home": "https://claude.com/download"
+      }
     },
     {
       "id": "claude-code-on-the-web",
@@ -6724,7 +6729,8 @@
         "github-copilot-custom-agents",
         "prompt-injection-agent-defense",
         "cursor-linear-cloud-agents",
-        "cursor-jira"
+        "cursor-jira",
+        "atlassian-rovo-mcp"
       ]
     },
     {
@@ -6798,7 +6804,8 @@
         "github-copilot-jira",
         "cursor-automations",
         "prompt-injection-agent-defense",
-        "cursor-github-cloud-agents"
+        "cursor-github-cloud-agents",
+        "atlassian-rovo-mcp"
       ]
     },
     {
@@ -7271,7 +7278,12 @@
         "github-copilot-ide-agent",
         "vscode-agent-harnesses",
         "openai-codex-import"
-      ]
+      ],
+      "links": {
+        "get": "https://developers.openai.com/codex/ide",
+        "docs": "https://developers.openai.com/codex/ide/settings",
+        "home": "https://developers.openai.com/codex/ide"
+      }
     },
     {
       "id": "claude-code-cross-session",
@@ -7683,15 +7695,21 @@
         "acp"
       ],
       "status": "active",
-      "updated": "2026-09-22",
-      "when_to_use": "Running Junie from a terminal or CI, or connecting Junie CLI to a JetBrains IDE over ACP",
+      "updated": "2026-12-07",
+      "when_to_use": "Running Junie in a terminal or CI, where a headless run skips project config until that repo is trusted for this process",
       "related": [
         "jetbrains-junie",
         "agent-client-protocol-acp",
         "cursor-cli-headless",
         "kiro-cli",
-        "malicious-skills-supply-chain"
-      ]
+        "malicious-skills-supply-chain",
+        "prompt-injection-agent-defense"
+      ],
+      "links": {
+        "get": "https://junie.jetbrains.com/docs/junie-cli.html",
+        "docs": "https://junie.jetbrains.com/docs/junie-headless.html",
+        "home": "https://junie.jetbrains.com/"
+      }
     },
     {
       "id": "kiro-cli",
@@ -8023,7 +8041,7 @@
         "git"
       ],
       "status": "active",
-      "updated": "2026-09-23",
+      "updated": "2026-12-07",
       "when_to_use": "Running Aider in a git repo, or loading AGENTS.md / conventions instead of a skills/MCP host",
       "links": {
         "get": "https://aider.chat/docs/install.html",
@@ -8107,15 +8125,22 @@
         "skills"
       ],
       "status": "active",
-      "updated": "2026-09-24",
-      "when_to_use": "Running the Qwen Code terminal agent, or authoring QWEN.md / .qwen skills / mcpServers",
+      "updated": "2026-12-07",
+      "when_to_use": "Running the Qwen Code terminal agent, or authoring QWEN.md, skills, and MCP settings that also load AGENTS.md",
       "related": [
         "gemini-cli-gemini-md",
         "gemini-cli-skills",
         "gemini-cli-mcp",
         "gemini-cli-subagents",
-        "agent-memory-poisoning"
-      ]
+        "agent-memory-poisoning",
+        "mcp-server-trust-failures",
+        "malicious-skills-supply-chain"
+      ],
+      "links": {
+        "get": "https://qwenlm.github.io/qwen-code-docs/en/users/overview/",
+        "docs": "https://qwenlm.github.io/qwen-code-docs/en/users/features/mcp/",
+        "home": "https://qwenlm.github.io/qwen-code-docs/en/users/overview/"
+      }
     },
     {
       "id": "cursor-rollouts",
@@ -8594,7 +8619,12 @@
         "github-copilot-visual-studio",
         "github-copilot-mcp",
         "github-copilot-xcode-coding-assistant"
-      ]
+      ],
+      "links": {
+        "get": "https://docs.github.com/en/copilot/how-tos/set-up/install-copilot-extension",
+        "docs": "https://docs.github.com/en/copilot/reference/copilot-feature-matrix",
+        "home": "https://docs.github.com/en/copilot/how-tos/set-up/install-copilot-extension"
+      }
     },
     {
       "id": "github-copilot-visual-studio",
@@ -8900,7 +8930,12 @@
         "github-copilot-skills",
         "github-agentic-workflows",
         "malicious-skills-supply-chain"
-      ]
+      ],
+      "links": {
+        "get": "https://github.github.com/spec-kit/",
+        "docs": "https://github.github.com/spec-kit/quickstart.html",
+        "home": "https://github.github.com/spec-kit/"
+      }
     },
     {
       "id": "cursor-continual-learning",
@@ -11962,7 +11997,12 @@
         "openai-codex-review",
         "cursor-origin",
         "human-in-the-loop-approvals"
-      ]
+      ],
+      "links": {
+        "get": "https://auth.greptile.com/signup",
+        "docs": "https://www.greptile.com/docs/quickstart",
+        "home": "https://www.greptile.com/docs/quickstart"
+      }
     },
     {
       "id": "llms-txt",
@@ -13672,7 +13712,8 @@
         "memory-wiki-vs-rag",
         "ollama",
         "openrouter",
-        "letta"
+        "letta",
+        "cognee"
       ]
     },
     {
@@ -13910,7 +13951,8 @@
         "livekit-agents",
         "agent-memory-poisoning",
         "memory-wiki-vs-rag",
-        "neo4j-aura"
+        "neo4j-aura",
+        "cognee"
       ]
     },
     {
@@ -16234,7 +16276,9 @@
         "cursor-notion",
         "mcp-streamable-http-transport",
         "composio",
-        "airtable"
+        "airtable",
+        "google-drive-mcp",
+        "atlassian-rovo-mcp"
       ]
     },
     {
@@ -16844,7 +16888,8 @@
         "linear-mcp-token-and-readonly",
         "linear-loops-agent",
         "cursor-linear-cloud-agents",
-        "prompt-injection-agent-defense"
+        "prompt-injection-agent-defense",
+        "atlassian-rovo-mcp"
       ]
     },
     {
@@ -20948,7 +20993,8 @@
         "amazon-s3",
         "cloudflare-r2",
         "google-bigquery",
-        "google-cloud-pubsub"
+        "google-cloud-pubsub",
+        "google-drive-mcp"
       ]
     },
     {
@@ -21466,7 +21512,8 @@
         "letta-agent-cap-and-mcp",
         "letta-code",
         "mem0",
-        "zep"
+        "zep",
+        "cognee"
       ]
     },
     {
@@ -22558,6 +22605,147 @@
       "when_to_use": "A Browserless session runs past its plan limit, or new requests stop because the account has no units left to spend",
       "related": [
         "browserless"
+      ]
+    },
+    {
+      "id": "atlassian-rovo-mcp",
+      "path": "practices/atlassian-rovo-mcp.md",
+      "title": "Atlassian Rovo MCP — Jira, Confluence, Bitbucket, and Loom",
+      "tags": [
+        "atlassian",
+        "jira",
+        "confluence",
+        "mcp"
+      ],
+      "kind": "service",
+      "category": "saas-integrations",
+      "status": "active",
+      "updated": "2026-12-07",
+      "when_to_use": "Reading or updating Jira, Confluence, Bitbucket, or Loom from any MCP client on Atlassian's server, where a gateway that cannot call discover needs the full tool list",
+      "links": {
+        "get": "https://www.atlassian.com/try/cloud/signup",
+        "docs": "https://developer.atlassian.com/cloud/rovo-mcp/guides/getting-started/",
+        "home": "https://developer.atlassian.com/cloud/rovo-mcp/"
+      },
+      "related": [
+        "atlassian-rovo-mcp-discover-and-token",
+        "cursor-jira",
+        "github-copilot-jira",
+        "linear-mcp",
+        "notion-mcp",
+        "oauth-2-1",
+        "prompt-injection-agent-defense"
+      ]
+    },
+    {
+      "id": "atlassian-rovo-mcp-discover-and-token",
+      "path": "failure-modes/atlassian-rovo-mcp-discover-and-token.md",
+      "title": "Atlassian tools stay hidden, or an API token cannot call code search",
+      "tags": [
+        "atlassian",
+        "mcp",
+        "oauth",
+        "scopes"
+      ],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-07",
+      "when_to_use": "Calling an Atlassian tool that was not in the first list, or using an API token for code search, Teams, or Jira Align",
+      "related": [
+        "atlassian-rovo-mcp"
+      ]
+    },
+    {
+      "id": "google-drive-mcp",
+      "path": "practices/google-drive-mcp.md",
+      "title": "Google Drive MCP — remote Drive tools for agents",
+      "tags": [
+        "google",
+        "drive",
+        "mcp",
+        "workspace"
+      ],
+      "kind": "service",
+      "category": "saas-integrations",
+      "product": "Google Cloud",
+      "status": "active",
+      "updated": "2026-12-07",
+      "when_to_use": "Letting an agent search or change Google Drive files through Google's remote MCP, where a client without form elicitation cannot share files or list shared drives",
+      "links": {
+        "get": "https://console.cloud.google.com/freetrial",
+        "docs": "https://developers.google.com/workspace/drive/api/guides/configure-mcp-server",
+        "home": "https://developers.google.com/workspace/drive"
+      },
+      "related": [
+        "google-drive-mcp-elicitation-and-injection",
+        "google-cloud-storage",
+        "notion-mcp",
+        "prompt-injection-agent-defense",
+        "oauth-2-1"
+      ]
+    },
+    {
+      "id": "google-drive-mcp-elicitation-and-injection",
+      "path": "failure-modes/google-drive-mcp-elicitation-and-injection.md",
+      "title": "A Drive client misses share tools, or a file injects instructions",
+      "tags": [
+        "google",
+        "drive",
+        "mcp",
+        "prompt-injection"
+      ],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-07",
+      "when_to_use": "Connecting a Drive MCP client that cannot show approval forms, or letting file text steer what the agent does next",
+      "related": [
+        "google-drive-mcp"
+      ]
+    },
+    {
+      "id": "cognee",
+      "path": "practices/cognee.md",
+      "title": "Cognee Cloud — shared knowledge-graph memory for agents",
+      "tags": [
+        "cognee",
+        "memory",
+        "mcp",
+        "knowledge-graph"
+      ],
+      "kind": "service",
+      "category": "agent-memory",
+      "status": "active",
+      "updated": "2026-12-07",
+      "when_to_use": "Giving agents a shared knowledge graph of company tools on Cognee Cloud, where a workspace sleeps after three idle days and a personal API key reaches every workspace",
+      "links": {
+        "get": "https://platform.cognee.ai",
+        "docs": "https://docs.cognee.ai/cognee-cloud/overview",
+        "home": "https://docs.cognee.ai/cognee-cloud/overview"
+      },
+      "related": [
+        "cognee-sleep-and-account-key",
+        "mem0",
+        "zep",
+        "letta",
+        "agent-memory-poisoning"
+      ]
+    },
+    {
+      "id": "cognee-sleep-and-account-key",
+      "path": "failure-modes/cognee-sleep-and-account-key.md",
+      "title": "A Cognee workspace is asleep, or a personal key reaches every workspace",
+      "tags": [
+        "cognee",
+        "memory",
+        "billing",
+        "auth"
+      ],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-07",
+      "when_to_use": "Calling Cognee after the workspace has been idle, or handing an agent a personal API key that reaches every workspace",
+      "related": [
+        "cognee"
       ]
     }
   ]

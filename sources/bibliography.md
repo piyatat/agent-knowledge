@@ -4520,4 +4520,45 @@ Sources consulted for initial seed (2026-08-06). Notes in this repo are summarie
 | Grok Build Python SDK | https://docs.grok.com/build/agents-window/sdk/python |
 | Slack (Grok Build) | https://docs.grok.com/build/agents-window/integrations/slack |
 
+## Daily ingest 2026-12-07 (Junie CLI, Aider, Qwen Code, Rovo MCP, Drive MCP, Cognee)
+
+| Topic | URL |
+| --- | --- |
+| Junie CLI quickstart | https://junie.jetbrains.com/docs/junie-cli.html |
+| Junie headless mode | https://junie.jetbrains.com/docs/junie-headless.html |
+| Junie CLI configuration | https://junie.jetbrains.com/docs/junie-cli-configuration.html |
+| Junie for ACP clients | https://junie.jetbrains.com/docs/junie-cli-acp.html |
+| Junie | https://junie.jetbrains.com/ |
+| Qwen Code overview | https://qwenlm.github.io/qwen-code-docs/en/users/overview/ |
+| Qwen Code memory | https://qwenlm.github.io/qwen-code-docs/en/users/features/memory/ |
+| Qwen Code skills | https://qwenlm.github.io/qwen-code-docs/en/users/features/skills/ |
+| Qwen Code MCP | https://qwenlm.github.io/qwen-code-docs/en/users/features/mcp/ |
+| Qwen Code subagents | https://qwenlm.github.io/qwen-code-docs/en/users/features/sub-agents/ |
+| Aider install | https://aider.chat/docs/install.html |
+| Aider chat modes | https://aider.chat/docs/usage/modes.html |
+| Aider commands | https://aider.chat/docs/usage/commands.html |
+| Aider YAML config | https://aider.chat/docs/config/aider_conf.html |
+| Aider release history | https://aider.chat/HISTORY.html |
+| Atlassian Rovo MCP | https://developer.atlassian.com/cloud/rovo-mcp/ |
+| Rovo MCP getting started | https://developer.atlassian.com/cloud/rovo-mcp/guides/getting-started/ |
+| Rovo MCP supported tools | https://developer.atlassian.com/cloud/rovo-mcp/guides/supported-tools/ |
+| Rovo MCP API token | https://developer.atlassian.com/cloud/rovo-mcp/guides/configuring-authentication-via-api-token/ |
+| Jira plans | https://www.atlassian.com/software/jira/guides/more/jira-editions |
+| Atlassian Cloud sign-up | https://www.atlassian.com/try/cloud/signup |
+| Configure Google Drive MCP | https://developers.google.com/workspace/drive/api/guides/configure-mcp-server |
+| Drive MCP reference | https://developers.google.com/workspace/drive/api/reference/mcp |
+| Workspace MCP tools | https://developers.google.com/workspace/guides/mcp-server-tools |
+| Google Drive for developers | https://developers.google.com/workspace/drive |
+| Google Cloud sign-up | https://console.cloud.google.com/freetrial |
+| Cognee Cloud | https://docs.cognee.ai/cognee-cloud/overview |
+| Cognee workspace lifecycle | https://docs.cognee.ai/cognee-cloud/workspace-lifecycle |
+| Cognee API keys | https://docs.cognee.ai/cognee-cloud/ui/api-keys |
+| Cognee Cloud MCP | https://docs.cognee.ai/cognee-cloud/connections/cloud-mcp |
+| Cognee sign-in | https://platform.cognee.ai |
+| Codex IDE extension | https://developers.openai.com/codex/ide |
+| Install GitHub Copilot extension | https://docs.github.com/en/copilot/how-tos/set-up/install-copilot-extension |
+| GitHub Spec Kit | https://github.github.com/spec-kit/ |
+| Greptile sign-up | https://auth.greptile.com/signup |
+| Download Claude | https://claude.com/download |
+
 

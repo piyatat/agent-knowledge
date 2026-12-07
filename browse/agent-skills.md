@@ -15,7 +15,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 
 - [agent-package-manager-apm](../practices/agent-package-manager-apm.md) (tool) · Declaring shared skills/prompts/MCP in apm.yml, installing across Copilot/Cursor/Claude/Codex, or enabling Dependabot for APM · updated 2026-11-05
 - [claude-code-plugins](../practices/claude-code-plugins.md) (tool) · Packaging or installing Claude Code skills/hooks/MCP/LSP/mods as a plugin, or pinning engines["claude-code"] in plugin.json · get: https://code.claude.com/docs/en/plugins/install · docs: https://code.claude.com/docs/en/plugins/overview · pitfalls: [claude-plugin-marketplace-autoupdate](../failure-modes/claude-plugin-marketplace-autoupdate.md) · updated 2026-12-05
-- [github-spec-kit](../practices/github-spec-kit.md) (tool) · Installing specify-cli /speckit-* skills, or contrasting Spec Kit with Conductor or Claude workflows · updated 2026-10-02
+- [github-spec-kit](../practices/github-spec-kit.md) (tool) · Installing specify-cli /speckit-* skills, or contrasting Spec Kit with Conductor or Claude workflows · get: https://github.github.com/spec-kit/ · docs: https://github.github.com/spec-kit/quickstart.html · updated 2026-10-02
 - [claude-skills-api](../practices/claude-skills-api.md) (service) · Loading Skills on the Claude Messages API (/v1/skills, container) instead of SKILL.md on disk · get: https://platform.claude.com/login · docs: https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview · pitfalls: [malicious-skills-supply-chain](../failure-modes/malicious-skills-supply-chain.md) · updated 2026-12-05
 
 ## Related practices

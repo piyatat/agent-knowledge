@@ -3,26 +3,26 @@ id: qwen-code
 title: Qwen Code — QWEN.md, skills, MCP, subagents
 tags: [qwen, cli, mcp, skills]
 status: active
-updated: 2026-09-24
-when_to_use: Running the Qwen Code terminal agent, or authoring QWEN.md / .qwen skills / mcpServers
+updated: 2026-12-07
+when_to_use: Running the Qwen Code terminal agent, or authoring QWEN.md, skills, and MCP settings that also load AGENTS.md
 ---
 
 ## Summary
 
-**Qwen Code** (`qwen`) is an open-source terminal coding agent (QwenLM). Always-on context is **`QWEN.md` plus `AGENTS.md`**. On-demand **Skills** live under `.qwen/skills/`. MCP is `mcpServers` in `settings.json`. Gemini-CLI-shaped, but it is not Gemini CLI ([`gemini-cli-gemini-md`](../practices/gemini-cli-gemini-md.md)) and not Warp Agent ([`warp-agent`](../practices/warp-agent.md)).
+**Qwen Code** (`qwen`) is an open-source terminal coding agent from Qwen. The overview page is where it is installed; if that installer falls back to npm, Node.js 22 or later has to be on `PATH`. Always-on context is **`QWEN.md` plus `AGENTS.md`**. Skills live under `.qwen/skills/` and also under `.agents/skills/`. MCP is `mcpServers` in `settings.json`. It is Gemini-CLI-shaped, but it is not Gemini CLI ([`gemini-cli-gemini-md`](../practices/gemini-cli-gemini-md.md)).
 
 ## Notes
 
-- Context: `~/.qwen/QWEN.md` (user), repo-root `QWEN.md` (team), `.qwen/QWEN.local.md` (personal; **gitignore it yourself**). Official memory docs: if `AGENTS.md` exists, Qwen reads it too — do not duplicate. `/init` drafts `QWEN.md`. `@path` imports resolve from the QWEN.md file. Auto-memory (`~/.qwen/projects/<id>/memory/`) is on by default; team memory `.qwen/team-memory/` is opt-in and secret-scanned. Confirm load with `/memory`.
-- Skills: dir + `SKILL.md` (`name`, `description`; optional `priority`, `paths:`, `user-invocable`, `disable-model-invocation`, `hooks:`). Discovery: `~/.qwen/skills/`, `.qwen/skills/`, extension `skills/`, bundled. Model-invoked by default; `/name` or `/skills` for user invoke. Extension skills register as `ext:skill` (`/rust:pdf`). `/learn` writes `.qwen/skills/learned-skill-*/`. Skill `hooks:` run as code (exit 2 / deny JSON blocks); they **fail open** if the script is not executable or hooks are disabled (safe mode, ACP `skipHooks`).
-- MCP: user `~/.qwen/settings.json` or project `.qwen/settings.json`. Prefer `http` (`httpUrl`) over legacy SSE (`url`); stdio uses `command`/`args`. `qwen mcp add|remove`; inspect with `/mcp`. Interactive UI does **not** block on discovery; `--prompt` / ACP waits. `trust: true` skips confirms only in a trusted workspace. Connection-loss replay requires `trust`, a trusted folder, and `idempotentHint` or a consistent read-only annotation. Default OAuth tokens are **plaintext** `~/.qwen/mcp-oauth-tokens.json` (mode 0600) unless `QWEN_CODE_FORCE_ENCRYPTED_FILE_STORAGE=true`.
-- Subagents: named profiles, plus `subagent_type: "fork"` (inherits parent turns). Built-in `claude-code` / `codex` executors need those CLIs on `PATH` and a trusted workspace — Qwen does not fall back to its own model. Treat MCP/skill/team-memory text as untrusted ([`mcp-server-trust-failures`](../failure-modes/mcp-server-trust-failures.md), [`agent-memory-poisoning`](../failure-modes/agent-memory-poisoning.md)).
+- **Sign-in.** First launch asks for a model provider: a Qwen Plus or Pro subscription, QwenCloud, Alibaba ModelStudio, a built-in third party (DeepSeek, MiniMax, Z.AI, Kimi, OpenRouter), or a custom endpoint.
+- **Context.** `~/.qwen/QWEN.md` is personal and global. Repo-root `QWEN.md` is for the team. `.qwen/QWEN.local.md` is personal to the repo and is not gitignored for you. If `AGENTS.md` exists, Qwen reads it too. `/init` drafts `QWEN.md`. `@path` imports resolve from the file that contains them. Auto-memory under the home directory is on by default. Team memory `.qwen/team-memory/` is opt-in, committed, and scanned for secrets; the scan is a backstop, not a guarantee. Optional team sync fast-forwards the whole current branch, then pushes only the sync commit. External `context_search` is on demand, not loaded every turn. Confirm with `/memory`.
+- **Skills.** A directory plus `SKILL.md`. Discovery includes `~/.qwen/skills/`, `.qwen/skills/`, and the same names under `~/.agents/skills/` and `.agents/skills/`; the `.qwen` copy wins on a clash. Invoke with `/name`. `/skills` opens the panel and ignores a trailing name. `priority` only changes the panel order. `paths:` hides a skill from the model until a tool touches a matching file. Skill `hooks:` fail open when the script is not executable, the path splits on a space, hooks are disabled, or an ACP client sets `skipHooks`. Project skill hooks and `allowedTools` need folder trust; the instructions still load without it. Extension skills do not support `hooks:`.
+- **MCP.** Prefer `http` (`httpUrl`). SSE (`url`) is the legacy transport. Stdio uses `command` and `args`, and the default handshake is the legacy initialize flow. `trust: true` skips confirms only in a trusted workspace. A dropped call is replayed only when the server is trusted, the workspace is trusted, and the tool declares `idempotentHint` or a consistent read-only annotation. OAuth tokens default to plaintext `~/.qwen/mcp-oauth-tokens.json` (mode 0600) unless `QWEN_CODE_FORCE_ENCRYPTED_FILE_STORAGE=true`.
+- **Subagents.** `subagent_type: "fork"` inherits the parent conversation and shares the working directory. Built-in `claude-code` and `codex` executors need those programs on `PATH`, a trusted workspace, and are unavailable in safe mode and on native Windows. Qwen does not fall back to its own model. Codex stays read-only unless the session is auto-edit or yolo. Treat skill, MCP, and team-memory text as untrusted ([`mcp-server-trust-failures`](../failure-modes/mcp-server-trust-failures.md), [`agent-memory-poisoning`](../failure-modes/agent-memory-poisoning.md), [`malicious-skills-supply-chain`](../failure-modes/malicious-skills-supply-chain.md)).
 
 ## Sources
 
-- [Qwen Code docs](https://qwenlm.github.io/qwen-code-docs/en/) — accessed 2026-09-24
-- [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code/) — accessed 2026-09-24
-- [Agent Skills](https://qwenlm.github.io/qwen-code-docs/en/users/features/skills/) — accessed 2026-09-24
-- [Connect Qwen Code to tools via MCP](https://qwenlm.github.io/qwen-code-docs/en/users/features/mcp/) — accessed 2026-09-24
-- [Memory / QWEN.md](https://qwenlm.github.io/qwen-code-docs/en/users/features/memory/) — accessed 2026-09-24
-- [Subagents](https://qwenlm.github.io/qwen-code-docs/en/users/features/sub-agents/) — accessed 2026-09-24
+- [Qwen Code overview](https://qwenlm.github.io/qwen-code-docs/en/users/overview/) — accessed 2026-12-07
+- [Memory / QWEN.md](https://qwenlm.github.io/qwen-code-docs/en/users/features/memory/) — accessed 2026-12-07
+- [Agent Skills](https://qwenlm.github.io/qwen-code-docs/en/users/features/skills/) — accessed 2026-12-07
+- [Connect Qwen Code to tools via MCP](https://qwenlm.github.io/qwen-code-docs/en/users/features/mcp/) — accessed 2026-12-07
+- [Subagents](https://qwenlm.github.io/qwen-code-docs/en/users/features/sub-agents/) — accessed 2026-12-07

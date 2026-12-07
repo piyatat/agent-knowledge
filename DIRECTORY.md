@@ -29,18 +29,18 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [cursor-browser](practices/cursor-browser.md) | Letting the Grok Build desktop agent drive its built-in browser, or setting an enterprise origin allowlist | [link](https://cursor.com/download) | cursor, browser, computer-use, security | active |
 | [claude-code-vscode](practices/claude-code-vscode.md) | Installing Claude Code in VS Code/Cursor/Open VSX, or deciding extension panel vs terminal CLI | — | claude, ux, cli, interoperability | active |
 | [gemini-cli-conductor](practices/gemini-cli-conductor.md) | Checking in Conductor specs and plans for Gemini CLI, Antigravity, or Claude Code, instead of one-shot Plan m… | [link](https://github.com/gemini-cli-extensions/conductor) | gemini, extensions, orchestration, planning | active |
-| [claude-code-chrome](practices/claude-code-chrome.md) | Enabling claude --chrome or /chrome, or contrasting it with Cursor Browser and computer use | — | claude, browser, computer-use, mcp | active |
+| [claude-code-chrome](practices/claude-code-chrome.md) | Enabling claude --chrome or /chrome, or contrasting it with Cursor Browser and computer use | [link](https://claude.com/download) | claude, browser, computer-use, mcp | active |
 | [claude-code-desktop](practices/claude-code-desktop.md) | Using the Claude Desktop Code tab, choosing Desktop vs CLI, or sending a CLI session with /desktop | [link](https://claude.com/download) | claude, ux, orchestration, hosting | active |
 | [claude-code-jetbrains](practices/claude-code-jetbrains.md) | Installing the Claude Code JetBrains plugin plus the CLI, or allowlisting the hidden ide MCP tool | [link](https://code.claude.com/docs/en/jetbrains) | claude, acp, interoperability, ux | active |
 | [openai-codex-exec](practices/openai-codex-exec.md) | Scripting Codex with codex exec / codex e, running that turn on an existing app server, or resuming a headles… | [link](https://developers.openai.com/codex/cli) | openai, cli, ci, orchestration | active |
 | [github-copilot-jetbrains](practices/github-copilot-jetbrains.md) | Choosing Copilot’s JetBrains plugin, AI Assistant ACP agent, Copilot CLI in the IDE terminal, or JetBrains Air | — | github, acp, interoperability, ux | active |
 | [cursor-xcode](practices/cursor-xcode.md) | Letting the Grok Build agent build, test, or preview an open Xcode 26.3 project through Apple's mcpbridge | — | cursor, mcp, cli, interoperability | active |
-| [openai-codex-ide](practices/openai-codex-ide.md) | Installing Codex beside the editor, choosing Agent Host vs the Codex extension, or local IDE chat vs Codex cl… | — | openai, ux, cli, orchestration | active |
+| [openai-codex-ide](practices/openai-codex-ide.md) | Installing Codex beside the editor, choosing Agent Host vs the Codex extension, or local IDE chat vs Codex cl… | [link](https://developers.openai.com/codex/ide) | openai, ux, cli, orchestration | active |
 | [vscode-agent-harnesses](practices/vscode-agent-harnesses.md) | Choosing a VS Code Session Target, migrating off the deprecated Local harness before February 2027, or starti… | — | github, vscode, orchestration, interoperability | active |
 | [cursor-ios](practices/cursor-ios.md) | Starting or steering a Cloud Agent from the iPhone/iPad app, or handing a desktop session to the phone | — | cursor, ux, mobile, orchestration | active |
 | [cursor-sdk-typescript](practices/cursor-sdk-typescript.md) | Scripting Cursor from Node/Bun with @cursor/sdk, or replacing the local agent system prompt | — | cursor, sdk, orchestration, sandbox | active |
 | [jetbrains-junie](practices/jetbrains-junie.md) | Using Junie from JetBrains Air or the Junie CLI after the separate Junie plugin stopped on 3 December 2026 | [link](https://www.jetbrains.com/help/air/air-in-ides-quickstart.html) | jetbrains, orchestration, mcp, agents-md | active |
-| [jetbrains-junie-cli](practices/jetbrains-junie-cli.md) | Running Junie from a terminal or CI, or connecting Junie CLI to a JetBrains IDE over ACP | — | jetbrains, cli, ci, acp | active |
+| [jetbrains-junie-cli](practices/jetbrains-junie-cli.md) | Running Junie in a terminal or CI, where a headless run skips project config until that repo is trusted for t… | [link](https://junie.jetbrains.com/docs/junie-cli.html) | jetbrains, cli, ci, acp | active |
 | [kiro-cli](practices/kiro-cli.md) | Installing kiro-cli, choosing V3 vs --v2, or replacing an Amazon Q Developer IDE plugin before its 2027-04-30… | [link](https://kiro.dev/docs/getting-started/installation/) | kiro, cli, mcp, amazon | active |
 | [windsurf-cascade](practices/windsurf-cascade.md) | Configuring Cascade or Devin Desktop rules/MCP, or distinguishing Cascade from Devin Local, CLI, Spaces, and… | — | windsurf, mcp, agents-md, rules | active |
 | [cline-agent](practices/cline-agent.md) | Configuring Cline (VS Code / Desktop / CLI) rules or skills, or adding MCP via cline mcp | [link](https://docs.cline.bot/getting-started/installing-cline) | cline, skills, mcp, agents-md | active |
@@ -53,7 +53,7 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [aider-agent](practices/aider-agent.md) | Running Aider in a git repo, or loading AGENTS.md / conventions instead of a skills/MCP host | [link](https://aider.chat/docs/install.html) | aider, agents-md, cli, git | active |
 | [warp-agent](practices/warp-agent.md) | Configuring Warp Agent (app or CLI) rules, skills, or MCP, or migrating WARP.md / third-party skill dirs | [link](https://www.warp.dev/download) | warp, mcp, agents-md, skills | active |
 | [devin-cli](practices/devin-cli.md) | Running Cognition Devin in the terminal, handing a session to Devin Cloud, or configuring .devin MCP / plugin… | [link](https://devin.ai/download) | devin, cli, mcp, agents-md | active |
-| [qwen-code](practices/qwen-code.md) | Running the Qwen Code terminal agent, or authoring QWEN.md / .qwen skills / mcpServers | — | qwen, cli, mcp, skills | active |
+| [qwen-code](practices/qwen-code.md) | Running the Qwen Code terminal agent, or authoring QWEN.md, skills, and MCP settings that also load AGENTS.md | [link](https://qwenlm.github.io/qwen-code-docs/en/users/overview/) | qwen, cli, mcp, skills | active |
 | [replit-agent](practices/replit-agent.md) | Configuring Replit Agent project context, workspace skills, or MCP servers (not AGENTS.md hosts) | — | replit, skills, mcp, memory | active |
 | [trae-agent](practices/trae-agent.md) | Configuring ByteDance Trae IDE or traecli rules/skills/MCP, or distinguishing them from the OSS trae-agent re… | [link](https://www.trae.ai/download) | trae, cli, mcp, skills | active |
 | [kilo-code](practices/kilo-code.md) | Installing Kilo Code (VS Code/CLI/cloud) or migrating archived Roo Code rules, modes, and MCP | [link](https://kilo.ai/docs/getting-started/installing) | kilo, cli, mcp, skills | active |
@@ -61,9 +61,9 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [crush-agent](practices/crush-agent.md) | Running Charm Crush in a repo, or configuring crush.json context paths and MCP | [link](https://crush.charm.land/) | crush, cli, mcp, agents-md | active |
 | [antigravity-cli](practices/antigravity-cli.md) | Configuring Antigravity (2.0 / CLI / IDE) rules, skills, MCP, or plugins instead of Gemini CLI settings.json | [link](https://antigravity.google/download) | antigravity, gemini, cli, mcp | active |
 | [minimax-code](practices/minimax-code.md) | Running MiniMax Code (desktop or mcode CLI), or authoring AGENTS.md / MCP / plugins for it | — | minimax, cli, mcp, agents-md | active |
-| [github-copilot-xcode-eclipse](practices/github-copilot-xcode-eclipse.md) | Enabling Copilot agent/chat/MCP in Xcode or Eclipse, or checking which features those IDEs still lack vs VS C… | — | github, ux, mcp, interoperability | active |
+| [github-copilot-xcode-eclipse](practices/github-copilot-xcode-eclipse.md) | Enabling Copilot agent/chat/MCP in Xcode or Eclipse, or checking which features those IDEs still lack vs VS C… | [link](https://docs.github.com/en/copilot/how-tos/set-up/install-copilot-extension) | github, ux, mcp, interoperability | active |
 | [github-copilot-visual-studio](practices/github-copilot-visual-studio.md) | Using Copilot Agent/Plan/Ask in Visual Studio (2022 17.14+ or 2026), or contrasting it with VS Code Agent Host | — | github, ux, mcp, orchestration | active |
-| [github-spec-kit](practices/github-spec-kit.md) | Installing specify-cli /speckit-* skills, or contrasting Spec Kit with Conductor or Claude workflows | — | github, skills, orchestration, planning | active |
+| [github-spec-kit](practices/github-spec-kit.md) | Installing specify-cli /speckit-* skills, or contrasting Spec Kit with Conductor or Claude workflows | [link](https://github.github.com/spec-kit/) | github, skills, orchestration, planning | active |
 | [openclaw-agent](practices/openclaw-agent.md) | Installing or hardening OpenClaw (Gateway, AGENTS.md/SOUL.md, ClawHub skills), or contrasting its Code Mode w… | — | openclaw, cli, skills, agents-md | active |
 | [cursor-agent-sdk](practices/cursor-agent-sdk.md) | Defining a Cursor agent as a bot/ TypeScript project with evals, or choosing it instead of Automations or @cu… | — | cursor, sdk, orchestration, evals | active |
 | [github-copilot-app](practices/github-copilot-app.md) | Directing Copilot from the desktop app instead of VS Code, CLI, or github.com, or contrasting it with those s… | — | github, ux, orchestration, cli | active |
@@ -127,7 +127,7 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [hashicorp-vault](practices/hashicorp-vault.md) | Running a self-hosted secrets store for agent credentials, instead of a hosted secrets manager | [link](https://developer.hashicorp.com/vault/install) | vault, secrets, hashicorp, tokens | active |
 | [jetbrains-air](practices/jetbrains-air.md) | Running coding agents you already have from one JetBrains IDE workspace, bundled in 2026.3 and a Marketplace… | [link](https://www.jetbrains.com/help/air/air-in-ides-quickstart.html) | jetbrains, acp, ide, agents | active |
 
-## Services (236)
+## Services (239)
 
 Hosted platforms, cloud agents, integrations and managed features.
 
@@ -193,7 +193,7 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [coderabbit-review](practices/coderabbit-review.md) | Adding a hosted pull-request reviewer on GitHub, GitLab, Bitbucket, or Azure DevOps | [link](https://app.coderabbit.ai/signup) | review, github, gitlab, ci | active |
 | [mcp-official-registry](practices/mcp-official-registry.md) | Publishing or discovering a public MCP server's install metadata | — | mcp, discovery, supply-chain, registry | active |
 | [augment-cosmos](practices/augment-cosmos.md) | Waking an Augment agent on a PR, ticket, Slack message, or schedule in a cloud or self-hosted sandbox | — | augment, hosting, automations, sandbox | active |
-| [greptile-review](practices/greptile-review.md) | Adding a hosted reviewer on GitHub, GitLab, Bitbucket, or Cursor Origin, or reviewing a local branch with the… | — | review, github, gitlab, credits | active |
+| [greptile-review](practices/greptile-review.md) | Adding a hosted reviewer on GitHub, GitLab, Bitbucket, or Cursor Origin, or reviewing a local branch with the… | [link](https://auth.greptile.com/signup) | review, github, gitlab, credits | active |
 | [qodo-platform](practices/qodo-platform.md) | Adding Qodo review on a pull request, or giving a local coding agent Qodo skills | — | qodo, review, github, skills | active |
 | [e2b-sandboxes](practices/e2b-sandboxes.md) | Running agent-generated code in an isolated Linux VM you can pause and resume | [link](https://console.e2b.dev/sign-up) | e2b, sandbox, isolation, sdk | active |
 | [cloudflare-agents](practices/cloudflare-agents.md) | Hosting a durable agent with SQLite state and schedules on Cloudflare | [link](https://dash.cloudflare.com/sign-up) | cloudflare, hosting, durable, pi | active |
@@ -369,6 +369,9 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [cloudflare-durable-objects](practices/cloudflare-durable-objects.md) | Keeping strongly consistent state for one user or room on Cloudflare, where that object runs one thread and k… | [link](https://dash.cloudflare.com/sign-up) | cloudflare, durable-objects, state, coordination | active |
 | [deno-deploy](practices/deno-deploy.md) | Hosting a JavaScript or TypeScript app on Deno Deploy while the service is still up, before the April 2027 su… | [link](https://console.deno.com/) | deno, hosting, serverless, sunset | active |
 | [browserless](practices/browserless.md) | Connecting Puppeteer or Playwright to Browserless, where free sessions last two minutes and a spent unit bala… | [link](https://www.browserless.io/signup/email/?plan=free) | browserless, browser, playwright, puppeteer | active |
+| [atlassian-rovo-mcp](practices/atlassian-rovo-mcp.md) | Reading or updating Jira, Confluence, Bitbucket, or Loom from any MCP client on Atlassian's server, where a g… | [link](https://www.atlassian.com/try/cloud/signup) | atlassian, jira, confluence, mcp | active |
+| [google-drive-mcp](practices/google-drive-mcp.md) | Letting an agent search or change Google Drive files through Google's remote MCP, where a client without form… | [link](https://console.cloud.google.com/freetrial) | google, drive, mcp, workspace | active |
+| [cognee](practices/cognee.md) | Giving agents a shared knowledge graph of company tools on Cognee Cloud, where a workspace sleeps after three… | [link](https://platform.cognee.ai) | cognee, memory, mcp, knowledge-graph | active |
 
 ## Protocols and standards (28)
 

@@ -22,6 +22,7 @@ when_to_use: Enabling claude --chrome or /chrome, or contrasting it with Cursor 
 
 ## Sources
 
+- [Download Claude](https://claude.com/download) — accessed 2026-12-07
 - [Use Claude Code with Chrome](https://code.claude.com/docs/en/chrome) — accessed 2026-09-11
 - [Claude Code CHANGELOG](https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md) — accessed 2026-09-27
 - [Computer use](https://code.claude.com/docs/en/computer-use) — accessed 2026-09-11

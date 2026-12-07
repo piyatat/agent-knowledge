@@ -26,7 +26,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 - [cursor-bugbot-review](../practices/cursor-bugbot-review.md) (service) · Wiring Cursor’s PR review agent (comments, checks, /review, Autofix) without treating it as a merge gate by default · get: https://docs.grok.com/build/agents-window/bugbot · docs: https://docs.grok.com/build/agents-window/bugbot · updated 2026-12-07
 - [github-copilot-code-review](../practices/github-copilot-code-review.md) (service) · Requesting Copilot as a PR reviewer, configuring personal/enterprise auto-review, or contrasting it with Copilot cloud agent / Cursor Bugbot · updated 2026-11-07
 - [graphite-agent](../practices/graphite-agent.md) (service) · Adding a hosted GitHub pull-request reviewer that also stacks PRs, or starting a Cursor Cloud Agent from Graphite · updated 2026-11-15
-- [greptile-review](../practices/greptile-review.md) (service) · Adding a hosted reviewer on GitHub, GitLab, Bitbucket, or Cursor Origin, or reviewing a local branch with the Greptile CLI · updated 2026-11-14
+- [greptile-review](../practices/greptile-review.md) (service) · Adding a hosted reviewer on GitHub, GitLab, Bitbucket, or Cursor Origin, or reviewing a local branch with the Greptile CLI · get: https://auth.greptile.com/signup · docs: https://www.greptile.com/docs/quickstart · updated 2026-11-14
 - [qodo-platform](../practices/qodo-platform.md) (service) · Adding Qodo review on a pull request, or giving a local coding agent Qodo skills · updated 2026-11-14
 
 ## Related practices

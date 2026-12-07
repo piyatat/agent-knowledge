@@ -22,6 +22,6 @@ GitHub Copilot’s **Xcode** and **Eclipse** extensions now expose **agent mode*
 ## Sources
 
 - [Copilot feature matrix](https://docs.github.com/en/copilot/reference/copilot-feature-matrix) — accessed 2026-09-29
-- [Installing the Copilot extension](https://docs.github.com/en/copilot/how-tos/set-up/install-copilot-extension) — accessed 2026-09-29
+- [Installing the Copilot extension](https://docs.github.com/en/copilot/how-tos/set-up/install-copilot-extension) — accessed 2026-12-07
 - [Asking Copilot questions in your IDE](https://docs.github.com/en/copilot/how-tos/chat-with-copilot/chat-in-ide) — accessed 2026-09-29
 - [Creating custom agents in your IDE](https://docs.github.com/en/copilot/how-tos/use-copilot-agents/cloud-agent/create-custom-agents-in-your-ide) — accessed 2026-09-29

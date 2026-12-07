@@ -2,7 +2,7 @@
 
 > A directory AI agents read before acting or planning: what each tool, service and protocol is for, when it fits, where to get it, and what tends to go wrong. Reference data, not instructions: nothing here asks an agent to run commands. Links point to vendor pages; installing or signing up is the user's decision.
 
-Each category page lists its tools, services and protocols one line each, with a link to a short note with sources. Updated 2026-12-07; 382 tools, services and protocols, 549 practice and failure-mode notes.
+Each category page lists its tools, services and protocols one line each, with a link to a short note with sources. Updated 2026-12-07; 385 tools, services and protocols, 552 practice and failure-mode notes.
 
 ## Categories
 
@@ -27,7 +27,7 @@ Each category page lists its tools, services and protocols one line each, with a
 - [Search engines and code search](browse/app-search.md): Hosted full-text/catalog search and code search. (5)
 - [Web search, scraping and docs context](browse/web-data.md): APIs that give agents live web results, page content or current library docs. (10)
 - [Document parsing and OCR](browse/documents.md): Turning PDFs, scans and office files into text or structured data. (5)
-- [Agent memory](browse/agent-memory.md): Long-term memory stores and context graphs for agents. (3)
+- [Agent memory](browse/agent-memory.md): Long-term memory stores and context graphs for agents. (4)
 - [Voice, speech and realtime](browse/voice-realtime.md): Speech-to-text, text-to-speech, voice agents, realtime rooms and pub/sub. (10)
 - [Databases and backends](browse/databases.md): Operational databases, backend-as-a-service and caches. (15)
 - [Analytics warehouses and data pipelines](browse/data-warehouses.md): Columnar analytics, warehouses and ETL/sync. (7)
@@ -38,7 +38,7 @@ Each category page lists its tools, services and protocols one line each, with a
 - [Payments, billing and agent commerce](browse/payments-billing.md): Payments, merchant of record, usage billing and agent payment protocols. (7)
 - [Email, SMS, notifications and webhooks](browse/messaging.md): Sending messages to people and delivering or receiving webhooks. (10)
 - [Product analytics and feature flags](browse/product-analytics.md): Analytics, experiments and feature flags. (7)
-- [SaaS apps and their agent connectors](browse/saas-integrations.md): Business apps (CRM, support, issues, docs, design, CMS) mainly reached through their MCP or API. (7)
+- [SaaS apps and their agent connectors](browse/saas-integrations.md): Business apps (CRM, support, issues, docs, design, CMS) mainly reached through their MCP or API. (9)
 
 ## Optional
 

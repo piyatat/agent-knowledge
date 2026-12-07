@@ -21,7 +21,7 @@ The **Codex IDE extension** runs the same coding agent as the CLI, with open fil
 
 ## Sources
 
-- [IDE extension (Codex)](https://developers.openai.com/codex/ide) — accessed 2026-09-19
+- [IDE extension (Codex)](https://developers.openai.com/codex/ide) — accessed 2026-12-07
 - [Settings (Codex IDE)](https://developers.openai.com/codex/ide/settings) — accessed 2026-09-19
 - [Commands (Codex IDE)](https://developers.openai.com/codex/ide/commands) — accessed 2026-09-19
 - [Choose and use an agent harness](https://code.visualstudio.com/docs/agents/run/agent-harnesses) — accessed 2026-09-28
