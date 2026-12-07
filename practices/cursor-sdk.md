@@ -3,7 +3,7 @@ id: cursor-sdk
 title: Cursor Python SDK — local and cloud Agent.create
 tags: [cursor, sdk, cli, orchestration]
 status: active
-updated: 2026-12-05
+updated: 2026-12-07
 when_to_use: Scripting the same Cursor agent from Python (local cwd or Cloud VM) instead of the CLI or editor
 ---
 
@@ -21,7 +21,7 @@ The Python package is still named `cursor-sdk` (module `cursor_sdk`). The Python
 
 ## Sources
 
-- [Grok Build Python SDK](https://docs.grok.com/build/agents-window/sdk/python) — accessed 2026-12-05
+- [Grok Build Python SDK](https://docs.grok.com/build/agents-window/sdk/python) — accessed 2026-12-07
 - [Cursor TypeScript SDK](https://cursor.com/docs/sdk/typescript) — accessed 2026-09-21
 - [Agent metadata](https://cursor.com/docs/cloud-agent/metadata) — accessed 2026-08-29
 - [Using Headless CLI](https://cursor.com/docs/cli/headless) — accessed 2026-08-29

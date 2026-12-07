@@ -3,7 +3,7 @@ id: cursor-slack-cloud-agents
 title: Cursor Slack — @cursor Cloud Agents vs subscriptions
 tags: [cursor, slack, automations, orchestration]
 status: active
-updated: 2026-10-17
+updated: 2026-12-07
 when_to_use: Starting or steering a Cloud Agent from Slack, or configuring channel routing / pool / team billing for @cursor
 ---
 
@@ -13,7 +13,7 @@ Slack `@cursor` **starts a Cloud Agent** (plan → work → PR). That is not a *
 
 ## Notes
 
-- Install: Dashboard integrations → Slack app → connect a repo provider, usage-based pricing, privacy. Mention `@cursor` with a prompt. Cursor infers repo, model, base branch, or a **named environment** from the text plus recent activity. `@Cursor help` lists current commands. `key=value` inside triple-backtick code is ignored (so `pool=None` in a snippet does not pick a pool).
+- Install: the Slack integration page sends you through Grok Build integrations, then the Slack app, a repo provider, usage-based pricing, and privacy. That page says the app appears as Cursor until 7 December 2026, when it is renamed to Build (formerly Cursor) and the handle becomes `@Build`, without a reinstall. The command examples on the same page still use `@Cursor`. Cursor infers repo, model, base branch, or a **named environment** from the text plus recent activity. `@Cursor help` lists current commands. `key=value` inside triple-backtick code is ignored (so `pool=None` in a snippet does not pick a pool).
 - Commands: `@Cursor [prompt]` starts a run, or **follow-up** in a thread that already has an agent (who may follow up is **Team follow-ups**, not ownership). `@Cursor agent [prompt]` (or “start a new agent”) forces a second run. `@Cursor settings` sets **channel** default repo (public channels; overrides personal defaults) and shows team/channel default pools. `@Cursor list my agents` lists yours. Context menu: follow-up, **Switch repository** (relaunch against another repo/environment), delete/archive, request id, feedback.
 - Options: `repo`, `env`/`environment` (wins over `repo`), `branch`, `model`, `autopr`, `worker`/`machine`, `pool`, `self_hosted`/`sh`, `channel`. Inline options beat the settings modal; later duplicates win. Quote env names with spaces.
 - **Team for Slack Agents** (week of 2026-10-05): if you belong to more than one paid Cursor team, pick which team Slack-started agents **run, bill, and take settings from** — at Slack link time or later in Dashboard → Cloud Agents. A Slack workspace pinned to one team wins. Follow-ups stay on the **original** team.
@@ -22,6 +22,7 @@ Slack `@cursor` **starts a Cloud Agent** (plan → work → PR). That is not a *
 
 ## Sources
 
+- [Slack](https://docs.grok.com/build/agents-window/integrations/slack) — accessed 2026-12-07
 - [Slack (Cursor docs)](https://cursor.com/docs/integrations/slack) — accessed 2026-10-17
 - [Cloud Agents settings](https://cursor.com/docs/cloud-agent/settings) — accessed 2026-10-17
 - [Cloud Agents release notes](https://cursor.com/docs/release-notes/cloud-agents) — accessed 2026-10-17

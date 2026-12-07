@@ -4,7 +4,7 @@
 
 Look here **before acting or while planning**: find the tool, service or protocol that already covers the job, then open its note. The `get` column points to the official page to install or sign up; whether and how to proceed is the user's call. For free-text lookup run `npm run lookup -- "<task>"`. Knowledge/practice notes are in `INDEX.md`.
 
-## Tools (115)
+## Tools (116)
 
 Installable agents, CLIs, SDKs, IDE integrations and plugins.
 
@@ -12,7 +12,7 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | --- | --- | --- | --- | --- |
 | [cursor-cli-headless](practices/cursor-cli-headless.md) | Running the Cursor agent from a terminal, GitHub Action, or script without the editor UI | — | cursor, cli, ci, permissions | active |
 | [claude-agent-sdk](practices/claude-agent-sdk.md) | Embedding Claude Code’s agent loop in Python/TypeScript instead of driving the CLI or calling the Messages AP… | [link](https://code.claude.com/docs/en/agent-sdk/overview) | sdk, orchestration, permissions, mcp | active |
-| [cursor-sdk](practices/cursor-sdk.md) | Scripting the same Cursor agent from Python (local cwd or Cloud VM) instead of the CLI or editor | — | cursor, sdk, cli, orchestration | active |
+| [cursor-sdk](practices/cursor-sdk.md) | Scripting the same Cursor agent from Python (local cwd or Cloud VM) instead of the CLI or editor | [link](https://docs.grok.com/build/agents-window/sdk/python) | cursor, sdk, cli, orchestration | active |
 | [openai-agents-sdk](practices/openai-agents-sdk.md) | Choosing openai-agents (Python/JS) instead of owning the Responses API loop yourself | [link](https://openai.github.io/openai-agents-python/) | sdk, orchestration, handoff, tools | active |
 | [openai-codex-sdk](practices/openai-codex-sdk.md) | Driving Codex CLI/app-server from TypeScript or Python instead of openai-agents or a raw Responses loop | [link](https://learn.chatgpt.com/docs/codex-sdk) | sdk, openai, orchestration, sandbox | active |
 | [claude-code-plugins](practices/claude-code-plugins.md) | Packaging or installing Claude Code skills/hooks/MCP/LSP/mods as a plugin, or pinning engines["claude-code"]… | [link](https://code.claude.com/docs/en/plugins/install) | plugins, skills, claude, supply-chain | active |
@@ -39,7 +39,7 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [vscode-agent-harnesses](practices/vscode-agent-harnesses.md) | Choosing a VS Code Session Target, migrating off the deprecated Local harness before February 2027, or starti… | — | github, vscode, orchestration, interoperability | active |
 | [cursor-ios](practices/cursor-ios.md) | Starting or steering a Cloud Agent from the iPhone/iPad app, or handing a desktop session to the phone | — | cursor, ux, mobile, orchestration | active |
 | [cursor-sdk-typescript](practices/cursor-sdk-typescript.md) | Scripting Cursor from Node/Bun with @cursor/sdk, or replacing the local agent system prompt | — | cursor, sdk, orchestration, sandbox | active |
-| [jetbrains-junie](practices/jetbrains-junie.md) | Using Junie inside a JetBrains IDE (AI Chat or Junie tool window), or contrasting it with Cursor / Copilot /… | — | jetbrains, orchestration, mcp, agents-md | active |
+| [jetbrains-junie](practices/jetbrains-junie.md) | Using Junie from JetBrains Air or the Junie CLI after the separate Junie plugin stopped on 3 December 2026 | [link](https://www.jetbrains.com/help/air/air-in-ides-quickstart.html) | jetbrains, orchestration, mcp, agents-md | active |
 | [jetbrains-junie-cli](practices/jetbrains-junie-cli.md) | Running Junie from a terminal or CI, or connecting Junie CLI to a JetBrains IDE over ACP | — | jetbrains, cli, ci, acp | active |
 | [kiro-cli](practices/kiro-cli.md) | Installing kiro-cli, choosing V3 vs --v2, or replacing an Amazon Q Developer IDE plugin before its 2027-04-30… | [link](https://kiro.dev/docs/getting-started/installation/) | kiro, cli, mcp, amazon | active |
 | [windsurf-cascade](practices/windsurf-cascade.md) | Configuring Cascade or Devin Desktop rules/MCP, or distinguishing Cascade from Devin Local, CLI, Spaces, and… | — | windsurf, mcp, agents-md, rules | active |
@@ -125,22 +125,23 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [openfga](practices/openfga.md) | Running relationship checks on a server you operate instead of Auth0 FGA | [link](https://openfga.dev/docs/getting-started/setup-openfga/docker) | openfga, authorization, rebac, cncf | active |
 | [cerbos](practices/cerbos.md) | Deciding allow or deny from a versioned policy instead of relationship tuples | [link](https://docs.cerbos.dev/cerbos/latest/installation/binary.html) | cerbos, authorization, policy, pdp | active |
 | [hashicorp-vault](practices/hashicorp-vault.md) | Running a self-hosted secrets store for agent credentials, instead of a hosted secrets manager | [link](https://developer.hashicorp.com/vault/install) | vault, secrets, hashicorp, tokens | active |
+| [jetbrains-air](practices/jetbrains-air.md) | Running coding agents you already have from one JetBrains IDE workspace, bundled in 2026.3 and a Marketplace… | [link](https://www.jetbrains.com/help/air/air-in-ides-quickstart.html) | jetbrains, acp, ide, agents | active |
 
-## Services (234)
+## Services (236)
 
 Hosted platforms, cloud agents, integrations and managed features.
 
 | id | use when | get | tags | status |
 | --- | --- | --- | --- | --- |
 | [cursor-cloud-always-on](practices/cursor-cloud-always-on.md) | Designing always-on Cursor cloud agents that wake on PRs/Slack/cron or hold a long-lived objective | — | cursor, orchestration, subagent, durability | active |
-| [cursor-automations](practices/cursor-automations.md) | Configuring scheduled or event-triggered Cursor cloud agents (not a running agent’s PR/Slack subscription) | — | cursor, automations, orchestration, cron | active |
-| [cursor-bugbot-review](practices/cursor-bugbot-review.md) | Wiring Cursor’s PR review agent (comments, checks, /review, Autofix) without treating it as a merge gate by d… | — | cursor, review, ci, evals | active |
-| [cursor-self-hosted-agents](practices/cursor-self-hosted-agents.md) | Deciding whether Cloud Agent tool calls stay on Cursor VMs or move to a worker you operate | — | cursor, ops, security, isolation | active |
+| [cursor-automations](practices/cursor-automations.md) | Configuring scheduled or event-triggered Cursor cloud agents (not a running agent’s PR/Slack subscription) | [link](https://docs.grok.com/build/agents-window/cloud-agent/automations) | cursor, automations, orchestration, cron | active |
+| [cursor-bugbot-review](practices/cursor-bugbot-review.md) | Wiring Cursor’s PR review agent (comments, checks, /review, Autofix) without treating it as a merge gate by d… | [link](https://docs.grok.com/build/agents-window/bugbot) | cursor, review, ci, evals | active |
+| [cursor-self-hosted-agents](practices/cursor-self-hosted-agents.md) | Deciding whether Cloud Agent tool calls stay on Cursor VMs or move to a worker you operate | [link](https://docs.grok.com/build/agents-window/cloud-agent/self-hosted) | cursor, ops, security, isolation | active |
 | [cursor-origin](practices/cursor-origin.md) | Hosting or mirroring repos on Cursor Origin, using the origin CLI, or starting a Cloud Agent without a third-… | — | cursor, git, ops, hosting | active |
 | [claude-skills-api](practices/claude-skills-api.md) | Loading Skills on the Claude Messages API (/v1/skills, container) instead of SKILL.md on disk | [link](https://platform.claude.com/login) | skills, sdk, api, orchestration | active |
 | [nlweb-site-mcp](practices/nlweb-site-mcp.md) | Exposing a website’s catalog to agents via natural language instead of scraping HTML | [link](https://github.com/nlweb-ai/NLWeb) | nlweb, mcp, web, discovery | active |
 | [agentgateway-aaif](practices/agentgateway-aaif.md) | Putting a policy/observability proxy in front of MCP servers, A2A agents, or LLM backends instead of exposing… | [link](https://agentgateway.dev/docs/standalone/latest/setup/install/binary/) | aaif, mcp, a2a, gateway | active |
-| [cursor-slack-cloud-agents](practices/cursor-slack-cloud-agents.md) | Starting or steering a Cloud Agent from Slack, or configuring channel routing / pool / team billing for @curs… | — | cursor, slack, automations, orchestration | active |
+| [cursor-slack-cloud-agents](practices/cursor-slack-cloud-agents.md) | Starting or steering a Cloud Agent from Slack, or configuring channel routing / pool / team billing for @curs… | [link](https://docs.grok.com/build/agents-window/integrations/slack) | cursor, slack, automations, orchestration | active |
 | [cursor-self-hosted-pools](practices/cursor-self-hosted-pools.md) | Routing Cloud Agents to a named self-hosted worker fleet, scaling to zero, or keeping workspace state across… | — | cursor, ops, isolation, orchestration | active |
 | [cursor-origin-apps](practices/cursor-origin-apps.md) | Installing an Origin marketplace app, publishing one for review, or calling the Origin API with app JWTs | — | cursor, git, ci, hosting | active |
 | [cursor-linear-cloud-agents](practices/cursor-linear-cloud-agents.md) | Starting or steering a Cloud Agent from Linear, or configuring repo/model hints on issues | — | cursor, linear, automations, orchestration | active |
@@ -366,6 +367,8 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [cloudflare-kv](practices/cloudflare-kv.md) | Caching config, preferences, or allow-lists on Cloudflare's edge, where a read can stay stale for about a min… | [link](https://dash.cloudflare.com/sign-up) | cloudflare, kv, cache, consistency | active |
 | [cloudflare-queues](practices/cloudflare-queues.md) | Offloading work from a Worker onto a queue that can deliver a message more than once, with a fixed 24-hour ho… | [link](https://dash.cloudflare.com/sign-up) | cloudflare, queues, workers, delivery | active |
 | [cloudflare-durable-objects](practices/cloudflare-durable-objects.md) | Keeping strongly consistent state for one user or room on Cloudflare, where that object runs one thread and k… | [link](https://dash.cloudflare.com/sign-up) | cloudflare, durable-objects, state, coordination | active |
+| [deno-deploy](practices/deno-deploy.md) | Hosting a JavaScript or TypeScript app on Deno Deploy while the service is still up, before the April 2027 su… | [link](https://console.deno.com/) | deno, hosting, serverless, sunset | active |
+| [browserless](practices/browserless.md) | Connecting Puppeteer or Playwright to Browserless, where free sessions last two minutes and a spent unit bala… | [link](https://www.browserless.io/signup/email/?plan=free) | browserless, browser, playwright, puppeteer | active |
 
 ## Protocols and standards (28)
 

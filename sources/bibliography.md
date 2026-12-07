@@ -4486,4 +4486,38 @@ Sources consulted for initial seed (2026-08-06). Notes in this repo are summarie
 | Durable Objects limits | https://developers.cloudflare.com/durable-objects/platform/limits/ |
 | Cloudflare sign-up | https://dash.cloudflare.com/sign-up |
 
+## Daily ingest 2026-12-07 (A2A discovery, Cline, Junie, Air, Deno Deploy, Browserless)
+
+| Topic | URL |
+| --- | --- |
+| Agent Discovery (A2A) | https://a2a-protocol.org/latest/topics/agent-discovery/ |
+| What's New in A2A v1.0 | https://a2a-protocol.org/latest/whats-new-v1/ |
+| A2A Protocol specification | https://a2a-protocol.org/latest/specification/ |
+| Installing Cline | https://docs.cline.bot/getting-started/installing-cline |
+| Cline skills | https://docs.cline.bot/customization/skills |
+| Cline rules | https://docs.cline.bot/customization/cline-rules |
+| Cline MCP | https://docs.cline.bot/mcp/mcp-overview |
+| Cline config layout | https://docs.cline.bot/getting-started/config |
+| Junie | https://junie.jetbrains.com/ |
+| Junie by JetBrains (AI Assistant) | https://www.jetbrains.com/help/ai-assistant/junie-agent.html |
+| Junie Local | https://junie.jetbrains.com/local |
+| Junie leaves Beta | https://blog.jetbrains.com/junie/2026/06/junie-coding-agent-out-of-beta/ |
+| Air in IDEs | https://www.jetbrains.com/help/air/air-in-ides-overview.html |
+| Air in IDEs quickstart | https://www.jetbrains.com/help/air/air-in-ides-quickstart.html |
+| Configure agent authorization | https://www.jetbrains.com/help/air/air-in-ides-authorization.html |
+| About Deno Deploy | https://docs.deno.com/deploy/ |
+| Deno Deploy | https://deno.com/deploy |
+| Deno Deploy console | https://console.deno.com/ |
+| Deno is joining Cloudflare | https://deno.com/blog/cloudflare |
+| Browserless documentation | https://docs.browserless.io/ |
+| Browsers as a Service | https://docs.browserless.io/baas/start |
+| Browserless unit consumption | https://docs.browserless.io/overview/unit-consumption |
+| Browserless pricing | https://www.browserless.io/pricing |
+| Browserless sign-up | https://www.browserless.io/signup/email/?plan=free |
+| Bugbot | https://docs.grok.com/build/agents-window/bugbot |
+| Automations | https://docs.grok.com/build/agents-window/cloud-agent/automations |
+| Self-hosted machines | https://docs.grok.com/build/agents-window/cloud-agent/self-hosted |
+| Grok Build Python SDK | https://docs.grok.com/build/agents-window/sdk/python |
+| Slack (Grok Build) | https://docs.grok.com/build/agents-window/integrations/slack |
+
 

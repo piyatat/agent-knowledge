@@ -13,6 +13,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 - [playwright-mcp](../practices/playwright-mcp.md) (tool) · Giving a coding agent a local browser through @playwright/mcp instead of Stagehand or a hosted browser · get: https://playwright.dev/docs/getting-started-mcp · docs: https://playwright.dev/docs/getting-started-mcp · updated 2026-12-07
 - [stagehand](../practices/stagehand.md) (tool) · Driving a browser from agent code with act, extract, and observe, locally or on Browserbase · updated 2026-11-16
 - [browserbase](../practices/browserbase.md) (service) · Giving an agent a hosted browser, or using Search and Fetch before opening a full session · get: https://www.browserbase.com/sign-up · docs: https://docs.browserbase.com/introduction/what-is-browserbase · updated 2026-11-16
+- [browserless](../practices/browserless.md) (service) · Connecting Puppeteer or Playwright to Browserless, where free sessions last two minutes and a spent unit balance pauses requests · get: https://www.browserless.io/signup/email/?plan=free · docs: https://docs.browserless.io/ · pitfalls: [browserless-session-and-units](../failure-modes/browserless-session-and-units.md) · updated 2026-12-07
 
 ## Related practices
 

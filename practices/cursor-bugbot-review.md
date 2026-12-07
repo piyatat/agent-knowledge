@@ -3,7 +3,7 @@ id: cursor-bugbot-review
 title: Cursor Bugbot — PR review agent
 tags: [cursor, review, ci, evals]
 status: active
-updated: 2026-10-11
+updated: 2026-12-07
 when_to_use: Wiring Cursor’s PR review agent (comments, checks, /review, Autofix) without treating it as a merge gate by default
 ---
 
@@ -22,6 +22,7 @@ Bugbot is a Cursor-managed review agent: it diffs PRs, comments with fixes, and 
 
 ## Sources
 
+- [Bugbot](https://docs.grok.com/build/agents-window/bugbot) — accessed 2026-12-07
 - [Bugbot docs](https://cursor.com/docs/bugbot) — accessed 2026-10-11
 - [Cursor web release notes](https://cursor.com/docs/release-notes/web) — accessed 2026-10-11
 - [Rollouts and Security Review (changelog)](https://cursor.com/changelog/rollouts-and-security-reviewer) — accessed 2026-09-24

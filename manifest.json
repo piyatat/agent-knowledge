@@ -1460,7 +1460,7 @@
         "cron"
       ],
       "status": "active",
-      "updated": "2026-10-27",
+      "updated": "2026-12-07",
       "when_to_use": "Configuring scheduled or event-triggered Cursor cloud agents (not a running agent’s PR/Slack subscription)",
       "related": [
         "cursor-cloud-always-on",
@@ -1480,7 +1480,11 @@
         "cursor-rollouts",
         "cursor-service-accounts",
         "cursor-agent-sdk"
-      ]
+      ],
+      "links": {
+        "get": "https://docs.grok.com/build/agents-window/cloud-agent/automations",
+        "docs": "https://docs.grok.com/build/agents-window/cloud-agent/automations"
+      }
     },
     {
       "id": "cursor-bugbot-review",
@@ -1496,7 +1500,7 @@
         "evals"
       ],
       "status": "active",
-      "updated": "2026-10-11",
+      "updated": "2026-12-07",
       "when_to_use": "Wiring Cursor’s PR review agent (comments, checks, /review, Autofix) without treating it as a merge gate by default",
       "related": [
         "cursor-automations",
@@ -1511,7 +1515,11 @@
         "cursor-origin",
         "cursor-origin-code-tours",
         "coderabbit-review"
-      ]
+      ],
+      "links": {
+        "get": "https://docs.grok.com/build/agents-window/bugbot",
+        "docs": "https://docs.grok.com/build/agents-window/bugbot"
+      }
     },
     {
       "id": "permission-modes-allow-ask-deny",
@@ -1686,7 +1694,7 @@
         "security"
       ],
       "status": "active",
-      "updated": "2026-09-20",
+      "updated": "2026-12-07",
       "when_to_use": "Publishing or consuming an Agent2Agent Agent Card so peers can find skills and auth without a shared tool loop",
       "related": [
         "a2a-vs-mcp",
@@ -2684,7 +2692,7 @@
         "isolation"
       ],
       "status": "active",
-      "updated": "2026-11-03",
+      "updated": "2026-12-07",
       "when_to_use": "Deciding whether Cloud Agent tool calls stay on Cursor VMs or move to a worker you operate",
       "related": [
         "cursor-cloud-always-on",
@@ -2694,7 +2702,11 @@
         "cursor-self-hosted-pools",
         "cursor-self-hosted-integrations",
         "cursor-self-hosted-computer-use"
-      ]
+      ],
+      "links": {
+        "get": "https://docs.grok.com/build/agents-window/cloud-agent/self-hosted",
+        "docs": "https://docs.grok.com/build/agents-window/cloud-agent/self-hosted"
+      }
     },
     {
       "id": "a2a-task-lifecycle",
@@ -3119,7 +3131,7 @@
         "orchestration"
       ],
       "status": "active",
-      "updated": "2026-12-05",
+      "updated": "2026-12-07",
       "when_to_use": "Scripting the same Cursor agent from Python (local cwd or Cloud VM) instead of the CLI or editor",
       "related": [
         "cursor-cli-headless",
@@ -3128,7 +3140,11 @@
         "cursor-origin",
         "cursor-cloud-agents-api",
         "cursor-sdk-typescript"
-      ]
+      ],
+      "links": {
+        "get": "https://docs.grok.com/build/agents-window/sdk/python",
+        "docs": "https://docs.grok.com/build/agents-window/sdk/python"
+      }
     },
     {
       "id": "mcp-server-cards",
@@ -3689,7 +3705,7 @@
         "orchestration"
       ],
       "status": "active",
-      "updated": "2026-10-17",
+      "updated": "2026-12-07",
       "when_to_use": "Starting or steering a Cloud Agent from Slack, or configuring channel routing / pool / team billing for @cursor",
       "related": [
         "cursor-cloud-always-on",
@@ -3701,7 +3717,11 @@
         "cursor-github-cloud-agents",
         "cursor-microsoft-teams",
         "cursor-cloud-pr-artifacts"
-      ]
+      ],
+      "links": {
+        "get": "https://docs.grok.com/build/agents-window/integrations/slack",
+        "docs": "https://docs.grok.com/build/agents-window/integrations/slack"
+      }
     },
     {
       "id": "cursor-google-workspace-plugins",
@@ -7619,7 +7639,7 @@
     {
       "id": "jetbrains-junie",
       "path": "practices/jetbrains-junie.md",
-      "title": "JetBrains Junie — IDE coding agent in AI Chat",
+      "title": "JetBrains Junie — coding agent in Air and the CLI",
       "kind": "tool",
       "category": "ide-integrations",
       "product": "JetBrains Junie",
@@ -7630,8 +7650,8 @@
         "agents-md"
       ],
       "status": "active",
-      "updated": "2026-09-22",
-      "when_to_use": "Using Junie inside a JetBrains IDE (AI Chat or Junie tool window), or contrasting it with Cursor / Copilot / Claude in the same repo",
+      "updated": "2026-12-07",
+      "when_to_use": "Using Junie from JetBrains Air or the Junie CLI after the separate Junie plugin stopped on 3 December 2026",
       "related": [
         "jetbrains-junie-cli",
         "agents-md-open-format",
@@ -7639,8 +7659,15 @@
         "claude-code-jetbrains",
         "agent-client-protocol-acp",
         "prompt-injection-agent-defense",
-        "jetbrains-ai-assistant"
-      ]
+        "jetbrains-ai-assistant",
+        "jetbrains-air",
+        "jetbrains-air-org-policy"
+      ],
+      "links": {
+        "get": "https://www.jetbrains.com/help/air/air-in-ides-quickstart.html",
+        "docs": "https://www.jetbrains.com/help/ai-assistant/junie-agent.html",
+        "home": "https://junie.jetbrains.com/"
+      }
     },
     {
       "id": "jetbrains-junie-cli",
@@ -7780,7 +7807,7 @@
         "agents-md"
       ],
       "status": "active",
-      "updated": "2026-09-22",
+      "updated": "2026-12-07",
       "when_to_use": "Configuring Cline (VS Code / Desktop / CLI) rules or skills, or adding MCP via cline mcp",
       "links": {
         "get": "https://docs.cline.bot/getting-started/installing-cline",
@@ -22105,7 +22132,12 @@
       "id": "cloudflare-d1",
       "path": "practices/cloudflare-d1.md",
       "title": "Cloudflare D1 — serverless SQLite on Workers",
-      "tags": ["cloudflare", "d1", "sqlite", "database"],
+      "tags": [
+        "cloudflare",
+        "d1",
+        "sqlite",
+        "database"
+      ],
       "kind": "service",
       "category": "databases",
       "status": "active",
@@ -22131,18 +22163,32 @@
       "id": "cloudflare-d1-size-and-queue",
       "path": "failure-modes/cloudflare-d1-size-and-queue.md",
       "title": "D1 queries stop on the daily row cap, the 10 GB ceiling, or a full queue",
-      "tags": ["cloudflare", "d1", "sqlite", "limits"],
+      "tags": [
+        "cloudflare",
+        "d1",
+        "sqlite",
+        "limits"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-07",
       "when_to_use": "Planning D1 queries that scan a table, run many statements in one Worker, or expect one database to grow past 10 GB",
-      "related": ["cloudflare-d1", "turso", "neon"]
+      "related": [
+        "cloudflare-d1",
+        "turso",
+        "neon"
+      ]
     },
     {
       "id": "azure-openai",
       "path": "practices/azure-openai.md",
       "title": "Azure OpenAI — model deployments on a Foundry resource",
-      "tags": ["azure", "openai", "foundry", "inference"],
+      "tags": [
+        "azure",
+        "openai",
+        "foundry",
+        "inference"
+      ],
       "kind": "service",
       "category": "models-inference",
       "status": "active",
@@ -22165,18 +22211,33 @@
       "id": "azure-openai-deployment-and-filter",
       "path": "failure-modes/azure-openai-deployment-and-filter.md",
       "title": "Azure OpenAI calls the deployment name, and a filter can 400 the prompt",
-      "tags": ["azure", "openai", "content-filter", "deployment"],
+      "tags": [
+        "azure",
+        "openai",
+        "content-filter",
+        "deployment"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-07",
       "when_to_use": "Pointing an OpenAI SDK at Azure and sending a public model id, or retrying a content-filter response as if it were a timeout",
-      "related": ["azure-openai", "foundry-agent-service", "amazon-bedrock", "anthropic-messages-api"]
+      "related": [
+        "azure-openai",
+        "foundry-agent-service",
+        "amazon-bedrock",
+        "anthropic-messages-api"
+      ]
     },
     {
       "id": "onepassword",
       "path": "practices/onepassword.md",
       "title": "1Password service accounts — scoped tokens for scripts and CI",
-      "tags": ["1password", "secrets", "ci", "service-account"],
+      "tags": [
+        "1password",
+        "secrets",
+        "ci",
+        "service-account"
+      ],
       "kind": "service",
       "category": "secrets-security",
       "status": "active",
@@ -22199,18 +22260,33 @@
       "id": "onepassword-service-account-limits",
       "path": "failure-modes/onepassword-service-account-limits.md",
       "title": "1Password service-account tokens are one-shot, and Connect or the daily cap can block them",
-      "tags": ["1password", "secrets", "rate-limit", "ci"],
+      "tags": [
+        "1password",
+        "secrets",
+        "rate-limit",
+        "ci"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-07",
       "when_to_use": "Loading 1Password secrets in CI with a service-account token, or listing every vault item by name",
-      "related": ["onepassword", "doppler", "infisical", "hashicorp-vault"]
+      "related": [
+        "onepassword",
+        "doppler",
+        "infisical",
+        "hashicorp-vault"
+      ]
     },
     {
       "id": "cloudflare-kv",
       "path": "practices/cloudflare-kv.md",
       "title": "Cloudflare Workers KV — edge key-value cache",
-      "tags": ["cloudflare", "kv", "cache", "consistency"],
+      "tags": [
+        "cloudflare",
+        "kv",
+        "cache",
+        "consistency"
+      ],
       "kind": "service",
       "category": "databases",
       "product": "Cloudflare",
@@ -22235,18 +22311,31 @@
       "id": "cloudflare-kv-stale-read",
       "path": "failure-modes/cloudflare-kv-stale-read.md",
       "title": "A KV read stays stale, or the same key is written twice in one second",
-      "tags": ["cloudflare", "kv", "consistency", "limits"],
+      "tags": [
+        "cloudflare",
+        "kv",
+        "consistency",
+        "limits"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-07",
       "when_to_use": "Reading a KV key right after a write from another location, or writing the same key more than once a second",
-      "related": ["cloudflare-kv", "upstash-redis"]
+      "related": [
+        "cloudflare-kv",
+        "upstash-redis"
+      ]
     },
     {
       "id": "cloudflare-queues",
       "path": "practices/cloudflare-queues.md",
       "title": "Cloudflare Queues — at-least-once messages for Workers",
-      "tags": ["cloudflare", "queues", "workers", "delivery"],
+      "tags": [
+        "cloudflare",
+        "queues",
+        "workers",
+        "delivery"
+      ],
       "kind": "service",
       "category": "workflows-queues",
       "product": "Cloudflare",
@@ -22271,18 +22360,32 @@
       "id": "cloudflare-queues-redelivery",
       "path": "failure-modes/cloudflare-queues-redelivery.md",
       "title": "A Cloudflare Queue message runs twice, or disappears when retention ends",
-      "tags": ["cloudflare", "queues", "delivery", "retention"],
+      "tags": [
+        "cloudflare",
+        "queues",
+        "delivery",
+        "retention"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-07",
       "when_to_use": "Assuming a Cloudflare Queue message runs once, or leaving it unread until the retention window deletes it",
-      "related": ["cloudflare-queues", "amazon-sqs", "qstash"]
+      "related": [
+        "cloudflare-queues",
+        "amazon-sqs",
+        "qstash"
+      ]
     },
     {
       "id": "cloudflare-durable-objects",
       "path": "practices/cloudflare-durable-objects.md",
       "title": "Cloudflare Durable Objects — one thread and consistent storage per object",
-      "tags": ["cloudflare", "durable-objects", "state", "coordination"],
+      "tags": [
+        "cloudflare",
+        "durable-objects",
+        "state",
+        "coordination"
+      ],
       "kind": "service",
       "category": "databases",
       "product": "Cloudflare",
@@ -22306,12 +22409,156 @@
       "id": "cloudflare-durable-objects-overload",
       "path": "failure-modes/cloudflare-durable-objects-overload.md",
       "title": "One Durable Object overloads, fills its disk, or keeps billing while awake",
-      "tags": ["cloudflare", "durable-objects", "limits", "billing"],
+      "tags": [
+        "cloudflare",
+        "durable-objects",
+        "limits",
+        "billing"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-07",
       "when_to_use": "Sending more traffic than one Durable Object can run, or leaving a WebSocket open so duration keeps billing",
-      "related": ["cloudflare-durable-objects"]
+      "related": [
+        "cloudflare-durable-objects"
+      ]
+    },
+    {
+      "id": "jetbrains-air",
+      "path": "practices/jetbrains-air.md",
+      "title": "JetBrains Air — one IDE workspace for coding agents",
+      "tags": [
+        "jetbrains",
+        "acp",
+        "ide",
+        "agents"
+      ],
+      "kind": "tool",
+      "category": "ide-integrations",
+      "status": "active",
+      "updated": "2026-12-07",
+      "when_to_use": "Running coding agents you already have from one JetBrains IDE workspace, bundled in 2026.3 and a Marketplace plugin on 2026.2",
+      "links": {
+        "get": "https://www.jetbrains.com/help/air/air-in-ides-quickstart.html",
+        "docs": "https://www.jetbrains.com/help/air/air-in-ides-overview.html",
+        "home": "https://www.jetbrains.com/help/air/air-in-ides-overview.html"
+      },
+      "related": [
+        "jetbrains-junie",
+        "jetbrains-ai-assistant",
+        "github-copilot-jetbrains-air",
+        "agent-client-protocol-acp",
+        "jetbrains-air-org-policy"
+      ]
+    },
+    {
+      "id": "jetbrains-air-org-policy",
+      "path": "failure-modes/jetbrains-air-org-policy.md",
+      "title": "Air hides Junie when the license or organization turns AI off",
+      "tags": [
+        "jetbrains",
+        "air",
+        "policy",
+        "junie"
+      ],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-07",
+      "when_to_use": "Turning Air off for a JetBrains license or organization, or starting Junie when that policy removes it",
+      "related": [
+        "jetbrains-air",
+        "jetbrains-junie"
+      ]
+    },
+    {
+      "id": "deno-deploy",
+      "path": "practices/deno-deploy.md",
+      "title": "Deno Deploy — hosted JS and TS, sunset April 2027",
+      "tags": [
+        "deno",
+        "hosting",
+        "serverless",
+        "sunset"
+      ],
+      "kind": "service",
+      "category": "hosting",
+      "status": "active",
+      "updated": "2026-12-07",
+      "when_to_use": "Hosting a JavaScript or TypeScript app on Deno Deploy while the service is still up, before the April 2027 sunset",
+      "links": {
+        "get": "https://console.deno.com/",
+        "docs": "https://docs.deno.com/deploy/",
+        "home": "https://deno.com/deploy"
+      },
+      "related": [
+        "deno-deploy-sunset",
+        "cloudflare-workers",
+        "vercel",
+        "netlify"
+      ]
+    },
+    {
+      "id": "deno-deploy-sunset",
+      "path": "failure-modes/deno-deploy-sunset.md",
+      "title": "Deno Deploy shuts down in April 2027",
+      "tags": [
+        "deno",
+        "hosting",
+        "sunset",
+        "cloudflare"
+      ],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-07",
+      "when_to_use": "Starting a new app on Deno Deploy, or planning a move before the service shuts down in April 2027",
+      "related": [
+        "deno-deploy"
+      ]
+    },
+    {
+      "id": "browserless",
+      "path": "practices/browserless.md",
+      "title": "Browserless — hosted browsers for Puppeteer, Playwright, and agents",
+      "tags": [
+        "browserless",
+        "browser",
+        "playwright",
+        "puppeteer"
+      ],
+      "kind": "service",
+      "category": "browser-automation",
+      "status": "active",
+      "updated": "2026-12-07",
+      "when_to_use": "Connecting Puppeteer or Playwright to Browserless, where free sessions last two minutes and a spent unit balance pauses requests",
+      "links": {
+        "get": "https://www.browserless.io/signup/email/?plan=free",
+        "docs": "https://docs.browserless.io/",
+        "home": "https://www.browserless.io/pricing"
+      },
+      "related": [
+        "browserless-session-and-units",
+        "browserbase",
+        "stagehand",
+        "playwright-mcp"
+      ]
+    },
+    {
+      "id": "browserless-session-and-units",
+      "path": "failure-modes/browserless-session-and-units.md",
+      "title": "A Browserless session hits the plan clock, or requests stop when units run out",
+      "tags": [
+        "browserless",
+        "billing",
+        "sessions",
+        "limits"
+      ],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-07",
+      "when_to_use": "A Browserless session runs past its plan limit, or new requests stop because the account has no units left to spend",
+      "related": [
+        "browserless"
+      ]
     }
   ]
 }

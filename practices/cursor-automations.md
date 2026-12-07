@@ -3,7 +3,7 @@ id: cursor-automations
 title: Cursor Automations — standing rules vs subscriptions
 tags: [cursor, automations, orchestration, cron]
 status: active
-updated: 2026-10-27
+updated: 2026-12-07
 when_to_use: Configuring scheduled or event-triggered Cursor cloud agents (not a running agent’s PR/Slack subscription)
 ---
 
@@ -21,6 +21,7 @@ A **Cursor Automation** is a standing rule you save (trigger + prompt + tools + 
 
 ## Sources
 
+- [Automations](https://docs.grok.com/build/agents-window/cloud-agent/automations) — accessed 2026-12-07
 - [Cursor Automations](https://cursor.com/docs/cloud-agent/automations) — accessed 2026-10-09
 - [Agent SDK](https://cursor.com/docs/agent-sdk) — accessed 2026-10-27
 - [Cursor web release notes](https://cursor.com/docs/release-notes/web) — accessed 2026-10-09

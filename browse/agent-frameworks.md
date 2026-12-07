@@ -9,7 +9,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 ## Cursor
 
 - [cursor-agent-sdk](../practices/cursor-agent-sdk.md) (tool) · Defining a Cursor agent as a bot/ TypeScript project with evals, or choosing it instead of Automations or @cursor/sdk · updated 2026-11-09
-- [cursor-sdk](../practices/cursor-sdk.md) (tool) · Scripting the same Cursor agent from Python (local cwd or Cloud VM) instead of the CLI or editor · updated 2026-12-05
+- [cursor-sdk](../practices/cursor-sdk.md) (tool) · Scripting the same Cursor agent from Python (local cwd or Cloud VM) instead of the CLI or editor · get: https://docs.grok.com/build/agents-window/sdk/python · docs: https://docs.grok.com/build/agents-window/sdk/python · updated 2026-12-07
 - [cursor-sdk-typescript](../practices/cursor-sdk-typescript.md) (tool) · Scripting Cursor from Node/Bun with @cursor/sdk, or replacing the local agent system prompt · updated 2026-10-28
 
 ## OpenAI Codex
