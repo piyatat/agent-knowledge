@@ -84,7 +84,7 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [grok-build](practices/grok-build.md) | Running xAI's local grok CLI in ask, auto, or always-approve mode, including headless CI and ACP, instead of… | — | grok, cli, acp, permissions | active |
 | [strands-agents](practices/strands-agents.md) | Building a Python or TypeScript agent loop with Strands instead of Google ADK or a hand-rolled Bedrock loop | — | strands, sdk, orchestration, amazon | active |
 | [pydantic-ai](practices/pydantic-ai.md) | Building a typed Python agent with Pydantic AI, including MCP tools and approval gates | [link](https://pydantic.dev/docs/ai/overview/install/) | pydantic, sdk, orchestration, mcp | active |
-| [langgraph](practices/langgraph.md) | Building a Python or TypeScript agent as an explicit graph that can pause, resume, and survive a crash | — | langgraph, sdk, orchestration, durability | active |
+| [langgraph](practices/langgraph.md) | Building a Python or TypeScript agent as an explicit graph that can pause, resume, and survive a crash | [link](https://docs.langchain.com/oss/python/langgraph/quickstart) | langgraph, sdk, orchestration, durability | active |
 | [mastra](practices/mastra.md) | Building a TypeScript agent with tools, approval gates, and workflows in one framework | — | mastra, sdk, orchestration, mcp | active |
 | [crewai](practices/crewai.md) | Building a Python multi-agent crew with Flows, or scaffolding one with the crewai CLI | [link](https://docs.crewai.com/en/installation) | crewai, sdk, orchestration, python | active |
 | [smolagents](practices/smolagents.md) | Running a small Python agent that acts by writing code, or sandboxing that code off the host | — | smolagents, sdk, sandbox, python | active |
@@ -98,7 +98,7 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [ollama](practices/ollama.md) | Running a local model server for Codex --oss, Copilot BYOK, or an agent SDK, or calling Ollama cloud without… | [link](https://ollama.com/download) | ollama, models, cli, local | active |
 | [browser-use](practices/browser-use.md) | Driving a browser from Python or a coding agent with browser-use 1.0 instead of Stagehand or Playwright MCP | — | browser-use, browser, python, cdp | active |
 | [vercel-ai-sdk](practices/vercel-ai-sdk.md) | Building a TypeScript tool-calling agent with the Vercel AI SDK instead of Mastra or LangGraph | — | vercel, sdk, typescript, orchestration | active |
-| [playwright-mcp](practices/playwright-mcp.md) | Giving a coding agent a local browser through @playwright/mcp instead of Stagehand or a hosted browser | — | playwright, mcp, browser, cli | active |
+| [playwright-mcp](practices/playwright-mcp.md) | Giving a coding agent a local browser through @playwright/mcp instead of Stagehand or a hosted browser | [link](https://playwright.dev/docs/getting-started-mcp) | playwright, mcp, browser, cli | active |
 | [mcp-official-sdks](practices/mcp-official-sdks.md) | Implementing an MCP server or client with the official TypeScript or Python SDK instead of FastMCP | — | mcp, sdk, typescript, python | active |
 | [litellm-proxy](practices/litellm-proxy.md) | Running your own OpenAI-compatible model gateway with budgets and virtual keys instead of calling OpenRouter | — | litellm, gateway, models, mcp | active |
 | [promptfoo](practices/promptfoo.md) | Regression-testing prompts and agents in CI, or red-teaming an agent endpoint with promptfoo | — | promptfoo, evals, red-team, ci | active |
@@ -126,7 +126,7 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [cerbos](practices/cerbos.md) | Deciding allow or deny from a versioned policy instead of relationship tuples | [link](https://docs.cerbos.dev/cerbos/latest/installation/binary.html) | cerbos, authorization, policy, pdp | active |
 | [hashicorp-vault](practices/hashicorp-vault.md) | Running a self-hosted secrets store for agent credentials, instead of a hosted secrets manager | [link](https://developer.hashicorp.com/vault/install) | vault, secrets, hashicorp, tokens | active |
 
-## Services (231)
+## Services (234)
 
 Hosted platforms, cloud agents, integrations and managed features.
 
@@ -168,7 +168,7 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [cursor-grok-bot](practices/cursor-grok-bot.md) | Creating or governing Cursor Grok Bots (named teammates, shared computer, skills/routines) instead of a one-s… | — | cursor, computer-use, orchestration, security | active |
 | [cursor-jira](practices/cursor-jira.md) | Starting a Grok Build Cloud Agent from a Jira work item on a Teams or Enterprise plan, by assigning the Curso… | — | cursor, automations, orchestration, ux | active |
 | [cursor-notion](practices/cursor-notion.md) | Delegating a Notion spec or task to a Grok Build agent that uses a personal API key, on a Notion Business or… | — | cursor, automations, orchestration, ux | active |
-| [openai-codex-sites](practices/openai-codex-sites.md) | Publishing a ChatGPT Site (public beta) from a prompt or local project, or contrasting Sites with Codex apps/… | — | openai, hosting, ux, security | active |
+| [openai-codex-sites](practices/openai-codex-sites.md) | Publishing a ChatGPT Site from a prompt or a local project on Plus, Pro, Business, Enterprise, or Edu, with D… | — | openai, hosting, ux, security | active |
 | [claude-code-self-hosted](practices/claude-code-self-hosted.md) | Running Claude Code cloud sessions on your hosts instead of Anthropic-managed environments | — | claude, ops, isolation, hosting | active |
 | [github-copilot-hydrafusion](practices/github-copilot-hydrafusion.md) | Choosing Copilot Fusion Standard/High/Max, or migrating from Auto or HydraFusion | — | github, routing, models, cost | active |
 | [cursor-sentry](practices/cursor-sentry.md) | Starting a Cursor Cloud Agent from a Sentry issue, or wiring Sentry triggers on an Automation | [link](https://docs.sentry.io/integrations/coding-agents/cursor/) | cursor, automations, orchestration, ops | active |
@@ -196,16 +196,16 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [qodo-platform](practices/qodo-platform.md) | Adding Qodo review on a pull request, or giving a local coding agent Qodo skills | — | qodo, review, github, skills | active |
 | [e2b-sandboxes](practices/e2b-sandboxes.md) | Running agent-generated code in an isolated Linux VM you can pause and resume | [link](https://console.e2b.dev/sign-up) | e2b, sandbox, isolation, sdk | active |
 | [cloudflare-agents](practices/cloudflare-agents.md) | Hosting a durable agent with SQLite state and schedules on Cloudflare | [link](https://dash.cloudflare.com/sign-up) | cloudflare, hosting, durable, pi | active |
-| [daytona-sandboxes](practices/daytona-sandboxes.md) | Running agent code in a Daytona sandbox (container, VM, GPU, or macOS) you can stop, pause, or archive | — | daytona, sandbox, isolation, sdk | active |
+| [daytona-sandboxes](practices/daytona-sandboxes.md) | Running agent code in a Daytona sandbox (container, VM, GPU, or macOS) you can stop, pause, or archive | [link](https://app.daytona.io/) | daytona, sandbox, isolation, sdk | active |
 | [vercel-sandbox](practices/vercel-sandbox.md) | Running untrusted or agent-generated code in a Vercel Firecracker microVM with Active CPU billing | [link](https://vercel.com/signup) | vercel, sandbox, isolation, sdk | active |
-| [modal-sandboxes](practices/modal-sandboxes.md) | Running agent-generated or user code in a Modal container that can burst CPU and memory | — | modal, sandbox, isolation, sdk | active |
+| [modal-sandboxes](practices/modal-sandboxes.md) | Running agent-generated or user code in a Modal container that can burst CPU and memory | [link](https://modal.com/signup) | modal, sandbox, isolation, sdk | active |
 | [langsmith-agent-server](practices/langsmith-agent-server.md) | Hosting a LangGraph or other framework agent with durable threads, separate from LangSmith tracing | — | langsmith, hosting, orchestration, durability | active |
 | [browserbase](practices/browserbase.md) | Giving an agent a hosted browser, or using Search and Fetch before opening a full session | [link](https://www.browserbase.com/sign-up) | browserbase, browser, sandbox, stagehand | active |
 | [graphite-agent](practices/graphite-agent.md) | Adding a hosted GitHub pull-request reviewer that also stacks PRs, or starting a Cursor Cloud Agent from Grap… | — | graphite, review, github, stacking | active |
 | [gemini-agent-runtime](practices/gemini-agent-runtime.md) | Deploying an ADK, LangGraph, or containerized agent on Google Cloud without running the server yourself | — | google, hosting, gemini, a2a | active |
 | [openrouter](practices/openrouter.md) | Routing an agent through many model providers with one OpenAI-compatible key, or failing over when a provider… | [link](https://openrouter.ai/sign-up) | openrouter, routing, models, api | active |
 | [langfuse](practices/langfuse.md) | Tracing agent runs or scoring them in Langfuse Cloud or a self-hosted Langfuse instead of a raw collector | [link](https://cloud.langfuse.com/auth/sign-up) | langfuse, observability, otel, evals | active |
-| [context7](practices/context7.md) | Fetching current library documentation into a coding agent instead of relying on training data | — | context7, mcp, docs, discovery | active |
+| [context7](practices/context7.md) | Fetching current library documentation into a coding agent instead of relying on training data | [link](https://context7.com/sign-up) | context7, mcp, docs, discovery | active |
 | [github-mcp-server](practices/github-mcp-server.md) | Giving a coding agent GitHub issues, pull requests, and repository tools through GitHub's hosted MCP server | — | github, mcp, git, auth | active |
 | [braintrust](practices/braintrust.md) | Tracing agent runs and scoring experiments in Braintrust instead of a self-hosted collector | [link](https://www.braintrust.dev/signup) | braintrust, evals, observability, tracing | active |
 | [composio](practices/composio.md) | Giving an agent authenticated GitHub, Gmail, Slack, or other app tools without writing each OAuth flow | — | composio, mcp, auth, tools | active |
@@ -363,6 +363,9 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [cloudflare-d1](practices/cloudflare-d1.md) | Giving a Worker or Pages app many small SQLite databases on Cloudflare, billed by rows read and written rathe… | [link](https://dash.cloudflare.com/sign-up) | cloudflare, d1, sqlite, database | active |
 | [azure-openai](practices/azure-openai.md) | Calling a model on an Azure OpenAI endpoint, where the request names your deployment and Azure content filter… | [link](https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account) | azure, openai, foundry, inference | active |
 | [onepassword](practices/onepassword.md) | Letting a script or CI job read 1Password vault items with a service-account token, instead of a person's sig… | [link](https://1password.com/sign-up/) | 1password, secrets, ci, service-account | active |
+| [cloudflare-kv](practices/cloudflare-kv.md) | Caching config, preferences, or allow-lists on Cloudflare's edge, where a read can stay stale for about a min… | [link](https://dash.cloudflare.com/sign-up) | cloudflare, kv, cache, consistency | active |
+| [cloudflare-queues](practices/cloudflare-queues.md) | Offloading work from a Worker onto a queue that can deliver a message more than once, with a fixed 24-hour ho… | [link](https://dash.cloudflare.com/sign-up) | cloudflare, queues, workers, delivery | active |
+| [cloudflare-durable-objects](practices/cloudflare-durable-objects.md) | Keeping strongly consistent state for one user or room on Cloudflare, where that object runs one thread and k… | [link](https://dash.cloudflare.com/sign-up) | cloudflare, durable-objects, state, coordination | active |
 
 ## Protocols and standards (28)
 

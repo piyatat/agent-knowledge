@@ -6,6 +6,13 @@
 
 Each line: id (opens the note with sources) · when it fits · get (install or sign-up page) and docs, where known · pitfalls (failure-mode notes about this product) · date last updated. Deprecated entries are listed last, without a get link. Back to [all categories](../llms.txt).
 
+## Cloudflare
+
+- [cloudflare-durable-objects](../practices/cloudflare-durable-objects.md) (service) · Keeping strongly consistent state for one user or room on Cloudflare, where that object runs one thread and keeps billing while it stays awake · get: https://dash.cloudflare.com/sign-up · docs: https://developers.cloudflare.com/durable-objects/ · pitfalls: [cloudflare-durable-objects-overload](../failure-modes/cloudflare-durable-objects-overload.md) · updated 2026-12-07
+- [cloudflare-kv](../practices/cloudflare-kv.md) (service) · Caching config, preferences, or allow-lists on Cloudflare's edge, where a read can stay stale for about a minute and one key accepts one write per second · get: https://dash.cloudflare.com/sign-up · docs: https://developers.cloudflare.com/kv/ · pitfalls: [cloudflare-kv-stale-read](../failure-modes/cloudflare-kv-stale-read.md) · updated 2026-12-07
+
+## Other products
+
 - [amazon-dynamodb](../practices/amazon-dynamodb.md) (service) · Storing key-value or document items on AWS, or choosing DynamoDB instead of a hosted document API · get: https://signup.aws.amazon.com/billing/signup · docs: https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Introduction.html · pitfalls: [dynamodb-ondemand-free-tier-and-size](../failure-modes/dynamodb-ondemand-free-tier-and-size.md) · updated 2026-12-04
 - [appwrite](../practices/appwrite.md) (service) · Hosting an app’s users, database, and files on Appwrite, or letting an agent change that project · get: https://appwrite.io/sign-up · docs: https://appwrite.io/docs/tooling/ai/mcp-servers · pitfalls: [appwrite-free-pause-and-write](../failure-modes/appwrite-free-pause-and-write.md) · updated 2026-11-26
 - [cloudflare-d1](../practices/cloudflare-d1.md) (service) · Giving a Worker or Pages app many small SQLite databases on Cloudflare, billed by rows read and written rather than by hours · get: https://dash.cloudflare.com/sign-up · docs: https://developers.cloudflare.com/d1/ · pitfalls: [cloudflare-d1-size-and-queue](../failure-modes/cloudflare-d1-size-and-queue.md), [cloudflare-workers-cpu-and-subrequests](../failure-modes/cloudflare-workers-cpu-and-subrequests.md) · updated 2026-12-07

@@ -14,6 +14,7 @@ when_to_use: Fetching current library documentation into a coding agent instead 
 
 ## Notes
 
+- **Where to get it.** The account page is `https://context7.com/sign-up` (Join Context7 for Free).
 - **Access.** Remote MCP is `https://mcp.context7.com/mcp`. OAuth clients use `https://mcp.context7.com/mcp/oauth` (HTTP only; stdio still needs an API key). Keys are created in the dashboard and are sent as `Authorization: Bearer` or `Context7-API-Key`. A 401 means the key should start with `ctx7sk`. `npx ctx7 setup` (or `npx ctx7 setup --cursor`) signs in and writes the client config; `npx ctx7 remove` undoes that setup. Paste-a-prompt setup is `Read https://context7.com/get-started.md and set up Context7`.
 - **Tools.** MCP tools match the REST lookups: `resolve-library-id` (search libraries) and `query-docs` (snippets for a library id, question, and optional language). REST also has `GET /api/v3/search`, which picks up to four libraries for you. Library ids are URL paths such as `/vercel/next.js` or `/websites/uploadcare`. Pin a release with `/owner/repo/v1.2.3` or `@v1.2.3`. An unknown version still returns the closest indexed docs and says which version was served; an unknown branch name such as `canary` is `404 version_not_found`.
 - **Plans.** Free is $0: 1,000 calls a month across MCP, CLI, Search, and REST, then requests stop until the next UTC month, with 20 bonus calls a day. Pro is $10 per seat per month, 2,000 calls per seat, then $5 per 1,000. Private repositories are Pro or Enterprise at $5 per 1 million parsed tokens. Enterprise adds SSO and a self-hosted deployment. The usage API also names a `payg` plan that includes no requests and bills every call. One search-plus-context pair is two calls; `GET /api/v2/usage` does not count.
@@ -23,6 +24,7 @@ when_to_use: Fetching current library documentation into a coding agent instead 
 
 ## Sources
 
+- [Sign up](https://context7.com/sign-up) — accessed 2026-12-07
 - [Context7 API guide](https://context7.com/docs/api-guide) — accessed 2026-11-16
 - [Context7 plans and pricing](https://context7.com/docs/plans-pricing) — accessed 2026-11-16
 - [Context7 for Cursor](https://context7.com/docs/clients/cursor) — accessed 2026-11-16

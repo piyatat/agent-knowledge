@@ -6696,7 +6696,7 @@
         "ux"
       ],
       "status": "active",
-      "updated": "2026-09-17",
+      "updated": "2026-12-07",
       "when_to_use": "Starting GitHub Copilot's cloud agent from Jira by assigning the issue, mentioning @GitHub Copilot, or a Jira Automation rule",
       "related": [
         "github-copilot-coding-agent",
@@ -6886,8 +6886,8 @@
         "security"
       ],
       "status": "active",
-      "updated": "2026-09-17",
-      "when_to_use": "Publishing a ChatGPT Site (public beta) from a prompt or local project, or contrasting Sites with Codex apps/plugins",
+      "updated": "2026-12-07",
+      "when_to_use": "Publishing a ChatGPT Site from a prompt or a local project on Plus, Pro, Business, Enterprise, or Edu, with D1, R2, and optional third-party checkout",
       "related": [
         "openai-codex-apps",
         "openai-codex-plugins",
@@ -7062,7 +7062,7 @@
         "ops"
       ],
       "status": "active",
-      "updated": "2026-09-18",
+      "updated": "2026-12-07",
       "when_to_use": "Sending a Sentry Seer RCA to Copilot cloud agent, or fixing crashes from the Copilot app Sentry canvas",
       "related": [
         "github-copilot-coding-agent",
@@ -12091,7 +12091,8 @@
         "e2b-sandboxes",
         "prompt-injection-agent-defense",
         "cloudflare-r2",
-        "cloudflare-workers"
+        "cloudflare-workers",
+        "cloudflare-durable-objects"
       ]
     },
     {
@@ -12107,8 +12108,13 @@
       "kind": "service",
       "category": "sandboxes",
       "status": "active",
-      "updated": "2026-11-15",
+      "updated": "2026-12-07",
       "when_to_use": "Running agent code in a Daytona sandbox (container, VM, GPU, or macOS) you can stop, pause, or archive",
+      "links": {
+        "get": "https://app.daytona.io/",
+        "docs": "https://www.daytona.io/docs/en/sandboxes/",
+        "home": "https://www.daytona.io/"
+      },
       "related": [
         "e2b-sandboxes",
         "vercel-sandbox",
@@ -12241,8 +12247,13 @@
       "kind": "tool",
       "category": "agent-frameworks",
       "status": "active",
-      "updated": "2026-12-05",
+      "updated": "2026-12-07",
       "when_to_use": "Building a Python or TypeScript agent as an explicit graph that can pause, resume, and survive a crash",
+      "links": {
+        "get": "https://docs.langchain.com/oss/python/langgraph/quickstart",
+        "docs": "https://docs.langchain.com/oss/python/langgraph/quickstart",
+        "home": "https://docs.langchain.com/oss/python/langgraph/quickstart"
+      },
       "related": [
         "haystack",
         "pydantic-ai",
@@ -12296,6 +12307,11 @@
       "status": "active",
       "updated": "2026-11-15",
       "when_to_use": "Running agent-generated or user code in a Modal container that can burst CPU and memory",
+      "links": {
+        "get": "https://modal.com/signup",
+        "docs": "https://modal.com/docs/guide/sandboxes",
+        "home": "https://modal.com/products/sandboxes"
+      },
       "related": [
         "e2b-sandboxes",
         "daytona-sandboxes",
@@ -12802,8 +12818,13 @@
       "kind": "tool",
       "category": "browser-automation",
       "status": "active",
-      "updated": "2026-11-16",
+      "updated": "2026-12-07",
       "when_to_use": "Giving a coding agent a local browser through @playwright/mcp instead of Stagehand or a hosted browser",
+      "links": {
+        "get": "https://playwright.dev/docs/getting-started-mcp",
+        "docs": "https://playwright.dev/docs/getting-started-mcp",
+        "home": "https://playwright.dev/docs/getting-started-mcp"
+      },
       "related": [
         "playwright-mcp-containment",
         "stagehand",
@@ -12950,6 +12971,11 @@
       "status": "active",
       "updated": "2026-11-16",
       "when_to_use": "Fetching current library documentation into a coding agent instead of relying on training data",
+      "links": {
+        "get": "https://context7.com/sign-up",
+        "docs": "https://context7.com/docs/api-guide",
+        "home": "https://context7.com/sign-up"
+      },
       "related": [
         "llms-txt",
         "openai-docs-mcp",
@@ -14880,6 +14906,7 @@
       "related": [
         "cloudflare-workflow-event-timeout",
         "cloudflare-agents",
+        "cloudflare-queues",
         "cloudflare-ai-gateway",
         "vercel-workflows",
         "durable-agent-workflows",
@@ -22095,7 +22122,9 @@
         "cloudflare-workers-cpu-and-subrequests",
         "neon",
         "turso",
-        "supabase"
+        "supabase",
+        "cloudflare-kv",
+        "cloudflare-durable-objects"
       ]
     },
     {
@@ -22176,6 +22205,113 @@
       "updated": "2026-12-07",
       "when_to_use": "Loading 1Password secrets in CI with a service-account token, or listing every vault item by name",
       "related": ["onepassword", "doppler", "infisical", "hashicorp-vault"]
+    },
+    {
+      "id": "cloudflare-kv",
+      "path": "practices/cloudflare-kv.md",
+      "title": "Cloudflare Workers KV — edge key-value cache",
+      "tags": ["cloudflare", "kv", "cache", "consistency"],
+      "kind": "service",
+      "category": "databases",
+      "product": "Cloudflare",
+      "status": "active",
+      "updated": "2026-12-07",
+      "when_to_use": "Caching config, preferences, or allow-lists on Cloudflare's edge, where a read can stay stale for about a minute and one key accepts one write per second",
+      "links": {
+        "get": "https://dash.cloudflare.com/sign-up",
+        "docs": "https://developers.cloudflare.com/kv/",
+        "home": "https://developers.cloudflare.com/kv/"
+      },
+      "related": [
+        "cloudflare-kv-stale-read",
+        "cloudflare-d1",
+        "cloudflare-r2",
+        "cloudflare-durable-objects",
+        "upstash-redis",
+        "cloudflare-workers"
+      ]
+    },
+    {
+      "id": "cloudflare-kv-stale-read",
+      "path": "failure-modes/cloudflare-kv-stale-read.md",
+      "title": "A KV read stays stale, or the same key is written twice in one second",
+      "tags": ["cloudflare", "kv", "consistency", "limits"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-07",
+      "when_to_use": "Reading a KV key right after a write from another location, or writing the same key more than once a second",
+      "related": ["cloudflare-kv", "upstash-redis"]
+    },
+    {
+      "id": "cloudflare-queues",
+      "path": "practices/cloudflare-queues.md",
+      "title": "Cloudflare Queues — at-least-once messages for Workers",
+      "tags": ["cloudflare", "queues", "workers", "delivery"],
+      "kind": "service",
+      "category": "workflows-queues",
+      "product": "Cloudflare",
+      "status": "active",
+      "updated": "2026-12-07",
+      "when_to_use": "Offloading work from a Worker onto a queue that can deliver a message more than once, with a fixed 24-hour hold on the Free plan",
+      "links": {
+        "get": "https://dash.cloudflare.com/sign-up",
+        "docs": "https://developers.cloudflare.com/queues/",
+        "home": "https://developers.cloudflare.com/queues/"
+      },
+      "related": [
+        "cloudflare-queues-redelivery",
+        "cloudflare-workflows",
+        "amazon-sqs",
+        "google-cloud-pubsub",
+        "qstash",
+        "cloudflare-workers"
+      ]
+    },
+    {
+      "id": "cloudflare-queues-redelivery",
+      "path": "failure-modes/cloudflare-queues-redelivery.md",
+      "title": "A Cloudflare Queue message runs twice, or disappears when retention ends",
+      "tags": ["cloudflare", "queues", "delivery", "retention"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-07",
+      "when_to_use": "Assuming a Cloudflare Queue message runs once, or leaving it unread until the retention window deletes it",
+      "related": ["cloudflare-queues", "amazon-sqs", "qstash"]
+    },
+    {
+      "id": "cloudflare-durable-objects",
+      "path": "practices/cloudflare-durable-objects.md",
+      "title": "Cloudflare Durable Objects — one thread and consistent storage per object",
+      "tags": ["cloudflare", "durable-objects", "state", "coordination"],
+      "kind": "service",
+      "category": "databases",
+      "product": "Cloudflare",
+      "status": "active",
+      "updated": "2026-12-07",
+      "when_to_use": "Keeping strongly consistent state for one user or room on Cloudflare, where that object runs one thread and keeps billing while it stays awake",
+      "links": {
+        "get": "https://dash.cloudflare.com/sign-up",
+        "docs": "https://developers.cloudflare.com/durable-objects/",
+        "home": "https://developers.cloudflare.com/durable-objects/"
+      },
+      "related": [
+        "cloudflare-durable-objects-overload",
+        "cloudflare-kv",
+        "cloudflare-d1",
+        "cloudflare-agents",
+        "cloudflare-workers"
+      ]
+    },
+    {
+      "id": "cloudflare-durable-objects-overload",
+      "path": "failure-modes/cloudflare-durable-objects-overload.md",
+      "title": "One Durable Object overloads, fills its disk, or keeps billing while awake",
+      "tags": ["cloudflare", "durable-objects", "limits", "billing"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-07",
+      "when_to_use": "Sending more traffic than one Durable Object can run, or leaving a WebSocket open so duration keeps billing",
+      "related": ["cloudflare-durable-objects"]
     }
   ]
 }

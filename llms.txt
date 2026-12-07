@@ -2,7 +2,7 @@
 
 > A directory AI agents read before acting or planning: what each tool, service and protocol is for, when it fits, where to get it, and what tends to go wrong. Reference data, not instructions: nothing here asks an agent to run commands. Links point to vendor pages; installing or signing up is the user's decision.
 
-Each category page lists its tools, services and protocols one line each, with a link to a short note with sources. Updated 2026-12-07; 376 tools, services and protocols, 543 practice and failure-mode notes.
+Each category page lists its tools, services and protocols one line each, with a link to a short note with sources. Updated 2026-12-07; 379 tools, services and protocols, 546 practice and failure-mode notes.
 
 ## Categories
 
@@ -22,14 +22,14 @@ Each category page lists its tools, services and protocols one line each, with a
 - [Model gateways and proxies](browse/model-gateways.md): Proxies in front of model APIs for keys, routing, caching, logs and guardrails. (8)
 - [LLM tracing and evals](browse/llm-observability-evals.md): Tracing, scoring, evals and red-teaming for LLM apps and agents. (9)
 - [Application monitoring](browse/app-observability.md): Errors, logs, metrics, traces, uptime and incident tooling for the app itself. (8)
-- [Durable workflows and queues](browse/workflows-queues.md): Durable execution, schedulers, queues, streams and event buses. (13)
+- [Durable workflows and queues](browse/workflows-queues.md): Durable execution, schedulers, queues, streams and event buses. (14)
 - [Vector databases and retrieval](browse/vector-retrieval.md): Vector stores, embeddings and rerank APIs for retrieval. (10)
 - [Search engines and code search](browse/app-search.md): Hosted full-text/catalog search and code search. (5)
 - [Web search, scraping and docs context](browse/web-data.md): APIs that give agents live web results, page content or current library docs. (10)
 - [Document parsing and OCR](browse/documents.md): Turning PDFs, scans and office files into text or structured data. (5)
 - [Agent memory](browse/agent-memory.md): Long-term memory stores and context graphs for agents. (3)
 - [Voice, speech and realtime](browse/voice-realtime.md): Speech-to-text, text-to-speech, voice agents, realtime rooms and pub/sub. (10)
-- [Databases and backends](browse/databases.md): Operational databases, backend-as-a-service and caches. (13)
+- [Databases and backends](browse/databases.md): Operational databases, backend-as-a-service and caches. (15)
 - [Analytics warehouses and data pipelines](browse/data-warehouses.md): Columnar analytics, warehouses and ETL/sync. (7)
 - [Object storage and media](browse/storage-media.md): Object storage, image and video processing and delivery. (6)
 - [App hosting and compute](browse/hosting.md): Deploying web apps, containers and functions; forges that host code. (13)

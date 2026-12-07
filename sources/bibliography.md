@@ -4455,4 +4455,35 @@ Sources consulted for initial seed (2026-08-06). Notes in this repo are summarie
 | Use service accounts with 1Password CLI | https://developer.1password.com/docs/service-accounts/use-with-1password-cli/ |
 | Service account rate limits | https://developer.1password.com/docs/service-accounts/rate-limits/ |
 
+## Daily ingest 2026-12-07 (Jira, Sentry, Sites, KV, Queues, Durable Objects)
+
+| Topic | URL |
+| --- | --- |
+| Integrating Copilot cloud agent with Jira | https://docs.github.com/en/copilot/how-tos/use-copilot-agents/cloud-agent/integrate-cloud-agent-with-jira |
+| GitHub Copilot Agent (Sentry) | https://docs.sentry.io/integrations/coding-agents/copilot/ |
+| GitHub Copilot weekly releases — September 14 | https://github.blog/changelog/2026-09-18-github-copilot-weekly-releases-september-14/ |
+| Sites (ChatGPT Learn) | https://developers.openai.com/codex/sites |
+| Sites data and connections | https://learn.chatgpt.com/docs/sites/data-and-connections |
+| Creating and using ChatGPT Sites | https://help.openai.com/en/articles/20001339-creating-and-using-chatgpt-sites |
+| Managing ChatGPT Sites for your workspace | https://help.openai.com/en/articles/20001338-managing-chatgpt-sites-for-your-workspace |
+| ChatGPT Enterprise and Edu release notes | https://help.openai.com/en/articles/10128477-chatgpt-enterprise-and-edu-release-notes |
+| Daytona app | https://app.daytona.io/ |
+| Modal sign-up | https://modal.com/signup |
+| Context7 sign-up | https://context7.com/sign-up |
+| LangGraph quickstart (Python) | https://docs.langchain.com/oss/python/langgraph/quickstart |
+| Playwright MCP getting started | https://playwright.dev/docs/getting-started-mcp |
+| Cloudflare Workers KV | https://developers.cloudflare.com/kv/ |
+| How KV works | https://developers.cloudflare.com/kv/concepts/how-kv-works/ |
+| KV pricing | https://developers.cloudflare.com/kv/platform/pricing/ |
+| KV limits | https://developers.cloudflare.com/kv/platform/limits/ |
+| Reduced minimum KV cache TTL | https://developers.cloudflare.com/changelog/post/2026-01-30-kv-reduced-minimum-cachettl/ |
+| Cloudflare Queues | https://developers.cloudflare.com/queues/ |
+| Queues pricing | https://developers.cloudflare.com/queues/platform/pricing/ |
+| Queues limits | https://developers.cloudflare.com/queues/platform/limits/ |
+| Queues delivery guarantees | https://developers.cloudflare.com/queues/reference/delivery-guarantees/ |
+| Cloudflare Durable Objects | https://developers.cloudflare.com/durable-objects/ |
+| Durable Objects pricing | https://developers.cloudflare.com/durable-objects/platform/pricing/ |
+| Durable Objects limits | https://developers.cloudflare.com/durable-objects/platform/limits/ |
+| Cloudflare sign-up | https://dash.cloudflare.com/sign-up |
+
 

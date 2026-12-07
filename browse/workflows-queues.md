@@ -6,9 +6,15 @@
 
 Each line: id (opens the note with sources) · when it fits · get (install or sign-up page) and docs, where known · pitfalls (failure-mode notes about this product) · date last updated. Deprecated entries are listed last, without a get link. Back to [all categories](../llms.txt).
 
+## Cloudflare
+
+- [cloudflare-queues](../practices/cloudflare-queues.md) (service) · Offloading work from a Worker onto a queue that can deliver a message more than once, with a fixed 24-hour hold on the Free plan · get: https://dash.cloudflare.com/sign-up · docs: https://developers.cloudflare.com/queues/ · pitfalls: [cloudflare-queues-redelivery](../failure-modes/cloudflare-queues-redelivery.md) · updated 2026-12-07
+- [cloudflare-workflows](../practices/cloudflare-workflows.md) (service) · Running a multi-step agent on Workers that must retry a step and wait days for an approval event · get: https://dash.cloudflare.com/sign-up · docs: https://developers.cloudflare.com/workflows/ · pitfalls: [cloudflare-workflow-event-timeout](../failure-modes/cloudflare-workflow-event-timeout.md) · updated 2026-11-19
+
+## Other products
+
 - [dbos](../practices/dbos.md) (tool) · Checkpointing an agent loop in Postgres you operate, with optional Conductor recovery across workers · get: https://docs.dbos.dev/quickstart · docs: https://docs.dbos.dev/ai/ai-quickstart · pitfalls: [dbos-step-replay](../failure-modes/dbos-step-replay.md) · updated 2026-11-19
 - [amazon-sqs](../practices/amazon-sqs.md) (service) · Decoupling AWS workers with a pull queue, or choosing SQS instead of an HTTP callback queue · get: https://signup.aws.amazon.com/billing/signup · docs: https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/welcome.html · updated 2026-12-05
-- [cloudflare-workflows](../practices/cloudflare-workflows.md) (service) · Running a multi-step agent on Workers that must retry a step and wait days for an approval event · get: https://dash.cloudflare.com/sign-up · docs: https://developers.cloudflare.com/workflows/ · pitfalls: [cloudflare-workflow-event-timeout](../failure-modes/cloudflare-workflow-event-timeout.md) · updated 2026-11-19
 - [confluent-cloud](../practices/confluent-cloud.md) (service) · Streaming events on managed Kafka, or letting an agent inspect topics and change a connector or Flink statement · get: https://confluent.cloud/signup · docs: https://docs.confluent.io/cloud/current/ai/ai-tools/managed-mcp-server.html · pitfalls: [confluent-trial-suspend-and-mcp-write](../failure-modes/confluent-trial-suspend-and-mcp-write.md) · updated 2026-12-05
 - [google-cloud-pubsub](../practices/google-cloud-pubsub.md) (service) · Fanning messages out to Google Cloud workers, or letting an agent publish and manage Pub/Sub topics · get: https://console.cloud.google.com/freetrial · docs: https://docs.cloud.google.com/pubsub/docs/use-pubsub-mcp · pitfalls: [pubsub-redelivery-and-mcp-publish](../failure-modes/pubsub-redelivery-and-mcp-publish.md) · updated 2026-12-05
 - [hatchet](../practices/hatchet.md) (service) · Running an agent loop as durable tasks on workers you operate, in Hatchet Cloud or on an engine you host · get: https://cloud.hatchet.run/auth/register · docs: https://docs.hatchet.run/v1/quickstart · pitfalls: [hatchet-durable-side-effects](../failure-modes/hatchet-durable-side-effects.md) · updated 2026-11-18
@@ -27,6 +33,6 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 - [hatchet-durable-side-effects](../failure-modes/hatchet-durable-side-effects.md) · A Hatchet durable task sent a duplicate write, or a new run was rejected after the daily or queue cap
 - [inngest-agent-replay](../failure-modes/inngest-agent-replay.md) · A resumed Inngest agent takes a new path, double-sends a write, or dies on run state size
 - [n8n-agent-draft-and-queue](../failure-modes/n8n-agent-draft-and-queue.md) · An n8n agent ignores an edit that Preview already shows, or a channel agent fails on a queue-mode instance
+- [cloudflare-queues-redelivery](../failure-modes/cloudflare-queues-redelivery.md) · Assuming a Cloudflare Queue message runs once, or leaving it unread until the retention window deletes it
 - [confluent-trial-suspend-and-mcp-write](../failure-modes/confluent-trial-suspend-and-mcp-write.md) · A Confluent Cloud organization stopped serving data after the trial, or an agent restarted a connector or deleted a Flink statement
 - [temporal-workflow-io](../failure-modes/temporal-workflow-io.md) · A Temporal agent calls a tool that does I/O, or a replay repeats a model call
-- [trigger-dev-version-lock](../failure-modes/trigger-dev-version-lock.md) · A Trigger.dev deploy, retry, or replay does not run the code you just shipped

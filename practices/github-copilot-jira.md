@@ -3,7 +3,7 @@ id: github-copilot-jira
 title: Copilot cloud agent from Jira — assign, @mention, automation
 tags: [github, automations, orchestration, ux]
 status: active
-updated: 2026-09-17
+updated: 2026-12-07
 when_to_use: Starting GitHub Copilot's cloud agent from Jira by assigning the issue, mentioning @GitHub Copilot, or a Jira Automation rule
 ---
 
@@ -20,5 +20,5 @@ The **GitHub Copilot for Jira** app starts **Copilot cloud agent** from Jira Clo
 
 ## Sources
 
-- [Integrating Copilot cloud agent with Jira](https://docs.github.com/en/copilot/how-tos/use-copilot-agents/cloud-agent/integrate-cloud-agent-with-jira) — accessed 2026-09-16
+- [Integrating Copilot cloud agent with Jira](https://docs.github.com/en/copilot/how-tos/use-copilot-agents/cloud-agent/integrate-cloud-agent-with-jira) — accessed 2026-12-07
 - [About GitHub Copilot cloud agent](https://docs.github.com/en/copilot/concepts/agents/coding-agent/about-coding-agent) — accessed 2026-09-16

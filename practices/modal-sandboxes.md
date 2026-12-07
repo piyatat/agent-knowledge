@@ -14,6 +14,7 @@ when_to_use: Running agent-generated or user code in a Modal container that can 
 
 ## Notes
 
+- **Where to get it.** The account page is the Modal sign-up at `https://modal.com/signup`.
 - **Auth.** `modal token new` opens a browser session and writes a profile. `modal token set --token-id --token-secret` is the non-interactive path. `--expires-in` (for example `12h`, `7d`, `90d`) shortens a token; otherwise the lifetime is the workspace maximum. `modal token rotate` replaces the active token. Do not commit the token secret.
 - **Lifetime.** Default maximum is **5 minutes**; pass `timeout` up to **24 hours** (JavaScript: `timeoutMs`). Longer work should filesystem-snapshot and start a new sandbox. Optional `idle_timeout` ends a sandbox that has no running `exec`, no stdin writes, and no open tunnel TCP connection. A request is charged for the **whole** life of the sandbox, including time spent waiting.
 - **Resources and price.** Default request is **0.125** physical CPU cores (1 core = 2 vCPUs) and **128 MiB**. The sandbox can burst above that. Billing is **`max(request, actual)`** per second for CPU and memory. The product page lists sandbox CPU at **$0.1419 per physical core-hour** and memory at **$0.0240 per GiB-hour**, and says sandboxes are priced like non-preemptible Functions (**3×** the Function list price). The same page’s FAQ caps concurrent containers at **100** on Starter and **5,000** on Team (Enterprise is custom). Set a limit tuple when an agent is inside (`cpu=(request, limit)`, `memory=(request, limit)`) so a runaway process cannot burst without a cap. Root disk on the VM runtime is a fixed **512 GiB**. GPU sandboxes require `runtime="gvisor"` and **can be preempted**.
@@ -24,6 +25,7 @@ when_to_use: Running agent-generated or user code in a Modal container that can 
 
 ## Sources
 
+- [Sign up](https://modal.com/signup) — accessed 2026-12-07
 - [Sandboxes](https://modal.com/docs/guide/sandboxes) — accessed 2026-11-15
 - [Sandbox resources and pricing](https://modal.com/docs/guide/sandbox-resources) — accessed 2026-11-15
 - [Sandbox snapshots](https://modal.com/docs/guide/sandbox-snapshots) — accessed 2026-11-15
