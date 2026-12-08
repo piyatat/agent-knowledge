@@ -4656,3 +4656,44 @@ Sources consulted for initial seed (2026-08-06). Notes in this repo are summarie
 | Linear signup | https://linear.app/signup |
 | Claude Platform | https://platform.claude.com/ |
 | GitHub package firewall | https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/secure-your-dependencies/protecting-endpoints-with-package-firewall |
+
+## Daily ingest 2026-12-08 (Spec Kit, Grok TUI, Docs MCP, LM Studio, B2, Mailgun, Gel)
+
+| Topic | URL |
+| --- | --- |
+| GitHub Spec Kit | https://github.github.com/spec-kit/ |
+| Spec Kit installation | https://github.github.com/spec-kit/installation.html |
+| Spec Kit quickstart | https://github.github.com/spec-kit/quickstart.html |
+| Spec Kit cheat sheet | https://github.github.com/spec-kit/cheat-sheet.html |
+| Agentic SDD | https://github.github.com/spec-kit/reference/agentic-sdd.html |
+| Download and install Grok Build | https://docs.grok.com/build/agents-window/help/getting-started/install |
+| Grok Build TUI overview | https://docs.grok.com/build/overview |
+| Grok Build headless | https://docs.grok.com/build/cli/headless-scripting |
+| Grok Build permissions | https://docs.grok.com/build/features/permissions |
+| Grok Build enterprise | https://docs.grok.com/build/enterprise |
+| OpenAI Docs MCP | https://developers.openai.com/learn/docs-mcp |
+| Mistral Vibe install | https://docs.mistral.ai/vibe/code/cli/install-setup |
+| Snyk sign-up | https://app.snyk.io/signup |
+| Download IntelliJ IDEA | https://www.jetbrains.com/idea/download/ |
+| Official MCP Registry | https://registry.modelcontextprotocol.io/ |
+| Download Claude | https://claude.com/download |
+| Download LM Studio | https://lmstudio.ai/download |
+| LM Studio API server | https://lmstudio.ai/docs/developer/core/server |
+| LM Studio OpenAI compatibility | https://lmstudio.ai/docs/developer/openai-compat |
+| LM Studio server settings | https://lmstudio.ai/docs/developer/core/server/settings |
+| LM Studio authentication | https://lmstudio.ai/docs/developer/core/authentication |
+| LM Studio idle TTL | https://lmstudio.ai/docs/developer/core/ttl-and-auto-evict |
+| LM Studio serve on network | https://lmstudio.ai/docs/developer/core/server/serve-on-network |
+| B2 sign-up | https://www.backblaze.com/sign-up/cloud-storage |
+| B2 Cloud Storage | https://www.backblaze.com/cloud-storage |
+| B2 pricing | https://www.backblaze.com/cloud-storage/pricing |
+| B2 transaction pricing | https://www.backblaze.com/cloud-storage/transaction-pricing |
+| B2 S3-compatible API | https://www.backblaze.com/docs/cloud-storage-s3-compatible-api |
+| Mailgun sign-up | https://signup.mailgun.com/new/signup |
+| Mailgun quickstart | https://documentation.mailgun.com/docs/mailgun/quickstart |
+| Mailgun welcome | https://documentation.mailgun.com/docs/mailgun/get-started |
+| Mailgun test mode | https://documentation.mailgun.com/docs/mailgun/user-manual/sending-messages/test-mode |
+| Gel Cloud console | https://cloud.geldata.com/ |
+| Gel Cloud | https://www.geldata.com/cloud |
+| Gel pricing | https://www.geldata.com/pricing |
+| Using Gel Cloud | https://docs.geldata.com/cloud |

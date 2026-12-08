@@ -10,7 +10,7 @@ when_to_use: Publishing or discovering a public MCP server's install metadata
 
 ## Summary
 
-The **official MCP Registry** (`https://registry.modelcontextprotocol.io`) is a **preview** metadata index for **public** MCP servers: reverse-DNS name, `server.json` install hints, and a REST API. It does not host package bytes and it does not certify the code ([`mcp-registry-admission`](../practices/mcp-registry-admission.md)). Host apps should read a **downstream aggregator** that implements the same OpenAPI, not this origin as their runtime catalog.
+The **official MCP Registry** (`https://registry.modelcontextprotocol.io`, the site titled Official MCP Registry) is a **preview** metadata index for **public** MCP servers: reverse-DNS name, `server.json` install hints, and a REST API. It does not host package bytes and it does not certify the code ([`mcp-registry-admission`](../practices/mcp-registry-admission.md)). Host apps should read a **downstream aggregator** that implements the same OpenAPI, not this origin as their runtime catalog.
 
 ## Notes
 
@@ -25,6 +25,7 @@ The **official MCP Registry** (`https://registry.modelcontextprotocol.io`) is a 
 
 ## Sources
 
+- [Official MCP Registry](https://registry.modelcontextprotocol.io/) — accessed 2026-12-08
 - [The MCP Registry](https://modelcontextprotocol.io/registry/about) — accessed 2026-11-14
 - [How to authenticate when publishing](https://modelcontextprotocol.io/registry/authentication) — accessed 2026-11-14
 - [Quickstart: publish a server](https://modelcontextprotocol.io/registry/quickstart) — accessed 2026-11-14

@@ -24,3 +24,4 @@ when_to_use: Scanning code and dependencies from Claude, Cursor, Codex, or Copil
 ## Sources
 
 - [Getting started with Snyk Studio](https://docs.snyk.io/agent-security/agentic-security-with-snyk-studio/getting-started-with-snyk-studio) — accessed 2026-11-17
+- [Snyk sign-up](https://app.snyk.io/signup) — accessed 2026-12-08

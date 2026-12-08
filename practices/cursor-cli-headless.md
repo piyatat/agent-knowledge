@@ -1,32 +1,30 @@
 ---
 id: cursor-cli-headless
-title: Cursor CLI headless agent in scripts and CI
+title: Grok Build TUI — headless agent in scripts and CI
 tags: [cursor, cli, ci, permissions]
 status: active
-updated: 2026-10-05
-when_to_use: Running the Cursor agent from a terminal, GitHub Action, or script without the editor UI
+updated: 2026-12-08
+when_to_use: Running the Grok Build terminal agent headlessly in a script or CI, instead of the desktop Agents Window
 ---
 
 ## Summary
 
-The Cursor CLI binary is `agent`. Headless **print mode** (`-p` / `--print`) is for scripts and CI. Auth is `agent login` or `CURSOR_API_KEY`. `--force` / `--yolo` applies file changes without confirmation. Pair with CLI permission tokens — do not give a CI agent full git/GitHub autonomy unless that is the explicit design.
+The docs now call the terminal agent the **Grok Build TUI**. The command is `grok`, installed separately from the desktop Agents Window. Headless mode is `grok -p` (`--single`). The pages opened on 2026-12-08 do not document a binary named `agent` or an environment variable named `CURSOR_API_KEY`. CI auth on those pages is `XAI_API_KEY`. `--always-approve` (alias `--yolo`) auto-approves tool calls; deny rules and PreToolUse hooks still apply.
 
 ## Notes
 
-- Install: the official install script from Cursor's CLI docs (shell on macOS/Linux, PowerShell on Windows). Put `$HOME/.cursor/bin` on `PATH` in Actions.
-- Output: default `text` (final answer only); `--output-format json` for scripts; `stream-json` plus `--stream-partial-output` for per-message progress. Same agent as the editor minus Tab/diff UI. Headless `--model` variants that require Max Mode now keep Max Mode (no silent clamp).
-- Modes: `--mode=plan` / `--plan`, `--mode=ask`. Interactive: Shift+Tab rotates Agent / Plan / Ask. Custom Mode: Option/Alt+Enter on a skill from `/` ([`skills-invocation-modes`](../practices/skills-invocation-modes.md)). `/goal` is durable across idle/headless and pauses on Ctrl+C ([`cursor-cloud-always-on`](../practices/cursor-cloud-always-on.md)). Cloud handoff: prepend `&` ([`cursor-cli-cloud-handoff`](../practices/cursor-cli-cloud-handoff.md)). Stay-local detach: `agent persist` ([`cursor-cli-persist`](../practices/cursor-cli-persist.md)). ACP: `agent acp` over stdio.
-- Rules: `.cursor/rules`, plus project-root `AGENTS.md` and `CLAUDE.md`. MCP from `mcp.json`. `--trust` now works in **interactive** sessions as well as headless (skips the trust dialog and records the same saved decision). Untrusted workspaces in headless still fail unless `--trust` or `--force`.
-- Permissions live in `~/.cursor/cli-config.json` or `<project>/.cursor/cli.json`: `allow` / `deny` tokens `Shell(cmd)`, `Read(glob)`, `Write(glob)`, `WebFetch(domain)`, `Mcp(server:tool)`. Deny wins. Optional `autoAcceptWebSearch` (off by default) skips per-search approval — `/config` or `cli-config.json`; honored in interactive, headless, subagent, and ACP.
-- Headless and single-turn runs **drain delegated subagents** (and background shells they started) before exiting. Steer vs queue vs interrupt while a turn is running: [`cursor-message-queue`](../practices/cursor-message-queue.md).
-- GitHub Actions cookbook: prefer **restricted** autonomy — agent edits files; a later deterministic step commits, pushes, and comments. Full-autonomy prompts that “handle git and `gh`” are simpler and harder to audit.
-- Without `--force`, print mode proposes and does not apply. Image/media: put file paths in the prompt; the agent reads them via tools.
+- **Install.** The install page and the TUI overview document a shell installer and a PowerShell installer. This note does not repeat them. After install, `grok` is on `PATH`. Requirements on the overview: macOS (Apple silicon or Intel) or Linux (x86_64 or arm64) with glibc **2.28+**. Alpine and other musl systems are not supported. On Windows, use PowerShell or WSL. Sign-in needs a SpaceXSI account, or an API key. `grok update` updates interactive and headless use. The enterprise page says the installer host is `x.ai`, with a `storage.googleapis.com` fallback if that host is blocked, and that neither host is required if you distribute the binary yourself.
+- **Headless.** `-p` sends one prompt. `--output-format` is `plain`, `json` (one object at the end), or `streaming-json` (newline-delimited events). Also on that page: `--model`, `--session-id`, `--resume`, `--continue`, `--cwd`, `--always-approve`, and `--no-alt-screen`. Headless runs are saved as sessions. Pass `--no-auto-update`, or set `auto_update = false` under `[cli]` in `~/.grok/config.toml`, or a script still does a background update check. The headless page's example of that section names the package `xai-grok-shell`.
+- **Auth.** Overview: a browser on your machine, `grok login --device-auth` for SSH, or `XAI_API_KEY` for CI. Enterprise order when several credentials exist: `model.api_key`, then `model.env_key`, then the active session token, then `XAI_API_KEY`. API keys are not refreshable. `disable_api_key_auth` in `requirements.toml` stops first-party API-key login and replaces a leftover first-party key with the IdP session token. Third-party base URLs that are not on `x.ai` stay. `force_login_team_uuid` also turns API-key auth off.
+- **Permissions.** The permissions page is the TUI, not the Agents Window. Auto is the TUI default when the feature is on: a classifier allows tools it treats as safe, and dangerous ones can still prompt. Ask is the default when auto is unavailable. Always-approve is `grok --always-approve`, `/always-approve`, Ctrl+O, or Shift+Tab. Shift+Tab cycles Agent, Plan, Ask, Auto (when available), and Always-approve. Plan mode is separate: edit tools stay limited, and the plan review is not skipped under auto or always-approve. The default `permission_mode` belongs in `~/.grok/config.toml` (or managed requirements), not in a project `.grok/config.toml`. Legacy `approval_mode` and `yolo = true` still work; `permission_mode` wins if more than one is set. `--allow` and `--deny` use the same patterns. Filters named on the page: `Bash`, `Edit`, `Read`, `Grep`, `MCPTool`, `WebFetch`, and `WebSearch`. Deny wins. A remembered always-allow still prompts for patterns such as `rm` and `git push`; an explicit config or CLI allow does not. Under always-approve those patterns run unless you deny them.
+- **Headless modes** on the enterprise page: `dontAsk` silently denies anything without an explicit allow. `acceptEdits` auto-approves file edits and still prompts for shell commands, so a script that cannot answer should not depend on that prompt. Locking always-approve off (`disable_bypass_permissions_mode`) is honored only from root-owned `/etc/grok/requirements.toml`, not from the user requirements file. The same page says Claude Code's bypass lock is not applied to this always-approve switch.
+- **ACP.** `grok agent stdio` speaks ACP on stdin and stdout. The headless page says `session/prompt` returns completion metadata and the assistant text arrives as `session/update` chunks. Auth methods in that example are `xai.api_key` when `XAI_API_KEY` is set, otherwise a cached token.
+- **Older notes.** Permission tokens, cloud handoff, and print-mode behavior described against a `agent` binary are not on the pages above. Read this note for the current command, then [`cursor-cli-persist`](../practices/cursor-cli-persist.md), [`cursor-message-queue`](../practices/cursor-message-queue.md), and [`permission-modes-allow-ask-deny`](../practices/permission-modes-allow-ask-deny.md) only where they still match the desktop or an older build.
 
 ## Sources
 
-- [Using Headless CLI](https://cursor.com/docs/cli/headless) — accessed 2026-10-05
-- [Using Agent in CLI](https://cursor.com/docs/cli/using) — accessed 2026-10-05
-- [CLI Changelog](https://cursor.com/docs/cli/changelog) — accessed 2026-10-05
-- [GitHub Actions (Cursor CLI)](https://cursor.com/docs/cli/github-actions.md) — accessed 2026-08-24
-- [CLI permissions](https://cursor.com/docs/cli/reference/permissions.md) — accessed 2026-08-24
-- [CLI authentication](https://cursor.com/docs/cli/reference/authentication.md) — accessed 2026-08-24
+- [Download and install Grok Build](https://docs.grok.com/build/agents-window/help/getting-started/install) — accessed 2026-12-08
+- [Terminal UI overview](https://docs.grok.com/build/overview) — accessed 2026-12-08
+- [Headless and scripting](https://docs.grok.com/build/cli/headless-scripting) — accessed 2026-12-08
+- [Permissions](https://docs.grok.com/build/features/permissions) — accessed 2026-12-08
+- [Enterprise deployments](https://docs.grok.com/build/enterprise) — accessed 2026-12-08

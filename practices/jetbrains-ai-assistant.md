@@ -14,7 +14,7 @@ when_to_use: Choosing an agent inside a JetBrains IDE, or installing one from th
 
 ## Notes
 
-- **Access:** the plugin ships with IntelliJ IDEA and most other JetBrains IDEs. Open AI Chat and pick an agent, or Settings → Tools → AI Assistant → Agents. Built-in agents (including Junie) need a JetBrains AI subscription, or the provider login that agent documents (Junie also accepts an OpenAI or Anthropic API key).
+- **Access:** the plugin ships with IntelliJ IDEA and most other JetBrains IDEs. IntelliJ itself is installed from the download page linked from this entry. Open AI Chat and pick an agent, or Settings → Tools → AI Assistant → Agents. Built-in agents (including Junie) need a JetBrains AI subscription, or the provider login that agent documents (Junie also accepts an OpenAI or Anthropic API key).
 - **ACP registry:** AI Chat → mode selector → **Install From ACP Registry**, or the Agents settings page. The IDE downloads the agent and a Node or Python runtime when the agent needs one. First use can prompt for that agent’s own login. A blue dot means Update. Uninstall is on the same page.
 - **Custom agents:** Add Custom Agent writes `~/.jetbrains/acp.json`. Each `agent_servers` entry is a display name plus `command`, `args`, and optional `env`. Prefer a full path. Most agents expect you to log in once in a terminal; a pasted `API_KEY` in that file is the exception, not the default. The IDE can offer **Add to configuration** when it finds an ACP binary already installed.
 - **MCP / permissions:** **Pass custom MCP servers** (default on for custom agents via `use_custom_mcp`) forwards your MCP config. **Pass IntelliJ MCP server** (`use_idea_mcp`, default off) exposes the IDE’s MCP tools; `idea_mcp_allowed_tools` can narrow that list. JetBrains IDE Services or JetBrains Central admins can hide registry agents and block custom agents.
@@ -24,6 +24,7 @@ when_to_use: Choosing an agent inside a JetBrains IDE, or installing one from th
 
 ## Sources
 
+- [Download IntelliJ IDEA](https://www.jetbrains.com/idea/download/) — accessed 2026-12-08
 - [AI Assistant in JetBrains IDEs](https://www.jetbrains.com/help/idea/ai-assistant-in-jetbrains-ides.html) — accessed 2026-11-14
 - [Agent Client Protocol (ACP)](https://www.jetbrains.com/help/ai-assistant/acp.html) — accessed 2026-11-14
 - [What's the difference between Junie and AI Assistant?](https://support.jetbrains.com/hc/en-us/articles/40036414168722-What-s-the-difference-between-Junie-and-AI-Assistant) — accessed 2026-11-14

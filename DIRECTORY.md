@@ -4,13 +4,13 @@
 
 Look here **before acting or while planning**: find the tool, service or protocol that already covers the job, then open its note. The `get` column points to the official page to install or sign up; whether and how to proceed is the user's call. For free-text lookup run `npm run lookup -- "<task>"`. Knowledge/practice notes are in `INDEX.md`.
 
-## Tools (118)
+## Tools (119)
 
 Installable agents, CLIs, SDKs, IDE integrations and plugins.
 
 | id | use when | get | tags | status |
 | --- | --- | --- | --- | --- |
-| [cursor-cli-headless](practices/cursor-cli-headless.md) | Running the Cursor agent from a terminal, GitHub Action, or script without the editor UI | — | cursor, cli, ci, permissions | active |
+| [cursor-cli-headless](practices/cursor-cli-headless.md) | Running the Grok Build terminal agent headlessly in a script or CI, instead of the desktop Agents Window | [link](https://docs.grok.com/build/agents-window/help/getting-started/install) | cursor, cli, ci, permissions | active |
 | [claude-agent-sdk](practices/claude-agent-sdk.md) | Embedding Claude Code’s agent loop in Python/TypeScript instead of driving the CLI or calling the Messages AP… | [link](https://code.claude.com/docs/en/agent-sdk/overview) | sdk, orchestration, permissions, mcp | active |
 | [cursor-sdk](practices/cursor-sdk.md) | Scripting the same Cursor agent from Python (local cwd or Cloud VM) instead of the CLI or editor | [link](https://docs.grok.com/build/agents-window/sdk/python) | cursor, sdk, cli, orchestration | active |
 | [openai-agents-sdk](practices/openai-agents-sdk.md) | Choosing openai-agents (Python/JS) instead of owning the Responses API loop yourself | [link](https://openai.github.io/openai-agents-python/) | sdk, orchestration, handoff, tools | active |
@@ -49,7 +49,7 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [factory-droid](practices/factory-droid.md) | Running Factory’s Droid (CLI, desktop/web App, droid exec), or authoring AGENTS.md / .factory skills, hooks,… | [link](https://docs.factory.com/welcome) | factory, cli, skills, agents-md | active |
 | [amp-agent](practices/amp-agent.md) | Using Sourcegraph Amp (web, macOS/iOS, CLI), configuring MCP / AGENTS.md / orbs / GitLab, or picking a model… | [link](https://ampcode.com/app) | amp, mcp, agents-md, orchestration | active |
 | [zed-external-agents](practices/zed-external-agents.md) | Installing Claude/Codex/OpenCode/Cursor/Copilot in Zed via ACP, or deciding Zed Agent settings vs an External… | [link](https://zed.dev/download) | zed, acp, mcp, orchestration | active |
-| [claude-cowork](practices/claude-cowork.md) | Distinguishing Claude Cowork from Claude Code, or configuring Cowork cloud tasks, browser, or permissions | — | claude, orchestration, browser, automations | active |
+| [claude-cowork](practices/claude-cowork.md) | Distinguishing Claude Cowork from Claude Code, or configuring Cowork cloud tasks, browser, or permissions | [link](https://claude.com/download) | claude, orchestration, browser, automations | active |
 | [aider-agent](practices/aider-agent.md) | Running Aider in a git repo, or loading AGENTS.md / conventions instead of a skills/MCP host | [link](https://aider.chat/docs/install.html) | aider, agents-md, cli, git | active |
 | [warp-agent](practices/warp-agent.md) | Configuring Warp Agent (app or CLI) rules, skills, or MCP, or migrating WARP.md / third-party skill dirs | [link](https://www.warp.dev/download) | warp, mcp, agents-md, skills | active |
 | [devin-cli](practices/devin-cli.md) | Running Cognition Devin in the terminal, handing a session to Devin Cloud, or configuring .devin MCP / plugin… | [link](https://devin.ai/download) | devin, cli, mcp, agents-md | active |
@@ -63,7 +63,7 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [minimax-code](practices/minimax-code.md) | Running MiniMax Code (desktop or mcode CLI), or authoring AGENTS.md / MCP / plugins for it | — | minimax, cli, mcp, agents-md | active |
 | [github-copilot-xcode-eclipse](practices/github-copilot-xcode-eclipse.md) | Enabling Copilot agent/chat/MCP in Xcode or Eclipse, or checking which features those IDEs still lack vs VS C… | [link](https://docs.github.com/en/copilot/how-tos/set-up/install-copilot-extension) | github, ux, mcp, interoperability | active |
 | [github-copilot-visual-studio](practices/github-copilot-visual-studio.md) | Using Copilot Agent/Plan/Ask in Visual Studio (2022 17.14+ or 2026), or contrasting it with VS Code Agent Host | [link](https://docs.github.com/en/copilot/how-tos/set-up/install-copilot-extension) | github, ux, mcp, orchestration | active |
-| [github-spec-kit](practices/github-spec-kit.md) | Installing specify-cli /speckit-* skills, or contrasting Spec Kit with Conductor or Claude workflows | [link](https://github.github.com/spec-kit/) | github, skills, orchestration, planning | active |
+| [github-spec-kit](practices/github-spec-kit.md) | Installing Spec Kit so a coding agent follows a checked-in specify-plan-tasks process instead of Conductor or… | [link](https://github.github.com/spec-kit/installation.html) | github, skills, orchestration, planning | active |
 | [openclaw-agent](practices/openclaw-agent.md) | Installing or hardening OpenClaw (Gateway, AGENTS.md/SOUL.md, ClawHub skills), or contrasting its Code Mode w… | — | openclaw, cli, skills, agents-md | active |
 | [cursor-agent-sdk](practices/cursor-agent-sdk.md) | Defining a Cursor agent as a bot/ TypeScript project with evals, or choosing it instead of Automations or @cu… | — | cursor, sdk, orchestration, evals | active |
 | [github-copilot-app](practices/github-copilot-app.md) | Directing Copilot from the desktop app instead of VS Code, CLI, or github.com, or contrasting it with those s… | — | github, ux, orchestration, cli | active |
@@ -77,9 +77,9 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [github-copilot-sdk](practices/github-copilot-sdk.md) | Embedding the Copilot harness in an app, including one runtime for many sessions, instead of spawning the CLI | [link](https://github.com/microsoft/copilot-sdk) | github, sdk, copilot, orchestration | active |
 | [a2a-cli](practices/a2a-cli.md) | Calling an A2A agent from a shell, CI job, or coding harness without writing SDK code | [link](https://github.com/a2aproject/a2a-cli) | a2a, cli, orchestration, interoperability | active |
 | [gemini-code-assist](practices/gemini-code-assist.md) | Using Gemini inside VS Code or IntelliJ, or migrating a consumer Code Assist account after the June 2026 cuto… | — | gemini, google, ux, deprecation | active |
-| [jetbrains-ai-assistant](practices/jetbrains-ai-assistant.md) | Choosing an agent inside a JetBrains IDE, or installing one from the ACP registry versus Junie or the Copilot… | — | jetbrains, acp, ux, orchestration | active |
+| [jetbrains-ai-assistant](practices/jetbrains-ai-assistant.md) | Choosing an agent inside a JetBrains IDE, or installing one from the ACP registry versus Junie or the Copilot… | [link](https://www.jetbrains.com/idea/download/) | jetbrains, acp, ux, orchestration | active |
 | [augment-auggie](practices/augment-auggie.md) | Running Augment's coding agent in a terminal, CI job, or ACP editor instead of Cosmos cloud | [link](https://docs.augmentcode.com/cli/setup-auggie/install-auggie-cli) | augment, cli, acp, permissions | active |
-| [mistral-vibe](practices/mistral-vibe.md) | Running Mistral's coding agent locally, in VS Code, over ACP, or as a GitHub sandbox session | — | mistral, cli, acp, skills | active |
+| [mistral-vibe](practices/mistral-vibe.md) | Running Mistral's coding agent locally, in VS Code, over ACP, or as a GitHub sandbox session | [link](https://docs.mistral.ai/vibe/code/cli/install-setup) | mistral, cli, acp, skills | active |
 | [pi-coding-agent](practices/pi-coding-agent.md) | Running a minimal terminal coding agent you extend with packages, or embedding the Pi SDK | — | pi, cli, skills, extensions | active |
 | [grok-build](practices/grok-build.md) | Running xAI's local grok CLI in ask, auto, or always-approve mode, including headless CI and ACP, instead of… | — | grok, cli, acp, permissions | active |
 | [strands-agents](practices/strands-agents.md) | Building a Python or TypeScript agent loop with Strands instead of Google ADK or a hand-rolled Bedrock loop | [link](https://strandsagents.com/docs/user-guide/sdk/quickstart/python/) | strands, sdk, orchestration, amazon | active |
@@ -108,7 +108,7 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [serena](practices/serena.md) | Giving a coding agent symbol-level search and edit over MCP instead of only grep and line edits | — | serena, mcp, lsp, editing | active |
 | [agno](practices/agno.md) | Building a Python agent, team, or workflow and serving it as an API or MCP server you host | — | agno, sdk, python, orchestration | active |
 | [dspy](practices/dspy.md) | Building a Python LM program as signatures and modules, then compiling it against a metric | — | dspy, sdk, python, optimization | active |
-| [snyk-studio](practices/snyk-studio.md) | Scanning code and dependencies from Claude, Cursor, Codex, or Copilot with the local Snyk CLI | — | snyk, security, mcp, hooks | active |
+| [snyk-studio](practices/snyk-studio.md) | Scanning code and dependencies from Claude, Cursor, Codex, or Copilot with the local Snyk CLI | [link](https://app.snyk.io/signup) | snyk, security, mcp, hooks | active |
 | [a2a-python-sdk](practices/a2a-python-sdk.md) | Embedding an Agent2Agent client or server in Python instead of shelling out to the a2a CLI | — | a2a, sdk, python, orchestration | active |
 | [deepeval](practices/deepeval.md) | Unit-testing an agent, RAG pipeline, or MCP client in Pytest or Vitest before production traces | [link](https://deepeval.com/docs/getting-started) | deepeval, evals, mcp, python | active |
 | [snyk-agent-scan](practices/snyk-agent-scan.md) | Inventorying local coding-agent MCP servers and skills for prompt injection before trusting them | [link](https://github.com/snyk/agent-scan/releases) | snyk, security, mcp, skills | active |
@@ -128,8 +128,9 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [jetbrains-air](practices/jetbrains-air.md) | Running coding agents you already have from one JetBrains IDE workspace, bundled in 2026.3 and a Marketplace… | [link](https://www.jetbrains.com/help/air/air-in-ides-quickstart.html) | jetbrains, acp, ide, agents | active |
 | [graphiti](practices/graphiti.md) | Extracting temporal facts into a graph you run, instead of a hosted memory service that stores them for you | [link](https://help.getzep.com/graphiti/getting-started/quick-start) | graphiti, memory, neo4j, zep | active |
 | [spicedb](practices/spicedb.md) | Checking Zanzibar relationships on a server you run, where the default check can miss a write that just commi… | [link](https://authzed.com/docs/spicedb/getting-started/install/docker) | spicedb, authzed, authorization, zanzibar | active |
+| [lm-studio](practices/lm-studio.md) | Serving a local open model through an OpenAI-compatible API on your own machine, instead of Ollama's CLI or a… | [link](https://lmstudio.ai/download) | lm-studio, models, local, openai | active |
 
-## Services (245)
+## Services (248)
 
 Hosted platforms, cloud agents, integrations and managed features.
 
@@ -192,7 +193,7 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [cursor-cloud-apps](practices/cursor-cloud-apps.md) | Asking a Cloud Agent to build, preview, or publish a live web app, or contrasting it with Origin marketplace… | — | cursor, hosting, security, ux | active |
 | [foundry-agent-service](practices/foundry-agent-service.md) | Hosting a prompt or containerized agent on Azure without running your own loop | [link](https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account) | microsoft, foundry, hosting, mcp | active |
 | [coderabbit-review](practices/coderabbit-review.md) | Adding a hosted pull-request reviewer on GitHub, GitLab, Bitbucket, or Azure DevOps | [link](https://app.coderabbit.ai/signup) | review, github, gitlab, ci | active |
-| [mcp-official-registry](practices/mcp-official-registry.md) | Publishing or discovering a public MCP server's install metadata | — | mcp, discovery, supply-chain, registry | active |
+| [mcp-official-registry](practices/mcp-official-registry.md) | Publishing or discovering a public MCP server's install metadata | [link](https://registry.modelcontextprotocol.io/) | mcp, discovery, supply-chain, registry | active |
 | [augment-cosmos](practices/augment-cosmos.md) | Waking an Augment agent on a PR, ticket, Slack message, or schedule in a cloud or self-hosted sandbox | — | augment, hosting, automations, sandbox | active |
 | [greptile-review](practices/greptile-review.md) | Adding a hosted reviewer on GitHub, GitLab, Bitbucket, or Cursor Origin, or reviewing a local branch with the… | [link](https://auth.greptile.com/signup) | review, github, gitlab, credits | active |
 | [qodo-platform](practices/qodo-platform.md) | Adding Qodo review on a pull request, or giving a local coding agent Qodo skills | — | qodo, review, github, skills | active |
@@ -380,6 +381,9 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [cloudflare-hyperdrive](practices/cloudflare-hyperdrive.md) | Querying existing Postgres or MySQL from a Cloudflare Worker, where a cached read can stay stale for about a… | [link](https://developers.cloudflare.com/hyperdrive/get-started/) | cloudflare, hyperdrive, postgres, mysql | active |
 | [socket](practices/socket.md) | Blocking confirmed-malicious npm, PyPI, or Cargo downloads at install time, or scanning GitHub dependencies,… | [link](https://socket.dev/auth/signup) | socket, supply-chain, npm, github | active |
 | [mistral-api](practices/mistral-api.md) | Calling Mistral chat models on the API, where a Free-mode key exists but completions return 402 until a paid… | [link](https://console.mistral.ai/) | mistral, models, inference, billing | active |
+| [backblaze-b2](practices/backblaze-b2.md) | Storing objects with an S3-compatible API when egress is free up to three times average storage, unlike R2 or… | [link](https://www.backblaze.com/sign-up/cloud-storage) | backblaze, b2, storage, s3 | active |
+| [mailgun](practices/mailgun.md) | Sending transactional email from a Mailgun sandbox or your own domain, instead of Resend, Postmark, or Amazon… | [link](https://signup.mailgun.com/new/signup) | mailgun, email, messaging, sandbox | active |
+| [gel](practices/gel.md) | Hosting a managed Gel database, the EdgeDB Inc. product, on a small free tier instead of serverless SQL Postg… | [link](https://cloud.geldata.com/) | gel, edgedb, database, cloud | active |
 
 ## Protocols and standards (28)
 

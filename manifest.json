@@ -1968,7 +1968,7 @@
     {
       "id": "cursor-cli-headless",
       "path": "practices/cursor-cli-headless.md",
-      "title": "Cursor CLI headless agent in scripts and CI",
+      "title": "Grok Build TUI — headless agent in scripts and CI",
       "kind": "tool",
       "category": "coding-agents",
       "product": "Cursor",
@@ -1979,8 +1979,8 @@
         "permissions"
       ],
       "status": "active",
-      "updated": "2026-10-05",
-      "when_to_use": "Running the Cursor agent from a terminal, GitHub Action, or script without the editor UI",
+      "updated": "2026-12-08",
+      "when_to_use": "Running the Grok Build terminal agent headlessly in a script or CI, instead of the desktop Agents Window",
       "related": [
         "permission-modes-allow-ask-deny",
         "cursor-cloud-always-on",
@@ -1993,7 +1993,12 @@
         "cursor-message-queue",
         "skills-invocation-modes",
         "cursor-run-modes"
-      ]
+      ],
+      "links": {
+        "get": "https://docs.grok.com/build/agents-window/help/getting-started/install",
+        "docs": "https://docs.grok.com/build/cli/headless-scripting",
+        "home": "https://docs.grok.com/build/overview"
+      }
     },
     {
       "id": "cursor-worktrees",
@@ -8064,7 +8069,12 @@
         "computer-use-containment",
         "claude-code-routines",
         "claude-desktop-home"
-      ]
+      ],
+      "links": {
+        "get": "https://claude.com/download",
+        "docs": "https://claude.com/download",
+        "home": "https://claude.com/product/cowork"
+      }
     },
     {
       "id": "aider-agent",
@@ -8969,8 +8979,8 @@
         "planning"
       ],
       "status": "active",
-      "updated": "2026-10-02",
-      "when_to_use": "Installing specify-cli /speckit-* skills, or contrasting Spec Kit with Conductor or Claude workflows",
+      "updated": "2026-12-08",
+      "when_to_use": "Installing Spec Kit so a coding agent follows a checked-in specify-plan-tasks process instead of Conductor or a Claude workflow",
       "related": [
         "gemini-cli-conductor",
         "claude-code-workflows",
@@ -8979,7 +8989,7 @@
         "malicious-skills-supply-chain"
       ],
       "links": {
-        "get": "https://github.github.com/spec-kit/",
+        "get": "https://github.github.com/spec-kit/installation.html",
         "docs": "https://github.github.com/spec-kit/quickstart.html",
         "home": "https://github.github.com/spec-kit/"
       }
@@ -9134,7 +9144,7 @@
         "tools"
       ],
       "status": "active",
-      "updated": "2026-10-04",
+      "updated": "2026-12-08",
       "when_to_use": "Wiring the official OpenAI documentation MCP into Codex, Cursor, VS Code, or Claude Code",
       "links": {
         "get": "https://developers.openai.com/learn/docs-mcp",
@@ -11913,7 +11923,12 @@
         "claude-code-jetbrains",
         "cursor-jetbrains-acp",
         "agent-client-protocol-acp"
-      ]
+      ],
+      "links": {
+        "get": "https://www.jetbrains.com/idea/download/",
+        "docs": "https://www.jetbrains.com/help/idea/ai-assistant-in-jetbrains-ides.html",
+        "home": "https://www.jetbrains.com/ai-assistant/"
+      }
     },
     {
       "id": "coderabbit-review",
@@ -11965,7 +11980,12 @@
         "mcp-server-trust-failures",
         "mcp-server-discover",
         "malicious-skills-supply-chain"
-      ]
+      ],
+      "links": {
+        "get": "https://registry.modelcontextprotocol.io/",
+        "docs": "https://modelcontextprotocol.io/registry/about",
+        "home": "https://registry.modelcontextprotocol.io/"
+      }
     },
     {
       "id": "augment-auggie",
@@ -12049,7 +12069,12 @@
         "augment-auggie",
         "malicious-skills-supply-chain",
         "mistral-api"
-      ]
+      ],
+      "links": {
+        "get": "https://docs.mistral.ai/vibe/code/cli/install-setup",
+        "docs": "https://docs.mistral.ai/vibe/code/cli/install-setup",
+        "home": "https://docs.mistral.ai/vibe/code/choose-cli-vscode-web-sessions"
+      }
     },
     {
       "id": "greptile-review",
@@ -12872,7 +12897,8 @@
         "goose-aaif-agent",
         "strands-agents",
         "vscode-on-device-models",
-        "openrouter"
+        "openrouter",
+        "lm-studio"
       ]
     },
     {
@@ -13533,7 +13559,11 @@
         "mcp-stdio-transport",
         "gemini-code-assist",
         "malicious-skills-supply-chain"
-      ]
+      ],
+      "links": {
+        "get": "https://app.snyk.io/signup",
+        "docs": "https://docs.snyk.io/agent-security/agentic-security-with-snyk-studio/getting-started-with-snyk-studio"
+      }
     },
     {
       "id": "a2a-python-sdk",
@@ -13877,7 +13907,8 @@
         "ollama",
         "openrouter",
         "litellm-proxy",
-        "portkey"
+        "portkey",
+        "lm-studio"
       ]
     },
     {
@@ -16570,7 +16601,8 @@
         "planetscale",
         "turso",
         "mongodb-atlas",
-        "cockroachdb-cloud"
+        "cockroachdb-cloud",
+        "gel"
       ]
     },
     {
@@ -16725,7 +16757,8 @@
         "knock",
         "postmark",
         "sendgrid",
-        "amazon-ses"
+        "amazon-ses",
+        "mailgun"
       ]
     },
     {
@@ -17376,7 +17409,8 @@
         "fly-io",
         "cloudinary",
         "amazon-s3",
-        "google-cloud-storage"
+        "google-cloud-storage",
+        "backblaze-b2"
       ]
     },
     {
@@ -18921,7 +18955,8 @@
         "postmark-approval-and-sandbox-quota",
         "resend",
         "loops",
-        "knock"
+        "knock",
+        "mailgun"
       ]
     },
     {
@@ -20416,7 +20451,8 @@
         "resend",
         "postmark",
         "loops",
-        "amazon-ses"
+        "amazon-ses",
+        "mailgun"
       ]
     },
     {
@@ -20608,7 +20644,8 @@
         "cloudflare-r2",
         "google-cloud-storage",
         "supabase",
-        "cloudinary"
+        "cloudinary",
+        "backblaze-b2"
       ]
     },
     {
@@ -22992,7 +23029,12 @@
       "id": "bitwarden-secrets-manager",
       "path": "practices/bitwarden-secrets-manager.md",
       "title": "Bitwarden Secrets Manager — machine accounts and access tokens",
-      "tags": ["bitwarden", "secrets", "ci", "machine-account"],
+      "tags": [
+        "bitwarden",
+        "secrets",
+        "ci",
+        "machine-account"
+      ],
       "kind": "service",
       "category": "secrets-security",
       "status": "active",
@@ -23015,18 +23057,30 @@
       "id": "bitwarden-access-token-session",
       "path": "failure-modes/bitwarden-access-token-session.md",
       "title": "A Bitwarden access token was revoked, but the job can still read secrets",
-      "tags": ["bitwarden", "secrets", "token", "session"],
+      "tags": [
+        "bitwarden",
+        "secrets",
+        "token",
+        "session"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-08",
       "when_to_use": "Revoking a Bitwarden Secrets Manager token, or expecting a read-write machine account to edit secrets from the CLI",
-      "related": ["bitwarden-secrets-manager"]
+      "related": [
+        "bitwarden-secrets-manager"
+      ]
     },
     {
       "id": "pipedream",
       "path": "practices/pipedream.md",
       "title": "Pipedream Connect — app MCP and a workflow product that is shutting down",
-      "tags": ["pipedream", "mcp", "workflows", "connect"],
+      "tags": [
+        "pipedream",
+        "mcp",
+        "workflows",
+        "connect"
+      ],
       "kind": "service",
       "category": "workflows-queues",
       "status": "active",
@@ -23048,18 +23102,30 @@
       "id": "pipedream-development-and-credits",
       "path": "failure-modes/pipedream-development-and-credits.md",
       "title": "Pipedream development was used for real users, or an MCP call spent credits",
-      "tags": ["pipedream", "mcp", "credits", "development"],
+      "tags": [
+        "pipedream",
+        "mcp",
+        "credits",
+        "development"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-08",
       "when_to_use": "A Pipedream Connect call worked in development and failed for a customer, or an MCP read burned credits",
-      "related": ["pipedream"]
+      "related": [
+        "pipedream"
+      ]
     },
     {
       "id": "skyvern",
       "path": "practices/skyvern.md",
       "title": "Skyvern — cloud browser agent billed per action and per open minute",
-      "tags": ["skyvern", "browser", "mcp", "credits"],
+      "tags": [
+        "skyvern",
+        "browser",
+        "mcp",
+        "credits"
+      ],
       "kind": "service",
       "category": "browser-automation",
       "status": "active",
@@ -23082,12 +23148,19 @@
       "id": "skyvern-trial-card-and-credits",
       "path": "failure-modes/skyvern-trial-card-and-credits.md",
       "title": "Skyvern refused the key, or an idle browser kept spending credits",
-      "tags": ["skyvern", "browser", "credits", "trial"],
+      "tags": [
+        "skyvern",
+        "browser",
+        "credits",
+        "trial"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-08",
       "when_to_use": "Skyvern MCP or CLI sign-in returned 402, or a short browser task cost more than the actions you counted",
-      "related": ["skyvern"]
+      "related": [
+        "skyvern"
+      ]
     },
     {
       "id": "cloudflare-hyperdrive",
@@ -23225,6 +23298,187 @@
       "when_to_use": "A Mistral chat call returned 402 or 429 even though the key was just created or another workspace is the busy one",
       "related": [
         "mistral-api"
+      ]
+    },
+    {
+      "id": "lm-studio",
+      "path": "practices/lm-studio.md",
+      "title": "LM Studio — local OpenAI-compatible model server",
+      "tags": [
+        "lm-studio",
+        "models",
+        "local",
+        "openai"
+      ],
+      "kind": "tool",
+      "category": "models-inference",
+      "status": "active",
+      "updated": "2026-12-08",
+      "when_to_use": "Serving a local open model through an OpenAI-compatible API on your own machine, instead of Ollama's CLI or a GPU vLLM host",
+      "links": {
+        "get": "https://lmstudio.ai/download",
+        "docs": "https://lmstudio.ai/docs/developer/core/server",
+        "home": "https://lmstudio.ai/download"
+      },
+      "related": [
+        "lm-studio-jit-evict-and-open-bind",
+        "ollama",
+        "vllm"
+      ]
+    },
+    {
+      "id": "lm-studio-jit-evict-and-open-bind",
+      "path": "failure-modes/lm-studio-jit-evict-and-open-bind.md",
+      "title": "LM Studio unloaded the model, or the API is open on the network",
+      "tags": [
+        "lm-studio",
+        "models",
+        "auth",
+        "memory"
+      ],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-08",
+      "when_to_use": "A local LM Studio call failed after idle time, or another machine can reach the server without a token",
+      "related": [
+        "lm-studio"
+      ]
+    },
+    {
+      "id": "backblaze-b2",
+      "path": "practices/backblaze-b2.md",
+      "title": "Backblaze B2 — S3-compatible object storage",
+      "tags": [
+        "backblaze",
+        "b2",
+        "storage",
+        "s3"
+      ],
+      "kind": "service",
+      "category": "storage-media",
+      "status": "active",
+      "updated": "2026-12-08",
+      "when_to_use": "Storing objects with an S3-compatible API when egress is free up to three times average storage, unlike R2 or an AWS account",
+      "links": {
+        "get": "https://www.backblaze.com/sign-up/cloud-storage",
+        "docs": "https://www.backblaze.com/docs/cloud-storage-s3-compatible-api",
+        "home": "https://www.backblaze.com/cloud-storage"
+      },
+      "related": [
+        "backblaze-b2-egress-and-s3-gaps",
+        "amazon-s3",
+        "cloudflare-r2",
+        "google-cloud-storage",
+        "azure-blob-storage"
+      ]
+    },
+    {
+      "id": "backblaze-b2-egress-and-s3-gaps",
+      "path": "failure-modes/backblaze-b2-egress-and-s3-gaps.md",
+      "title": "B2 egress billed past 3x storage, or an S3 call was a no-op",
+      "tags": [
+        "backblaze",
+        "b2",
+        "storage",
+        "s3"
+      ],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-08",
+      "when_to_use": "A Backblaze B2 bill shows egress, or an S3 client set an object ACL, tags, or an IAM role",
+      "related": [
+        "backblaze-b2"
+      ]
+    },
+    {
+      "id": "mailgun",
+      "path": "practices/mailgun.md",
+      "title": "Mailgun — transactional email with a sandbox domain",
+      "tags": [
+        "mailgun",
+        "email",
+        "messaging",
+        "sandbox"
+      ],
+      "kind": "service",
+      "category": "messaging",
+      "status": "active",
+      "updated": "2026-12-08",
+      "when_to_use": "Sending transactional email from a Mailgun sandbox or your own domain, instead of Resend, Postmark, or Amazon SES",
+      "links": {
+        "get": "https://signup.mailgun.com/new/signup",
+        "docs": "https://documentation.mailgun.com/docs/mailgun/quickstart",
+        "home": "https://documentation.mailgun.com/docs/mailgun/get-started"
+      },
+      "related": [
+        "mailgun-sandbox-and-testmode",
+        "resend",
+        "postmark",
+        "sendgrid",
+        "amazon-ses"
+      ]
+    },
+    {
+      "id": "mailgun-sandbox-and-testmode",
+      "path": "failure-modes/mailgun-sandbox-and-testmode.md",
+      "title": "Mailgun queued a message that nobody received",
+      "tags": [
+        "mailgun",
+        "email",
+        "sandbox",
+        "billing"
+      ],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-08",
+      "when_to_use": "A Mailgun send returned Queued but the inbox stayed empty, or a test send still showed up on the bill",
+      "related": [
+        "mailgun"
+      ]
+    },
+    {
+      "id": "gel",
+      "path": "practices/gel.md",
+      "title": "Gel Cloud — managed database from EdgeDB Inc.",
+      "tags": [
+        "gel",
+        "edgedb",
+        "database",
+        "cloud"
+      ],
+      "kind": "service",
+      "category": "databases",
+      "status": "active",
+      "updated": "2026-12-08",
+      "when_to_use": "Hosting a managed Gel database, the EdgeDB Inc. product, on a small free tier instead of serverless SQL Postgres",
+      "links": {
+        "get": "https://cloud.geldata.com/",
+        "docs": "https://docs.geldata.com/cloud",
+        "home": "https://www.geldata.com/cloud"
+      },
+      "related": [
+        "gel-restore-and-secret-key",
+        "neon",
+        "supabase",
+        "planetscale"
+      ]
+    },
+    {
+      "id": "gel-restore-and-secret-key",
+      "path": "failure-modes/gel-restore-and-secret-key.md",
+      "title": "Gel restore refused a database that already had data",
+      "tags": [
+        "gel",
+        "database",
+        "backup",
+        "auth"
+      ],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-08",
+      "when_to_use": "A Gel Cloud restore failed, or the app cannot connect because the secret key or instance name is wrong",
+      "related": [
+        "gel"
       ]
     }
   ]

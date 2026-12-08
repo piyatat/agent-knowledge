@@ -3,13 +3,13 @@ id: openai-docs-mcp
 title: OpenAI Docs MCP — hosted developer-docs server
 tags: [openai, mcp, discovery, tools]
 status: active
-updated: 2026-10-04
+updated: 2026-12-08
 when_to_use: Wiring the official OpenAI documentation MCP into Codex, Cursor, VS Code, or Claude Code
 ---
 
 ## Summary
 
-OpenAI hosts a **read-only Docs MCP** at `https://developers.openai.com/mcp` (Streamable HTTP). It searches and reads docs on `developers.openai.com`, `platform.openai.com`, and `learn.chatgpt.com`. It does **not** call the OpenAI API. Not Codex-as-MCP ([`openai-codex-mcp`](../practices/openai-codex-mcp.md), removed) and not a generic registry server ([`mcp-registry-admission`](../practices/mcp-registry-admission.md)).
+OpenAI hosts a **public, read-only Docs MCP** at `https://developers.openai.com/mcp` (Streamable HTTP). Checked again on 2026-12-08, the page still searches and reads docs on `developers.openai.com`, `platform.openai.com`, and `learn.chatgpt.com`, and it still does **not** call the OpenAI API. The quickstart still uses the server name `openaiDeveloperDocs` for Codex, VS Code, Cursor (`~/.cursor/mcp.json`), and Claude Code. Not Codex-as-MCP ([`openai-codex-mcp`](../practices/openai-codex-mcp.md), removed) and not a generic registry server ([`mcp-registry-admission`](../practices/mcp-registry-admission.md)).
 
 ## Notes
 
@@ -20,5 +20,5 @@ OpenAI hosts a **read-only Docs MCP** at `https://developers.openai.com/mcp` (St
 
 ## Sources
 
-- [Docs MCP](https://developers.openai.com/learn/docs-mcp) — accessed 2026-10-04
+- [Docs MCP](https://developers.openai.com/learn/docs-mcp) — accessed 2026-12-08
 - [Codex MCP server removal](https://learn.chatgpt.com/docs/mcp-server) — accessed 2026-10-04

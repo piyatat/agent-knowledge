@@ -9,7 +9,7 @@ when_to_use: Distinguishing Claude Cowork from Claude Code, or configuring Cowor
 
 ## Summary
 
-**Claude Cowork** is Anthropic’s agentic **knowledge-work** surface (research, files, docs, spreadsheets, browser). It shares architecture with Claude Code but is **not** the Code tab ([`claude-code-desktop`](../practices/claude-code-desktop.md)) and not `claude.ai/code` ([`claude-code-on-the-web`](../practices/claude-code-on-the-web.md)). Paid plans only. On Desktop 3P, **Unified Claude** ([`claude-desktop-home`](../practices/claude-desktop-home.md)) merges Chat and Cowork into one home from **2026-11-10** unless you set `desktopHome: off`.
+**Claude Cowork** is Anthropic’s agentic **knowledge-work** surface (research, files, docs, spreadsheets, browser). It shares architecture with Claude Code but is **not** the Code tab ([`claude-code-desktop`](../practices/claude-code-desktop.md)) and not `claude.ai/code` ([`claude-code-on-the-web`](../practices/claude-code-on-the-web.md)). The desktop and mobile apps are installed from the download page. That page's Linux FAQ says Cowork is on Pro, Max, Ultra, Team, and Enterprise, while Chat on Linux is on every plan including Free. On Desktop 3P, **Unified Claude** ([`claude-desktop-home`](../practices/claude-desktop-home.md)) merges Chat and Cowork into one home from **2026-11-10** unless you set `desktopHome: off`.
 
 ## Notes
 
@@ -20,6 +20,7 @@ when_to_use: Distinguishing Claude Cowork from Claude Code, or configuring Cowor
 
 ## Sources
 
+- [Download Claude](https://claude.com/download) — accessed 2026-12-08
 - [Claude Cowork product](https://claude.com/product/cowork) — accessed 2026-09-23
 - [Get started with Claude Cowork](https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork) — accessed 2026-09-23
 - [Claude Code Desktop](https://code.claude.com/docs/en/desktop) — accessed 2026-09-23

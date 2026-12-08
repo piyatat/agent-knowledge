@@ -10,7 +10,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 
 - [mcp-inspector](../practices/mcp-inspector.md) (tool) · Debugging an MCP server from a shell, CI job, or browser, including tool lists and skill checks · updated 2026-11-15
 - [mcp-official-sdks](../practices/mcp-official-sdks.md) (tool) · Implementing an MCP server or client with the official TypeScript or Python SDK instead of FastMCP · updated 2026-11-16
-- [mcp-official-registry](../practices/mcp-official-registry.md) (service) · Publishing or discovering a public MCP server's install metadata · updated 2026-11-14
+- [mcp-official-registry](../practices/mcp-official-registry.md) (service) · Publishing or discovering a public MCP server's install metadata · get: https://registry.modelcontextprotocol.io/ · docs: https://modelcontextprotocol.io/registry/about · updated 2026-11-14
 
 ## Other products
 

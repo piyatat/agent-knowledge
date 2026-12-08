@@ -20,7 +20,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 ## Other products
 
 - [semgrep-guardian](../practices/semgrep-guardian.md) (tool) · Scanning code a coding agent just wrote, or triaging Semgrep findings from the editor over MCP · updated 2026-11-16
-- [snyk-studio](../practices/snyk-studio.md) (tool) · Scanning code and dependencies from Claude, Cursor, Codex, or Copilot with the local Snyk CLI · updated 2026-11-17
+- [snyk-studio](../practices/snyk-studio.md) (tool) · Scanning code and dependencies from Claude, Cursor, Codex, or Copilot with the local Snyk CLI · get: https://app.snyk.io/signup · docs: https://docs.snyk.io/agent-security/agentic-security-with-snyk-studio/getting-started-with-snyk-studio · updated 2026-11-17
 - [claude-code-code-review](../practices/claude-code-code-review.md) (service) · Running /code-review or ultrareview, or enabling Claude GitHub PR review · get: https://claude.com/download · docs: https://code.claude.com/docs/en/code-review · updated 2026-10-23
 - [coderabbit-review](../practices/coderabbit-review.md) (service) · Adding a hosted pull-request reviewer on GitHub, GitLab, Bitbucket, or Azure DevOps · get: https://app.coderabbit.ai/signup · docs: https://docs.coderabbit.ai/platforms/overview · updated 2026-12-06
 - [cursor-bugbot-review](../practices/cursor-bugbot-review.md) (service) · Wiring Cursor’s PR review agent (comments, checks, /review, Autofix) without treating it as a merge gate by default · get: https://docs.grok.com/build/agents-window/bugbot · docs: https://docs.grok.com/build/agents-window/bugbot · updated 2026-12-07
