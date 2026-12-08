@@ -14,7 +14,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 
 ## OpenAI Codex
 
-- [openai-codex-app-server](../practices/openai-codex-app-server.md) (tool) · Embedding Codex (auth, history, approvals, streamed events) in a custom client instead of the Codex SDK or a deprecated MCP server · updated 2026-09-29
+- [openai-codex-app-server](../practices/openai-codex-app-server.md) (tool) · Embedding Codex (auth, history, approvals, streamed events) in a custom client instead of the Codex SDK or a deprecated MCP server · get: https://learn.chatgpt.com/docs/codex/cli · docs: https://learn.chatgpt.com/docs/app-server · updated 2026-12-08
 - [openai-codex-sdk](../practices/openai-codex-sdk.md) (tool) · Driving Codex CLI/app-server from TypeScript or Python instead of openai-agents or a raw Responses loop · get: https://learn.chatgpt.com/docs/codex-sdk · docs: https://learn.chatgpt.com/docs/codex-sdk · updated 2026-12-05
 
 ## Other products

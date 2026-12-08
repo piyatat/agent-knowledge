@@ -27,3 +27,4 @@ when_to_use: Using Copilot Agent/Plan/Ask in Visual Studio (2022 17.14+ or 2026)
 - [Get started with GitHub Copilot (Visual Studio)](https://learn.microsoft.com/en-us/visualstudio/ide/visual-studio-github-copilot-get-started) — accessed 2026-09-29
 - [Visual Studio 2026 release notes](https://learn.microsoft.com/en-us/visualstudio/releases/2026/release-notes) — accessed 2026-09-29
 - [Copilot feature matrix](https://docs.github.com/en/copilot/reference/copilot-feature-matrix) — accessed 2026-09-29
+- [Installing the Copilot extension](https://docs.github.com/en/copilot/how-tos/set-up/install-copilot-extension) — accessed 2026-12-08

@@ -14,6 +14,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 - [stagehand](../practices/stagehand.md) (tool) · Driving a browser from agent code with act, extract, and observe, locally or on Browserbase · updated 2026-11-16
 - [browserbase](../practices/browserbase.md) (service) · Giving an agent a hosted browser, or using Search and Fetch before opening a full session · get: https://www.browserbase.com/sign-up · docs: https://docs.browserbase.com/introduction/what-is-browserbase · updated 2026-11-16
 - [browserless](../practices/browserless.md) (service) · Connecting Puppeteer or Playwright to Browserless, where free sessions last two minutes and a spent unit balance pauses requests · get: https://www.browserless.io/signup/email/?plan=free · docs: https://docs.browserless.io/ · pitfalls: [browserless-session-and-units](../failure-modes/browserless-session-and-units.md) · updated 2026-12-07
+- [skyvern](../practices/skyvern.md) (service) · Describing a website task for Skyvern's cloud browser, where a trial needs a card and each action and open browser spends credits · get: https://app.skyvern.com/sign-up · docs: https://www.skyvern.com/docs/cloud/account · pitfalls: [skyvern-trial-card-and-credits](../failure-modes/skyvern-trial-card-and-credits.md) · updated 2026-12-08
 
 ## Related practices
 

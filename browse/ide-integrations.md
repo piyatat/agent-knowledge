@@ -20,9 +20,9 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 
 - [github-copilot-jetbrains](../practices/github-copilot-jetbrains.md) (tool) · Choosing Copilot’s JetBrains plugin, AI Assistant ACP agent, Copilot CLI in the IDE terminal, or JetBrains Air · updated 2026-11-03
 - [github-copilot-jetbrains-air](../practices/github-copilot-jetbrains-air.md) (tool) · Delegating Copilot tasks from JetBrains Air (IDE or Air Teams cloud) instead of the Copilot plugin, AI Assistant, or GitHub-hosted cloud sandbox · updated 2026-11-03
-- [github-copilot-visual-studio](../practices/github-copilot-visual-studio.md) (tool) · Using Copilot Agent/Plan/Ask in Visual Studio (2022 17.14+ or 2026), or contrasting it with VS Code Agent Host · updated 2026-10-23
+- [github-copilot-visual-studio](../practices/github-copilot-visual-studio.md) (tool) · Using Copilot Agent/Plan/Ask in Visual Studio (2022 17.14+ or 2026), or contrasting it with VS Code Agent Host · get: https://docs.github.com/en/copilot/how-tos/set-up/install-copilot-extension · docs: https://learn.microsoft.com/en-us/visualstudio/ide/copilot-agent-mode · updated 2026-10-23
 - [github-copilot-xcode-coding-assistant](../practices/github-copilot-xcode-coding-assistant.md) (tool) · Enabling GitHub Copilot in Xcode Settings → Intelligence, or choosing native coding assistant vs the Copilot for Xcode extension · updated 2026-11-04
-- [github-copilot-xcode-eclipse](../practices/github-copilot-xcode-eclipse.md) (tool) · Enabling Copilot agent/chat/MCP in Xcode or Eclipse, or checking which features those IDEs still lack vs VS Code · get: https://docs.github.com/en/copilot/how-tos/set-up/install-copilot-extension · docs: https://docs.github.com/en/copilot/reference/copilot-feature-matrix · updated 2026-09-29
+- [github-copilot-xcode-eclipse](../practices/github-copilot-xcode-eclipse.md) (tool) · Enabling Copilot agent/chat/MCP in Xcode or Eclipse, or checking which features those IDEs still lack vs VS Code · get: https://docs.github.com/en/copilot/how-tos/set-up/install-copilot-extension · docs: https://docs.github.com/en/copilot/reference/copilot-feature-matrix · updated 2026-12-08
 
 ## Other products
 

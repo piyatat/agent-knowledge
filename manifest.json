@@ -3851,8 +3851,13 @@
         "transport"
       ],
       "status": "active",
-      "updated": "2026-09-29",
+      "updated": "2026-12-08",
       "when_to_use": "Embedding Codex (auth, history, approvals, streamed events) in a custom client instead of the Codex SDK or a deprecated MCP server",
+      "links": {
+        "get": "https://learn.chatgpt.com/docs/codex/cli",
+        "docs": "https://learn.chatgpt.com/docs/app-server",
+        "home": "https://learn.chatgpt.com/docs/app-server"
+      },
       "related": [
         "openai-codex-sdk",
         "openai-agents-sdk",
@@ -4068,6 +4073,10 @@
       "status": "active",
       "updated": "2026-10-31",
       "when_to_use": "Authoring .claude/agents markdown, setting subagent effort, or choosing isolation: worktree",
+      "links": {
+        "get": "https://claude.com/download",
+        "docs": "https://code.claude.com/docs/en/sub-agents"
+      },
       "related": [
         "cursor-custom-subagents",
         "claude-code-worktrees",
@@ -4206,8 +4215,13 @@
         "orchestration"
       ],
       "status": "active",
-      "updated": "2026-09-30",
+      "updated": "2026-12-08",
       "when_to_use": "Creating a reusable Codex Cloud environment, sharing it in a workspace, or contrasting it with local CLI sandbox",
+      "links": {
+        "get": "https://chatgpt.com/",
+        "docs": "https://learn.chatgpt.com/docs/environments/cloud-environments",
+        "home": "https://learn.chatgpt.com/docs/environments/cloud-environments"
+      },
       "related": [
         "openai-codex-sdk",
         "openai-sandbox-agents",
@@ -5598,7 +5612,7 @@
     {
       "id": "claude-code-slack",
       "path": "practices/claude-code-slack.md",
-      "title": "Claude Code in Slack — @Claude web sessions vs Claude Tag",
+      "title": "Claude Code in Slack — retired; Claude Tag is the replacement",
       "kind": "service",
       "category": "cloud-coding-agents",
       "product": "Claude Code",
@@ -5608,9 +5622,9 @@
         "orchestration",
         "ux"
       ],
-      "status": "active",
-      "updated": "2026-10-14",
-      "when_to_use": "Setting up @Claude in Slack, or choosing the earlier per-user Slack app vs Claude Tag",
+      "status": "deprecated",
+      "updated": "2026-12-08",
+      "when_to_use": "Seeing that the earlier Claude Code Slack app is retired, and using Claude Tag for Team or Enterprise Slack work",
       "related": [
         "claude-code-on-the-web",
         "claude-code-channels",
@@ -5887,6 +5901,10 @@
       "status": "active",
       "updated": "2026-10-23",
       "when_to_use": "Running /code-review or ultrareview, or enabling Claude GitHub PR review",
+      "links": {
+        "get": "https://claude.com/download",
+        "docs": "https://code.claude.com/docs/en/code-review"
+      },
       "related": [
         "cursor-bugbot-review",
         "github-copilot-code-review",
@@ -8625,7 +8643,7 @@
         "interoperability"
       ],
       "status": "active",
-      "updated": "2026-09-29",
+      "updated": "2026-12-08",
       "when_to_use": "Enabling Copilot agent/chat/MCP in Xcode or Eclipse, or checking which features those IDEs still lack vs VS Code",
       "related": [
         "github-copilot-ide-agent",
@@ -8657,6 +8675,11 @@
       "status": "active",
       "updated": "2026-10-23",
       "when_to_use": "Using Copilot Agent/Plan/Ask in Visual Studio (2022 17.14+ or 2026), or contrasting it with VS Code Agent Host",
+      "links": {
+        "get": "https://docs.github.com/en/copilot/how-tos/set-up/install-copilot-extension",
+        "docs": "https://learn.microsoft.com/en-us/visualstudio/ide/copilot-agent-mode",
+        "home": "https://learn.microsoft.com/en-us/visualstudio/ide/visual-studio-github-copilot-get-started"
+      },
       "related": [
         "github-copilot-ide-agent",
         "github-copilot-custom-agents",
@@ -8915,6 +8938,10 @@
       "status": "active",
       "updated": "2026-10-02",
       "when_to_use": "Using /fleet or --fleet on Copilot CLI, or choosing it versus a dynamic workflow",
+      "links": {
+        "get": "https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/install-copilot-cli",
+        "docs": "https://docs.github.com/en/copilot/concepts/agents/copilot-cli/fleet"
+      },
       "related": [
         "github-copilot-dynamic-workflows",
         "github-copilot-custom-agents",
@@ -11130,6 +11157,10 @@
       "status": "active",
       "updated": "2026-11-06",
       "when_to_use": "Installing Nous Hermes Agent, attaching MCP/skills, or contrasting its single-gateway sessions with Cursor/Claude/Codex",
+      "links": {
+        "get": "https://hermes-agent.nousresearch.com/docs/getting-started/installation",
+        "docs": "https://hermes-agent.nousresearch.com/docs/user-guide/features/overview"
+      },
       "related": [
         "goose-aaif-agent",
         "crush-agent",
@@ -22924,6 +22955,107 @@
       "related": [
         "spicedb"
       ]
+    },
+    {
+      "id": "bitwarden-secrets-manager",
+      "path": "practices/bitwarden-secrets-manager.md",
+      "title": "Bitwarden Secrets Manager — machine accounts and access tokens",
+      "tags": ["bitwarden", "secrets", "ci", "machine-account"],
+      "kind": "service",
+      "category": "secrets-security",
+      "status": "active",
+      "updated": "2026-12-08",
+      "when_to_use": "Letting a job read Bitwarden Secrets Manager with a machine-account token, instead of a person's vault login or a 1Password service account",
+      "links": {
+        "get": "https://bitwarden.com/go/start-secrets-free/",
+        "docs": "https://bitwarden.com/help/access-tokens/",
+        "home": "https://bitwarden.com/help/secrets-manager-plans/"
+      },
+      "related": [
+        "bitwarden-access-token-session",
+        "onepassword",
+        "infisical",
+        "doppler",
+        "hashicorp-vault"
+      ]
+    },
+    {
+      "id": "bitwarden-access-token-session",
+      "path": "failure-modes/bitwarden-access-token-session.md",
+      "title": "A Bitwarden access token was revoked, but the job can still read secrets",
+      "tags": ["bitwarden", "secrets", "token", "session"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-08",
+      "when_to_use": "Revoking a Bitwarden Secrets Manager token, or expecting a read-write machine account to edit secrets from the CLI",
+      "related": ["bitwarden-secrets-manager"]
+    },
+    {
+      "id": "pipedream",
+      "path": "practices/pipedream.md",
+      "title": "Pipedream Connect — app MCP and a workflow product that is shutting down",
+      "tags": ["pipedream", "mcp", "workflows", "connect"],
+      "kind": "service",
+      "category": "workflows-queues",
+      "status": "active",
+      "updated": "2026-12-08",
+      "when_to_use": "Calling Pipedream Connect or its MCP for an app account, where development caps users and Workflows shut down on 31 March 2027",
+      "links": {
+        "get": "https://connect.pipedream.com/",
+        "docs": "https://pipedream.com/docs/connect/mcp",
+        "home": "https://pipedream.com/docs/pricing"
+      },
+      "related": [
+        "pipedream-development-and-credits",
+        "n8n",
+        "composio",
+        "inngest"
+      ]
+    },
+    {
+      "id": "pipedream-development-and-credits",
+      "path": "failure-modes/pipedream-development-and-credits.md",
+      "title": "Pipedream development was used for real users, or an MCP call spent credits",
+      "tags": ["pipedream", "mcp", "credits", "development"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-08",
+      "when_to_use": "A Pipedream Connect call worked in development and failed for a customer, or an MCP read burned credits",
+      "related": ["pipedream"]
+    },
+    {
+      "id": "skyvern",
+      "path": "practices/skyvern.md",
+      "title": "Skyvern — cloud browser agent billed per action and per open minute",
+      "tags": ["skyvern", "browser", "mcp", "credits"],
+      "kind": "service",
+      "category": "browser-automation",
+      "status": "active",
+      "updated": "2026-12-08",
+      "when_to_use": "Describing a website task for Skyvern's cloud browser, where a trial needs a card and each action and open browser spends credits",
+      "links": {
+        "get": "https://app.skyvern.com/sign-up",
+        "docs": "https://www.skyvern.com/docs/cloud/account",
+        "home": "https://www.skyvern.com/docs"
+      },
+      "related": [
+        "skyvern-trial-card-and-credits",
+        "browserless",
+        "browserbase",
+        "browser-use",
+        "stagehand"
+      ]
+    },
+    {
+      "id": "skyvern-trial-card-and-credits",
+      "path": "failure-modes/skyvern-trial-card-and-credits.md",
+      "title": "Skyvern refused the key, or an idle browser kept spending credits",
+      "tags": ["skyvern", "browser", "credits", "trial"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-08",
+      "when_to_use": "Skyvern MCP or CLI sign-in returned 402, or a short browser task cost more than the actions you counted",
+      "related": ["skyvern"]
     }
   ]
 }

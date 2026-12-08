@@ -21,6 +21,7 @@ Claude Code has **three** review surfaces: local **`/code-review`** (background 
 ## Sources
 
 - [Code Review](https://code.claude.com/docs/en/code-review) — accessed 2026-10-22
+- [Download Claude](https://claude.com/download) — accessed 2026-12-08
 - [Read and request reviews on a pull request](https://code.claude.com/docs/en/code-review-pull-requests) — accessed 2026-10-22
 - [Find bugs with ultrareview](https://code.claude.com/docs/en/ultrareview) — accessed 2026-10-23
 - [Claude Code on the web](https://code.claude.com/docs/en/claude-code-on-the-web) — accessed 2026-09-12

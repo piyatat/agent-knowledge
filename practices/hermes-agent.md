@@ -24,3 +24,4 @@ when_to_use: Installing Nous Hermes Agent, attaching MCP/skills, or contrasting 
 - [Features overview](https://hermes-agent.nousresearch.com/docs/user-guide/features/overview) — accessed 2026-11-06
 - [MCP](https://hermes-agent.nousresearch.com/docs/user-guide/features/mcp) — accessed 2026-11-06
 - [CLI interface](https://hermes-agent.nousresearch.com/docs/user-guide/cli) — accessed 2026-11-06
+- [Install Hermes Agent](https://hermes-agent.nousresearch.com/docs/getting-started/installation) — accessed 2026-12-08

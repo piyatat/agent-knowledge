@@ -21,5 +21,6 @@ when_to_use: Using /fleet or --fleet on Copilot CLI, or choosing it versus a dyn
 ## Sources
 
 - [Running tasks in parallel with the /fleet command](https://docs.github.com/en/copilot/concepts/agents/copilot-cli/fleet) — accessed 2026-10-02
+- [Installing GitHub Copilot CLI](https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/install-copilot-cli) — accessed 2026-12-08
 - [Fleet mode (Copilot SDK)](https://docs.github.com/en/copilot/how-tos/copilot-sdk/features/fleet-mode) — accessed 2026-10-02
 - [Dynamic workflows in Copilot CLI and the Copilot app](https://github.blog/changelog/2026-10-01-dynamic-workflows-in-copilot-cli-and-the-copilot-app/) — accessed 2026-10-02

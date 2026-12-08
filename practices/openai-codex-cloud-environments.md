@@ -3,7 +3,7 @@ id: openai-codex-cloud-environments
 title: Codex Cloud environments — publish, secrets, and VPN
 tags: [openai, sandbox, ops, orchestration]
 status: active
-updated: 2026-09-30
+updated: 2026-12-08
 when_to_use: Creating a reusable Codex Cloud environment, sharing it in a workspace, or contrasting it with local CLI sandbox
 ---
 
@@ -13,14 +13,13 @@ A Codex **Cloud environment** is the **published filesystem recipe** for ChatGPT
 
 ## Notes
 
-- Create on web or desktop: Work in → Cloud → Create environment (or Settings → Codex Cloud → Environments). Codex inspects selected **GitHub** repos, installs deps, and tests with you. **Save** writes config; **Publish** freezes the prepared disk for new tasks. **Republish** after Edit; old tasks keep their state. Sharing (**Who can use**) is the setup, not someone else’s task files. Skills in the **repo** travel; personal local skills do not.
-- Install script vs **Start skill**: recorded from the setup conversation — you do not have to hand-write them. Background **repository refresh** updates the tree while keeping dependency caches (does not rerun install/start). Default VM: Plus 2 vCPU / 8 GiB / 8 GiB disk; Pro/Business/Enterprise/Edu 4 / 16 / 32. Saved VM state recoverable **~7 days** after last turn. Computer/browser use, GitLab, and GHES are **not** supported yet.
-- Secrets: **environment variables** (process-visible) vs **network secrets** (HTTPS:443 proxy substitution; programs see a placeholder). Saving a network secret also allowlists its domains. **Personal vault** holds per-user values for shared environments (optional keys; environment-specific overrides the “all environments” default). Agent-visible env can leak in transcripts — prefer network secrets for registry tokens.
-- Network: Agent Security (Enterprise) stacks with the environment’s allowlist. Package-managers preset lists npm/PyPI/crates/Go/Maven/etc. **Tailscale** VPN (Reusable + Ephemeral auth keys); IPv4 only, no private DNS, no native DB/SSH. **OIDC** (Enterprise, request access) attaches a workload identity; personal cloud IAM does not transfer.
-- Start tasks from the same published environment on web/mobile/desktop; Slack/Teams `@ChatGPT` can pick a shared environment when Cloud delegation is on. Contrast Agents API hosted sandboxes ([`openai-agents-api`](../practices/openai-agents-api.md)).
+- Create on web or desktop: Work in → Cloud → Create environment (or Settings → Codex Cloud → Environments). Sign in with a ChatGPT account (`links.get`). Codex inspects the selected repositories, installs dependencies, and tests with you. **Save** writes config; **Publish** freezes the prepared filesystem for new tasks. **Republish** after edits; an existing task keeps its files. Sharing is who can use the setup, not someone else’s task files. A desktop project’s automatic setup uses GitHub.com repositories only. GitLab.com is available when it shows in the repository picker, on a reusable environment. **GitHub Enterprise Server is not supported.** Skills in the **repo** travel; personal local skills do not.
+- Install script vs **Start skill**: recorded from the setup conversation. You do not have to hand-write them. Browser Use and Computer Use, when the task has them, drive the cloud computer without a Playwright install. They are not offered on every task. Playwright is a separate choice and has to be installed in the environment. Default VM: Plus and Edu Plus are 2 vCPU / 8 GiB / 8 GiB disk. Pro, Business, Enterprise, Edu, and Edu Pro are 4 / 16 GiB / 32 GiB. Enterprise can request larger VMs from the OpenAI account team. Saved VM state is recoverable for up to **7 days** after the last turn or resume.
+- Secrets: **environment variables** (the process can read them) vs **network secrets** (HTTPS on port 443; programs see a placeholder and the proxy substitutes). Saving an environment-owned network secret also allowlists its domains. Personal values do not. **Personal vault** holds per-user values; a value for one environment beats the default for all environments. Agent-visible env can leak in transcripts. Prefer network secrets for registry tokens.
+- Network: Agent Security in Enterprise workspaces stacks with the environment allowlist. **Tailscale** is the supported VPN (Reusable and Ephemeral auth keys). Private IPv4 routes, split DNS, and MagicDNS work. Databases and SSH go through the environment HTTP CONNECT proxy at `proxy:8088`; those tunnels do not inject network secrets or intercept TLS. **OIDC** is attached under Advanced on the saved environment. The identity’s permissions apply; personal cloud IAM does not transfer. The compatibility table supports AWS CLI, S3, ECR, EKS, and Bedrock Nova Micro, and not RDS IAM database login. Google Cloud `gcloud`, Artifact Registry, and GKE are supported; Cloud SQL IAM login is not. Azure CLI is supported; Blob Storage and Container Registry are not yet.
+- Start tasks from the same published environment on web, mobile, or desktop. In an Enterprise workspace with Cloud delegation, Slack or Teams `@ChatGPT` can pick a shared environment. Contrast Agents API hosted sandboxes ([`openai-agents-api`](../practices/openai-agents-api.md)).
 
 ## Sources
 
-- [Cloud environments](https://learn.chatgpt.com/docs/environments/cloud-environments) — accessed 2026-09-30
-- [openai/codex-universal](https://github.com/openai/codex-universal) — accessed 2026-09-04
-- [AGENTS.md](https://agents.md/) — accessed 2026-09-04
+- [Cloud environments](https://learn.chatgpt.com/docs/environments/cloud-environments) — accessed 2026-12-08
+- [ChatGPT](https://chatgpt.com/) — accessed 2026-12-08

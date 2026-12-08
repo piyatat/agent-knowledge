@@ -12,7 +12,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 - [claude-code-on-the-web](../practices/claude-code-on-the-web.md) (service) · Starting or teleporting a claude.ai/code cloud session, or contrasting it with Remote Control · updated 2026-11-04
 - [claude-code-routines](../practices/claude-code-routines.md) (service) · Creating a /schedule cloud routine, or choosing routines vs Desktop scheduled tasks vs /loop · get: https://code.claude.com/docs/en/setup · docs: https://code.claude.com/docs/en/routines · updated 2026-11-21
 - [claude-code-self-hosted](../practices/claude-code-self-hosted.md) (service) · Running Claude Code cloud sessions on your hosts instead of Anthropic-managed environments · pitfalls: [claude-managed-agents-self-hosted-gaps](../failure-modes/claude-managed-agents-self-hosted-gaps.md) · updated 2026-10-26
-- [claude-code-slack](../practices/claude-code-slack.md) (service) · Setting up @Claude in Slack, or choosing the earlier per-user Slack app vs Claude Tag · updated 2026-10-14
+- [claude-code-slack](../practices/claude-code-slack.md) (service, deprecated) · Seeing that the earlier Claude Code Slack app is retired, and using Claude Tag for Team or Enterprise Slack work · updated 2026-12-08
 
 ## Cursor
 
@@ -47,7 +47,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 ## OpenAI Codex
 
 - [openai-codex-github-action](../practices/openai-codex-github-action.md) (tool) · Running Codex via codex exec in GitHub Actions instead of Claude Code or Cursor CLI · get: https://learn.chatgpt.com/docs/github-action · docs: https://learn.chatgpt.com/docs/github-action · updated 2026-12-06
-- [openai-codex-cloud-environments](../practices/openai-codex-cloud-environments.md) (service) · Creating a reusable Codex Cloud environment, sharing it in a workspace, or contrasting it with local CLI sandbox · updated 2026-09-30
+- [openai-codex-cloud-environments](../practices/openai-codex-cloud-environments.md) (service) · Creating a reusable Codex Cloud environment, sharing it in a workspace, or contrasting it with local CLI sandbox · get: https://chatgpt.com/ · docs: https://learn.chatgpt.com/docs/environments/cloud-environments · updated 2026-12-08
 - [openai-codex-gitlab](../practices/openai-codex-gitlab.md) (service) · Connecting GitLab.com or self-managed GitLab to Codex cloud, or requesting @codex review on a merge request · get: https://learn.chatgpt.com/docs/third-party/gitlab · docs: https://learn.chatgpt.com/docs/third-party/gitlab · updated 2026-12-06
 - [openai-codex-slack](../practices/openai-codex-slack.md) (service) · Starting repository work from Slack with @ChatGPT, or assigning a Linear issue to Codex cloud · get: https://learn.chatgpt.com/docs/third-party/slack · docs: https://learn.chatgpt.com/docs/enterprise/chatgpt-slack-and-teams · updated 2026-12-06
 

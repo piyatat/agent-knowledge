@@ -4590,3 +4590,34 @@ Sources consulted for initial seed (2026-08-06). Notes in this repo are summarie
 | Adding episodes (Graphiti) | https://help.getzep.com/graphiti/core-concepts/adding-episodes |
 | Installing SpiceDB with Docker | https://authzed.com/docs/spicedb/getting-started/install/docker |
 | SpiceDB consistency | https://authzed.com/docs/spicedb/concepts/consistency |
+
+## Daily ingest 2026-12-08 (Codex app server, Cloud environments, Xcode, Bitwarden, Pipedream, Skyvern)
+
+| Topic | URL |
+| --- | --- |
+| Codex App Server | https://learn.chatgpt.com/docs/app-server |
+| Codex CLI | https://learn.chatgpt.com/docs/codex/cli |
+| Codex cloud environments | https://learn.chatgpt.com/docs/environments/cloud-environments |
+| ChatGPT | https://chatgpt.com/ |
+| Copilot feature matrix | https://docs.github.com/en/copilot/reference/copilot-feature-matrix |
+| Install the Copilot extension | https://docs.github.com/en/copilot/how-tos/set-up/install-copilot-extension |
+| Install Copilot CLI | https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/install-copilot-cli |
+| Download Claude | https://claude.com/download |
+| Claude Code in Slack | https://code.claude.com/docs/en/slack |
+| Work with Claude Tag | https://claude.com/docs/claude-tag/overview |
+| Install Hermes Agent | https://hermes-agent.nousresearch.com/docs/getting-started/installation |
+| Bitwarden Secrets Manager sign-up | https://bitwarden.com/go/start-secrets-free/ |
+| Secrets Manager plans | https://bitwarden.com/help/secrets-manager-plans/ |
+| Secrets Manager FAQs | https://bitwarden.com/help/secrets-manager-faqs/ |
+| Bitwarden machine accounts | https://bitwarden.com/help/machine-accounts/ |
+| Bitwarden access tokens | https://bitwarden.com/help/access-tokens/ |
+| Secrets Manager CLI | https://bitwarden.com/help/secrets-manager-cli/ |
+| Pipedream Connect app | https://connect.pipedream.com/ |
+| Pipedream MCP servers | https://pipedream.com/docs/connect/mcp |
+| Pipedream plans and pricing | https://pipedream.com/docs/pricing |
+| Pipedream environments | https://pipedream.com/docs/connect/managed-auth/environments |
+| Skyvern sign-up | https://app.skyvern.com/sign-up |
+| Skyvern documentation | https://www.skyvern.com/docs |
+| Skyvern account and billing | https://www.skyvern.com/docs/cloud/account |
+| Skyvern MCP | https://www.skyvern.com/docs/developers/getting-started/mcp |
+| Skyvern browsers | https://www.skyvern.com/docs/browsers |

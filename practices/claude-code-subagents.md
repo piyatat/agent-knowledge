@@ -23,6 +23,7 @@ Claude Code **subagents** run in their own context window and return a summary t
 ## Sources
 
 - [Claude Code changelog](https://code.claude.com/docs/en/changelog) — accessed 2026-10-31
+- [Download Claude](https://claude.com/download) — accessed 2026-12-08
 - [Create custom subagents](https://code.claude.com/docs/en/sub-agents) — accessed 2026-10-31
 - [Model configuration](https://code.claude.com/docs/en/model-config) — accessed 2026-10-31
 - [CHANGELOG.md](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md) — accessed 2026-10-31
