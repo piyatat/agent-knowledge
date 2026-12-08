@@ -3,7 +3,7 @@ id: amp-agent
 title: Amp — threads, orbs, MCP, AGENTS.md
 tags: [amp, mcp, agents-md, orchestration]
 status: active
-updated: 2026-11-12
+updated: 2026-12-08
 when_to_use: Using Sourcegraph Amp (web, macOS/iOS, CLI), configuring MCP / AGENTS.md / orbs / GitLab, or picking a model after the Dial retired
 ---
 
@@ -13,6 +13,7 @@ when_to_use: Using Sourcegraph Amp (web, macOS/iOS, CLI), configuring MCP / AGEN
 
 ## Notes
 
+- Download: the app page is `links.get`. The Mac build listed there requires Apple silicon and macOS 26 or later. iPhone and iPad builds are a TestFlight beta. Android requires Android 13 or later. Windows and Linux desktop builds are on the same page.
 - Surfaces share one thread store. Web starts an orb with no install. CLI runs on your machine or in a script. **Puck** launches/coordinates agents. Local `amp.mcpServers` on your laptop are **not** in an orb — commit skill `mcp.json`, commit `.amp/settings.json`, or use **remote MCP definitions** stored by ampcode.com (`amp mcp remote --personal|--workspace|--project`).
 - Local MCP: `amp mcp add` or `amp.mcpServers` (`command`/`args` or `url`/`headers`, `${VAR}`). Precedence: CLI `--mcp-config` > workspace `.amp/settings.json` > `~/.config/amp/settings.json` > skills. **Workspace MCP needs `amp mcp approve`**. Prefer bundling MCP inside skills so tools stay hidden until load ([`mcp-progressive-disclosure`](../practices/mcp-progressive-disclosure.md)). Remote definitions can use OAuth, bearer files (never argv secrets), or staff-gated **Workload Identity** (5-minute RS256 JWT; verify iss/aud/exp; identity is the **thread owner**).
 - Remote tools with `outputSchema` are called via `code_exec`; mismatched `structuredContent` throws ([`mcp-output-schema`](../practices/mcp-output-schema.md)). `AGENTS.md` in cwd/parents (to `$HOME`) always loads; subtree files load when that tree is read. Fallback `AGENT.md` / `CLAUDE.md`. Personal `~/.config/amp/AGENTS.md`; workspace Global AGENTS.md is prepended and does **not** apply to subagents/Puck. `@file` mentions and `globs` frontmatter scope extra docs.
@@ -32,4 +33,5 @@ when_to_use: Using Sourcegraph Amp (web, macOS/iOS, CLI), configuring MCP / AGEN
 - [Projects](https://ampcode.com/docs/projects) — accessed 2026-11-08
 - [Bye Bye, Dial](https://ampcode.com/news/bye-bye-dial) — accessed 2026-11-12
 - [Boxes](https://ampcode.com/docs/boxes) — accessed 2026-11-12
+- [Download Amp](https://ampcode.com/app) — accessed 2026-12-08
 

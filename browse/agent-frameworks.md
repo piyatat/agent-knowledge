@@ -34,7 +34,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 - [openai-agents-sdk](../practices/openai-agents-sdk.md) (tool) · Choosing openai-agents (Python/JS) instead of owning the Responses API loop yourself · get: https://openai.github.io/openai-agents-python/ · docs: https://openai.github.io/openai-agents-python/ · updated 2026-12-05
 - [pydantic-ai](../practices/pydantic-ai.md) (tool) · Building a typed Python agent with Pydantic AI, including MCP tools and approval gates · get: https://pydantic.dev/docs/ai/overview/install/ · docs: https://pydantic.dev/docs/ai/overview/ · updated 2026-11-24
 - [smolagents](../practices/smolagents.md) (tool) · Running a small Python agent that acts by writing code, or sandboxing that code off the host · updated 2026-11-15
-- [strands-agents](../practices/strands-agents.md) (tool) · Building a Python or TypeScript agent loop with Strands instead of Google ADK or a hand-rolled Bedrock loop · updated 2026-11-15
+- [strands-agents](../practices/strands-agents.md) (tool) · Building a Python or TypeScript agent loop with Strands instead of Google ADK or a hand-rolled Bedrock loop · get: https://strandsagents.com/docs/user-guide/sdk/quickstart/python/ · docs: https://strandsagents.com/docs/user-guide/sdk/quickstart/overview/ · updated 2026-12-08
 - [vercel-ai-sdk](../practices/vercel-ai-sdk.md) (tool) · Building a TypeScript tool-calling agent with the Vercel AI SDK instead of Mastra or LangGraph · pitfalls: [vercel-ai-gateway-credits](../failure-modes/vercel-ai-gateway-credits.md) · updated 2026-11-16
 
 ## Related practices

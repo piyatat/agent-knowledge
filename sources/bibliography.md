@@ -4562,3 +4562,31 @@ Sources consulted for initial seed (2026-08-06). Notes in this repo are summarie
 | Download Claude | https://claude.com/download |
 
 
+
+## Daily ingest 2026-12-08 (Replit, Kilo, Codex IDE, Gemini platform, Graphiti, SpiceDB)
+
+| Topic | URL |
+| --- | --- |
+| replit.md | https://docs.replit.com/features/project-setup/replit-dot-md |
+| Replit Agent Skills | https://docs.replit.com/features/agent/skills |
+| Connect via MCP (Replit) | https://docs.replit.com/build/connect-via-mcp |
+| Install Kilo Code | https://kilo.ai/docs/getting-started/installing |
+| Kilo Code CLI | https://kilo.ai/docs/code-with-ai/platforms/cli |
+| Kilo skills | https://kilo.ai/docs/customize/skills |
+| The Great Roo Migration | https://kilo.ai/roo-migration |
+| Codex IDE extension | https://learn.chatgpt.com/docs/codex/ide |
+| Developer settings (IDE) | https://learn.chatgpt.com/docs/developer-settings?surface=ide |
+| Choose and use an agent harness | https://code.visualstudio.com/docs/agents/run/agent-harnesses |
+| Download Devin Desktop | https://devin.ai/download |
+| Download Amp | https://ampcode.com/app |
+| Install Droid | https://docs.factory.com/welcome |
+| Composio sign-in | https://dashboard.composio.dev/login |
+| Strands Python quickstart | https://strandsagents.com/docs/user-guide/sdk/quickstart/python/ |
+| Gemini API versus the Gemini platform | https://docs.cloud.google.com/gemini/platform/models/migrate/migrate-google-ai |
+| Express mode overview | https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/start/express-mode/overview |
+| Express mode console | https://console.cloud.google.com/expressmode |
+| Agent Platform locations | https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations |
+| Graphiti quick start | https://help.getzep.com/graphiti/getting-started/quick-start |
+| Adding episodes (Graphiti) | https://help.getzep.com/graphiti/core-concepts/adding-episodes |
+| Installing SpiceDB with Docker | https://authzed.com/docs/spicedb/getting-started/install/docker |
+| SpiceDB consistency | https://authzed.com/docs/spicedb/concepts/consistency |

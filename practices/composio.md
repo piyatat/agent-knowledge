@@ -4,7 +4,7 @@ title: Composio — hosted app tools for agents
 kind: service
 tags: [composio, mcp, auth, tools]
 status: active
-updated: 2026-11-26
+updated: 2026-12-08
 when_to_use: Giving an agent authenticated GitHub, Gmail, Slack, or other app tools without writing each OAuth flow
 ---
 
@@ -14,7 +14,7 @@ when_to_use: Giving an agent authenticated GitHub, Gmail, Slack, or other app to
 
 ## Notes
 
-- **Access.** `pip`/`npm` packages `composio` and `@composio/core`. Create a session with `composio.create(user_id)` (TypeScript) or `composio.sessions.create(user_id=...)` (Python). REST is **v3.1** at `https://backend.composio.dev/api/v3.1`. v3 stays supported with pinned toolkit versions; on v3.1, omitting the version on the tool execute/list endpoints selects **latest**.
+- **Access.** A human account starts at the dashboard sign-in page (`links.get`), which also offers sign-up. SDK packages are `composio` (Python) and `@composio/core` (npm). Create a session with `composio.create(user_id)` (TypeScript) or `composio.sessions.create(user_id=...)` (Python). REST is **v3.1** at `https://backend.composio.dev/api/v3.1`. v3 stays supported with pinned toolkit versions; on v3.1, omitting the version on the tool execute/list endpoints selects **latest**.
 - **Auth.** Send a project API key as `x-api-key` (`COMPOSIO_API_KEY`, or the key stored by `composio login`). A scoped project key needs **Session management** to create sessions and **Session tool execution** to run tools or use session MCP. Default auth is Composio-managed OAuth; pass `auth_configs` to use your own OAuth app. Connected-account reads redact credentials — this is not a token-export API. Provider packages follow the **framework** (`composio_openai_agents` / `@composio/openai-agents` for the OpenAI Agents SDK; `composio_openai` is Chat Completions).
 - **MCP.** Pass `mcp: true` / `mcp=True` and give the client `session.mcp.url` plus `session.mcp.headers`. Those headers are the credential that created the session: a project key stays in one project; a user-only key is sent as `x-user-api-key` and can reach every project that user can access. Prefer a project key. The SDK refuses to attach the key when the MCP URL’s origin differs from the API base (`@composio/core` ≥ **0.19.1**, `composio` ≥ **0.22.1**). The direct-tools preset plus `mcp: true` exposes only the tool slugs you list.
 - **Limits.** Hobby (no card, hard cap): **100,000** tool calls/month, of which **20,000** may use Composio-managed apps; **50,000** trigger events; **3** seats; **2,000** requests/minute. Meta tools such as search are free. Pro is **$29/month** (10,000 requests/minute, monthly credits, no rollover). Accounts created before **2026-08-15** keep prior pricing through **2026-12-31**. Enterprise adds SSO, SCIM, and customer-managed keys.
@@ -28,3 +28,4 @@ when_to_use: Giving an agent authenticated GitHub, Gmail, Slack, or other app to
 - [Configuring sessions](https://docs.composio.dev/docs/configuring-sessions) — accessed 2026-11-17
 - [Toolkits](https://docs.composio.dev/docs/toolkits) — accessed 2026-11-17
 - [Composio platform pricing](https://composio.dev/pricing/platform) — accessed 2026-11-17
+- [Composio sign-in](https://dashboard.composio.dev/login) — accessed 2026-12-08

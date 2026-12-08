@@ -4,7 +4,7 @@
 
 Look here **before acting or while planning**: find the tool, service or protocol that already covers the job, then open its note. The `get` column points to the official page to install or sign up; whether and how to proceed is the user's call. For free-text lookup run `npm run lookup -- "<task>"`. Knowledge/practice notes are in `INDEX.md`.
 
-## Tools (116)
+## Tools (118)
 
 Installable agents, CLIs, SDKs, IDE integrations and plugins.
 
@@ -35,19 +35,19 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [openai-codex-exec](practices/openai-codex-exec.md) | Scripting Codex with codex exec / codex e, running that turn on an existing app server, or resuming a headles… | [link](https://developers.openai.com/codex/cli) | openai, cli, ci, orchestration | active |
 | [github-copilot-jetbrains](practices/github-copilot-jetbrains.md) | Choosing Copilot’s JetBrains plugin, AI Assistant ACP agent, Copilot CLI in the IDE terminal, or JetBrains Air | — | github, acp, interoperability, ux | active |
 | [cursor-xcode](practices/cursor-xcode.md) | Letting the Grok Build agent build, test, or preview an open Xcode 26.3 project through Apple's mcpbridge | — | cursor, mcp, cli, interoperability | active |
-| [openai-codex-ide](practices/openai-codex-ide.md) | Installing Codex beside the editor, choosing Agent Host vs the Codex extension, or local IDE chat vs Codex cl… | [link](https://developers.openai.com/codex/ide) | openai, ux, cli, orchestration | active |
+| [openai-codex-ide](practices/openai-codex-ide.md) | Installing Codex beside the editor, choosing Agent Host vs the Codex extension, or local IDE chat vs Codex cl… | [link](https://learn.chatgpt.com/docs/codex/ide) | openai, ux, cli, orchestration | active |
 | [vscode-agent-harnesses](practices/vscode-agent-harnesses.md) | Choosing a VS Code Session Target, migrating off the deprecated Local harness before February 2027, or starti… | — | github, vscode, orchestration, interoperability | active |
 | [cursor-ios](practices/cursor-ios.md) | Starting or steering a Cloud Agent from the iPhone/iPad app, or handing a desktop session to the phone | — | cursor, ux, mobile, orchestration | active |
 | [cursor-sdk-typescript](practices/cursor-sdk-typescript.md) | Scripting Cursor from Node/Bun with @cursor/sdk, or replacing the local agent system prompt | — | cursor, sdk, orchestration, sandbox | active |
 | [jetbrains-junie](practices/jetbrains-junie.md) | Using Junie from JetBrains Air or the Junie CLI after the separate Junie plugin stopped on 3 December 2026 | [link](https://www.jetbrains.com/help/air/air-in-ides-quickstart.html) | jetbrains, orchestration, mcp, agents-md | active |
 | [jetbrains-junie-cli](practices/jetbrains-junie-cli.md) | Running Junie in a terminal or CI, where a headless run skips project config until that repo is trusted for t… | [link](https://junie.jetbrains.com/docs/junie-cli.html) | jetbrains, cli, ci, acp | active |
 | [kiro-cli](practices/kiro-cli.md) | Installing kiro-cli, choosing V3 vs --v2, or replacing an Amazon Q Developer IDE plugin before its 2027-04-30… | [link](https://kiro.dev/docs/getting-started/installation/) | kiro, cli, mcp, amazon | active |
-| [windsurf-cascade](practices/windsurf-cascade.md) | Configuring Cascade or Devin Desktop rules/MCP, or distinguishing Cascade from Devin Local, CLI, Spaces, and… | — | windsurf, mcp, agents-md, rules | active |
+| [windsurf-cascade](practices/windsurf-cascade.md) | Configuring Cascade or Devin Desktop rules/MCP, or distinguishing Cascade from Devin Local, CLI, Spaces, and… | [link](https://devin.ai/download) | windsurf, mcp, agents-md, rules | active |
 | [cline-agent](practices/cline-agent.md) | Configuring Cline (VS Code / Desktop / CLI) rules or skills, or adding MCP via cline mcp | [link](https://docs.cline.bot/getting-started/installing-cline) | cline, skills, mcp, agents-md | active |
 | [openhands-agent](practices/openhands-agent.md) | Running OpenHands through Agent Canvas or the SDK, or adding MCP, rather than the unmaintained CLI | [link](https://docs.openhands.dev/openhands/usage/agent-canvas/setup) | openhands, mcp, agents-md, orchestration | active |
 | [opencode-agent](practices/opencode-agent.md) | Installing the Anomaly OpenCode desktop or terminal agent, or wiring its MCP, skills, and AGENTS.md | [link](https://opencode.ai/) | opencode, mcp, skills, agents-md | active |
-| [factory-droid](practices/factory-droid.md) | Running Factory’s Droid (CLI, desktop/web App, droid exec), or authoring AGENTS.md / .factory skills, hooks,… | — | factory, cli, skills, agents-md | active |
-| [amp-agent](practices/amp-agent.md) | Using Sourcegraph Amp (web, macOS/iOS, CLI), configuring MCP / AGENTS.md / orbs / GitLab, or picking a model… | — | amp, mcp, agents-md, orchestration | active |
+| [factory-droid](practices/factory-droid.md) | Running Factory’s Droid (CLI, desktop/web App, droid exec), or authoring AGENTS.md / .factory skills, hooks,… | [link](https://docs.factory.com/welcome) | factory, cli, skills, agents-md | active |
+| [amp-agent](practices/amp-agent.md) | Using Sourcegraph Amp (web, macOS/iOS, CLI), configuring MCP / AGENTS.md / orbs / GitLab, or picking a model… | [link](https://ampcode.com/app) | amp, mcp, agents-md, orchestration | active |
 | [zed-external-agents](practices/zed-external-agents.md) | Installing Claude/Codex/OpenCode/Cursor/Copilot in Zed via ACP, or deciding Zed Agent settings vs an External… | [link](https://zed.dev/download) | zed, acp, mcp, orchestration | active |
 | [claude-cowork](practices/claude-cowork.md) | Distinguishing Claude Cowork from Claude Code, or configuring Cowork cloud tasks, browser, or permissions | — | claude, orchestration, browser, automations | active |
 | [aider-agent](practices/aider-agent.md) | Running Aider in a git repo, or loading AGENTS.md / conventions instead of a skills/MCP host | [link](https://aider.chat/docs/install.html) | aider, agents-md, cli, git | active |
@@ -82,7 +82,7 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [mistral-vibe](practices/mistral-vibe.md) | Running Mistral's coding agent locally, in VS Code, over ACP, or as a GitHub sandbox session | — | mistral, cli, acp, skills | active |
 | [pi-coding-agent](practices/pi-coding-agent.md) | Running a minimal terminal coding agent you extend with packages, or embedding the Pi SDK | — | pi, cli, skills, extensions | active |
 | [grok-build](practices/grok-build.md) | Running xAI's local grok CLI in ask, auto, or always-approve mode, including headless CI and ACP, instead of… | — | grok, cli, acp, permissions | active |
-| [strands-agents](practices/strands-agents.md) | Building a Python or TypeScript agent loop with Strands instead of Google ADK or a hand-rolled Bedrock loop | — | strands, sdk, orchestration, amazon | active |
+| [strands-agents](practices/strands-agents.md) | Building a Python or TypeScript agent loop with Strands instead of Google ADK or a hand-rolled Bedrock loop | [link](https://strandsagents.com/docs/user-guide/sdk/quickstart/python/) | strands, sdk, orchestration, amazon | active |
 | [pydantic-ai](practices/pydantic-ai.md) | Building a typed Python agent with Pydantic AI, including MCP tools and approval gates | [link](https://pydantic.dev/docs/ai/overview/install/) | pydantic, sdk, orchestration, mcp | active |
 | [langgraph](practices/langgraph.md) | Building a Python or TypeScript agent as an explicit graph that can pause, resume, and survive a crash | [link](https://docs.langchain.com/oss/python/langgraph/quickstart) | langgraph, sdk, orchestration, durability | active |
 | [mastra](practices/mastra.md) | Building a TypeScript agent with tools, approval gates, and workflows in one framework | — | mastra, sdk, orchestration, mcp | active |
@@ -126,8 +126,10 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [cerbos](practices/cerbos.md) | Deciding allow or deny from a versioned policy instead of relationship tuples | [link](https://docs.cerbos.dev/cerbos/latest/installation/binary.html) | cerbos, authorization, policy, pdp | active |
 | [hashicorp-vault](practices/hashicorp-vault.md) | Running a self-hosted secrets store for agent credentials, instead of a hosted secrets manager | [link](https://developer.hashicorp.com/vault/install) | vault, secrets, hashicorp, tokens | active |
 | [jetbrains-air](practices/jetbrains-air.md) | Running coding agents you already have from one JetBrains IDE workspace, bundled in 2026.3 and a Marketplace… | [link](https://www.jetbrains.com/help/air/air-in-ides-quickstart.html) | jetbrains, acp, ide, agents | active |
+| [graphiti](practices/graphiti.md) | Extracting temporal facts into a graph you run, instead of a hosted memory service that stores them for you | [link](https://help.getzep.com/graphiti/getting-started/quick-start) | graphiti, memory, neo4j, zep | active |
+| [spicedb](practices/spicedb.md) | Checking Zanzibar relationships on a server you run, where the default check can miss a write that just commi… | [link](https://authzed.com/docs/spicedb/getting-started/install/docker) | spicedb, authzed, authorization, zanzibar | active |
 
-## Services (239)
+## Services (240)
 
 Hosted platforms, cloud agents, integrations and managed features.
 
@@ -209,7 +211,7 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [context7](practices/context7.md) | Fetching current library documentation into a coding agent instead of relying on training data | [link](https://context7.com/sign-up) | context7, mcp, docs, discovery | active |
 | [github-mcp-server](practices/github-mcp-server.md) | Giving a coding agent GitHub issues, pull requests, and repository tools through GitHub's hosted MCP server | — | github, mcp, git, auth | active |
 | [braintrust](practices/braintrust.md) | Tracing agent runs and scoring experiments in Braintrust instead of a self-hosted collector | [link](https://www.braintrust.dev/signup) | braintrust, evals, observability, tracing | active |
-| [composio](practices/composio.md) | Giving an agent authenticated GitHub, Gmail, Slack, or other app tools without writing each OAuth flow | — | composio, mcp, auth, tools | active |
+| [composio](practices/composio.md) | Giving an agent authenticated GitHub, Gmail, Slack, or other app tools without writing each OAuth flow | [link](https://dashboard.composio.dev/login) | composio, mcp, auth, tools | active |
 | [firecrawl](practices/firecrawl.md) | Turning a URL or a search into markdown for an agent, or driving a page after the scrape | [link](https://www.firecrawl.dev/signin?view=signup) | firecrawl, mcp, web, scrape | active |
 | [exa](practices/exa.md) | Giving an agent token-efficient web search, page contents, or an async research run | [link](https://dashboard.exa.ai/) | exa, mcp, search, web | active |
 | [tavily](practices/tavily.md) | Giving an agent ranked web search and URL extracts, or a keyed crawl and research run | [link](https://app.tavily.com/home) | tavily, mcp, search, web | active |
@@ -372,6 +374,7 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [atlassian-rovo-mcp](practices/atlassian-rovo-mcp.md) | Reading or updating Jira, Confluence, Bitbucket, or Loom from any MCP client on Atlassian's server, where a g… | [link](https://www.atlassian.com/try/cloud/signup) | atlassian, jira, confluence, mcp | active |
 | [google-drive-mcp](practices/google-drive-mcp.md) | Letting an agent search or change Google Drive files through Google's remote MCP, where a client without form… | [link](https://console.cloud.google.com/freetrial) | google, drive, mcp, workspace | active |
 | [cognee](practices/cognee.md) | Giving agents a shared knowledge graph of company tools on Cognee Cloud, where a workspace sleeps after three… | [link](https://platform.cognee.ai) | cognee, memory, mcp, knowledge-graph | active |
+| [gemini-platform-models](practices/gemini-platform-models.md) | Calling Gemini on Google Cloud, where an AI Studio key and the generativelanguage host do not authenticate | [link](https://console.cloud.google.com/expressmode) | gemini, google-cloud, models, vertex | active |
 
 ## Protocols and standards (28)
 

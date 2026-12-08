@@ -2,7 +2,7 @@
   "name": "agent-knowledge",
   "version": "0.1.0",
   "description": "Directory for AI agents to look up knowledge, tools and services before acting or while planning — curated notes with sources",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "entries": [
     {
       "id": "mcp-progressive-disclosure",
@@ -7268,7 +7268,7 @@
         "orchestration"
       ],
       "status": "active",
-      "updated": "2026-09-28",
+      "updated": "2026-12-08",
       "when_to_use": "Installing Codex beside the editor, choosing Agent Host vs the Codex extension, or local IDE chat vs Codex cloud handoff",
       "related": [
         "openai-codex-sessions",
@@ -7280,9 +7280,9 @@
         "openai-codex-import"
       ],
       "links": {
-        "get": "https://developers.openai.com/codex/ide",
-        "docs": "https://developers.openai.com/codex/ide/settings",
-        "home": "https://developers.openai.com/codex/ide"
+        "get": "https://learn.chatgpt.com/docs/codex/ide",
+        "docs": "https://learn.chatgpt.com/docs/developer-settings?surface=ide",
+        "home": "https://learn.chatgpt.com/docs/codex/ide"
       }
     },
     {
@@ -7800,7 +7800,7 @@
         "rules"
       ],
       "status": "active",
-      "updated": "2026-10-03",
+      "updated": "2026-12-08",
       "when_to_use": "Configuring Cascade or Devin Desktop rules/MCP, or distinguishing Cascade from Devin Local, CLI, Spaces, and ACP agents",
       "related": [
         "agents-md-open-format",
@@ -7810,7 +7810,12 @@
         "cline-agent",
         "devin-cli",
         "devin-desktop-acp"
-      ]
+      ],
+      "links": {
+        "get": "https://devin.ai/download",
+        "docs": "https://docs.windsurf.com/windsurf/cascade/mcp",
+        "home": "https://devin.ai/download"
+      }
     },
     {
       "id": "cline-agent",
@@ -7935,7 +7940,7 @@
         "agents-md"
       ],
       "status": "active",
-      "updated": "2026-11-08",
+      "updated": "2026-12-08",
       "when_to_use": "Running Factory’s Droid (CLI, desktop/web App, droid exec), or authoring AGENTS.md / .factory skills, hooks, or custom droids",
       "related": [
         "agents-md-open-format",
@@ -7946,7 +7951,12 @@
         "amp-agent",
         "cursor-side-chats",
         "cursor-automations"
-      ]
+      ],
+      "links": {
+        "get": "https://docs.factory.com/welcome",
+        "docs": "https://docs.factory.com/droid-cli/cli-reference",
+        "home": "https://docs.factory.com/welcome"
+      }
     },
     {
       "id": "amp-agent",
@@ -7961,7 +7971,7 @@
         "orchestration"
       ],
       "status": "active",
-      "updated": "2026-11-12",
+      "updated": "2026-12-08",
       "when_to_use": "Using Sourcegraph Amp (web, macOS/iOS, CLI), configuring MCP / AGENTS.md / orbs / GitLab, or picking a model after the Dial retired",
       "related": [
         "agents-md-open-format",
@@ -7973,7 +7983,12 @@
         "amp-portals",
         "amp-boxes",
         "sourcegraph"
-      ]
+      ],
+      "links": {
+        "get": "https://ampcode.com/app",
+        "docs": "https://ampcode.com/manual",
+        "home": "https://ampcode.com/app"
+      }
     },
     {
       "id": "zed-external-agents",
@@ -8177,7 +8192,7 @@
         "memory"
       ],
       "status": "active",
-      "updated": "2026-09-24",
+      "updated": "2026-12-08",
       "when_to_use": "Configuring Replit Agent project context, workspace skills, or MCP servers (not AGENTS.md hosts)",
       "related": [
         "agent-skills-open-standard",
@@ -8228,7 +8243,7 @@
         "skills"
       ],
       "status": "active",
-      "updated": "2026-09-25",
+      "updated": "2026-12-08",
       "when_to_use": "Installing Kilo Code (VS Code/CLI/cloud) or migrating archived Roo Code rules, modes, and MCP",
       "links": {
         "get": "https://kilo.ai/docs/getting-started/installing",
@@ -12235,7 +12250,7 @@
       "kind": "tool",
       "category": "agent-frameworks",
       "status": "active",
-      "updated": "2026-11-15",
+      "updated": "2026-12-08",
       "when_to_use": "Building a Python or TypeScript agent loop with Strands instead of Google ADK or a hand-rolled Bedrock loop",
       "related": [
         "google-adk",
@@ -12245,7 +12260,12 @@
         "openai-agents-sdk",
         "langgraph",
         "mastra"
-      ]
+      ],
+      "links": {
+        "get": "https://strandsagents.com/docs/user-guide/sdk/quickstart/python/",
+        "docs": "https://strandsagents.com/docs/user-guide/sdk/quickstart/overview/",
+        "home": "https://strandsagents.com/docs/user-guide/sdk/quickstart/python/"
+      }
     },
     {
       "id": "pydantic-ai",
@@ -12711,7 +12731,8 @@
         "langsmith-agent-server",
         "foundry-agent-service",
         "bedrock-agentcore",
-        "agent-to-agent-a2a-protocol"
+        "agent-to-agent-a2a-protocol",
+        "gemini-platform-models"
       ]
     },
     {
@@ -13232,7 +13253,7 @@
       "kind": "service",
       "category": "mcp-tooling",
       "status": "active",
-      "updated": "2026-11-26",
+      "updated": "2026-12-08",
       "when_to_use": "Giving an agent authenticated GitHub, Gmail, Slack, or other app tools without writing each OAuth flow",
       "related": [
         "nango",
@@ -13244,7 +13265,12 @@
         "claude-agent-sdk",
         "vercel-ai-sdk",
         "prompt-injection-agent-defense"
-      ]
+      ],
+      "links": {
+        "get": "https://dashboard.composio.dev/login",
+        "docs": "https://docs.composio.dev/docs",
+        "home": "https://composio.dev/pricing/platform"
+      }
     },
     {
       "id": "serena",
@@ -13713,7 +13739,8 @@
         "ollama",
         "openrouter",
         "letta",
-        "cognee"
+        "cognee",
+        "graphiti"
       ]
     },
     {
@@ -13952,7 +13979,8 @@
         "agent-memory-poisoning",
         "memory-wiki-vs-rag",
         "neo4j-aura",
-        "cognee"
+        "cognee",
+        "graphiti"
       ]
     },
     {
@@ -19137,7 +19165,8 @@
         "auth0",
         "clerk",
         "workos",
-        "cerbos"
+        "cerbos",
+        "spicedb"
       ]
     },
     {
@@ -19416,7 +19445,8 @@
         "openfga-default-auth-and-list-cap",
         "auth0-fga",
         "auth0",
-        "cerbos"
+        "cerbos",
+        "spicedb"
       ]
     },
     {
@@ -19694,7 +19724,8 @@
       "related": [
         "neo4j-aura-pause-and-write-tool",
         "zep",
-        "mem0"
+        "mem0",
+        "graphiti"
       ]
     },
     {
@@ -19740,7 +19771,8 @@
         "cerbos-default-deny-and-admin",
         "openfga",
         "auth0-fga",
-        "auth0"
+        "auth0",
+        "spicedb"
       ]
     },
     {
@@ -21513,7 +21545,8 @@
         "letta-code",
         "mem0",
         "zep",
-        "cognee"
+        "cognee",
+        "graphiti"
       ]
     },
     {
@@ -21741,7 +21774,7 @@
       "kind": "service",
       "category": "models-inference",
       "status": "active",
-      "updated": "2026-12-06",
+      "updated": "2026-12-08",
       "when_to_use": "Calling Gemini from an agent with an API key, including tools, or choosing Hydrogen versus a paid Neon or Carbon tier",
       "links": {
         "get": "https://aistudio.google.com/",
@@ -21757,7 +21790,8 @@
         "deepseek-api",
         "xai-api",
         "openrouter",
-        "amazon-bedrock"
+        "amazon-bedrock",
+        "gemini-platform-models"
       ]
     },
     {
@@ -21957,7 +21991,8 @@
         "anthropic-messages-api",
         "google-gemini-api",
         "openrouter",
-        "aws-secrets-manager"
+        "aws-secrets-manager",
+        "gemini-platform-models"
       ]
     },
     {
@@ -22251,7 +22286,8 @@
         "foundry-agent-service",
         "amazon-bedrock",
         "anthropic-messages-api",
-        "google-gemini-api"
+        "google-gemini-api",
+        "gemini-platform-models"
       ]
     },
     {
@@ -22727,7 +22763,8 @@
         "mem0",
         "zep",
         "letta",
-        "agent-memory-poisoning"
+        "agent-memory-poisoning",
+        "graphiti"
       ]
     },
     {
@@ -22746,6 +22783,146 @@
       "when_to_use": "Calling Cognee after the workspace has been idle, or handing an agent a personal API key that reaches every workspace",
       "related": [
         "cognee"
+      ]
+    },
+    {
+      "id": "gemini-platform-models",
+      "path": "practices/gemini-platform-models.md",
+      "title": "Gemini platform — model calls on Google Cloud",
+      "tags": [
+        "gemini",
+        "google-cloud",
+        "models",
+        "vertex"
+      ],
+      "kind": "service",
+      "category": "models-inference",
+      "product": "Google Cloud",
+      "status": "active",
+      "updated": "2026-12-08",
+      "when_to_use": "Calling Gemini on Google Cloud, where an AI Studio key and the generativelanguage host do not authenticate",
+      "links": {
+        "get": "https://console.cloud.google.com/expressmode",
+        "docs": "https://docs.cloud.google.com/gemini/platform/models/migrate/migrate-google-ai",
+        "home": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/start/express-mode/overview"
+      },
+      "related": [
+        "gemini-platform-express-and-endpoint",
+        "google-gemini-api",
+        "gemini-agent-runtime",
+        "amazon-bedrock",
+        "azure-openai"
+      ]
+    },
+    {
+      "id": "gemini-platform-express-and-endpoint",
+      "path": "failure-modes/gemini-platform-express-and-endpoint.md",
+      "title": "A Gemini platform call used the wrong host, or express mode already ended",
+      "tags": [
+        "gemini",
+        "google-cloud",
+        "billing",
+        "quota"
+      ],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-08",
+      "when_to_use": "A Gemini call on Google Cloud was rejected, express mode stopped being free, or the model was missing from the express list",
+      "related": [
+        "gemini-platform-models"
+      ]
+    },
+    {
+      "id": "graphiti",
+      "path": "practices/graphiti.md",
+      "title": "Graphiti — temporal knowledge graph you run yourself",
+      "tags": [
+        "graphiti",
+        "memory",
+        "neo4j",
+        "zep"
+      ],
+      "kind": "tool",
+      "category": "agent-memory",
+      "status": "active",
+      "updated": "2026-12-08",
+      "when_to_use": "Extracting temporal facts into a graph you run, instead of a hosted memory service that stores them for you",
+      "links": {
+        "get": "https://help.getzep.com/graphiti/getting-started/quick-start",
+        "docs": "https://help.getzep.com/graphiti/core-concepts/adding-episodes",
+        "home": "https://help.getzep.com/graphiti/getting-started/quick-start"
+      },
+      "related": [
+        "graphiti-index-and-concurrency",
+        "zep",
+        "mem0",
+        "cognee",
+        "letta",
+        "neo4j-aura",
+        "agent-memory-poisoning"
+      ]
+    },
+    {
+      "id": "graphiti-index-and-concurrency",
+      "path": "failure-modes/graphiti-index-and-concurrency.md",
+      "title": "Graphiti search is empty, or ingestion hits the LLM rate limit",
+      "tags": [
+        "graphiti",
+        "memory",
+        "neo4j",
+        "quota"
+      ],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-08",
+      "when_to_use": "Graphiti search returns nothing, or episode ingestion fails with HTTP 429 from the model provider",
+      "related": [
+        "graphiti"
+      ]
+    },
+    {
+      "id": "spicedb",
+      "path": "practices/spicedb.md",
+      "title": "SpiceDB — Zanzibar checks on a server you run",
+      "tags": [
+        "spicedb",
+        "authzed",
+        "authorization",
+        "zanzibar"
+      ],
+      "kind": "tool",
+      "category": "auth-identity",
+      "status": "active",
+      "updated": "2026-12-08",
+      "when_to_use": "Checking Zanzibar relationships on a server you run, where the default check can miss a write that just committed",
+      "links": {
+        "get": "https://authzed.com/docs/spicedb/getting-started/install/docker",
+        "docs": "https://authzed.com/docs/spicedb/concepts/consistency",
+        "home": "https://authzed.com/docs/spicedb/getting-started/install/docker"
+      },
+      "related": [
+        "spicedb-minimize-latency",
+        "openfga",
+        "auth0-fga",
+        "cerbos"
+      ]
+    },
+    {
+      "id": "spicedb-minimize-latency",
+      "path": "failure-modes/spicedb-minimize-latency.md",
+      "title": "A SpiceDB check answered from cache, or missed a CockroachDB write",
+      "tags": [
+        "spicedb",
+        "authzed",
+        "authorization",
+        "consistency"
+      ],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-08",
+      "when_to_use": "A SpiceDB check allowed or denied after a relationship write, or fully consistent still missed the write",
+      "related": [
+        "spicedb"
       ]
     }
   ]
