@@ -5648,8 +5648,8 @@
         "mcp"
       ],
       "status": "active",
-      "updated": "2026-10-01",
-      "when_to_use": "Enabling claude --chrome or /chrome, or contrasting it with Cursor Browser and computer use",
+      "updated": "2026-12-08",
+      "when_to_use": "Connecting Claude Code to Claude in Chrome, where an API key, zero data retention, or a third-party host keeps the browser off",
       "related": [
         "claude-computer-browser-toolsets",
         "cursor-browser",
@@ -6619,15 +6619,20 @@
         "review"
       ],
       "status": "active",
-      "updated": "2026-09-30",
-      "when_to_use": "Installing Codex Security for a local scan, a diff scan in CI, or Codex Security Cloud on a GitHub repo",
+      "updated": "2026-12-08",
+      "when_to_use": "Scanning a repository with the Codex Security plugin or CLI, or with Daybreak Defense Factory on a connected GitHub repo",
       "related": [
         "openai-codex-plugins",
         "openai-codex-review",
         "openai-codex-auto-review",
         "openai-codex-gitlab",
         "openai-codex-cloud-environments"
-      ]
+      ],
+      "links": {
+        "get": "https://learn.chatgpt.com/docs/security/plugin",
+        "docs": "https://learn.chatgpt.com/docs/security",
+        "home": "https://learn.chatgpt.com/docs/security"
+      }
     },
     {
       "id": "cursor-gitlab-cloud-agents",
@@ -8936,11 +8941,11 @@
         "cli"
       ],
       "status": "active",
-      "updated": "2026-10-02",
-      "when_to_use": "Using /fleet or --fleet on Copilot CLI, or choosing it versus a dynamic workflow",
+      "updated": "2026-12-08",
+      "when_to_use": "Splitting a Copilot CLI or app task across parallel subagents with /fleet, or starting that split from the SDK",
       "links": {
         "get": "https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/install-copilot-cli",
-        "docs": "https://docs.github.com/en/copilot/concepts/agents/copilot-cli/fleet"
+        "docs": "https://docs.github.com/en/copilot/how-tos/copilot-cli/use-copilot-cli/speed-up-task-completion"
       },
       "related": [
         "github-copilot-dynamic-workflows",
@@ -9131,6 +9136,11 @@
       "status": "active",
       "updated": "2026-10-04",
       "when_to_use": "Wiring the official OpenAI documentation MCP into Codex, Cursor, VS Code, or Claude Code",
+      "links": {
+        "get": "https://developers.openai.com/learn/docs-mcp",
+        "docs": "https://developers.openai.com/learn/docs-mcp",
+        "home": "https://developers.openai.com/learn/docs-mcp"
+      },
       "related": [
         "openai-codex-mcp",
         "cursor-mcp-json",
@@ -10164,8 +10174,13 @@
         "github-copilot-sandbox",
         "agent-code-sandboxing",
         "malicious-skills-supply-chain",
-        "github-actions-workflow-lockfiles"
-      ]
+        "github-actions-workflow-lockfiles",
+        "socket"
+      ],
+      "links": {
+        "get": "https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/secure-your-dependencies/protecting-endpoints-with-package-firewall",
+        "docs": "https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/secure-your-dependencies/protecting-endpoints-with-package-firewall"
+      }
     },
     {
       "id": "github-cli-expiring-oauth",
@@ -10248,6 +10263,10 @@
       "status": "active",
       "updated": "2026-10-22",
       "when_to_use": "Enabling multiagent_20261001 on a hosted Managed Agent, or choosing workflows vs subagents vs advisor",
+      "links": {
+        "get": "https://platform.claude.com/",
+        "docs": "https://platform.claude.com/docs/en/managed-agents/multiagent-orchestration"
+      },
       "related": [
         "claude-managed-agents",
         "claude-code-workflows",
@@ -10478,6 +10497,11 @@
       "status": "active",
       "updated": "2026-10-26",
       "when_to_use": "Automating Linear Agent on a schedule or Slack/GitHub/issue event, or contrasting Loops with Cursor @Cursor mentions",
+      "links": {
+        "get": "https://linear.app/signup",
+        "docs": "https://linear.app/docs/loops",
+        "home": "https://linear.app/"
+      },
       "related": [
         "cursor-linear-cloud-agents",
         "cursor-automations",
@@ -11762,8 +11786,13 @@
       "kind": "service",
       "category": "agent-hosting",
       "status": "active",
-      "updated": "2026-11-14",
+      "updated": "2026-12-08",
       "when_to_use": "Hosting a prompt or containerized agent on Azure without running your own loop",
+      "links": {
+        "get": "https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account",
+        "docs": "https://learn.microsoft.com/en-us/azure/foundry/agents/overview",
+        "home": "https://ai.azure.com/"
+      },
       "related": [
         "microsoft-agent-framework",
         "bedrock-agentcore",
@@ -12018,7 +12047,8 @@
         "claude-code-headless",
         "openai-codex-exec",
         "augment-auggie",
-        "malicious-skills-supply-chain"
+        "malicious-skills-supply-chain",
+        "mistral-api"
       ]
     },
     {
@@ -16432,7 +16462,8 @@
         "docling",
         "llamaparse",
         "reducto",
-        "mistral-vibe"
+        "mistral-vibe",
+        "mistral-api"
       ]
     },
     {
@@ -21381,7 +21412,8 @@
         "aws-lambda",
         "azure-functions",
         "google-cloud-run",
-        "vercel"
+        "vercel",
+        "cloudflare-hyperdrive"
       ]
     },
     {
@@ -23056,6 +23088,144 @@
       "updated": "2026-12-08",
       "when_to_use": "Skyvern MCP or CLI sign-in returned 402, or a short browser task cost more than the actions you counted",
       "related": ["skyvern"]
+    },
+    {
+      "id": "cloudflare-hyperdrive",
+      "path": "practices/cloudflare-hyperdrive.md",
+      "title": "Cloudflare Hyperdrive — pooled Postgres and MySQL for Workers",
+      "tags": [
+        "cloudflare",
+        "hyperdrive",
+        "postgres",
+        "mysql"
+      ],
+      "kind": "service",
+      "category": "databases",
+      "product": "Cloudflare",
+      "status": "active",
+      "updated": "2026-12-08",
+      "when_to_use": "Querying existing Postgres or MySQL from a Cloudflare Worker, where a cached read can stay stale for about a minute after a write",
+      "links": {
+        "get": "https://developers.cloudflare.com/hyperdrive/get-started/",
+        "docs": "https://developers.cloudflare.com/hyperdrive/",
+        "home": "https://developers.cloudflare.com/hyperdrive/"
+      },
+      "related": [
+        "cloudflare-hyperdrive-stale-read",
+        "cloudflare-workers",
+        "cloudflare-d1",
+        "neon",
+        "planetscale"
+      ]
+    },
+    {
+      "id": "cloudflare-hyperdrive-stale-read",
+      "path": "failure-modes/cloudflare-hyperdrive-stale-read.md",
+      "title": "A Hyperdrive read is stale after a write, or the origin pool is exhausted",
+      "tags": [
+        "cloudflare",
+        "hyperdrive",
+        "cache",
+        "postgres"
+      ],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-08",
+      "when_to_use": "A Worker read through Hyperdrive missed a write just made, or the origin database refused another connection",
+      "related": [
+        "cloudflare-hyperdrive"
+      ]
+    },
+    {
+      "id": "socket",
+      "path": "practices/socket.md",
+      "title": "Socket — dependency firewall and GitHub dependency scans",
+      "tags": [
+        "socket",
+        "supply-chain",
+        "npm",
+        "github"
+      ],
+      "kind": "service",
+      "category": "secrets-security",
+      "status": "active",
+      "updated": "2026-12-08",
+      "when_to_use": "Blocking confirmed-malicious npm, PyPI, or Cargo downloads at install time, or scanning GitHub dependencies, instead of GitHub's enterprise npm proxy",
+      "links": {
+        "get": "https://socket.dev/auth/signup",
+        "docs": "https://docs.socket.dev/docs/socket-firewall-free",
+        "home": "https://socket.dev/"
+      },
+      "related": [
+        "socket-firewall-confirmed-only",
+        "github-package-firewall",
+        "malicious-skills-supply-chain"
+      ]
+    },
+    {
+      "id": "socket-firewall-confirmed-only",
+      "path": "failure-modes/socket-firewall-confirmed-only.md",
+      "title": "Socket Firewall Free warned and still installed the package",
+      "tags": [
+        "socket",
+        "supply-chain",
+        "npm",
+        "malware"
+      ],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-08",
+      "when_to_use": "A package Socket flagged as risky still installed under Socket Firewall Free",
+      "related": [
+        "socket"
+      ]
+    },
+    {
+      "id": "mistral-api",
+      "path": "practices/mistral-api.md",
+      "title": "Mistral API — chat models, with Free-mode keys that 402",
+      "tags": [
+        "mistral",
+        "models",
+        "inference",
+        "billing"
+      ],
+      "kind": "service",
+      "category": "models-inference",
+      "product": "Mistral",
+      "status": "active",
+      "updated": "2026-12-08",
+      "when_to_use": "Calling Mistral chat models on the API, where a Free-mode key exists but completions return 402 until a paid plan or prepaid credits",
+      "links": {
+        "get": "https://console.mistral.ai/",
+        "docs": "https://docs.mistral.ai/admin/billing-usage/usage-limits/",
+        "home": "https://console.mistral.ai/"
+      },
+      "related": [
+        "mistral-api-free-and-shared-limit",
+        "mistral-ocr",
+        "mistral-vibe",
+        "groq-cloud",
+        "azure-openai"
+      ]
+    },
+    {
+      "id": "mistral-api-free-and-shared-limit",
+      "path": "failure-modes/mistral-api-free-and-shared-limit.md",
+      "title": "A Mistral key returns 402, or one workspace rate-limits the others",
+      "tags": [
+        "mistral",
+        "billing",
+        "rate-limit",
+        "api"
+      ],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-08",
+      "when_to_use": "A Mistral chat call returned 402 or 429 even though the key was just created or another workspace is the busy one",
+      "related": [
+        "mistral-api"
+      ]
     }
   ]
 }

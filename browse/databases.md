@@ -9,6 +9,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 ## Cloudflare
 
 - [cloudflare-durable-objects](../practices/cloudflare-durable-objects.md) (service) · Keeping strongly consistent state for one user or room on Cloudflare, where that object runs one thread and keeps billing while it stays awake · get: https://dash.cloudflare.com/sign-up · docs: https://developers.cloudflare.com/durable-objects/ · pitfalls: [cloudflare-durable-objects-overload](../failure-modes/cloudflare-durable-objects-overload.md) · updated 2026-12-07
+- [cloudflare-hyperdrive](../practices/cloudflare-hyperdrive.md) (service) · Querying existing Postgres or MySQL from a Cloudflare Worker, where a cached read can stay stale for about a minute after a write · get: https://developers.cloudflare.com/hyperdrive/get-started/ · docs: https://developers.cloudflare.com/hyperdrive/ · pitfalls: [cloudflare-hyperdrive-stale-read](../failure-modes/cloudflare-hyperdrive-stale-read.md) · updated 2026-12-08
 - [cloudflare-kv](../practices/cloudflare-kv.md) (service) · Caching config, preferences, or allow-lists on Cloudflare's edge, where a read can stay stale for about a minute and one key accepts one write per second · get: https://dash.cloudflare.com/sign-up · docs: https://developers.cloudflare.com/kv/ · pitfalls: [cloudflare-kv-stale-read](../failure-modes/cloudflare-kv-stale-read.md) · updated 2026-12-07
 
 ## Other products

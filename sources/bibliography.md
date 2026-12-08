@@ -4621,3 +4621,38 @@ Sources consulted for initial seed (2026-08-06). Notes in this repo are summarie
 | Skyvern account and billing | https://www.skyvern.com/docs/cloud/account |
 | Skyvern MCP | https://www.skyvern.com/docs/developers/getting-started/mcp |
 | Skyvern browsers | https://www.skyvern.com/docs/browsers |
+
+## Daily ingest 2026-12-08 (Codex Security, Chrome, fleet, Hyperdrive, Socket, Mistral)
+
+| Topic | URL |
+| --- | --- |
+| Codex Security | https://learn.chatgpt.com/docs/security |
+| Codex Security plugin | https://learn.chatgpt.com/docs/security/plugin |
+| Daybreak Defense Factory setup | https://learn.chatgpt.com/docs/security/setup |
+| Codex Security CLI | https://learn.chatgpt.com/docs/security/cli |
+| Claude Code with Chrome | https://code.claude.com/docs/en/chrome |
+| Download Claude | https://claude.com/download |
+| Copilot fleet how-to | https://docs.github.com/en/copilot/how-tos/copilot-cli/use-copilot-cli/speed-up-task-completion |
+| Copilot delegating agents | https://docs.github.com/en/copilot/concepts/agents/copilot-cli/fleet |
+| Copilot SDK fleet mode | https://docs.github.com/en/copilot/how-tos/copilot-sdk/features/fleet-mode |
+| Install Copilot CLI | https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/install-copilot-cli |
+| Hyperdrive overview | https://developers.cloudflare.com/hyperdrive/ |
+| Hyperdrive getting started | https://developers.cloudflare.com/hyperdrive/get-started/ |
+| Hyperdrive query caching | https://developers.cloudflare.com/hyperdrive/concepts/query-caching/ |
+| Hyperdrive limits | https://developers.cloudflare.com/hyperdrive/platform/limits/ |
+| Socket signup | https://socket.dev/auth/signup |
+| Socket pricing | https://socket.dev/pricing |
+| Socket Firewall Free | https://docs.socket.dev/docs/socket-firewall-free |
+| Socket home | https://socket.dev/ |
+| Mistral console | https://console.mistral.ai/ |
+| Mistral API key quickstart | https://docs.mistral.ai/getting-started/quickstarts/studio/activate-and-generate-api-key |
+| Mistral usage and rate limits | https://docs.mistral.ai/admin/billing-usage/usage-limits/ |
+| Mistral workspace limits | https://docs.mistral.ai/admin/workspaces/usage-limits |
+| Mistral known limitations | https://docs.mistral.ai/resources/known-limitations |
+| Azure account | https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account |
+| Microsoft Foundry | https://ai.azure.com/ |
+| Create a Foundry project | https://learn.microsoft.com/en-us/azure/foundry/how-to/create-projects |
+| OpenAI Docs MCP | https://developers.openai.com/learn/docs-mcp |
+| Linear signup | https://linear.app/signup |
+| Claude Platform | https://platform.claude.com/ |
+| GitHub package firewall | https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/secure-your-dependencies/protecting-endpoints-with-package-firewall |

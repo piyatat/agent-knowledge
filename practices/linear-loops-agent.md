@@ -21,6 +21,7 @@ A **Linear Loop** is a saved Linear Agent workflow that runs in the background o
 
 ## Sources
 
+- [Sign up for Linear](https://linear.app/signup) — accessed 2026-12-08
 - [Loops](https://linear.app/docs/loops) — accessed 2026-10-26
 - [Linear Agent](https://linear.app/docs/linear-agent) — accessed 2026-10-26
 - [More ways to run and share Loops](https://linear.app/changelog/2026-10-22-slack-and-github-loops) — accessed 2026-10-26

@@ -9,7 +9,7 @@ when_to_use: Pointing a coding agent, Actions runner, or laptop npm at GitHub’
 
 ## Summary
 
-**GitHub package firewall** (public preview, 2026-10-20, Enterprise Cloud including data residency) is an **enterprise npm registry proxy**. Endpoints (Actions, coding agents, developer machines) must be **configured** to use it; enabling the policy does not rewrite traffic by itself. It is not Copilot cloud-agent egress allowlisting ([`github-copilot-coding-agent`](../practices/github-copilot-coding-agent.md)) and not Dependabot’s job proxy. **npm only.** Free in preview; metered like Actions at GA.
+**GitHub package firewall** (public preview, 2026-10-20, Enterprise Cloud including data residency) is an **enterprise npm registry proxy**. Endpoints (Actions, coding agents, developer machines) must be **configured** to use it; enabling the policy does not rewrite traffic by itself. It is not Copilot cloud-agent egress allowlisting ([`github-copilot-coding-agent`](../practices/github-copilot-coding-agent.md)) and not Dependabot’s job proxy. **npm only.** Free in preview; metered like Actions at GA. A local wrapper that also covers PyPI and Cargo, and is not limited to GitHub Enterprise, is Socket ([`socket`](../practices/socket.md)).
 
 ## Notes
 

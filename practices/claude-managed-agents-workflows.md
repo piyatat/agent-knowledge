@@ -26,3 +26,4 @@ when_to_use: Enabling multiagent_20261001 on a hosted Managed Agent, or choosing
 - [Workflow runs](https://platform.claude.com/docs/en/managed-agents/workflow-runs) — accessed 2026-10-22
 - [Session threads](https://platform.claude.com/docs/en/managed-agents/session-threads) — accessed 2026-10-22
 - [Claude Managed Agents overview](https://platform.claude.com/docs/en/managed-agents/overview) — accessed 2026-10-22
+- [Claude Platform](https://platform.claude.com/) — accessed 2026-12-08
