@@ -4697,3 +4697,33 @@ Sources consulted for initial seed (2026-08-06). Notes in this repo are summarie
 | Gel Cloud | https://www.geldata.com/cloud |
 | Gel pricing | https://www.geldata.com/pricing |
 | Using Gel Cloud | https://docs.geldata.com/cloud |
+
+## Daily ingest 2026-12-09 (service accounts, iOS, GitLab, Lovable, Bolt, ngrok, SambaCloud)
+
+| Topic | URL |
+| --- | --- |
+| Cursor service accounts | https://cursor.com/docs/account/enterprise/service-accounts |
+| Cloud Agents API | https://cursor.com/docs/cloud-agent/api/endpoints |
+| Grok Build for iOS | https://cursor.com/docs/cloud-agent/mobile |
+| Grok Build on the App Store | https://apps.apple.com/app/cursor/id6767085653 |
+| Cursor GitLab integration | https://cursor.com/docs/integrations/gitlab |
+| Grok Build Automations | https://docs.grok.com/build/agents-window/cloud-agent/automations |
+| Lovable | https://lovable.dev/ |
+| Lovable sign-up | https://lovable.dev/signup |
+| Lovable credits | https://docs.lovable.dev/introduction/credits-and-usage |
+| Bolt | https://bolt.new/ |
+| Bolt FAQ | https://support.bolt.new/reference/faq |
+| Bolt tokens | https://support.bolt.new/account/tokens |
+| Download ngrok | https://ngrok.com/download |
+| ngrok free plan limits | https://ngrok.com/docs/pricing-limits/free-plan-limits |
+| ngrok users | https://ngrok.com/docs/iam/users |
+| ngrok ERR_NGROK_6024 | https://ngrok.com/docs/errors/err_ngrok_6024 |
+| SambaCloud | https://cloud.sambanova.ai/ |
+| SambaNova API keys | https://docs.sambanova.ai/docs/en/get-started/api-keys-urls |
+| SambaNova rate limits | https://docs.sambanova.ai/docs/en/models/rate-limits |
+| SambaNova on AWS Marketplace | https://docs.sambanova.ai/docs/en/integrations/aws-marketplace |
+| Install OpenClaw | https://openclaw.ai/install |
+| Claude Code VS Code Marketplace | https://marketplace.visualstudio.com/items?itemName=Anthropic.claude-code |
+| Download Claude | https://claude.com/download |
+| GitLab sign-up | https://gitlab.com/users/sign_up |
+| Augment contact sales | https://www.augmentcode.com/contact |

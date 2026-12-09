@@ -10,7 +10,7 @@ when_to_use: Running Augment's coding agent in a terminal, CI job, or ACP editor
 
 ## Summary
 
-**Auggie** is Augment Code’s terminal agent (`auggie`). It indexes the repo through Augment’s context engine, loads rules and skills, and can call MCP. The 10 November 2026 changelog calls **1.2.0** the first stable 1.x release, a rewrite on the pi coding agent ([`pi-coding-agent`](../practices/pi-coding-agent.md)), and says an untagged npm install now installs 1.x. The CLI overview, read on 18 November 2026, still labels the 1.x docs as a prerelease and still shows the `prerelease` dist-tag. Hosted, event-driven runs are **Cosmos** ([`augment-cosmos`](../practices/augment-cosmos.md)). The Augment IDE extension does not enforce `toolPermissions`.
+**Auggie** is Augment Code’s terminal agent (`auggie`). It indexes the repo through Augment’s context engine, loads rules and skills, and can call MCP. The 10 November 2026 changelog calls **1.2.0** the first stable 1.x release, a rewrite on the pi coding agent ([`pi-coding-agent`](../practices/pi-coding-agent.md)), and says an install with no dist-tag from the npm registry now installs 1.x. The CLI overview, read on 18 November 2026, still labels the 1.x docs as a prerelease and still shows the `prerelease` dist-tag. Hosted, event-driven runs are **Cosmos** ([`augment-cosmos`](../practices/augment-cosmos.md)). The Augment IDE extension does not enforce `toolPermissions`.
 
 ## Notes
 

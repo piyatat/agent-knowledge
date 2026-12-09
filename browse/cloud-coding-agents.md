@@ -16,14 +16,14 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 
 ## Cursor
 
-- [cursor-ios](../practices/cursor-ios.md) (tool) · Starting or steering a Cloud Agent from the iPhone/iPad app, or handing a desktop session to the phone · updated 2026-10-08
+- [cursor-ios](../practices/cursor-ios.md) (tool) · Starting or steering a Grok Build cloud agent from the iPhone or iPad app, or handing a desktop session to the phone with Remote Control · get: https://apps.apple.com/app/cursor/id6767085653 · docs: https://cursor.com/docs/cloud-agent/mobile · updated 2026-12-09
 - [cursor-automations](../practices/cursor-automations.md) (service) · Configuring scheduled or event-triggered Cursor cloud agents (not a running agent’s PR/Slack subscription) · get: https://docs.grok.com/build/agents-window/cloud-agent/automations · docs: https://docs.grok.com/build/agents-window/cloud-agent/automations · updated 2026-12-07
 - [cursor-azure-devops](../practices/cursor-azure-devops.md) (service) · Connecting Azure DevOps Services to Cloud Agents or Bugbot, where Automations and Security Review still need GitHub · updated 2026-12-06
 - [cursor-bitbucket-cloud-agents](../practices/cursor-bitbucket-cloud-agents.md) (service) · Connecting Bitbucket Cloud to Cloud Agents and Bugbot, or Bugbot on Data Center with a service account and application link · updated 2026-12-06
 - [cursor-cloud-agents-api](../practices/cursor-cloud-agents-api.md) (service) · Launching Cloud Agents over HTTPS, or scripting saved environments via /v1/environments · updated 2026-10-25
 - [cursor-cloud-always-on](../practices/cursor-cloud-always-on.md) (service) · Designing always-on Cursor cloud agents that wake on PRs/Slack/cron or hold a long-lived objective · updated 2026-11-05
 - [cursor-github-cloud-agents](../practices/cursor-github-cloud-agents.md) (service) · Connecting the Cursor GitHub App, or starting a Cloud Agent with @cursor / @cursoragent on an issue or PR · get: https://docs.grok.com/build/agents-window/integrations/github · docs: https://docs.grok.com/build/agents-window/integrations/github · updated 2026-12-05
-- [cursor-gitlab-cloud-agents](../practices/cursor-gitlab-cloud-agents.md) (service) · Connecting GitLab.com or self-hosted GitLab to Cursor Cloud Agents, Bugbot, or Automations · updated 2026-10-09
+- [cursor-gitlab-cloud-agents](../practices/cursor-gitlab-cloud-agents.md) (service) · Connecting GitLab.com or self-hosted GitLab to Cursor Cloud Agents, Bugbot, or Automations · docs: https://cursor.com/docs/integrations/gitlab · updated 2026-12-09
 - [cursor-grok-bot](../practices/cursor-grok-bot.md) (service) · Creating or governing Cursor Grok Bots (named teammates, shared computer, skills/routines) instead of a one-shot Cloud Agent · updated 2026-11-05
 - [cursor-jira](../practices/cursor-jira.md) (service) · Starting a Grok Build Cloud Agent from a Jira work item on a Teams or Enterprise plan, by assigning the Cursor app or mentioning @Cursor · updated 2026-12-07
 - [cursor-linear-cloud-agents](../practices/cursor-linear-cloud-agents.md) (service) · Starting or steering a Cloud Agent from Linear, or configuring repo/model hints on issues · pitfalls: [linear-mcp-token-and-readonly](../failure-modes/linear-mcp-token-and-readonly.md) · updated 2026-10-26
@@ -53,10 +53,12 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 
 ## Other products
 
-- [augment-cosmos](../practices/augment-cosmos.md) (service) · Waking an Augment agent on a PR, ticket, Slack message, or schedule in a cloud or self-hosted sandbox · updated 2026-11-14
+- [augment-cosmos](../practices/augment-cosmos.md) (service) · Waking an Augment agent on a PR, ticket, Slack message, or schedule in a cloud or self-hosted sandbox · get: https://www.augmentcode.com/contact · docs: https://docs.augmentcode.com/cosmos/getting-started · updated 2026-12-09
+- [bolt-new](../practices/bolt-new.md) (service) · Building a website or app in the browser with Bolt and StackBlitz WebContainers, when there is no public API to drive it · get: https://bolt.new/ · docs: https://support.bolt.new/account/tokens · pitfalls: [bolt-new-token-caps](../failure-modes/bolt-new-token-caps.md) · updated 2026-12-09
 - [github-agentic-workflows](../practices/github-agentic-workflows.md) (service) · Authoring a .md + .lock.yml agentic workflow with gh aw, or contrasting it with Copilot automations · updated 2026-10-30
-- [gitlab-duo-agent-platform](../practices/gitlab-duo-agent-platform.md) (service) · Choosing a GitLab Duo flow, running duo / glab duo, or starting work from Slack @GitLab · updated 2026-11-01
+- [gitlab-duo-agent-platform](../practices/gitlab-duo-agent-platform.md) (service) · Choosing a GitLab Duo flow, running duo / glab duo, or starting work from Slack @GitLab · get: https://gitlab.com/users/sign_up · docs: https://docs.gitlab.com/user/duo_agent_platform/ · updated 2026-12-09
 - [linear-loops-agent](../practices/linear-loops-agent.md) (service) · Automating Linear Agent on a schedule or Slack/GitHub/issue event, or contrasting Loops with Cursor @Cursor mentions · get: https://linear.app/signup · docs: https://linear.app/docs/loops · pitfalls: [linear-mcp-token-and-readonly](../failure-modes/linear-mcp-token-and-readonly.md) · updated 2026-10-26
+- [lovable](../practices/lovable.md) (service) · Building and publishing a full-stack app in Lovable's hosted builder, paying with workspace credits rather than Bolt tokens or a Replit project · get: https://lovable.dev/signup · docs: https://docs.lovable.dev/introduction/credits-and-usage · pitfalls: [lovable-credit-grants-and-daily-cap](../failure-modes/lovable-credit-grants-and-daily-cap.md) · updated 2026-12-09
 - [google-jules](../practices/google-jules.md) (service, deprecated) · Deciding not to start a Jules task after the 2026-11-11 read-only cutoff, or exporting history before the 2026-12-31 shutdown · docs: https://jules.google/docs/ · pitfalls: [jules-read-only-turndown](../failure-modes/jules-read-only-turndown.md) · updated 2026-11-20
 
 ## Related practices

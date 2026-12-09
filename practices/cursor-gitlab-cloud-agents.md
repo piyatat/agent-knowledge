@@ -3,7 +3,7 @@ id: cursor-gitlab-cloud-agents
 title: Cursor GitLab — Cloud Agents and Bugbot (Premium+)
 tags: [cursor, gitlab, automations, orchestration]
 status: active
-updated: 2026-10-09
+updated: 2026-12-09
 when_to_use: Connecting GitLab.com or self-hosted GitLab to Cursor Cloud Agents, Bugbot, or Automations
 ---
 
@@ -13,13 +13,13 @@ The **GitLab** integration is the SCM connect so Cloud Agents, Bugbot, and Autom
 
 ## Notes
 
-- GitLab.com and Self-Hosted both need a **paid GitLab plan (Premium or Ultimate)** — project access tokens do not exist on GitLab Free. Cursor admin + GitLab maintainer for the connect flow. Self-Hosted also needs a **Cursor Teams or Enterprise** plan.
-- GitLab.com: Dashboard → Integrations → GitLab → install → **Sync Repos**. Self-Hosted: instance-level GitLab application (`Trusted`/`Confidential`, scopes `api` + `write_repository`, redirect `https://cursor.com/gitlab-connected`), then Dashboard → Advanced → GitLab Self-Hosted with Application ID/Secret. Inbound Cursor access + outbound webhooks. The documented IPv4 allowlist **grew** (Oct 2026) beyond the original three addresses — copy the current list from the GitLab docs rather than hard-coding. Enterprise: AWS PrivateLink, Cloudflare Tunnel, or a reverse-proxy tunnel (no Google Private Service Connect). Delete Instance removes OAuth credentials, webhook secret, service-account/user tokens, and Cursor-created webhooks; Bugbot settings and learned rules survive a same-hostname reconnect.
-- **Protected Git Scopes** lock a GitLab group/namespace to one Cursor org (GitLab Owner). After connect: enable Bugbot and Cloud Agents per repo. Automations can use GitLab MR/push triggers; **Comment on PR** accepts GitLab MR URLs including self-hosted. Git PR triggers accept a nested GitLab group (`group/subgroup`) or an org URL as the org scope ([`cursor-automations`](../practices/cursor-automations.md)).
-- MR/issue text is untrusted ([`prompt-injection-agent-defense`](../failure-modes/prompt-injection-agent-defense.md)). Do not treat App install as “agents are on.”
+- GitLab.com and self-hosted both need a **paid GitLab plan (Premium or Ultimate)**. Project access tokens do not exist on GitLab Free. Cursor admin plus GitLab maintainer for the connect flow. Self-hosted also needs a **Cursor Teams or Enterprise** plan.
+- GitLab.com: Dashboard → Integrations → GitLab → install → **Sync Repos**. Disconnect with **Disconnect personal** on that row. Self-hosted: instance-level GitLab application (`Trusted` and `Confidential`, scopes `api` and `write_repository`, redirect `https://cursor.com/gitlab-connected`), then Dashboard → Advanced → GitLab Self-Hosted with Application ID and Secret. If agents should use a different hostname, such as a load balancer, set **External Host**. API calls, OAuth token requests, and git clones go there; the browser sign-in page still uses the instance hostname. Token and token-check URLs may redirect only within the same scheme, host, and port, and only up to five hops. Any other redirect is refused.
+- **Allowlist.** The GitLab page opened on 2026-12-09 lists **24** IPv4 addresses. Copy that list from the page rather than hard-coding an older one. Inbound Cursor access plus outbound webhooks. Enterprise private options on that page are **AWS PrivateLink** and a **Cloudflare Tunnel** that Grok Build creates (you run `cloudflared` outbound and do not need a Cloudflare account). Delete Instance removes OAuth credentials, the webhook secret, service-account and user tokens, and Cursor-created webhooks. Bugbot settings and learned rules survive a same-hostname reconnect.
+- **Commit author.** Cloud Agents commit as the bot user of the project access token Grok Build creates for that project, so push rules that require a GitLab user still pass. Creating the token needs Maintainer on the project. If the token or the bot identity is missing, commits fall back to `Cursor Agent <cursoragent@cursor.com>` and those push rules reject them.
+- **Protected Git Scopes** lock a GitLab group or namespace to one Cursor org (GitLab Owner). After connect, enable Bugbot and Cloud Agents per repo. Automations on GitLab get the core source-control triggers (draft opened, PR opened, pushed, merged, push to branch, top-level comment) plus merge-request label changes and approvals ([`cursor-automations`](../practices/cursor-automations.md)). Fork merge requests do not run those triggers, except merged. MR and issue text is untrusted ([`prompt-injection-agent-defense`](../failure-modes/prompt-injection-agent-defense.md)). Do not treat the App install as "agents are on."
 
 ## Sources
 
-- [GitLab (Cursor docs)](https://cursor.com/docs/integrations/gitlab) — accessed 2026-10-09
-- [Cursor Automations](https://cursor.com/docs/cloud-agent/automations) — accessed 2026-10-09
-- [Cursor web release notes](https://cursor.com/docs/release-notes/web) — accessed 2026-10-09
+- [GitLab (Cursor docs)](https://cursor.com/docs/integrations/gitlab) — accessed 2026-12-09
+- [Grok Build Automations](https://docs.grok.com/build/agents-window/cloud-agent/automations) — accessed 2026-12-09

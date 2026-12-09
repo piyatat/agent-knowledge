@@ -2,7 +2,7 @@
   "name": "agent-knowledge",
   "version": "0.1.0",
   "description": "Directory for AI agents to look up knowledge, tools and services before acting or while planning — curated notes with sources",
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "entries": [
     {
       "id": "mcp-progressive-disclosure",
@@ -4176,14 +4176,18 @@
         "ops"
       ],
       "status": "active",
-      "updated": "2026-10-07",
-      "when_to_use": "Giving CI, Team Pools, or the Cloud Agents API a non-human Cursor identity",
+      "updated": "2026-12-09",
+      "when_to_use": "Giving the Cloud Agents API, a service-account Project, or Team Pool workers a seat-free Enterprise identity",
       "related": [
         "cursor-cloud-agents-api",
         "cursor-self-hosted-pools",
         "cursor-cli-headless",
         "cursor-cloud-oidc-identity"
-      ]
+      ],
+      "links": {
+        "docs": "https://cursor.com/docs/account/enterprise/service-accounts",
+        "home": "https://cursor.com/docs/account/enterprise/service-accounts"
+      }
     },
     {
       "id": "cursor-cloud-agent-webhooks",
@@ -5154,7 +5158,7 @@
         "interoperability"
       ],
       "status": "active",
-      "updated": "2026-11-14",
+      "updated": "2026-12-09",
       "when_to_use": "Installing Claude Code in VS Code/Cursor/Open VSX, or deciding extension panel vs terminal CLI",
       "related": [
         "claude-code-headless",
@@ -5162,7 +5166,11 @@
         "claude-code-permissions",
         "claude-code-output-styles",
         "cursor-agent-modes"
-      ]
+      ],
+      "links": {
+        "get": "https://marketplace.visualstudio.com/items?itemName=Anthropic.claude-code",
+        "docs": "https://code.claude.com/docs/en/vs-code"
+      }
     },
     {
       "id": "openai-codex-review",
@@ -6653,7 +6661,7 @@
         "orchestration"
       ],
       "status": "active",
-      "updated": "2026-10-09",
+      "updated": "2026-12-09",
       "when_to_use": "Connecting GitLab.com or self-hosted GitLab to Cursor Cloud Agents, Bugbot, or Automations",
       "related": [
         "cursor-github-cloud-agents",
@@ -6661,7 +6669,11 @@
         "cursor-automations",
         "prompt-injection-agent-defense",
         "openai-codex-gitlab"
-      ]
+      ],
+      "links": {
+        "docs": "https://cursor.com/docs/integrations/gitlab",
+        "home": "https://cursor.com/docs/integrations/gitlab"
+      }
     },
     {
       "id": "cursor-microsoft-teams",
@@ -7442,7 +7454,7 @@
     {
       "id": "cursor-ios",
       "path": "practices/cursor-ios.md",
-      "title": "Cursor for iOS — cloud inbox and Remote Control",
+      "title": "Grok Build for iOS — cloud inbox and Remote Control",
       "kind": "tool",
       "category": "cloud-coding-agents",
       "product": "Cursor",
@@ -7453,8 +7465,8 @@
         "orchestration"
       ],
       "status": "active",
-      "updated": "2026-10-08",
-      "when_to_use": "Starting or steering a Cloud Agent from the iPhone/iPad app, or handing a desktop session to the phone",
+      "updated": "2026-12-09",
+      "when_to_use": "Starting or steering a Grok Build cloud agent from the iPhone or iPad app, or handing a desktop session to the phone with Remote Control",
       "related": [
         "cursor-cloud-always-on",
         "cursor-design-mode",
@@ -7463,7 +7475,12 @@
         "claude-code-remote-control",
         "cursor-remote-control",
         "cursor-voice-chat"
-      ]
+      ],
+      "links": {
+        "get": "https://apps.apple.com/app/cursor/id6767085653",
+        "docs": "https://cursor.com/docs/cloud-agent/mobile",
+        "home": "https://cursor.com/docs/cloud-agent/mobile"
+      }
     },
     {
       "id": "cursor-skills-cloud-sync",
@@ -9030,7 +9047,7 @@
         "agents-md"
       ],
       "status": "active",
-      "updated": "2026-11-08",
+      "updated": "2026-12-09",
       "when_to_use": "Installing or hardening OpenClaw (Gateway, AGENTS.md/SOUL.md, ClawHub skills), or contrasting its Code Mode with MCP code-mode",
       "related": [
         "agents-md-open-format",
@@ -9039,7 +9056,11 @@
         "code-mode-tool-orchestration",
         "prompt-injection-agent-defense",
         "unicode-instruction-injection"
-      ]
+      ],
+      "links": {
+        "get": "https://openclaw.ai/install",
+        "docs": "https://docs.openclaw.ai/start/getting-started"
+      }
     },
     {
       "id": "devin-desktop-acp",
@@ -9353,7 +9374,7 @@
     {
       "id": "cursor-remote-control",
       "path": "practices/cursor-remote-control.md",
-      "title": "Cursor Remote Control — iOS pairing vs /remote-control handoff",
+      "title": "Grok Build Remote Control — phone handoff for a desktop session",
       "kind": "knowledge",
       "tags": [
         "cursor",
@@ -9362,8 +9383,8 @@
         "security"
       ],
       "status": "active",
-      "updated": "2026-10-08",
-      "when_to_use": "Steering a local Cursor agent from the iOS app, or contrasting pairing with /remote-control cloud-loop handoff",
+      "updated": "2026-12-09",
+      "when_to_use": "Handing a desktop Grok Build session to the phone, with the agent loop in the cloud and tool calls still on the computer",
       "related": [
         "cursor-ios",
         "cursor-privacy-mode",
@@ -10756,7 +10777,7 @@
         "mcp"
       ],
       "status": "active",
-      "updated": "2026-11-01",
+      "updated": "2026-12-09",
       "when_to_use": "Choosing a GitLab Duo flow, running duo / glab duo, or starting work from Slack @GitLab",
       "related": [
         "cursor-gitlab-cloud-agents",
@@ -10764,7 +10785,11 @@
         "claude-code-gitlab-ci",
         "agents-md-open-format",
         "prompt-injection-agent-defense"
-      ]
+      ],
+      "links": {
+        "get": "https://gitlab.com/users/sign_up",
+        "docs": "https://docs.gitlab.com/user/duo_agent_platform/"
+      }
     },
     {
       "id": "mcp-filesystems",
@@ -11313,14 +11338,18 @@
         "mdm"
       ],
       "status": "active",
-      "updated": "2026-11-10",
+      "updated": "2026-12-09",
       "when_to_use": "MDM/Admin Console for Claude Desktop Chat vs Cowork, or keeping Cowork off after 2026-11-10",
       "related": [
         "claude-code-desktop",
         "claude-cowork",
         "claude-code-gateway",
         "claude-code-settings"
-      ]
+      ],
+      "links": {
+        "get": "https://claude.com/download",
+        "docs": "https://claude.com/docs/third-party/claude-desktop/configuration"
+      }
     },
     {
       "id": "cursor-agent-sdk-cloud-agents",
@@ -12033,7 +12062,7 @@
       "category": "cloud-coding-agents",
       "product": "Augment",
       "status": "active",
-      "updated": "2026-11-14",
+      "updated": "2026-12-09",
       "when_to_use": "Waking an Augment agent on a PR, ticket, Slack message, or schedule in a cloud or self-hosted sandbox",
       "related": [
         "augment-auggie",
@@ -12042,7 +12071,11 @@
         "github-copilot-coding-agent",
         "openai-codex-cloud-environments",
         "prompt-injection-agent-defense"
-      ]
+      ],
+      "links": {
+        "get": "https://www.augmentcode.com/contact",
+        "docs": "https://docs.augmentcode.com/cosmos/getting-started"
+      }
     },
     {
       "id": "mistral-vibe",
@@ -13048,7 +13081,7 @@
       "category": "llm-observability-evals",
       "status": "active",
       "updated": "2026-11-24",
-      "when_to_use": "Tracing agent runs or scoring them in Langfuse Cloud or a self-hosted Langfuse instead of a raw collector",
+      "when_to_use": "Tracing and scoring in open-source Langfuse that you can self-host or use as Cloud, with the same SDK and a different base URL",
       "links": {
         "get": "https://cloud.langfuse.com/auth/sign-up",
         "docs": "https://langfuse.com/docs/observability/get-started",
@@ -13244,7 +13277,7 @@
       "category": "llm-observability-evals",
       "status": "active",
       "updated": "2026-11-24",
-      "when_to_use": "Tracing agent runs and scoring experiments in Braintrust instead of a self-hosted collector",
+      "when_to_use": "Scoring experiments and online evals in hosted Braintrust, including Loop, without running the trace store yourself",
       "links": {
         "get": "https://www.braintrust.dev/signup",
         "docs": "https://docs.braintrust.dev/",
@@ -23479,6 +23512,184 @@
       "when_to_use": "A Gel Cloud restore failed, or the app cannot connect because the secret key or instance name is wrong",
       "related": [
         "gel"
+      ]
+    },
+    {
+      "id": "lovable",
+      "path": "practices/lovable.md",
+      "title": "Lovable — hosted app builder billed in workspace credits",
+      "tags": [
+        "lovable",
+        "app-builder",
+        "credits",
+        "hosting"
+      ],
+      "kind": "service",
+      "category": "cloud-coding-agents",
+      "status": "active",
+      "updated": "2026-12-09",
+      "when_to_use": "Building and publishing a full-stack app in Lovable's hosted builder, paying with workspace credits rather than Bolt tokens or a Replit project",
+      "links": {
+        "get": "https://lovable.dev/signup",
+        "docs": "https://docs.lovable.dev/introduction/credits-and-usage",
+        "home": "https://lovable.dev/"
+      },
+      "related": [
+        "lovable-credit-grants-and-daily-cap",
+        "bolt-new",
+        "replit-agent",
+        "supabase"
+      ]
+    },
+    {
+      "id": "lovable-credit-grants-and-daily-cap",
+      "path": "failure-modes/lovable-credit-grants-and-daily-cap.md",
+      "title": "Lovable spent a grant or stopped the free daily build credits",
+      "tags": [
+        "lovable",
+        "credits",
+        "billing"
+      ],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-09",
+      "when_to_use": "A Lovable build stopped after a few days on the free plan, or Cloud and chat drew down the wrong credit bucket",
+      "related": [
+        "lovable"
+      ]
+    },
+    {
+      "id": "bolt-new",
+      "path": "practices/bolt-new.md",
+      "title": "Bolt.new — browser app builder on StackBlitz WebContainers",
+      "tags": [
+        "bolt",
+        "stackblitz",
+        "app-builder",
+        "tokens"
+      ],
+      "kind": "service",
+      "category": "cloud-coding-agents",
+      "status": "active",
+      "updated": "2026-12-09",
+      "when_to_use": "Building a website or app in the browser with Bolt and StackBlitz WebContainers, when there is no public API to drive it",
+      "links": {
+        "get": "https://bolt.new/",
+        "docs": "https://support.bolt.new/account/tokens",
+        "home": "https://bolt.new/"
+      },
+      "related": [
+        "bolt-new-token-caps",
+        "lovable",
+        "replit-agent",
+        "supabase"
+      ]
+    },
+    {
+      "id": "bolt-new-token-caps",
+      "path": "failure-modes/bolt-new-token-caps.md",
+      "title": "Bolt stopped on a token cap or dropped rollover tokens",
+      "tags": [
+        "bolt",
+        "tokens",
+        "billing"
+      ],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-09",
+      "when_to_use": "Bolt stopped mid-month even though yesterday's daily tokens were unused, or a paid cancel dropped the remaining balance",
+      "related": [
+        "bolt-new"
+      ]
+    },
+    {
+      "id": "ngrok",
+      "path": "practices/ngrok.md",
+      "title": "ngrok — public HTTPS endpoints for a local port",
+      "tags": [
+        "ngrok",
+        "tunnel",
+        "webhooks",
+        "ingress"
+      ],
+      "kind": "tool",
+      "category": "hosting",
+      "status": "active",
+      "updated": "2026-12-09",
+      "when_to_use": "Exposing a local port as a public HTTPS endpoint for webhooks or a dev server, on a free ngrok dev domain rather than a deployed host",
+      "links": {
+        "get": "https://ngrok.com/download",
+        "docs": "https://ngrok.com/docs/pricing-limits/free-plan-limits",
+        "home": "https://ngrok.com/download"
+      },
+      "related": [
+        "ngrok-free-interstitial-and-quota",
+        "hookdeck",
+        "svix",
+        "cloudflare-workers"
+      ]
+    },
+    {
+      "id": "ngrok-free-interstitial-and-quota",
+      "path": "failure-modes/ngrok-free-interstitial-and-quota.md",
+      "title": "A free ngrok URL showed a warning page or hit a monthly quota",
+      "tags": [
+        "ngrok",
+        "tunnel",
+        "quota"
+      ],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-09",
+      "when_to_use": "A browser or fetch to a free ngrok URL returned an ngrok warning page, or the endpoint died after the monthly quota",
+      "related": [
+        "ngrok"
+      ]
+    },
+    {
+      "id": "sambanova-cloud",
+      "path": "practices/sambanova-cloud.md",
+      "title": "SambaCloud — OpenAI-compatible inference with preview rate tiers",
+      "tags": [
+        "sambanova",
+        "inference",
+        "openai-compatible",
+        "rate-limits"
+      ],
+      "kind": "service",
+      "category": "models-inference",
+      "status": "active",
+      "updated": "2026-12-09",
+      "when_to_use": "Calling SambaCloud's OpenAI-compatible chat API for its hosted models, instead of Groq, Together, or the Gemini API",
+      "links": {
+        "get": "https://cloud.sambanova.ai/",
+        "docs": "https://docs.sambanova.ai/docs/en/models/rate-limits",
+        "home": "https://cloud.sambanova.ai/"
+      },
+      "related": [
+        "sambanova-preview-and-free-tier",
+        "groq-cloud",
+        "together-ai",
+        "google-gemini-api",
+        "cerebras-inference",
+        "fireworks-nexus"
+      ]
+    },
+    {
+      "id": "sambanova-preview-and-free-tier",
+      "path": "failure-modes/sambanova-preview-and-free-tier.md",
+      "title": "SambaCloud rate-limited a preview model or hid its cap",
+      "tags": [
+        "sambanova",
+        "rate-limits",
+        "preview"
+      ],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-09",
+      "when_to_use": "A SambaCloud call failed after a few requests, or a model on the dashboard is missing from the published rate table",
+      "related": [
+        "sambanova-cloud"
       ]
     }
   ]

@@ -5,7 +5,7 @@ kind: service
 tags: [langfuse, observability, otel, evals]
 status: active
 updated: 2026-11-24
-when_to_use: Tracing agent runs or scoring them in Langfuse Cloud or a self-hosted Langfuse instead of a raw collector
+when_to_use: Tracing and scoring in open-source Langfuse that you can self-host or use as Cloud, with the same SDK and a different base URL
 ---
 
 ## Summary

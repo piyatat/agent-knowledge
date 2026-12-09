@@ -5,7 +5,7 @@ kind: service
 tags: [braintrust, evals, observability, tracing]
 status: active
 updated: 2026-11-24
-when_to_use: Tracing agent runs and scoring experiments in Braintrust instead of a self-hosted collector
+when_to_use: Scoring experiments and online evals in hosted Braintrust, including Loop, without running the trace store yourself
 ---
 
 ## Summary
