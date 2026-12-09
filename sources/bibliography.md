@@ -4779,3 +4779,42 @@ Sources consulted for initial seed (2026-08-06). Notes in this repo are summarie
 | Windmill workers | https://www.windmill.dev/docs/core_concepts/worker_groups |
 | Windmill plans | https://www.windmill.dev/docs/enterprise/plans_details |
 | Windmill concurrency limits | https://www.windmill.dev/docs/core_concepts/concurrency_limits |
+
+## Daily ingest 2026-12-09 (AG-UI, Cloud Agents API, self-hosted, sandboxes, Document AI, Prefect, Key Vault)
+
+| Topic | URL |
+| --- | --- |
+| AG-UI overview | https://docs.ag-ui.com/introduction |
+| AG-UI 1.0 specification | https://docs.ag-ui.com/spec/1.0/index |
+| AG-UI 1.0 event streams | https://docs.ag-ui.com/spec/1.0/events |
+| A2UI home | https://a2ui.org/ |
+| A2UI v1.0 specification | https://a2ui.org/specification/v1.0-a2ui/ |
+| A2UI v1.0 evolution guide | https://a2ui.org/specification/v1.0-evolution-guide/ |
+| Cloud Agents API | https://docs.grok.com/build/agents-window/cloud-agent/api/endpoints |
+| Cloud Agents API webhooks | https://docs.grok.com/build/agents-window/cloud-agent/api/webhooks |
+| Cloud Agents | https://docs.grok.com/build/agents-window/cloud-agent |
+| Customize self-hosted sessions | https://code.claude.com/docs/en/self-hosted-environments-configuration |
+| Google Cloud trial for Document AI | https://console.cloud.google.com/freetrial?redirectPath=/document-ai |
+| Document AI base64 | https://cloud.google.com/document-ai/docs/base64 |
+| Document AI release notes | https://docs.cloud.google.com/document-ai/docs/release-notes |
+| Prefect get started | https://www.prefect.io/get-started |
+| Linear integration | https://docs.grok.com/build/agents-window/integrations/linear |
+| Self-hosted pools | https://docs.grok.com/build/agents-window/cloud-agent/self-hosted/pool |
+| Grok Build TypeScript SDK | https://docs.grok.com/build/agents-window/sdk/typescript |
+| Letta Code CLI | https://docs.letta.com/platform/cli/ |
+| Mastra installation | https://mastra.ai/docs/getting-started/installation |
+| Self-hosted environments | https://code.claude.com/docs/en/self-hosted-environments |
+| Self-hosted environments reference | https://code.claude.com/docs/en/self-hosted-environments-reference |
+| Claude Code changelog | https://code.claude.com/docs/en/changelog |
+| Cloudflare sign-up | https://dash.cloudflare.com/sign-up |
+| Cloudflare Sandboxes | https://developers.cloudflare.com/sandbox/ |
+| Sandbox lifetime | https://developers.cloudflare.com/sandbox/concepts/lifetime/ |
+| Containers pricing | https://developers.cloudflare.com/containers/platform/pricing/ |
+| Document AI pricing | https://cloud.google.com/products/document-ai/pricing |
+| Document AI processor list | https://docs.cloud.google.com/document-ai/docs/processors-list |
+| Document AI error messages | https://docs.cloud.google.com/document-ai/docs/error-messages |
+| Prefect Cloud sign-up | https://app.prefect.cloud/auth/sign-up |
+| Prefect pricing | https://www.prefect.io/pricing |
+| Azure account | https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account |
+| Azure Key Vault soft-delete | https://learn.microsoft.com/en-us/azure/key-vault/general/soft-delete-overview |
+| Azure Key Vault service limits | https://learn.microsoft.com/en-us/azure/key-vault/general/service-limits |

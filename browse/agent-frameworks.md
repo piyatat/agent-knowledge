@@ -10,7 +10,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 
 - [cursor-agent-sdk](../practices/cursor-agent-sdk.md) (tool) · Defining a Cursor agent as a bot/ TypeScript project with evals, or choosing it instead of Automations or @cursor/sdk · updated 2026-11-09
 - [cursor-sdk](../practices/cursor-sdk.md) (tool) · Scripting the same Cursor agent from Python (local cwd or Cloud VM) instead of the CLI or editor · get: https://docs.grok.com/build/agents-window/sdk/python · docs: https://docs.grok.com/build/agents-window/sdk/python · updated 2026-12-07
-- [cursor-sdk-typescript](../practices/cursor-sdk-typescript.md) (tool) · Scripting Cursor from Node/Bun with @cursor/sdk, or replacing the local agent system prompt · updated 2026-10-28
+- [cursor-sdk-typescript](../practices/cursor-sdk-typescript.md) (tool) · Scripting Cursor from Node/Bun with @cursor/sdk, or replacing the local agent system prompt · get: https://docs.grok.com/build/agents-window/sdk/typescript · docs: https://docs.grok.com/build/agents-window/sdk/typescript · updated 2026-10-28
 
 ## OpenAI Codex
 
@@ -28,7 +28,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 - [haystack](../practices/haystack.md) (tool) · Building a Python tool-calling agent as a Haystack component instead of a graph framework · get: https://docs.haystack.deepset.ai/docs/installation · docs: https://docs.haystack.deepset.ai/docs/agent · pitfalls: [haystack-text-always-exits](../failure-modes/haystack-text-always-exits.md) · updated 2026-11-21
 - [langgraph](../practices/langgraph.md) (tool) · Building a Python or TypeScript agent as an explicit graph that can pause, resume, and survive a crash · get: https://docs.langchain.com/oss/python/langgraph/quickstart · docs: https://docs.langchain.com/oss/python/langgraph/quickstart · updated 2026-12-07
 - [llamaindex-workflows](../practices/llamaindex-workflows.md) (tool) · Building a Python agent as typed events and steps instead of a LangGraph or a hand-rolled loop · updated 2026-11-16
-- [mastra](../practices/mastra.md) (tool) · Building a TypeScript agent with tools, approval gates, and workflows in one framework · updated 2026-11-15
+- [mastra](../practices/mastra.md) (tool) · Building a TypeScript agent with tools, approval gates, and workflows in one framework · get: https://mastra.ai/docs/getting-started/installation · docs: https://mastra.ai/docs/getting-started/installation · updated 2026-11-15
 - [microsoft-agent-framework](../practices/microsoft-agent-framework.md) (tool) · Building a .NET or Python agent after Semantic Kernel or AutoGen, or hosting one on Foundry · get: https://learn.microsoft.com/en-us/agent-framework/get-started/your-first-agent · docs: https://learn.microsoft.com/en-us/agent-framework/overview/agent-framework-overview · updated 2026-12-06
 - [mistral-agents-sdk](../practices/mistral-agents-sdk.md) (tool) · Building a Python agent that runs locally, on your servers, or hosted by Mistral, with sessions that survive a crash · get: https://docs.mistral.ai/studio/agents/getting-started/quickstart · docs: https://docs.mistral.ai/studio/agents/overview · updated 2026-11-17
 - [openai-agents-sdk](../practices/openai-agents-sdk.md) (tool) · Choosing openai-agents (Python/JS) instead of owning the Responses API loop yourself · get: https://openai.github.io/openai-agents-python/ · docs: https://openai.github.io/openai-agents-python/ · updated 2026-12-05

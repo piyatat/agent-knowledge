@@ -5,7 +5,7 @@ kind: service
 tags: [together, models, inference, tools]
 status: active
 updated: 2026-11-18
-when_to_use: Calling open models from an agent through an OpenAI-compatible API, including tools and a US-only endpoint
+when_to_use: Calling Together-hosted open models on a prepaid balance with no free trial, including a US endpoint at 1.25x, instead of a Hugging Face token that fails over across hosts
 ---
 
 ## Summary

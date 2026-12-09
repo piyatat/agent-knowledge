@@ -32,7 +32,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 
 ## Other products
 
-- [ag-ui-vs-a2ui](../glossary/ag-ui-vs-a2ui.md) (protocol) · Choosing how an agent talks to a frontend vs declaring widgets vs shipping a sandboxed MCP iframe · updated 2026-10-25
+- [ag-ui-vs-a2ui](../glossary/ag-ui-vs-a2ui.md) (protocol) · Choosing AG-UI 1.0 for the agent-to-UI event stream, A2UI 1.0 for catalog widgets, or MCP Apps for a sandboxed tool iframe · updated 2026-12-09
 - [agent-host-protocol-ahp](../glossary/agent-host-protocol-ahp.md) (protocol) · Distinguishing AHP from ACP/MCP/A2A, or connecting a UI to a persistent agent-host process · updated 2026-11-02
 - [agent-skills-open-standard](../practices/agent-skills-open-standard.md) (protocol) · Authoring portable SKILL.md packages or implementing skill discovery across Cursor/Claude/Codex-class agents · pitfalls: [malicious-skills-supply-chain](../failure-modes/malicious-skills-supply-chain.md) · updated 2026-12-06
 - [agents-md-open-format](../practices/agents-md-open-format.md) (protocol) · Authoring a portable AGENTS.md for multiple coding agents, or deciding filename vs CLAUDE.md / Cursor rules · updated 2026-11-20

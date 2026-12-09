@@ -5,7 +5,7 @@ kind: service
 tags: [lovable, app-builder, credits, hosting]
 status: active
 updated: 2026-12-09
-when_to_use: Building and publishing a full-stack app in Lovable's hosted builder, paying with workspace credits rather than Bolt tokens or a Replit project
+when_to_use: Building an app in Lovable where one workspace credit balance also pays Cloud, deployed AI calls, and named connectors, and publishing is free
 ---
 
 ## Summary

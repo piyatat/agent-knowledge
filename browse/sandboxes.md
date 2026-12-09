@@ -6,6 +6,7 @@
 
 Each line: id (opens the note with sources) · when it fits · get (install or sign-up page) and docs, where known · pitfalls (failure-mode notes about this product) · date last updated. Deprecated entries are listed last, without a get link. Back to [all categories](../llms.txt).
 
+- [cloudflare-sandboxes](../practices/cloudflare-sandboxes.md) (service) · Running agent or user code in a Cloudflare container, where work inside the instance does not keep it alive and an idle instance is still billed · get: https://dash.cloudflare.com/sign-up · docs: https://developers.cloudflare.com/sandbox/concepts/lifetime/ · pitfalls: [cloudflare-sandboxes-inactivity-stop](../failure-modes/cloudflare-sandboxes-inactivity-stop.md) · updated 2026-12-09
 - [daytona-sandboxes](../practices/daytona-sandboxes.md) (service) · Running agent code in a Daytona sandbox (container, VM, GPU, or macOS) you can stop, pause, or archive · get: https://app.daytona.io/ · docs: https://www.daytona.io/docs/en/sandboxes/ · updated 2026-12-07
 - [e2b-sandboxes](../practices/e2b-sandboxes.md) (service) · Running agent-generated code in an isolated Linux VM you can pause and resume · get: https://console.e2b.dev/sign-up · docs: https://docs.e2b.dev/ · updated 2026-12-06
 - [modal-sandboxes](../practices/modal-sandboxes.md) (service) · Running agent-generated or user code in a Modal container that can burst CPU and memory · get: https://modal.com/signup · docs: https://modal.com/docs/guide/sandboxes · updated 2026-11-15
@@ -17,7 +18,3 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 - [infisical-mcp-returns-secrets](../failure-modes/infisical-mcp-returns-secrets.md) · An Infisical MCP tool returned secret values, a write tool was exposed, or an organization admin could not open an Agent Vault project
 - [agentcore-runtime-v2-billing](../failure-modes/agentcore-runtime-v2-billing.md) · An AgentCore session costs more than the model wait suggested, a V2 runtime never becomes ready, or a committed baseline bills while the agent is idle
 - [computer-use-containment](../practices/computer-use-containment.md) · Granting agents desktop, GUI, or browser control beyond scoped APIs
-- [cursor-self-hosted-integrations](../practices/cursor-self-hosted-integrations.md) · Running Cloud Agent tool execution on AWS Lambda, Daytona, E2B, Modal, Vercel, Cloudflare, Namespace, or Coder instead of a Cursor-managed VM
-- [fly-free-overage-and-mcp-grant](../failure-modes/fly-free-overage-and-mcp-grant.md) · Fly usage crossed the free allowance, a stopped Machine still costs money, or MCP refused a write
-- [openai-sandbox-agents](../practices/openai-sandbox-agents.md) · An openai-agents job needs a real filesystem, shell, mounts, or resumable workspace — not only a chat turn
-- [railway-free-sleep-and-mcp-token](../failure-modes/railway-free-sleep-and-mcp-token.md) · A Railway service slept or stopped, MCP rejected a token, or an agent deploy also billed model tokens

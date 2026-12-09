@@ -5,7 +5,7 @@ kind: service
 tags: [vercel, durability, orchestration, workflows]
 status: active
 updated: 2026-11-19
-when_to_use: Running an agent loop on Vercel that must retry one step, wait for approval, and resume after a deploy
+when_to_use: Running a TypeScript or Python workflow on Vercel, where the run stays on the deployment that started it and Hobby keeps no run data, instead of a Workers workflow
 ---
 
 ## Summary

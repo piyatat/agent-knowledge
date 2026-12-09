@@ -1437,8 +1437,8 @@
         "glossary"
       ],
       "status": "active",
-      "updated": "2026-10-25",
-      "when_to_use": "Choosing how an agent talks to a frontend vs declaring widgets vs shipping a sandboxed MCP iframe",
+      "updated": "2026-12-09",
+      "when_to_use": "Choosing AG-UI 1.0 for the agent-to-UI event stream, A2UI 1.0 for catalog widgets, or MCP Apps for a sandboxed tool iframe",
       "related": [
         "a2a-vs-mcp",
         "mcp-apps-extension",
@@ -3764,8 +3764,12 @@
         "orchestration"
       ],
       "status": "active",
-      "updated": "2026-10-26",
-      "when_to_use": "Routing Cloud Agents to a named self-hosted worker fleet, scaling to zero, or keeping workspace state across idle follow-ups",
+      "updated": "2026-12-09",
+      "when_to_use": "Routing Cloud Agents to a named Enterprise worker fleet you operate, where the agent loop stays in Grok Build and the worker runs tools",
+      "links": {
+        "get": "https://docs.grok.com/build/agents-window/cloud-agent/self-hosted/pool",
+        "docs": "https://docs.grok.com/build/agents-window/cloud-agent/self-hosted/pool"
+      },
       "related": [
         "cursor-self-hosted-agents",
         "cursor-self-hosted-integrations",
@@ -3897,7 +3901,7 @@
     {
       "id": "cursor-linear-cloud-agents",
       "path": "practices/cursor-linear-cloud-agents.md",
-      "title": "Cursor Linear — @Cursor Cloud Agents vs automations",
+      "title": "Cursor Linear — @Build Cloud Agents vs automations",
       "kind": "service",
       "category": "cloud-coding-agents",
       "product": "Cursor",
@@ -3908,8 +3912,12 @@
         "orchestration"
       ],
       "status": "active",
-      "updated": "2026-10-26",
-      "when_to_use": "Starting or steering a Cloud Agent from Linear, or configuring repo/model hints on issues",
+      "updated": "2026-12-09",
+      "when_to_use": "Delegating a Linear issue to Build or mentioning @Build, where the Linear app was renamed from Cursor and triage rules still need a human assignee",
+      "links": {
+        "get": "https://docs.grok.com/build/agents-window/integrations/linear",
+        "docs": "https://docs.grok.com/build/agents-window/integrations/linear"
+      },
       "related": [
         "cursor-slack-cloud-agents",
         "cursor-automations",
@@ -3964,8 +3972,13 @@
         "orchestration"
       ],
       "status": "active",
-      "updated": "2026-10-25",
-      "when_to_use": "Launching Cloud Agents over HTTPS, or scripting saved environments via /v1/environments",
+      "updated": "2026-12-09",
+      "when_to_use": "Launching Cloud Agents over the v1 HTTPS API, steering a running turn, or scripting saved environments",
+      "links": {
+        "get": "https://docs.grok.com/build/agents-window/cloud-agent/api/endpoints",
+        "docs": "https://docs.grok.com/build/agents-window/cloud-agent/api/endpoints",
+        "home": "https://docs.grok.com/build/agents-window/cloud-agent"
+      },
       "related": [
         "cursor-sdk",
         "cursor-cloud-always-on",
@@ -7036,8 +7049,13 @@
         "hosting"
       ],
       "status": "active",
-      "updated": "2026-10-26",
-      "when_to_use": "Running Claude Code cloud sessions on your hosts instead of Anthropic-managed environments",
+      "updated": "2026-12-09",
+      "when_to_use": "Running Claude Code cloud sessions on hosts you operate, with Anthropic, Bedrock, or Agent Platform inference, instead of Anthropic-managed machines",
+      "links": {
+        "get": "https://code.claude.com/docs/en/self-hosted-environments",
+        "docs": "https://code.claude.com/docs/en/self-hosted-environments-reference",
+        "home": "https://code.claude.com/docs/en/self-hosted-environments"
+      },
       "related": [
         "claude-code-on-the-web",
         "claude-code-remote-control",
@@ -7653,6 +7671,10 @@
       "status": "active",
       "updated": "2026-10-28",
       "when_to_use": "Scripting Cursor from Node/Bun with @cursor/sdk, or replacing the local agent system prompt",
+      "links": {
+        "get": "https://docs.grok.com/build/agents-window/sdk/typescript",
+        "docs": "https://docs.grok.com/build/agents-window/sdk/typescript"
+      },
       "related": [
         "cursor-sdk",
         "cursor-cli-headless",
@@ -12511,6 +12533,11 @@
       "status": "active",
       "updated": "2026-11-15",
       "when_to_use": "Building a TypeScript agent with tools, approval gates, and workflows in one framework",
+      "links": {
+        "get": "https://mastra.ai/docs/getting-started/installation",
+        "docs": "https://mastra.ai/docs/getting-started/installation",
+        "home": "https://mastra.ai/"
+      },
       "related": [
         "langgraph",
         "pydantic-ai",
@@ -12713,6 +12740,11 @@
       "status": "active",
       "updated": "2026-11-15",
       "when_to_use": "Running a terminal coding agent that keeps memory across machines, or calling Letta agents from another MCP client",
+      "links": {
+        "get": "https://docs.letta.com/platform/cli/",
+        "docs": "https://docs.letta.com/platform/cli/",
+        "home": "https://docs.letta.com/platform/cli/"
+      },
       "related": [
         "agent-skills-open-standard",
         "claude-code-memory",
@@ -14779,7 +14811,7 @@
       "product": "Together AI",
       "status": "active",
       "updated": "2026-11-18",
-      "when_to_use": "Calling open models from an agent through an OpenAI-compatible API, including tools and a US-only endpoint",
+      "when_to_use": "Calling Together-hosted open models on a prepaid balance with no free trial, including a US endpoint at 1.25x, instead of a Hugging Face token that fails over across hosts",
       "links": {
         "get": "https://api.together.ai/signin",
         "docs": "https://docs.together.ai/docs/quickstart",
@@ -15110,7 +15142,7 @@
       "product": "Vercel",
       "status": "active",
       "updated": "2026-11-19",
-      "when_to_use": "Running an agent loop on Vercel that must retry one step, wait for approval, and resume after a deploy",
+      "when_to_use": "Running a TypeScript or Python workflow on Vercel, where the run stays on the deployment that started it and Hobby keeps no run data, instead of a Workers workflow",
       "links": {
         "get": "https://vercel.com/signup",
         "docs": "https://vercel.com/docs/workflows",
@@ -23576,7 +23608,7 @@
       "category": "cloud-coding-agents",
       "status": "active",
       "updated": "2026-12-09",
-      "when_to_use": "Building and publishing a full-stack app in Lovable's hosted builder, paying with workspace credits rather than Bolt tokens or a Replit project",
+      "when_to_use": "Building an app in Lovable where one workspace credit balance also pays Cloud, deployed AI calls, and named connectors, and publishing is free",
       "links": {
         "get": "https://lovable.dev/signup",
         "docs": "https://docs.lovable.dev/introduction/credits-and-usage",
@@ -23902,6 +23934,7 @@
       },
       "related": [
         "azure-document-intelligence-f0-two-pages",
+        "google-document-ai",
         "llamaparse",
         "reducto",
         "unstructured",
@@ -23999,7 +24032,8 @@
         "n8n",
         "temporal",
         "inngest",
-        "trigger-dev"
+        "trigger-dev",
+        "prefect"
       ]
     },
     {
@@ -24019,6 +24053,147 @@
       "related": [
         "windmill"
       ]
+    },
+    {
+      "id": "cloudflare-sandboxes",
+      "path": "practices/cloudflare-sandboxes.md",
+      "title": "Cloudflare Sandboxes — Linux containers from a Worker",
+      "kind": "service",
+      "category": "sandboxes",
+      "product": "Cloudflare",
+      "tags": ["cloudflare", "sandbox", "containers", "isolation"],
+      "status": "active",
+      "updated": "2026-12-09",
+      "when_to_use": "Running agent or user code in a Cloudflare container, where work inside the instance does not keep it alive and an idle instance is still billed",
+      "links": {
+        "get": "https://dash.cloudflare.com/sign-up",
+        "docs": "https://developers.cloudflare.com/sandbox/concepts/lifetime/",
+        "home": "https://developers.cloudflare.com/sandbox/"
+      },
+      "related": [
+        "cloudflare-sandboxes-inactivity-stop",
+        "e2b-sandboxes",
+        "modal-sandboxes",
+        "vercel-sandbox",
+        "daytona-sandboxes",
+        "cloudflare-workers"
+      ]
+    },
+    {
+      "id": "cloudflare-sandboxes-inactivity-stop",
+      "path": "failure-modes/cloudflare-sandboxes-inactivity-stop.md",
+      "title": "A Cloudflare sandbox stopped while its command was still running",
+      "tags": ["cloudflare", "sandbox", "timeout", "billing"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-09",
+      "when_to_use": "A Cloudflare sandbox lost its files or dev server while a build was still running, or an idle instance kept a memory and disk bill",
+      "related": ["cloudflare-sandboxes"]
+    },
+    {
+      "id": "google-document-ai",
+      "path": "practices/google-document-ai.md",
+      "title": "Google Document AI — OCR and extraction on Google Cloud",
+      "kind": "service",
+      "category": "documents",
+      "product": "Google Cloud",
+      "tags": ["gcp", "documents", "ocr", "layout"],
+      "status": "active",
+      "updated": "2026-12-09",
+      "when_to_use": "Extracting text or fields from a PDF on Google Cloud, where an online request stops at 15 pages unless imageless mode raises it to 30",
+      "links": {
+        "get": "https://console.cloud.google.com/freetrial?redirectPath=/document-ai",
+        "docs": "https://docs.cloud.google.com/document-ai/docs/processors-list",
+        "home": "https://cloud.google.com/products/document-ai/pricing"
+      },
+      "related": [
+        "google-document-ai-online-page-cap",
+        "azure-document-intelligence",
+        "llamaparse",
+        "reducto",
+        "mistral-ocr",
+        "docling"
+      ]
+    },
+    {
+      "id": "google-document-ai-online-page-cap",
+      "path": "failure-modes/google-document-ai-online-page-cap.md",
+      "title": "Document AI rejected an online file for too many pages",
+      "tags": ["gcp", "documents", "quota", "pages"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-09",
+      "when_to_use": "A Google Document AI online call failed past 15 pages, or a Word file billed more pages than a viewer shows",
+      "related": ["google-document-ai"]
+    },
+    {
+      "id": "prefect",
+      "path": "practices/prefect.md",
+      "title": "Prefect Cloud — hosted workflow control plane",
+      "kind": "service",
+      "category": "workflows-queues",
+      "tags": ["prefect", "workflows", "python", "scheduling"],
+      "status": "active",
+      "updated": "2026-12-09",
+      "when_to_use": "Scheduling Python workflows on Prefect Cloud, where the free Hobby plan stops at five deployments and 500 serverless minutes a month",
+      "links": {
+        "get": "https://app.prefect.cloud/auth/sign-up",
+        "docs": "https://www.prefect.io/pricing",
+        "home": "https://www.prefect.io/get-started"
+      },
+      "related": [
+        "prefect-hobby-deployment-cap",
+        "windmill",
+        "temporal",
+        "inngest",
+        "vercel-workflows"
+      ]
+    },
+    {
+      "id": "prefect-hobby-deployment-cap",
+      "path": "failure-modes/prefect-hobby-deployment-cap.md",
+      "title": "Prefect Hobby refused a sixth deployment or ran out of serverless minutes",
+      "tags": ["prefect", "deployments", "serverless", "quota"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-09",
+      "when_to_use": "A Prefect Cloud Hobby workspace could not create another deployment, or serverless runs stopped inside the 500 minute monthly credit",
+      "related": ["prefect"]
+    },
+    {
+      "id": "azure-key-vault",
+      "path": "practices/azure-key-vault.md",
+      "title": "Azure Key Vault — keys and secrets with soft-delete",
+      "kind": "service",
+      "category": "secrets-security",
+      "tags": ["azure", "secrets", "keys", "vault"],
+      "status": "active",
+      "updated": "2026-12-09",
+      "when_to_use": "Storing keys and secrets in Azure Key Vault, where a deleted vault name stays reserved through soft-delete and a burst of writes returns 429",
+      "links": {
+        "get": "https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account",
+        "docs": "https://learn.microsoft.com/en-us/azure/key-vault/general/service-limits",
+        "home": "https://learn.microsoft.com/en-us/azure/key-vault/general/soft-delete-overview"
+      },
+      "related": [
+        "azure-key-vault-soft-delete-and-throttle",
+        "aws-secrets-manager",
+        "hashicorp-vault",
+        "doppler",
+        "infisical",
+        "azure-blob-storage"
+      ]
+    },
+    {
+      "id": "azure-key-vault-soft-delete-and-throttle",
+      "path": "failure-modes/azure-key-vault-soft-delete-and-throttle.md",
+      "title": "Azure Key Vault kept a deleted name, or returned 429 on a write burst",
+      "tags": ["azure", "key-vault", "soft-delete", "throttle"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-09",
+      "when_to_use": "A new Azure Key Vault or secret failed because the name is still soft-deleted, or secret creates returned 429 inside a 10-second window",
+      "related": ["azure-key-vault"]
     }
   ]
 }

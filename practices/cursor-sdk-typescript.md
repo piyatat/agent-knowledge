@@ -21,6 +21,7 @@ when_to_use: Scripting Cursor from Node/Bun with @cursor/sdk, or replacing the l
 
 ## Sources
 
+- [Grok Build TypeScript SDK](https://docs.grok.com/build/agents-window/sdk/typescript) — accessed 2026-12-09
 - [Cursor TypeScript SDK](https://cursor.com/docs/sdk/typescript) — accessed 2026-10-28
 - [SDK Changelog](https://cursor.com/docs/sdk/changelog) — accessed 2026-10-28
 - [Cursor SDK Bridge](https://cursor.com/docs/sdk/bridge) — accessed 2026-09-21
