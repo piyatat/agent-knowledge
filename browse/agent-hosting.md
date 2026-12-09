@@ -9,7 +9,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 ## Claude Managed Agents
 
 - [claude-managed-agents](../practices/claude-managed-agents.md) (service) · Calling Anthropic’s hosted agent REST/SDK instead of the Messages API or Claude Agent SDK, or running /claude-api managed-agents-secure · get: https://platform.claude.com/ · docs: https://platform.claude.com/docs/en/managed-agents/overview · pitfalls: [claude-managed-agents-self-hosted-gaps](../failure-modes/claude-managed-agents-self-hosted-gaps.md) · updated 2026-11-18
-- [claude-managed-agents-workflows](../practices/claude-managed-agents-workflows.md) (service) · Enabling multiagent_20261001 on a hosted Managed Agent, or choosing workflows vs subagents vs advisor · get: https://platform.claude.com/ · docs: https://platform.claude.com/docs/en/managed-agents/multiagent-orchestration · pitfalls: [claude-managed-agents-self-hosted-gaps](../failure-modes/claude-managed-agents-self-hosted-gaps.md) · updated 2026-10-22
+- [claude-managed-agents-workflows](../practices/claude-managed-agents-workflows.md) (service) · Enabling multiagent_20261001 on a hosted Managed Agent, or using coordinator because Bedrock rejects that type · get: https://platform.claude.com/ · docs: https://platform.claude.com/docs/en/managed-agents/multiagent-orchestration · pitfalls: [claude-managed-agents-self-hosted-gaps](../failure-modes/claude-managed-agents-self-hosted-gaps.md) · updated 2026-12-09
 
 ## Other products
 

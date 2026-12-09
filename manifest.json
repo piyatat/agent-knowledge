@@ -5921,8 +5921,8 @@
         "ci"
       ],
       "status": "active",
-      "updated": "2026-10-23",
-      "when_to_use": "Running /code-review or ultrareview, or enabling Claude GitHub PR review",
+      "updated": "2026-12-09",
+      "when_to_use": "Running a local Claude Code review, a cloud ultrareview, or the GitHub App review, now that local reviews also read REVIEW.md",
       "links": {
         "get": "https://claude.com/download",
         "docs": "https://code.claude.com/docs/en/code-review"
@@ -8726,8 +8726,8 @@
         "orchestration"
       ],
       "status": "active",
-      "updated": "2026-10-23",
-      "when_to_use": "Using Copilot Agent/Plan/Ask in Visual Studio (2022 17.14+ or 2026), or contrasting it with VS Code Agent Host",
+      "updated": "2026-12-09",
+      "when_to_use": "Using Copilot Ask, Plan, or Agent in Visual Studio, including the SDK chat that version 18.12 turns on by default",
       "links": {
         "get": "https://docs.github.com/en/copilot/how-tos/set-up/install-copilot-extension",
         "docs": "https://learn.microsoft.com/en-us/visualstudio/ide/copilot-agent-mode",
@@ -10314,8 +10314,8 @@
         "api"
       ],
       "status": "active",
-      "updated": "2026-10-22",
-      "when_to_use": "Enabling multiagent_20261001 on a hosted Managed Agent, or choosing workflows vs subagents vs advisor",
+      "updated": "2026-12-09",
+      "when_to_use": "Enabling multiagent_20261001 on a hosted Managed Agent, or using coordinator because Bedrock rejects that type",
       "links": {
         "get": "https://platform.claude.com/",
         "docs": "https://platform.claude.com/docs/en/managed-agents/multiagent-orchestration"
@@ -12822,7 +12822,11 @@
         "agent-skills-open-standard",
         "gitlab-duo-agent-platform",
         "malicious-skills-supply-chain"
-      ]
+      ],
+      "links": {
+        "get": "https://support.atlassian.com/rovo/docs/install-and-run-rovo-dev-cli-on-your-device/",
+        "docs": "https://support.atlassian.com/rovo/docs/use-rovo-dev-cli/"
+      }
     },
     {
       "id": "stagehand",
@@ -12899,7 +12903,11 @@
         "github-copilot-plugins",
         "cursor-plugins",
         "malicious-skills-supply-chain"
-      ]
+      ],
+      "links": {
+        "get": "https://docs.semgrep.dev/semgrep-guardian/install-cli",
+        "docs": "https://docs.semgrep.dev/semgrep-guardian/overview"
+      }
     },
     {
       "id": "llamaindex-workflows",
@@ -13163,7 +13171,11 @@
         "gemini-cli-evals",
         "ollama",
         "agent-observability-otel"
-      ]
+      ],
+      "links": {
+        "get": "https://www.promptfoo.dev/docs/installation/",
+        "docs": "https://www.promptfoo.dev/docs/getting-started/"
+      }
     },
     {
       "id": "mcp-sdk-v1-spec-mismatch",
@@ -13359,7 +13371,11 @@
         "mcp-local-server-security",
         "playwright-mcp",
         "github-mcp-server"
-      ]
+      ],
+      "links": {
+        "get": "https://docs.docker.com/get-docker/",
+        "docs": "https://docs.docker.com/ai/mcp-catalog-and-toolkit/toolkit/"
+      }
     },
     {
       "id": "docker-mcp-dynamic-tools",
@@ -13435,7 +13451,11 @@
         "jetbrains-ai-assistant",
         "mcp-stdio-transport",
         "mcp-local-server-security"
-      ]
+      ],
+      "links": {
+        "get": "https://oraios.github.io/serena/02-usage/010_installation.html",
+        "docs": "https://oraios.github.io/serena/01-about/000_intro.html"
+      }
     },
     {
       "id": "agno",
@@ -13923,7 +13943,7 @@
       "category": "model-gateways",
       "status": "active",
       "updated": "2026-11-17",
-      "when_to_use": "Routing an agent's model calls through one gateway with fallbacks, budgets, and a shared MCP front door",
+      "when_to_use": "Putting model calls and MCP tools behind Portkey after the Palo Alto acquisition, instead of Helicone's request log or a Vercel list-price key",
       "links": {
         "get": "https://app.portkey.ai/",
         "docs": "https://portkey.ai/docs/product/ai-gateway",
@@ -14211,7 +14231,7 @@
       "category": "model-gateways",
       "status": "active",
       "updated": "2026-11-18",
-      "when_to_use": "Routing an agent's model calls through one OpenAI-compatible gateway that also logs every request",
+      "when_to_use": "Logging every model call's cost and latency on Helicone, with gateway credits or your own provider keys, instead of Portkey's MCP proxy",
       "links": {
         "get": "https://us.helicone.ai/signup",
         "docs": "https://docs.helicone.ai/getting-started/quick-start",
@@ -14434,7 +14454,8 @@
         "human-in-the-loop-approvals",
         "cloudflare-agents",
         "hatchet",
-        "hatchet-durable-side-effects"
+        "hatchet-durable-side-effects",
+        "windmill"
       ]
     },
     {
@@ -14474,7 +14495,7 @@
       "product": "Vercel",
       "status": "active",
       "updated": "2026-11-18",
-      "when_to_use": "Routing an agent's model calls through Vercel with one key, budgets, and provider failover",
+      "when_to_use": "Calling many providers at list price with one Vercel AI Gateway key, including from an app that is not deployed on Vercel",
       "links": {
         "get": "https://vercel.com/signup",
         "docs": "https://vercel.com/docs/ai-gateway",
@@ -14772,7 +14793,8 @@
         "openrouter",
         "fireworks-nexus",
         "vllm",
-        "ollama"
+        "ollama",
+        "baseten"
       ]
     },
     {
@@ -15547,7 +15569,8 @@
         "temporal",
         "trigger-dev",
         "vercel-workflows",
-        "cloudflare-workflows"
+        "cloudflare-workflows",
+        "windmill"
       ]
     },
     {
@@ -16101,7 +16124,8 @@
         "docling",
         "reducto",
         "firecrawl",
-        "unstructured"
+        "unstructured",
+        "azure-document-intelligence"
       ]
     },
     {
@@ -21652,7 +21676,8 @@
         "llamaparse",
         "reducto",
         "docling",
-        "mistral-ocr"
+        "mistral-ocr",
+        "azure-document-intelligence"
       ]
     },
     {
@@ -23853,6 +23878,146 @@
       "when_to_use": "A TruffleHog scan looked clean on verified results, or an unknown result was treated as proof a secret was dead",
       "related": [
         "trufflehog"
+      ]
+    },
+    {
+      "id": "azure-document-intelligence",
+      "path": "practices/azure-document-intelligence.md",
+      "title": "Azure Document Intelligence — layout and fields from documents",
+      "kind": "service",
+      "category": "documents",
+      "tags": [
+        "azure",
+        "documents",
+        "ocr",
+        "layout"
+      ],
+      "status": "active",
+      "updated": "2026-12-09",
+      "when_to_use": "Extracting text, layout, or fields from PDFs and Office files with Azure Document Intelligence, where the free tier returns only the first two pages",
+      "links": {
+        "get": "https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account",
+        "docs": "https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/service-limits",
+        "home": "https://azure.microsoft.com/en-us/pricing/details/document-intelligence/"
+      },
+      "related": [
+        "azure-document-intelligence-f0-two-pages",
+        "llamaparse",
+        "reducto",
+        "unstructured",
+        "docling",
+        "mistral-ocr"
+      ]
+    },
+    {
+      "id": "azure-document-intelligence-f0-two-pages",
+      "path": "failure-modes/azure-document-intelligence-f0-two-pages.md",
+      "title": "Document Intelligence free tier returned only the first two pages",
+      "tags": [
+        "azure",
+        "documents",
+        "quota",
+        "free-tier"
+      ],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-09",
+      "when_to_use": "A Document Intelligence result stops after page two, a file over 4 MB fails on the free tier, or a Word file bills more pages than it has",
+      "related": [
+        "azure-document-intelligence"
+      ]
+    },
+    {
+      "id": "baseten",
+      "path": "practices/baseten.md",
+      "title": "Baseten — dedicated model replicas that scale to zero",
+      "kind": "service",
+      "category": "models-inference",
+      "tags": [
+        "baseten",
+        "inference",
+        "gpu",
+        "autoscaling"
+      ],
+      "status": "active",
+      "updated": "2026-12-09",
+      "when_to_use": "Hosting a custom or open model on Baseten replicas that scale to zero, instead of a token API such as Together or Groq",
+      "links": {
+        "get": "https://app.baseten.co/signup/",
+        "docs": "https://docs.baseten.co/deployment/autoscaling/overview",
+        "home": "https://www.baseten.co/"
+      },
+      "related": [
+        "baseten-scale-to-zero-and-cold-start",
+        "together-ai",
+        "groq-cloud",
+        "replicate",
+        "fireworks-nexus",
+        "modal-sandboxes"
+      ]
+    },
+    {
+      "id": "baseten-scale-to-zero-and-cold-start",
+      "path": "failure-modes/baseten-scale-to-zero-and-cold-start.md",
+      "title": "A Baseten call waited on a cold start, or an idle replica kept billing",
+      "tags": [
+        "baseten",
+        "cold-start",
+        "billing",
+        "autoscaling"
+      ],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-09",
+      "when_to_use": "A Baseten request waited while a replica started, or a quiet deployment kept a GPU bill because min replicas was at least 1",
+      "related": [
+        "baseten"
+      ]
+    },
+    {
+      "id": "windmill",
+      "path": "practices/windmill.md",
+      "title": "Windmill — scripts, flows, and agents on cloud or your own host",
+      "kind": "service",
+      "category": "workflows-queues",
+      "tags": [
+        "windmill",
+        "workflows",
+        "scripts",
+        "agents"
+      ],
+      "status": "active",
+      "updated": "2026-12-09",
+      "when_to_use": "Running TypeScript or Python jobs and agent steps on Windmill Cloud or a self-hosted Windmill, instead of an n8n canvas or a Temporal workflow",
+      "links": {
+        "get": "https://app.windmill.dev/",
+        "docs": "https://www.windmill.dev/docs/getting_started/how_to_use_windmill",
+        "home": "https://www.windmill.dev/docs/getting_started/how_to_use_windmill"
+      },
+      "related": [
+        "windmill-execution-cap-and-single-job",
+        "n8n",
+        "temporal",
+        "inngest",
+        "trigger-dev"
+      ]
+    },
+    {
+      "id": "windmill-execution-cap-and-single-job",
+      "path": "failure-modes/windmill-execution-cap-and-single-job.md",
+      "title": "Windmill Cloud hit 1000 executions, or jobs queued on one worker",
+      "tags": [
+        "windmill",
+        "executions",
+        "workers",
+        "queue"
+      ],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-09",
+      "when_to_use": "A Windmill Cloud workspace stopped after the Community execution allowance, or parallel flow steps waited because one worker runs one job",
+      "related": [
+        "windmill"
       ]
     }
   ]

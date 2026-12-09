@@ -5,7 +5,7 @@ kind: service
 tags: [helicone, gateway, observability, models]
 status: active
 updated: 2026-11-18
-when_to_use: Routing an agent's model calls through one OpenAI-compatible gateway that also logs every request
+when_to_use: Logging every model call's cost and latency on Helicone, with gateway credits or your own provider keys, instead of Portkey's MCP proxy
 ---
 
 ## Summary

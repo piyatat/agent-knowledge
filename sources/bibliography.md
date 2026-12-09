@@ -4759,3 +4759,23 @@ Sources consulted for initial seed (2026-08-06). Notes in this repo are summarie
 | Gemini CLI extensions | https://geminicli.com/docs/extensions/ |
 | Download MiniMax Code | https://code.minimax.io/docs/code/get-started/download |
 | Claude Code on the web | https://claude.ai/code |
+
+## Daily ingest 2026-12-09 (Document Intelligence, Baseten, Windmill, re-verify)
+
+| Topic | URL |
+| --- | --- |
+| Review locally with /code-review | https://code.claude.com/docs/en/code-review-local |
+| Bring Your Own Model generally available in Visual Studio | https://devblogs.microsoft.com/visualstudio/bring-your-own-model-is-now-generally-available-in-visual-studio/ |
+| Install Promptfoo | https://www.promptfoo.dev/docs/installation/ |
+| Get Docker | https://docs.docker.com/get-docker/ |
+| Azure Document Intelligence pricing | https://azure.microsoft.com/en-us/pricing/details/document-intelligence/ |
+| Document Intelligence service quotas | https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/service-limits |
+| Create a Baseten account | https://app.baseten.co/signup/ |
+| Baseten | https://www.baseten.co/ |
+| Baseten autoscaling | https://docs.baseten.co/deployment/autoscaling/overview |
+| Scale a Baseten deployment | https://docs.baseten.co/deployment/manage/scaling |
+| Getting started with Windmill | https://www.windmill.dev/docs/getting_started/how_to_use_windmill |
+| Windmill Cloud | https://app.windmill.dev/ |
+| Windmill workers | https://www.windmill.dev/docs/core_concepts/worker_groups |
+| Windmill plans | https://www.windmill.dev/docs/enterprise/plans_details |
+| Windmill concurrency limits | https://www.windmill.dev/docs/core_concepts/concurrency_limits |

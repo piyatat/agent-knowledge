@@ -23,6 +23,7 @@ when_to_use: Running catalog MCP servers in containers and sharing one gateway a
 
 ## Sources
 
+- [Get Docker](https://docs.docker.com/get-docker/) — accessed 2026-12-09
 - [Docker MCP Catalog and Toolkit](https://docs.docker.com/ai/mcp-catalog-and-toolkit/) — accessed 2026-11-17
 - [Docker MCP Toolkit](https://docs.docker.com/ai/mcp-catalog-and-toolkit/toolkit/) — accessed 2026-11-17
 - [Use MCP Toolkit from the CLI](https://docs.docker.com/ai/mcp-catalog-and-toolkit/cli/) — accessed 2026-11-17

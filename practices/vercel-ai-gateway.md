@@ -5,7 +5,7 @@ kind: service
 tags: [vercel, gateway, routing, models]
 status: active
 updated: 2026-11-18
-when_to_use: Routing an agent's model calls through Vercel with one key, budgets, and provider failover
+when_to_use: Calling many providers at list price with one Vercel AI Gateway key, including from an app that is not deployed on Vercel
 ---
 
 ## Summary

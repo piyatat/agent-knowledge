@@ -14,9 +14,9 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 
 ## Other products
 
-- [docker-mcp-toolkit](../practices/docker-mcp-toolkit.md) (tool) · Running catalog MCP servers in containers and sharing one gateway across coding agents · pitfalls: [docker-mcp-dynamic-tools](../failure-modes/docker-mcp-dynamic-tools.md) · updated 2026-11-17
+- [docker-mcp-toolkit](../practices/docker-mcp-toolkit.md) (tool) · Running catalog MCP servers in containers and sharing one gateway across coding agents · get: https://docs.docker.com/get-docker/ · docs: https://docs.docker.com/ai/mcp-catalog-and-toolkit/toolkit/ · pitfalls: [docker-mcp-dynamic-tools](../failure-modes/docker-mcp-dynamic-tools.md) · updated 2026-11-17
 - [fastmcp](../practices/fastmcp.md) (tool) · Building a Python MCP server or client that must speak the 2026-07-28 revision and older clients · get: https://gofastmcp.com/docs/getting-started/installation · docs: https://gofastmcp.com/docs/getting-started/welcome · updated 2026-11-18
-- [serena](../practices/serena.md) (tool) · Giving a coding agent symbol-level search and edit over MCP instead of only grep and line edits · updated 2026-11-17
+- [serena](../practices/serena.md) (tool) · Giving a coding agent symbol-level search and edit over MCP instead of only grep and line edits · get: https://oraios.github.io/serena/02-usage/010_installation.html · docs: https://oraios.github.io/serena/01-about/000_intro.html · updated 2026-11-17
 - [agentgateway-aaif](../practices/agentgateway-aaif.md) (service) · Putting a policy/observability proxy in front of MCP servers, A2A agents, or LLM backends instead of exposing them raw · get: https://agentgateway.dev/docs/standalone/latest/setup/install/binary/ · docs: https://agentgateway.dev/docs/standalone/latest/about/introduction/ · updated 2026-12-06
 - [composio](../practices/composio.md) (service) · Giving an agent authenticated GitHub, Gmail, Slack, or other app tools without writing each OAuth flow · get: https://dashboard.composio.dev/login · docs: https://docs.composio.dev/docs · updated 2026-12-08
 - [github-mcp-server](../practices/github-mcp-server.md) (service) · Giving a coding agent GitHub issues, pull requests, and repository tools through GitHub's hosted MCP server · updated 2026-11-16

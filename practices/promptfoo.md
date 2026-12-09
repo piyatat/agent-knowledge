@@ -22,6 +22,7 @@ when_to_use: Regression-testing prompts and agents in CI, or red-teaming an agen
 
 ## Sources
 
+- [Install Promptfoo](https://www.promptfoo.dev/docs/installation/) — accessed 2026-12-09
 - [Getting started](https://www.promptfoo.dev/docs/getting-started/) — accessed 2026-11-16
 - [CI/CD integration](https://www.promptfoo.dev/docs/integrations/ci-cd/) — accessed 2026-11-16
 - [Red team configuration](https://www.promptfoo.dev/docs/red-team/configuration/) — accessed 2026-11-16

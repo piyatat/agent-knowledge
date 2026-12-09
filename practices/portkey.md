@@ -5,7 +5,7 @@ kind: service
 tags: [portkey, gateway, mcp, observability]
 status: active
 updated: 2026-11-17
-when_to_use: Routing an agent's model calls through one gateway with fallbacks, budgets, and a shared MCP front door
+when_to_use: Putting model calls and MCP tools behind Portkey after the Palo Alto acquisition, instead of Helicone's request log or a Vercel list-price key
 ---
 
 ## Summary
