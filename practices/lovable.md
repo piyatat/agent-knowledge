@@ -10,7 +10,7 @@ when_to_use: Building and publishing a full-stack app in Lovable's hosted builde
 
 ## Summary
 
-**Lovable** is a hosted builder for full-stack apps and internal tools. One workspace credit balance covers build messages, chat, the built-in Cloud backend, AI calls from a deployed app, and connectors billed through Lovable (the credits page names Perplexity, Firecrawl, and Parallel). Publishing the app is free. The sign-up page opened on 2026-12-09 is titled Create your account. It is not Bolt ([`bolt-new`](../practices/bolt-new.md)), which meters tokens inside WebContainers and has no public API, and not Replit Agent ([`replit-agent`](../practices/replit-agent.md)). A free workspace that stops building after a few days, or Cloud usage that spends the wrong bucket, is [`lovable-credit-grants-and-daily-cap`](../failure-modes/lovable-credit-grants-and-daily-cap.md).
+**Lovable** is a hosted builder for full-stack apps and internal tools. One workspace credit balance covers build messages, chat, the built-in Cloud backend, AI calls from a deployed app, and connectors billed through Lovable (the credits page names Perplexity, Firecrawl, and Parallel). Publishing the app is free. The sign-up page opened on 2026-12-09 is titled Create your account. It is not Bolt ([`bolt-new`](../practices/bolt-new.md)), which meters tokens inside WebContainers and has no public API, not Replit Agent ([`replit-agent`](../practices/replit-agent.md)), and not v0 ([`v0-app`](../practices/v0-app.md)). A free workspace that stops building after a few days, or Cloud usage that spends the wrong bucket, is [`lovable-credit-grants-and-daily-cap`](../failure-modes/lovable-credit-grants-and-daily-cap.md).
 
 ## Notes
 

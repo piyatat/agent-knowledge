@@ -5,7 +5,7 @@ kind: service
 tags: [inngest, durability, orchestration, workflows]
 status: active
 updated: 2026-11-18
-when_to_use: Running an agent loop that must retry one tool call, wait days for approval, and resume after a crash
+when_to_use: Checkpointing model and tool steps on Inngest Cloud in TypeScript, Python, or Go, with a free tier capped at 30-day runs
 ---
 
 ## Summary

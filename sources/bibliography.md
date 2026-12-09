@@ -4727,3 +4727,35 @@ Sources consulted for initial seed (2026-08-06). Notes in this repo are summarie
 | Download Claude | https://claude.com/download |
 | GitLab sign-up | https://gitlab.com/users/sign_up |
 | Augment contact sales | https://www.augmentcode.com/contact |
+
+## Daily ingest 2026-12-09 (autofix, secrets, firewall, v0, Heroku, TruffleHog)
+
+| Topic | URL |
+| --- | --- |
+| About autofix for code scanning | https://docs.github.com/en/code-security/concepts/code-scanning/autofix-for-code-scanning |
+| Agentic autofix general availability | https://blog.github.com/changelog/2026-10-15-agentic-autofix-for-code-scanning-alerts-general-availability/ |
+| Resolving code scanning alerts | https://docs.github.com/en/code-security/how-tos/manage-security-alerts/manage-code-scanning-alerts/resolve-alerts |
+| Managing access to agentic autofix | https://docs.github.com/en/code-security/how-tos/manage-security-alerts/manage-code-scanning-alerts/managing-access-to-agentic-autofix-for-code-scanning |
+| Fixing alerts in a security campaign | https://docs.github.com/en/code-security/how-tos/manage-security-alerts/remediate-alerts-at-scale/fixing-alerts-in-security-campaign |
+| Purpose-built model for leaked secret detection | https://blog.github.com/changelog/2026-10-07-purpose-built-model-for-leaked-secret-detection/ |
+| GitHub's model for secret detection | https://blog.github.com/ai-and-ml/githubs-model-for-secret-detection-finding-more-secrets-with-less-noise/ |
+| Push protection beyond predefined secret patterns | https://blog.github.com/changelog/2026-10-28-push-protection-beyond-predefined-secret-patterns/ |
+| Enabling push protection for AI-detected secrets | https://docs.github.com/en/code-security/how-tos/secure-your-secrets/prevent-future-leaks/enable-ai-push-protection |
+| Secret scanning on demand for developers and agents | https://blog.github.com/changelog/2026-11-17-secret-scanning-on-demand-for-developers-and-agents/ |
+| GitHub package firewall in public preview | https://blog.github.com/changelog/2026-10-20-github-package-firewall-in-public-preview/ |
+| Protecting endpoints with GitHub package firewall | https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/secure-your-dependencies/protecting-endpoints-with-package-firewall |
+| Troubleshooting GitHub package firewall | https://docs.github.com/en/code-security/reference/supply-chain-security/troubleshooting-github-package-firewall |
+| v0 | https://v0.app/ |
+| Sign up for v0 | https://vercel.com/signup/v0 |
+| v0 pricing | https://v0.app/docs/pricing |
+| v0 FAQs | https://v0.app/docs/faqs |
+| Heroku | https://www.heroku.com/ |
+| Sign up for Heroku | https://signup.heroku.com/ |
+| Eco dyno hours | https://devcenter.heroku.com/articles/eco-dyno-hours |
+| TruffleHog repository | https://github.com/trufflesecurity/trufflehog |
+| TruffleHog releases | https://github.com/trufflesecurity/trufflehog/releases |
+| Download Visual Studio Code | https://code.visualstudio.com/Download |
+| Install GitHub Copilot in JetBrains | https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/set-up-copilot/install-copilot-extension?tool=jetbrains |
+| Gemini CLI extensions | https://geminicli.com/docs/extensions/ |
+| Download MiniMax Code | https://code.minimax.io/docs/code/get-started/download |
+| Claude Code on the web | https://claude.ai/code |

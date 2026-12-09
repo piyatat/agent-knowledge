@@ -4,7 +4,7 @@
 
 Look here **before acting or while planning**: find the tool, service or protocol that already covers the job, then open its note. The `get` column points to the official page to install or sign up; whether and how to proceed is the user's call. For free-text lookup run `npm run lookup -- "<task>"`. Knowledge/practice notes are in `INDEX.md`.
 
-## Tools (120)
+## Tools (121)
 
 Installable agents, CLIs, SDKs, IDE integrations and plugins.
 
@@ -24,7 +24,7 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [openai-codex-github-action](practices/openai-codex-github-action.md) | Running Codex via codex exec in GitHub Actions instead of Claude Code or Cursor CLI | [link](https://learn.chatgpt.com/docs/github-action) | openai, github, ci, permissions | active |
 | [claude-code-headless](practices/claude-code-headless.md) | Scripting Claude Code in CI, or choosing --bare vs --permission-prompts none | [link](https://code.claude.com/docs/en/setup) | claude, cli, ci, orchestration | active |
 | [github-copilot-cli](practices/github-copilot-cli.md) | Running copilot in a terminal or -p script, rewinding a session, or contrasting it with Copilot cloud agent | [link](https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/install-copilot-cli) | github, cli, permissions, sandbox | active |
-| [gemini-cli-extensions](practices/gemini-cli-extensions.md) | Packaging or installing a Gemini CLI extension instead of loose settings.json MCP or skills | — | gemini, extensions, mcp, skills | active |
+| [gemini-cli-extensions](practices/gemini-cli-extensions.md) | Packaging or installing a Gemini CLI extension instead of loose settings.json MCP or skills | [link](https://geminicli.com/docs/extensions/) | gemini, extensions, mcp, skills | active |
 | [cursor-jetbrains-acp](practices/cursor-jetbrains-acp.md) | Running the Grok Build agent inside a JetBrains IDE, where the ACP registry still lists that agent as Cursor | [link](https://docs.grok.com/build/agents-window/integrations/jetbrains) | cursor, acp, interoperability, ux | active |
 | [cursor-browser](practices/cursor-browser.md) | Letting the Grok Build desktop agent drive its built-in browser, or setting an enterprise origin allowlist | [link](https://cursor.com/download) | cursor, browser, computer-use, security | active |
 | [claude-code-vscode](practices/claude-code-vscode.md) | Installing Claude Code in VS Code/Cursor/Open VSX, or deciding extension panel vs terminal CLI | [link](https://marketplace.visualstudio.com/items?itemName=Anthropic.claude-code) | claude, ux, cli, interoperability | active |
@@ -33,10 +33,10 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [claude-code-desktop](practices/claude-code-desktop.md) | Using the Claude Desktop Code tab, choosing Desktop vs CLI, or sending a CLI session with /desktop | [link](https://claude.com/download) | claude, ux, orchestration, hosting | active |
 | [claude-code-jetbrains](practices/claude-code-jetbrains.md) | Installing the Claude Code JetBrains plugin plus the CLI, or allowlisting the hidden ide MCP tool | [link](https://code.claude.com/docs/en/jetbrains) | claude, acp, interoperability, ux | active |
 | [openai-codex-exec](practices/openai-codex-exec.md) | Scripting Codex with codex exec / codex e, running that turn on an existing app server, or resuming a headles… | [link](https://developers.openai.com/codex/cli) | openai, cli, ci, orchestration | active |
-| [github-copilot-jetbrains](practices/github-copilot-jetbrains.md) | Choosing Copilot’s JetBrains plugin, AI Assistant ACP agent, Copilot CLI in the IDE terminal, or JetBrains Air | — | github, acp, interoperability, ux | active |
+| [github-copilot-jetbrains](practices/github-copilot-jetbrains.md) | Choosing Copilot’s JetBrains plugin, AI Assistant ACP agent, Copilot CLI in the IDE terminal, or JetBrains Air | [link](https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/set-up-copilot/install-copilot-extension?tool=jetbrains) | github, acp, interoperability, ux | active |
 | [cursor-xcode](practices/cursor-xcode.md) | Letting the Grok Build agent build, test, or preview an open Xcode 26.3 project through Apple's mcpbridge | — | cursor, mcp, cli, interoperability | active |
 | [openai-codex-ide](practices/openai-codex-ide.md) | Installing Codex beside the editor, choosing Agent Host vs the Codex extension, or local IDE chat vs Codex cl… | [link](https://learn.chatgpt.com/docs/codex/ide) | openai, ux, cli, orchestration | active |
-| [vscode-agent-harnesses](practices/vscode-agent-harnesses.md) | Choosing a VS Code Session Target, migrating off the deprecated Local harness before February 2027, or starti… | — | github, vscode, orchestration, interoperability | active |
+| [vscode-agent-harnesses](practices/vscode-agent-harnesses.md) | Choosing a VS Code Session Target, migrating off the deprecated Local harness before February 2027, or starti… | [link](https://code.visualstudio.com/Download) | github, vscode, orchestration, interoperability | active |
 | [cursor-ios](practices/cursor-ios.md) | Starting or steering a Grok Build cloud agent from the iPhone or iPad app, or handing a desktop session to th… | [link](https://apps.apple.com/app/cursor/id6767085653) | cursor, ux, mobile, orchestration | active |
 | [cursor-sdk-typescript](practices/cursor-sdk-typescript.md) | Scripting Cursor from Node/Bun with @cursor/sdk, or replacing the local agent system prompt | — | cursor, sdk, orchestration, sandbox | active |
 | [jetbrains-junie](practices/jetbrains-junie.md) | Using Junie from JetBrains Air or the Junie CLI after the separate Junie plugin stopped on 3 December 2026 | [link](https://www.jetbrains.com/help/air/air-in-ides-quickstart.html) | jetbrains, orchestration, mcp, agents-md | active |
@@ -60,7 +60,7 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [kimi-code](practices/kimi-code.md) | Running Moonshot Kimi Code CLI, or authoring .kimi-code AGENTS.md / skills / mcp.json | — | kimi, cli, mcp, skills | active |
 | [crush-agent](practices/crush-agent.md) | Running Charm Crush in a repo, or configuring crush.json context paths and MCP | [link](https://crush.charm.land/) | crush, cli, mcp, agents-md | active |
 | [antigravity-cli](practices/antigravity-cli.md) | Configuring Antigravity (2.0 / CLI / IDE) rules, skills, MCP, or plugins instead of Gemini CLI settings.json | [link](https://antigravity.google/download) | antigravity, gemini, cli, mcp | active |
-| [minimax-code](practices/minimax-code.md) | Running MiniMax Code (desktop or mcode CLI), or authoring AGENTS.md / MCP / plugins for it | — | minimax, cli, mcp, agents-md | active |
+| [minimax-code](practices/minimax-code.md) | Running MiniMax Code (desktop or mcode CLI), or authoring AGENTS.md / MCP / plugins for it | [link](https://code.minimax.io/docs/code/get-started/download) | minimax, cli, mcp, agents-md | active |
 | [github-copilot-xcode-eclipse](practices/github-copilot-xcode-eclipse.md) | Enabling Copilot agent/chat/MCP in Xcode or Eclipse, or checking which features those IDEs still lack vs VS C… | [link](https://docs.github.com/en/copilot/how-tos/set-up/install-copilot-extension) | github, ux, mcp, interoperability | active |
 | [github-copilot-visual-studio](practices/github-copilot-visual-studio.md) | Using Copilot Agent/Plan/Ask in Visual Studio (2022 17.14+ or 2026), or contrasting it with VS Code Agent Host | [link](https://docs.github.com/en/copilot/how-tos/set-up/install-copilot-extension) | github, ux, mcp, orchestration | active |
 | [github-spec-kit](practices/github-spec-kit.md) | Installing Spec Kit so a coding agent follows a checked-in specify-plan-tasks process instead of Conductor or… | [link](https://github.github.com/spec-kit/installation.html) | github, skills, orchestration, planning | active |
@@ -130,8 +130,9 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [spicedb](practices/spicedb.md) | Checking Zanzibar relationships on a server you run, where the default check can miss a write that just commi… | [link](https://authzed.com/docs/spicedb/getting-started/install/docker) | spicedb, authzed, authorization, zanzibar | active |
 | [lm-studio](practices/lm-studio.md) | Serving a local open model through an OpenAI-compatible API on your own machine, instead of Ollama's CLI or a… | [link](https://lmstudio.ai/download) | lm-studio, models, local, openai | active |
 | [ngrok](practices/ngrok.md) | Exposing a local port as a public HTTPS endpoint for webhooks or a dev server, on a free ngrok dev domain rat… | [link](https://ngrok.com/download) | ngrok, tunnel, webhooks, ingress | active |
+| [trufflehog](practices/trufflehog.md) | Scanning git history or files for credentials with TruffleHog, where a verified-only filter hides unverified… | [link](https://github.com/trufflesecurity/trufflehog/releases) | trufflehog, secrets, supply-chain, cli | active |
 
-## Services (251)
+## Services (253)
 
 Hosted platforms, cloud agents, integrations and managed features.
 
@@ -158,7 +159,7 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [openai-codex-review](practices/openai-codex-review.md) | Running Codex /review or codex review, or contrasting it with Copilot/Bugbot PR review | [link](https://learn.chatgpt.com/docs/codex/cli) | openai, review, cli, git | active |
 | [github-copilot-spaces](practices/github-copilot-spaces.md) | Grounding Copilot Chat in a named Space of files and instructions, including IDE agent mode that cannot searc… | — | github, context, mcp, memory | active |
 | [claude-code-routines](practices/claude-code-routines.md) | Creating a /schedule cloud routine, or choosing routines vs Desktop scheduled tasks vs /loop | [link](https://code.claude.com/docs/en/setup) | claude, automations, cron, orchestration | active |
-| [claude-code-on-the-web](practices/claude-code-on-the-web.md) | Starting or teleporting a claude.ai/code cloud session, or contrasting it with Remote Control | — | claude, hosting, session, git | active |
+| [claude-code-on-the-web](practices/claude-code-on-the-web.md) | Starting or teleporting a claude.ai/code cloud session, or contrasting it with Remote Control | [link](https://claude.ai/code) | claude, hosting, session, git | active |
 | [openai-codex-slack](practices/openai-codex-slack.md) | Starting repository work from Slack with @ChatGPT, or assigning a Linear issue to Codex cloud | [link](https://learn.chatgpt.com/docs/third-party/slack) | openai, slack, linear, orchestration | active |
 | [claude-code-code-review](practices/claude-code-code-review.md) | Running /code-review or ultrareview, or enabling Claude GitHub PR review | [link](https://claude.com/download) | claude, review, github, ci | active |
 | [github-copilot-automations](practices/github-copilot-automations.md) | Creating a personal or shared Copilot automation, or contrasting it with VS Code local automations / Agentic… | — | github, automations, orchestration, cron | active |
@@ -216,7 +217,7 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [firecrawl](practices/firecrawl.md) | Turning a URL or a search into markdown for an agent, or driving a page after the scrape | [link](https://www.firecrawl.dev/signin?view=signup) | firecrawl, mcp, web, scrape | active |
 | [exa](practices/exa.md) | Giving an agent token-efficient web search, page contents, or an async research run | [link](https://dashboard.exa.ai/) | exa, mcp, search, web | active |
 | [tavily](practices/tavily.md) | Giving an agent ranked web search and URL extracts, or a keyed crawl and research run | [link](https://app.tavily.com/home) | tavily, mcp, search, web | active |
-| [inngest](practices/inngest.md) | Running an agent loop that must retry one tool call, wait days for approval, and resume after a crash | [link](https://app.inngest.com/sign-up) | inngest, durability, orchestration, workflows | active |
+| [inngest](practices/inngest.md) | Checkpointing model and tool steps on Inngest Cloud in TypeScript, Python, or Go, with a free tier capped at… | [link](https://app.inngest.com/sign-up) | inngest, durability, orchestration, workflows | active |
 | [mem0](practices/mem0.md) | Giving an agent durable facts about a user across sessions without running your own vector store | [link](https://app.mem0.ai/) | mem0, memory, mcp, sdk | active |
 | [portkey](practices/portkey.md) | Routing an agent's model calls through one gateway with fallbacks, budgets, and a shared MCP front door | [link](https://app.portkey.ai/) | portkey, gateway, mcp, observability | active |
 | [sourcegraph](practices/sourcegraph.md) | Letting a coding agent search and navigate a private multi-repo codebase through Sourcegraph MCP | [link](https://sourcegraph.com/contact) | sourcegraph, mcp, search, code | active |
@@ -224,8 +225,8 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [helicone](practices/helicone.md) | Routing an agent's model calls through one OpenAI-compatible gateway that also logs every request | [link](https://us.helicone.ai/signup) | helicone, gateway, observability, models | active |
 | [groq-cloud](practices/groq-cloud.md) | Calling a fast OpenAI-compatible inference API, including server-side tool use, from an agent | [link](https://console.groq.com/login) | groq, models, inference, tools | active |
 | [elevenlabs-agents](practices/elevenlabs-agents.md) | Building a hosted voice or phone agent, or managing those agents from another MCP client | [link](https://elevenlabs.io/app/sign-up) | elevenlabs, voice, agents, mcp | active |
-| [trigger-dev](practices/trigger-dev.md) | Running a TypeScript agent that must survive a deploy, wait for approval, and resume after a crash | [link](https://cloud.trigger.dev/login) | trigger, durability, orchestration, typescript | active |
-| [temporal](practices/temporal.md) | Running an agent loop that must survive a worker crash and wait days for approval | [link](https://cloud.temporal.io/) | temporal, durability, orchestration, workflows | active |
+| [trigger-dev](practices/trigger-dev.md) | Running one long-lived TypeScript chat.agent per conversation on Trigger.dev, where waits over five seconds a… | [link](https://cloud.trigger.dev/login) | trigger, durability, orchestration, typescript | active |
+| [temporal](practices/temporal.md) | Running the agent loop as a Temporal Workflow on Cloud or a server you operate, billed per Action rather than… | [link](https://cloud.temporal.io/) | temporal, durability, orchestration, workflows | active |
 | [vercel-ai-gateway](practices/vercel-ai-gateway.md) | Routing an agent's model calls through Vercel with one key, budgets, and provider failover | [link](https://vercel.com/signup) | vercel, gateway, routing, models | active |
 | [cloudflare-ai-gateway](practices/cloudflare-ai-gateway.md) | Proxying Workers AI or a third-party model through Cloudflare with logs, cache, or one bill | [link](https://dash.cloudflare.com/sign-up) | cloudflare, gateway, routing, models | active |
 | [perplexity-agent-api](practices/perplexity-agent-api.md) | Giving an agent a cited web answer, or calling several model providers through one Perplexity key | [link](https://console.perplexity.ai) | perplexity, search, agents, models | active |
@@ -388,6 +389,8 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [lovable](practices/lovable.md) | Building and publishing a full-stack app in Lovable's hosted builder, paying with workspace credits rather th… | [link](https://lovable.dev/signup) | lovable, app-builder, credits, hosting | active |
 | [bolt-new](practices/bolt-new.md) | Building a website or app in the browser with Bolt and StackBlitz WebContainers, when there is no public API… | [link](https://bolt.new/) | bolt, stackblitz, app-builder, tokens | active |
 | [sambanova-cloud](practices/sambanova-cloud.md) | Calling SambaCloud's OpenAI-compatible chat API for its hosted models, instead of Groq, Together, or the Gemi… | [link](https://cloud.sambanova.ai/) | sambanova, inference, openai-compatible, rate-limits | active |
+| [v0-app](practices/v0-app.md) | Building a full-stack app in v0 and publishing it on Vercel, paying with v0 credits rather than Lovable works… | [link](https://vercel.com/signup/v0) | v0, vercel, app-builder, credits | active |
+| [heroku](practices/heroku.md) | Deploying an app on Heroku dynos, including Eco apps that sleep when idle, instead of Railway, Render, or Fly | [link](https://signup.heroku.com/) | heroku, hosting, dynos, paas | active |
 
 ## Protocols and standards (28)
 

@@ -37,3 +37,4 @@ VS Code’s **Session Target** picks which **harness** runs a session and where 
 - [Understand agent sessions and handoff](https://code.visualstudio.com/docs/agents/concepts/sessions) — accessed 2026-09-20
 - [VS Code Agent Host architecture](https://code.visualstudio.com/docs/agents/concepts/agent-host) — accessed 2026-09-20
 - [Visual Studio Code 1.138](https://code.visualstudio.com/updates/v1_138) — accessed 2026-09-28
+- [Download Visual Studio Code](https://code.visualstudio.com/Download) — accessed 2026-12-09

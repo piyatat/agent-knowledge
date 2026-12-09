@@ -775,7 +775,8 @@
         "telemetry-redaction-genai",
         "agent-code-sandboxing",
         "human-in-the-loop-approvals",
-        "github-secret-detection-model"
+        "github-secret-detection-model",
+        "trufflehog"
       ]
     },
     {
@@ -4673,7 +4674,11 @@
         "cursor-plugins",
         "claude-code-plugins",
         "malicious-skills-supply-chain"
-      ]
+      ],
+      "links": {
+        "get": "https://geminicli.com/docs/extensions/",
+        "docs": "https://geminicli.com/docs/extensions/reference/"
+      }
     },
     {
       "id": "gemini-cli-settings",
@@ -5702,7 +5707,11 @@
         "cursor-cloud-always-on",
         "claude-code-artifacts",
         "claude-code-elicitation"
-      ]
+      ],
+      "links": {
+        "get": "https://claude.ai/code",
+        "docs": "https://code.claude.com/docs/en/claude-code-on-the-web"
+      }
     },
     {
       "id": "gemini-cli-telemetry",
@@ -6407,7 +6416,11 @@
         "github-copilot-hydrafusion",
         "github-copilot-jetbrains-air",
         "jetbrains-ai-assistant"
-      ]
+      ],
+      "links": {
+        "get": "https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/set-up-copilot/install-copilot-extension?tool=jetbrains",
+        "docs": "https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-in-ides"
+      }
     },
     {
       "id": "github-copilot-sandbox",
@@ -7423,7 +7436,11 @@
         "github-copilot-coding-agent",
         "github-copilot-connectors",
         "vscode-agent-inbox"
-      ]
+      ],
+      "links": {
+        "get": "https://code.visualstudio.com/Download",
+        "docs": "https://code.visualstudio.com/docs/agents/run/agent-harnesses"
+      }
     },
     {
       "id": "vscode-external-sessions",
@@ -8440,7 +8457,11 @@
         "kimi-code",
         "qwen-code",
         "mcp-server-trust-failures"
-      ]
+      ],
+      "links": {
+        "get": "https://code.minimax.io/docs/code/get-started/download",
+        "docs": "https://agent.minimax.io/docs/code/welcome"
+      }
     },
     {
       "id": "github-copilot-otel",
@@ -9772,7 +9793,7 @@
         "review"
       ],
       "status": "active",
-      "updated": "2026-10-15",
+      "updated": "2026-12-09",
       "when_to_use": "Assigning code scanning alerts to Copilot, enabling the Agentic autofix policy, or choosing it vs Copilot Autofix suggestions",
       "related": [
         "github-copilot-coding-agent",
@@ -10122,13 +10143,14 @@
         "review"
       ],
       "status": "active",
-      "updated": "2026-10-19",
+      "updated": "2026-12-09",
       "when_to_use": "Enabling GitHub AI secret alerts or push protection, or adding Copilot /security-review secret checks beside gitleaks",
       "related": [
         "agent-output-secret-scanning",
         "github-copilot-code-review",
         "github-agentic-autofix",
-        "github-code-scanning-ai-scan"
+        "github-code-scanning-ai-scan",
+        "trufflehog"
       ]
     },
     {
@@ -10198,7 +10220,7 @@
         "sandbox"
       ],
       "status": "active",
-      "updated": "2026-10-20",
+      "updated": "2026-12-09",
       "when_to_use": "Pointing a coding agent, Actions runner, or laptop npm at GitHub’s enterprise package firewall instead of registry.npmjs.org",
       "related": [
         "github-copilot-coding-agent",
@@ -13687,7 +13709,7 @@
       "category": "workflows-queues",
       "status": "active",
       "updated": "2026-11-18",
-      "when_to_use": "Running an agent loop that must retry one tool call, wait days for approval, and resume after a crash",
+      "when_to_use": "Checkpointing model and tool steps on Inngest Cloud in TypeScript, Python, or Go, with a free tier capped at 30-day runs",
       "links": {
         "get": "https://app.inngest.com/sign-up",
         "docs": "https://www.inngest.com/docs/durable-execution/durable-agents",
@@ -14339,7 +14361,7 @@
       "category": "workflows-queues",
       "status": "active",
       "updated": "2026-11-18",
-      "when_to_use": "Running a TypeScript agent that must survive a deploy, wait for approval, and resume after a crash",
+      "when_to_use": "Running one long-lived TypeScript chat.agent per conversation on Trigger.dev, where waits over five seconds are not billed as compute",
       "links": {
         "get": "https://cloud.trigger.dev/login",
         "docs": "https://trigger.dev/docs/introduction",
@@ -14393,7 +14415,7 @@
       "category": "workflows-queues",
       "status": "active",
       "updated": "2026-11-18",
-      "when_to_use": "Running an agent loop that must survive a worker crash and wait days for approval",
+      "when_to_use": "Running the agent loop as a Temporal Workflow on Cloud or a server you operate, billed per Action rather than a credit pack",
       "links": {
         "get": "https://cloud.temporal.io/",
         "docs": "https://docs.temporal.io/ai",
@@ -17341,7 +17363,8 @@
         "vercel",
         "cloudflare-agents",
         "neon",
-        "netlify"
+        "netlify",
+        "heroku"
       ]
     },
     {
@@ -23538,7 +23561,8 @@
         "lovable-credit-grants-and-daily-cap",
         "bolt-new",
         "replit-agent",
-        "supabase"
+        "supabase",
+        "v0-app"
       ]
     },
     {
@@ -23582,7 +23606,8 @@
         "bolt-new-token-caps",
         "lovable",
         "replit-agent",
-        "supabase"
+        "supabase",
+        "v0-app"
       ]
     },
     {
@@ -23690,6 +23715,144 @@
       "when_to_use": "A SambaCloud call failed after a few requests, or a model on the dashboard is missing from the published rate table",
       "related": [
         "sambanova-cloud"
+      ]
+    },
+    {
+      "id": "v0-app",
+      "path": "practices/v0-app.md",
+      "title": "v0 — Vercel app builder billed in v0 credits",
+      "tags": [
+        "v0",
+        "vercel",
+        "app-builder",
+        "credits"
+      ],
+      "kind": "service",
+      "category": "cloud-coding-agents",
+      "product": "Vercel",
+      "status": "active",
+      "updated": "2026-12-09",
+      "when_to_use": "Building a full-stack app in v0 and publishing it on Vercel, paying with v0 credits rather than Lovable workspace credits or Bolt tokens",
+      "links": {
+        "get": "https://vercel.com/signup/v0",
+        "docs": "https://v0.app/docs/pricing",
+        "home": "https://v0.app/"
+      },
+      "related": [
+        "v0-app-daily-credits-and-free-cap",
+        "lovable",
+        "bolt-new",
+        "replit-agent",
+        "vercel",
+        "vercel-sandbox"
+      ]
+    },
+    {
+      "id": "v0-app-daily-credits-and-free-cap",
+      "path": "failure-modes/v0-app-daily-credits-and-free-cap.md",
+      "title": "v0 paused a generation or spent the wrong credit bucket",
+      "tags": [
+        "v0",
+        "vercel",
+        "credits",
+        "billing"
+      ],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-09",
+      "when_to_use": "A v0 generation paused, daily credits vanished at midnight UTC, or a ChatGPT-linked chat still spent v0 credits",
+      "related": [
+        "v0-app"
+      ]
+    },
+    {
+      "id": "heroku",
+      "path": "practices/heroku.md",
+      "title": "Heroku — dynos for apps, with Eco sleep and a shared hour pool",
+      "tags": [
+        "heroku",
+        "hosting",
+        "dynos",
+        "paas"
+      ],
+      "kind": "service",
+      "category": "hosting",
+      "status": "active",
+      "updated": "2026-12-09",
+      "when_to_use": "Deploying an app on Heroku dynos, including Eco apps that sleep when idle, instead of Railway, Render, or Fly",
+      "links": {
+        "get": "https://signup.heroku.com/",
+        "docs": "https://devcenter.heroku.com/articles/eco-dyno-hours",
+        "home": "https://www.heroku.com/"
+      },
+      "related": [
+        "heroku-eco-sleep-and-hour-pool",
+        "railway",
+        "render",
+        "fly-io",
+        "vercel",
+        "v0-app"
+      ]
+    },
+    {
+      "id": "heroku-eco-sleep-and-hour-pool",
+      "path": "failure-modes/heroku-eco-sleep-and-hour-pool.md",
+      "title": "Heroku Eco dyno slept or the shared hour pool ran out",
+      "tags": [
+        "heroku",
+        "dynos",
+        "billing",
+        "hosting"
+      ],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-09",
+      "when_to_use": "An Eco Heroku app slept after idle time, or every Eco dyno slept because the shared hour pool ran out",
+      "related": [
+        "heroku"
+      ]
+    },
+    {
+      "id": "trufflehog",
+      "path": "practices/trufflehog.md",
+      "title": "TruffleHog — secret scanner that can log in to test a credential",
+      "tags": [
+        "trufflehog",
+        "secrets",
+        "supply-chain",
+        "cli"
+      ],
+      "kind": "tool",
+      "category": "secrets-security",
+      "status": "active",
+      "updated": "2026-12-09",
+      "when_to_use": "Scanning git history or files for credentials with TruffleHog, where a verified-only filter hides unverified and failed checks",
+      "links": {
+        "get": "https://github.com/trufflesecurity/trufflehog/releases",
+        "docs": "https://github.com/trufflesecurity/trufflehog",
+        "home": "https://github.com/trufflesecurity/trufflehog"
+      },
+      "related": [
+        "trufflehog-verified-only-and-unknown",
+        "github-secret-detection-model",
+        "agent-output-secret-scanning"
+      ]
+    },
+    {
+      "id": "trufflehog-verified-only-and-unknown",
+      "path": "failure-modes/trufflehog-verified-only-and-unknown.md",
+      "title": "TruffleHog verified-only scan hid unverified and unknown results",
+      "tags": [
+        "trufflehog",
+        "secrets",
+        "verification"
+      ],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-09",
+      "when_to_use": "A TruffleHog scan looked clean on verified results, or an unknown result was treated as proof a secret was dead",
+      "related": [
+        "trufflehog"
       ]
     }
   ]

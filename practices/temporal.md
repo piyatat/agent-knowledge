@@ -5,7 +5,7 @@ kind: service
 tags: [temporal, durability, orchestration, workflows]
 status: active
 updated: 2026-11-18
-when_to_use: Running an agent loop that must survive a worker crash and wait days for approval
+when_to_use: Running the agent loop as a Temporal Workflow on Cloud or a server you operate, billed per Action rather than a credit pack
 ---
 
 ## Summary

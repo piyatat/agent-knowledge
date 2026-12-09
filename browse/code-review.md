@@ -8,9 +8,9 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 
 ## GitHub
 
-- [github-agentic-autofix](../practices/github-agentic-autofix.md) (service) · Assigning code scanning alerts to Copilot, enabling the Agentic autofix policy, or choosing it vs Copilot Autofix suggestions · updated 2026-10-15
+- [github-agentic-autofix](../practices/github-agentic-autofix.md) (service) · Assigning code scanning alerts to Copilot, enabling the Agentic autofix policy, or choosing it vs Copilot Autofix suggestions · updated 2026-12-09
 - [github-code-scanning-ai-scan](../practices/github-code-scanning-ai-scan.md) (service) · Enabling AI Scan on PRs or a repo backlog, budgeting Code Security AI Credits, or PATCHing repository_scan · updated 2026-11-14
-- [github-secret-detection-model](../practices/github-secret-detection-model.md) (service) · Enabling GitHub AI secret alerts or push protection, or adding Copilot /security-review secret checks beside gitleaks · updated 2026-10-19
+- [github-secret-detection-model](../practices/github-secret-detection-model.md) (service) · Enabling GitHub AI secret alerts or push protection, or adding Copilot /security-review secret checks beside gitleaks · updated 2026-12-09
 
 ## OpenAI Codex
 

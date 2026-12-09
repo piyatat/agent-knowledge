@@ -5,7 +5,7 @@ kind: service
 tags: [trigger, durability, orchestration, typescript]
 status: active
 updated: 2026-11-18
-when_to_use: Running a TypeScript agent that must survive a deploy, wait for approval, and resume after a crash
+when_to_use: Running one long-lived TypeScript chat.agent per conversation on Trigger.dev, where waits over five seconds are not billed as compute
 ---
 
 ## Summary

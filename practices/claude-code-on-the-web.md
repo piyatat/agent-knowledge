@@ -28,5 +28,6 @@ when_to_use: Starting or teleporting a claude.ai/code cloud session, or contrast
 - [v2.1.318](https://github.com/anthropics/claude-code/releases/tag/v2.1.318) — accessed 2026-11-04
 - [Use Claude Code on the web](https://code.claude.com/docs/en/claude-code-on-the-web) — accessed 2026-10-31
 - [Get started with Claude Code on the web](https://code.claude.com/docs/en/web-quickstart) — accessed 2026-09-11
+- [Claude Code on the web](https://claude.ai/code) — accessed 2026-12-09
 - [Remote Control](https://code.claude.com/docs/en/remote-control) — accessed 2026-09-11
 - [v2.1.310 release notes](https://github.com/anthropics/claude-code/releases/tag/v2.1.310) — accessed 2026-10-24

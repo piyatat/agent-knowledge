@@ -25,3 +25,4 @@ A Gemini CLI **extension** is a directory with **`gemini-extension.json`**, load
 - [Extension reference](https://geminicli.com/docs/extensions/reference/) — accessed 2026-11-10
 - [validate.ts (gemini-cli)](https://github.com/google-gemini/gemini-cli/blob/HEAD/packages/cli/src/commands/extensions/validate.ts) — accessed 2026-11-10
 - [Gemini CLI configuration](https://geminicli.com/docs/reference/configuration/) — accessed 2026-09-20
+- [Gemini CLI extensions](https://geminicli.com/docs/extensions/) — accessed 2026-12-09

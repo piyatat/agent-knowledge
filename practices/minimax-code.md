@@ -9,7 +9,7 @@ when_to_use: Running MiniMax Code (desktop or mcode CLI), or authoring AGENTS.md
 
 ## Summary
 
-**MiniMax Code** is MiniMax’s coding agent: a desktop app plus the open-source **`mcode`** CLI (MIT first-party code; `@minimax-ai/code`). Project rules are **`AGENTS.md`** (`mcode init`). MCP lives in `~/.minimax/mcp.json`. IDE embedding is **`mcode acp`**. Desktop-only: built-in browser, Computer Use, remote control, IM. Not Kimi Code ([`kimi-code`](../practices/kimi-code.md)) and not Gemini CLI ([`gemini-cli-mcp`](../practices/gemini-cli-mcp.md)).
+**MiniMax Code** is MiniMax's coding agent: a desktop app plus the open-source **`mcode`** CLI (MIT first-party code; `@minimax-ai/code`). The desktop download page requires macOS 12 or later or Windows 10 or later, then a MiniMax account sign-in. That page also documents a Homebrew cask named minimax-code, and without a language option the cask is the mainland China build. Project rules are **`AGENTS.md`** (`mcode init`). MCP lives in `~/.minimax/mcp.json`. IDE embedding is **`mcode acp`**. Desktop-only: built-in browser, Computer Use, remote control, IM. Not Kimi Code ([`kimi-code`](../practices/kimi-code.md)) and not Gemini CLI ([`gemini-cli-mcp`](../practices/gemini-cli-mcp.md)).
 
 ## Notes
 
@@ -28,3 +28,4 @@ when_to_use: Running MiniMax Code (desktop or mcode CLI), or authoring AGENTS.md
 - [Security and permissions](https://agent.minimax.io/docs/cli/security) — accessed 2026-09-26
 - [MCP Servers](https://agent.minimax.io/docs/code/agents/mcp) — accessed 2026-09-26
 - [Plugin Marketplace](https://agent.minimax.io/docs/code/agents/plugins) — accessed 2026-09-26
+- [Download and install MiniMax Code](https://code.minimax.io/docs/code/get-started/download) — accessed 2026-12-09
