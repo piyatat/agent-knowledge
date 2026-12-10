@@ -5,7 +5,7 @@ kind: service
 tags: [appwrite, backend, auth, mcp]
 status: active
 updated: 2026-11-26
-when_to_use: Hosting an app’s users, database, and files on Appwrite, or letting an agent change that project
+when_to_use: Hosting users, data, and files on Appwrite Cloud, where a Free project pauses after a week without Console activity
 ---
 
 ## Summary

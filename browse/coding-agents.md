@@ -18,7 +18,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 - [github-copilot-app](../practices/github-copilot-app.md) (tool) · Directing Copilot from the desktop app instead of VS Code, CLI, or github.com, or contrasting it with those surfaces · updated 2026-11-13
 - [github-copilot-cli](../practices/github-copilot-cli.md) (tool) · Running copilot in a terminal or -p script, rewinding a session, or contrasting it with Copilot cloud agent · get: https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/install-copilot-cli · docs: https://docs.github.com/en/copilot/how-tos/copilot-cli/use-copilot-cli/overview · updated 2026-11-14
 - [github-copilot-fleet](../practices/github-copilot-fleet.md) (service) · Splitting a Copilot CLI or app task across parallel subagents with /fleet, or starting that split from the SDK · get: https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/install-copilot-cli · docs: https://docs.github.com/en/copilot/how-tos/copilot-cli/use-copilot-cli/speed-up-task-completion · updated 2026-12-08
-- [github-copilot-hydrafusion](../practices/github-copilot-hydrafusion.md) (service) · Choosing Copilot Fusion Standard/High/Max, or migrating from Auto or HydraFusion · updated 2026-10-28
+- [github-copilot-hydrafusion](../practices/github-copilot-hydrafusion.md) (service) · Choosing Copilot Fusion Standard, High, or Max, where High and Max are absent from the Free and Pro individual plans · get: https://docs.github.com/en/copilot/how-tos/manage-your-account/get-started-with-a-copilot-plan · docs: https://docs.github.com/en/copilot/concepts/models/copilot-fusion · updated 2026-12-10
 
 ## Other products
 

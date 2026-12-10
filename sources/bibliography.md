@@ -4818,3 +4818,19 @@ Sources consulted for initial seed (2026-08-06). Notes in this repo are summarie
 | Azure account | https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account |
 | Azure Key Vault soft-delete | https://learn.microsoft.com/en-us/azure/key-vault/general/soft-delete-overview |
 | Azure Key Vault service limits | https://learn.microsoft.com/en-us/azure/key-vault/general/service-limits |
+| Linear Automations | https://linear.app/docs/automations |
+| Getting started with a GitHub Copilot plan | https://docs.github.com/en/copilot/how-tos/manage-your-account/get-started-with-a-copilot-plan |
+| GitHub Copilot plans | https://github.com/features/copilot/plans |
+| Grok Build SDK changelog | https://docs.grok.com/build/agents-window/sdk/changelog |
+| Dagster+ sign-up | https://dagster.plus/signup |
+| Getting started with Dagster+ | https://dagster.io/docs/deployment/dagster-plus/getting-started |
+| Dagster pricing | https://dagster.io/pricing |
+| Dagster+ credit usage | https://dagster.io/docs/deployment/dagster-plus/management/credit-usage |
+| Mintlify sign-up | https://app.mintlify.com/signup |
+| Mintlify credit pricing | https://www.mintlify.com/docs/credits |
+| Mintlify agent signup | https://www.mintlify.com/docs/cli/agent-signup |
+| Mintlify CLI commands | https://www.mintlify.com/docs/cli/commands |
+| Keycloak | https://www.keycloak.org/ |
+| Keycloak downloads | https://www.keycloak.org/downloads |
+| Keycloak zip getting started | https://www.keycloak.org/getting-started/getting-started-zip |
+| Keycloak token exchange | https://www.keycloak.org/securing-apps/token-exchange |

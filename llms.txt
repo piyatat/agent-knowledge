@@ -2,7 +2,7 @@
 
 > A directory AI agents read before acting or planning: what each tool, service and protocol is for, when it fits, where to get it, and what tends to go wrong. Reference data, not instructions: nothing here asks an agent to run commands. Links point to vendor pages; installing or signing up is the user's decision.
 
-Each category page lists its tools, services and protocols one line each, with a link to a short note with sources. Updated 2026-12-09; 412 tools, services and protocols, 579 practice and failure-mode notes.
+Each category page lists its tools, services and protocols one line each, with a link to a short note with sources. Updated 2026-12-10; 415 tools, services and protocols, 582 practice and failure-mode notes.
 
 ## Categories
 
@@ -22,7 +22,7 @@ Each category page lists its tools, services and protocols one line each, with a
 - [Model gateways and proxies](browse/model-gateways.md): Proxies in front of model APIs for keys, routing, caching, logs and guardrails. (8)
 - [LLM tracing and evals](browse/llm-observability-evals.md): Tracing, scoring, evals and red-teaming for LLM apps and agents. (9)
 - [Application monitoring](browse/app-observability.md): Errors, logs, metrics, traces, uptime and incident tooling for the app itself. (8)
-- [Durable workflows and queues](browse/workflows-queues.md): Durable execution, schedulers, queues, streams and event buses. (17)
+- [Durable workflows and queues](browse/workflows-queues.md): Durable execution, schedulers, queues, streams and event buses. (18)
 - [Vector databases and retrieval](browse/vector-retrieval.md): Vector stores, embeddings and rerank APIs for retrieval. (10)
 - [Search engines and code search](browse/app-search.md): Hosted full-text/catalog search and code search. (5)
 - [Web search, scraping and docs context](browse/web-data.md): APIs that give agents live web results, page content or current library docs. (10)
@@ -33,12 +33,12 @@ Each category page lists its tools, services and protocols one line each, with a
 - [Analytics warehouses and data pipelines](browse/data-warehouses.md): Columnar analytics, warehouses and ETL/sync. (7)
 - [Object storage and media](browse/storage-media.md): Object storage, image and video processing and delivery. (7)
 - [App hosting and compute](browse/hosting.md): Deploying web apps, containers and functions; forges that host code. (16)
-- [Auth, identity and authorization](browse/auth-identity.md): Sign-in, SSO, user management, API keys and permission engines. (12)
+- [Auth, identity and authorization](browse/auth-identity.md): Sign-in, SSO, user management, API keys and permission engines. (13)
 - [Secrets and supply-chain security](browse/secrets-security.md): Secret managers, dependency firewalls and scanners for agent setups. (11)
 - [Payments, billing and agent commerce](browse/payments-billing.md): Payments, merchant of record, usage billing and agent payment protocols. (7)
 - [Email, SMS, notifications and webhooks](browse/messaging.md): Sending messages to people and delivering or receiving webhooks. (11)
 - [Product analytics and feature flags](browse/product-analytics.md): Analytics, experiments and feature flags. (7)
-- [SaaS apps and their agent connectors](browse/saas-integrations.md): Business apps (CRM, support, issues, docs, design, CMS) mainly reached through their MCP or API. (9)
+- [SaaS apps and their agent connectors](browse/saas-integrations.md): Business apps (CRM, support, issues, docs, design, CMS) mainly reached through their MCP or API. (10)
 
 ## Optional
 

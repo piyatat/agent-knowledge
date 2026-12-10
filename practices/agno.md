@@ -4,7 +4,7 @@ title: Agno — Python agent SDK and AgentOS
 kind: tool
 tags: [agno, sdk, python, orchestration]
 status: active
-updated: 2026-11-17
+updated: 2026-12-10
 when_to_use: Building a Python agent, team, or workflow and serving it as an API or MCP server you host
 ---
 
@@ -24,7 +24,7 @@ when_to_use: Building a Python agent, team, or workflow and serving it as an API
 ## Sources
 
 - [Welcome to Agno](https://docs.agno.com/) — accessed 2026-11-17
-- [Agno SDK](https://docs.agno.com/sdk/introduction) — accessed 2026-11-17
+- [Agno SDK](https://docs.agno.com/sdk/introduction) — accessed 2026-12-10
 - [AgentOS as MCP server](https://docs.agno.com/agent-os/mcp/mcp) — accessed 2026-11-17
 - [Security and auth](https://docs.agno.com/features/security-and-auth) — accessed 2026-11-17
 - [Self-hosted authorization](https://docs.agno.com/agent-os/security/authorization/self-hosted) — accessed 2026-11-17

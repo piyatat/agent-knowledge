@@ -10,7 +10,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 
 - [cursor-agent-sdk](../practices/cursor-agent-sdk.md) (tool) · Defining a Cursor agent as a bot/ TypeScript project with evals, or choosing it instead of Automations or @cursor/sdk · updated 2026-11-09
 - [cursor-sdk](../practices/cursor-sdk.md) (tool) · Scripting the same Cursor agent from Python (local cwd or Cloud VM) instead of the CLI or editor · get: https://docs.grok.com/build/agents-window/sdk/python · docs: https://docs.grok.com/build/agents-window/sdk/python · updated 2026-12-07
-- [cursor-sdk-typescript](../practices/cursor-sdk-typescript.md) (tool) · Scripting Cursor from Node/Bun with @cursor/sdk, or replacing the local agent system prompt · get: https://docs.grok.com/build/agents-window/sdk/typescript · docs: https://docs.grok.com/build/agents-window/sdk/typescript · updated 2026-10-28
+- [cursor-sdk-typescript](../practices/cursor-sdk-typescript.md) (tool) · Scripting the Grok Build agent from Node or Bun with the published cursor sdk package, on the machine or in a hosted VM · get: https://docs.grok.com/build/agents-window/sdk/typescript · docs: https://docs.grok.com/build/agents-window/sdk/typescript · updated 2026-12-10
 
 ## OpenAI Codex
 
@@ -19,10 +19,10 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 
 ## Other products
 
-- [agno](../practices/agno.md) (tool) · Building a Python agent, team, or workflow and serving it as an API or MCP server you host · updated 2026-11-17
+- [agno](../practices/agno.md) (tool) · Building a Python agent, team, or workflow and serving it as an API or MCP server you host · get: https://docs.agno.com/sdk/introduction · docs: https://docs.agno.com/sdk/introduction · updated 2026-12-10
 - [claude-agent-sdk](../practices/claude-agent-sdk.md) (tool) · Embedding Claude Code’s agent loop in Python/TypeScript instead of driving the CLI or calling the Messages API yourself · get: https://code.claude.com/docs/en/agent-sdk/overview · docs: https://code.claude.com/docs/en/agent-sdk/overview · updated 2026-11-19
 - [crewai](../practices/crewai.md) (tool) · Building a Python multi-agent crew with Flows, or scaffolding one with the crewai CLI · get: https://docs.crewai.com/en/installation · docs: https://docs.crewai.com/en/introduction · updated 2026-12-06
-- [dspy](../practices/dspy.md) (tool) · Building a Python LM program as signatures and modules, then compiling it against a metric · updated 2026-11-17
+- [dspy](../practices/dspy.md) (tool) · Building a Python LM program as signatures and modules, then compiling it against a metric · get: https://dspy.ai/current/getting-started/installation/ · docs: https://dspy.ai/current/ · updated 2026-12-10
 - [github-copilot-sdk](../practices/github-copilot-sdk.md) (tool) · Embedding the Copilot harness in an app, including one runtime for many sessions, instead of spawning the CLI · get: https://github.com/microsoft/copilot-sdk · docs: https://docs.github.com/en/copilot/how-tos/copilot-sdk/setup/multi-tenancy · updated 2026-11-19
 - [google-adk](../practices/google-adk.md) (tool) · Building a production Gemini or Google Cloud agent in code instead of Gemini CLI or Jules · get: https://adk.dev/get-started/installation/ · docs: https://adk.dev/get-started/python/ · updated 2026-12-06
 - [haystack](../practices/haystack.md) (tool) · Building a Python tool-calling agent as a Haystack component instead of a graph framework · get: https://docs.haystack.deepset.ai/docs/installation · docs: https://docs.haystack.deepset.ai/docs/agent · pitfalls: [haystack-text-always-exits](../failure-modes/haystack-text-always-exits.md) · updated 2026-11-21

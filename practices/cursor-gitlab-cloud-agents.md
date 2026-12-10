@@ -4,7 +4,7 @@ title: Cursor GitLab — Cloud Agents and Bugbot (Premium+)
 tags: [cursor, gitlab, automations, orchestration]
 status: active
 updated: 2026-12-09
-when_to_use: Connecting GitLab.com or self-hosted GitLab to Cursor Cloud Agents, Bugbot, or Automations
+when_to_use: Connecting GitLab Premium or Ultimate so Cursor Cloud Agents and Bugbot can open merge requests, including self-hosted GitLab on a Cursor Teams plan
 ---
 
 ## Summary

@@ -4,7 +4,7 @@ title: Inspect — Python evals for agents and models
 kind: tool
 tags: [inspect, evals, sandbox, python]
 status: active
-updated: 2026-11-16
+updated: 2026-12-10
 when_to_use: Writing a Python eval that runs a tool-using agent, or scoring Claude Code or Codex inside a sandbox
 ---
 
@@ -23,7 +23,7 @@ when_to_use: Writing a Python eval that runs a tool-using agent, or scoring Clau
 
 ## Sources
 
-- [Inspect](https://inspect.aisi.org.uk/) — accessed 2026-11-16
+- [Inspect](https://inspect.aisi.org.uk/) — accessed 2026-12-10
 - [Using agents](https://inspect.aisi.org.uk/agents.html) — accessed 2026-11-16
 - [Deep Agent](https://inspect.aisi.org.uk/deepagent.html) — accessed 2026-11-16
 - [Agent bridge](https://inspect.aisi.org.uk/agent-bridge.html) — accessed 2026-11-16

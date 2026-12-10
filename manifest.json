@@ -2,7 +2,7 @@
   "name": "agent-knowledge",
   "version": "0.1.0",
   "description": "Directory for AI agents to look up knowledge, tools and services before acting or while planning — curated notes with sources",
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "entries": [
     {
       "id": "mcp-progressive-disclosure",
@@ -6543,7 +6543,7 @@
       ],
       "status": "active",
       "updated": "2026-12-06",
-      "when_to_use": "Connecting GitLab.com or self-managed GitLab to Codex cloud, or requesting @codex review on a merge request",
+      "when_to_use": "Asking Codex cloud to review a GitLab merge request or start a coding task, on any ChatGPT plan, including self-managed GitLab",
       "related": [
         "openai-codex-review",
         "openai-codex-slack",
@@ -6688,7 +6688,7 @@
       ],
       "status": "active",
       "updated": "2026-12-09",
-      "when_to_use": "Connecting GitLab.com or self-hosted GitLab to Cursor Cloud Agents, Bugbot, or Automations",
+      "when_to_use": "Connecting GitLab Premium or Ultimate so Cursor Cloud Agents and Bugbot can open merge requests, including self-hosted GitLab on a Cursor Teams plan",
       "related": [
         "cursor-github-cloud-agents",
         "cursor-bugbot-review",
@@ -7102,8 +7102,13 @@
         "cost"
       ],
       "status": "active",
-      "updated": "2026-10-28",
-      "when_to_use": "Choosing Copilot Fusion Standard/High/Max, or migrating from Auto or HydraFusion",
+      "updated": "2026-12-10",
+      "when_to_use": "Choosing Copilot Fusion Standard, High, or Max, where High and Max are absent from the Free and Pro individual plans",
+      "links": {
+        "get": "https://docs.github.com/en/copilot/how-tos/manage-your-account/get-started-with-a-copilot-plan",
+        "docs": "https://docs.github.com/en/copilot/concepts/models/copilot-fusion",
+        "home": "https://github.com/features/copilot/plans"
+      },
       "related": [
         "github-copilot-auto-model",
         "github-copilot-cli",
@@ -7658,7 +7663,7 @@
     {
       "id": "cursor-sdk-typescript",
       "path": "practices/cursor-sdk-typescript.md",
-      "title": "Cursor TypeScript SDK — @cursor/sdk local and cloud",
+      "title": "Grok Build TypeScript SDK — @cursor/sdk local and cloud",
       "kind": "tool",
       "category": "agent-frameworks",
       "product": "Cursor",
@@ -7669,8 +7674,8 @@
         "sandbox"
       ],
       "status": "active",
-      "updated": "2026-10-28",
-      "when_to_use": "Scripting Cursor from Node/Bun with @cursor/sdk, or replacing the local agent system prompt",
+      "updated": "2026-12-10",
+      "when_to_use": "Scripting the Grok Build agent from Node or Bun with the published cursor sdk package, on the machine or in a hosted VM",
       "links": {
         "get": "https://docs.grok.com/build/agents-window/sdk/typescript",
         "docs": "https://docs.grok.com/build/agents-window/sdk/typescript"
@@ -10559,7 +10564,7 @@
     {
       "id": "linear-loops-agent",
       "path": "practices/linear-loops-agent.md",
-      "title": "Linear Loops — scheduled and event-triggered Linear Agent",
+      "title": "Linear Automations — scheduled and event-triggered Linear Agent (formerly Loops)",
       "kind": "service",
       "category": "cloud-coding-agents",
       "product": "Linear",
@@ -10570,11 +10575,11 @@
         "orchestration"
       ],
       "status": "active",
-      "updated": "2026-10-26",
-      "when_to_use": "Automating Linear Agent on a schedule or Slack/GitHub/issue event, or contrasting Loops with Cursor @Cursor mentions",
+      "updated": "2026-12-10",
+      "when_to_use": "Scheduling or triggering Linear Agent with Automations, formerly Loops, including Slack reactions and inbound webhooks",
       "links": {
         "get": "https://linear.app/signup",
-        "docs": "https://linear.app/docs/loops",
+        "docs": "https://linear.app/docs/automations",
         "home": "https://linear.app/"
       },
       "related": [
@@ -12873,8 +12878,13 @@
       "kind": "tool",
       "category": "browser-automation",
       "status": "active",
-      "updated": "2026-11-16",
+      "updated": "2026-12-10",
       "when_to_use": "Driving a browser from agent code with act, extract, and observe, locally or on Browserbase",
+      "links": {
+        "get": "https://docs.stagehand.dev/v4/first-steps/installation",
+        "docs": "https://docs.stagehand.dev/v4/first-steps/quickstart",
+        "home": "https://github.com/browserbase/stagehand"
+      },
       "related": [
         "browserbase",
         "playwright-mcp",
@@ -13009,8 +13019,13 @@
       "kind": "tool",
       "category": "browser-automation",
       "status": "active",
-      "updated": "2026-11-16",
+      "updated": "2026-12-10",
       "when_to_use": "Driving a browser from Python or a coding agent with browser-use 1.0 instead of Stagehand or Playwright MCP",
+      "links": {
+        "get": "https://docs.browser-use.com/open-source/quickstart",
+        "docs": "https://docs.browser-use.com/open-source/introduction",
+        "home": "https://docs.browser-use.com/open-source/introduction"
+      },
       "related": [
         "stagehand",
         "browserbase",
@@ -13371,8 +13386,13 @@
       "kind": "tool",
       "category": "llm-observability-evals",
       "status": "active",
-      "updated": "2026-11-16",
+      "updated": "2026-12-10",
       "when_to_use": "Writing a Python eval that runs a tool-using agent, or scoring Claude Code or Codex inside a sandbox",
+      "links": {
+        "get": "https://inspect.aisi.org.uk/",
+        "docs": "https://inspect.aisi.org.uk/agents.html",
+        "home": "https://inspect.aisi.org.uk/"
+      },
       "related": [
         "braintrust",
         "promptfoo",
@@ -13502,8 +13522,13 @@
       "kind": "tool",
       "category": "agent-frameworks",
       "status": "active",
-      "updated": "2026-11-17",
+      "updated": "2026-12-10",
       "when_to_use": "Building a Python agent, team, or workflow and serving it as an API or MCP server you host",
+      "links": {
+        "get": "https://docs.agno.com/sdk/introduction",
+        "docs": "https://docs.agno.com/sdk/introduction",
+        "home": "https://docs.agno.com/"
+      },
       "related": [
         "pydantic-ai",
         "langgraph",
@@ -13632,8 +13657,13 @@
       "kind": "tool",
       "category": "agent-frameworks",
       "status": "active",
-      "updated": "2026-11-17",
+      "updated": "2026-12-10",
       "when_to_use": "Building a Python LM program as signatures and modules, then compiling it against a metric",
+      "links": {
+        "get": "https://dspy.ai/current/getting-started/installation/",
+        "docs": "https://dspy.ai/current/",
+        "home": "https://dspy.ai/current/"
+      },
       "related": [
         "pydantic-ai",
         "langgraph",
@@ -17916,6 +17946,7 @@
       },
       "related": [
         "better-auth-secret-and-origin",
+        "keycloak",
         "clerk",
         "workos",
         "supabase"
@@ -18973,6 +19004,7 @@
       },
       "related": [
         "sanity-mcp-writes-and-public-dataset",
+        "mintlify",
         "notion-mcp"
       ]
     },
@@ -20066,7 +20098,7 @@
       "category": "databases",
       "status": "active",
       "updated": "2026-11-26",
-      "when_to_use": "Hosting an app’s users, database, and files on Appwrite, or letting an agent change that project",
+      "when_to_use": "Hosting users, data, and files on Appwrite Cloud, where a Free project pauses after a week without Console activity",
       "links": {
         "get": "https://appwrite.io/sign-up",
         "docs": "https://appwrite.io/docs/tooling/ai/mcp-servers",
@@ -24143,6 +24175,7 @@
       },
       "related": [
         "prefect-hobby-deployment-cap",
+        "dagster-plus",
         "windmill",
         "temporal",
         "inngest",
@@ -24194,6 +24227,107 @@
       "updated": "2026-12-09",
       "when_to_use": "A new Azure Key Vault or secret failed because the name is still soft-deleted, or secret creates returned 429 inside a 10-second window",
       "related": ["azure-key-vault"]
+    },
+    {
+      "id": "dagster-plus",
+      "path": "practices/dagster-plus.md",
+      "title": "Dagster+ — hosted control plane for Python data assets",
+      "kind": "service",
+      "category": "workflows-queues",
+      "tags": ["dagster", "workflows", "python", "credits"],
+      "status": "active",
+      "updated": "2026-12-10",
+      "when_to_use": "Scheduling Python data assets on Dagster+, where each step and each materialization spends a credit and Serverless also bills per minute",
+      "links": {
+        "get": "https://dagster.plus/signup",
+        "docs": "https://dagster.io/docs/deployment/dagster-plus/getting-started",
+        "home": "https://dagster.io/pricing"
+      },
+      "related": [
+        "dagster-plus-credit-and-rerun",
+        "prefect",
+        "prefect-hobby-deployment-cap",
+        "windmill",
+        "temporal",
+        "airbyte"
+      ]
+    },
+    {
+      "id": "dagster-plus-credit-and-rerun",
+      "path": "failure-modes/dagster-plus-credit-and-rerun.md",
+      "title": "Dagster+ charged a credit per partition, and a rerun charged them again",
+      "tags": ["dagster", "credits", "backfill", "serverless"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-10",
+      "when_to_use": "A Dagster+ bill jumped after a partitioned backfill or a re-executed run, or a failed step still consumed a credit",
+      "related": ["dagster-plus"]
+    },
+    {
+      "id": "mintlify",
+      "path": "practices/mintlify.md",
+      "title": "Mintlify — hosted docs with a shared AI credit pool",
+      "kind": "service",
+      "category": "saas-integrations",
+      "tags": ["mintlify", "docs", "credits", "autopilot"],
+      "status": "active",
+      "updated": "2026-12-10",
+      "when_to_use": "Publishing a docs site on Mintlify, where assistant and Autopilot credits are pooled across projects and an unclaimed agent deploy expires in a day",
+      "links": {
+        "get": "https://app.mintlify.com/signup",
+        "docs": "https://www.mintlify.com/docs/credits",
+        "home": "https://www.mintlify.com/docs/cli/agent-signup"
+      },
+      "related": [
+        "mintlify-unclaimed-site-and-credits",
+        "sanity",
+        "notion-mcp"
+      ]
+    },
+    {
+      "id": "mintlify-unclaimed-site-and-credits",
+      "path": "failure-modes/mintlify-unclaimed-site-and-credits.md",
+      "title": "A Mintlify site vanished after a day, or the assistant stopped on a shared credit pool",
+      "tags": ["mintlify", "credits", "claim", "autopilot"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-10",
+      "when_to_use": "A Mintlify preview disappeared overnight, or the assistant and Slack agent stopped while another project in the org was still publishing",
+      "related": ["mintlify"]
+    },
+    {
+      "id": "keycloak",
+      "path": "practices/keycloak.md",
+      "title": "Keycloak — self-hosted OpenID Connect and SAML server",
+      "kind": "tool",
+      "category": "auth-identity",
+      "tags": ["keycloak", "oidc", "saml", "realms"],
+      "status": "active",
+      "updated": "2026-12-10",
+      "when_to_use": "Running your own OpenID Connect or SAML server with Keycloak, instead of a hosted auth vendor, and keeping apps out of the master realm",
+      "links": {
+        "get": "https://www.keycloak.org/downloads",
+        "docs": "https://www.keycloak.org/getting-started/getting-started-zip",
+        "home": "https://www.keycloak.org/"
+      },
+      "related": [
+        "keycloak-dev-bind-and-master-realm",
+        "better-auth",
+        "clerk",
+        "auth0",
+        "oauth-2-1"
+      ]
+    },
+    {
+      "id": "keycloak-dev-bind-and-master-realm",
+      "path": "failure-modes/keycloak-dev-bind-and-master-realm.md",
+      "title": "Keycloak dev mode was reachable on the network, or the app lived in master",
+      "tags": ["keycloak", "dev-mode", "realm", "oidc"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-10",
+      "when_to_use": "A Keycloak server started for a demo was reachable beyond localhost, or an application client was created in the master realm",
+      "related": ["keycloak"]
     }
   ]
 }

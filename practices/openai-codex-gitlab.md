@@ -4,7 +4,7 @@ title: Codex GitLab — @codex review and cloud MR tasks
 tags: [openai, gitlab, review, orchestration]
 status: active
 updated: 2026-12-06
-when_to_use: Connecting GitLab.com or self-managed GitLab to Codex cloud, or requesting @codex review on a merge request
+when_to_use: Asking Codex cloud to review a GitLab merge request or start a coding task, on any ChatGPT plan, including self-managed GitLab
 ---
 
 ## Summary
