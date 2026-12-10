@@ -9,7 +9,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 ## MCP
 
 - [mcp-inspector](../practices/mcp-inspector.md) (tool) · Debugging an MCP server from a shell, CI job, or browser, including tool lists and skill checks · updated 2026-11-15
-- [mcp-official-sdks](../practices/mcp-official-sdks.md) (tool) · Implementing an MCP server or client with the official TypeScript or Python SDK instead of FastMCP · updated 2026-11-16
+- [mcp-official-sdks](../practices/mcp-official-sdks.md) (tool) · Implementing an MCP server or client with the official TypeScript or Python SDK instead of FastMCP · get: https://py.sdk.modelcontextprotocol.io/get-started/installation/ · docs: https://ts.sdk.modelcontextprotocol.io/v2/ · updated 2026-11-16
 - [mcp-official-registry](../practices/mcp-official-registry.md) (service) · Publishing or discovering a public MCP server's install metadata · get: https://registry.modelcontextprotocol.io/ · docs: https://modelcontextprotocol.io/registry/about · updated 2026-11-14
 
 ## Other products
@@ -19,7 +19,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 - [serena](../practices/serena.md) (tool) · Giving a coding agent symbol-level search and edit over MCP instead of only grep and line edits · get: https://oraios.github.io/serena/02-usage/010_installation.html · docs: https://oraios.github.io/serena/01-about/000_intro.html · updated 2026-11-17
 - [agentgateway-aaif](../practices/agentgateway-aaif.md) (service) · Putting a policy/observability proxy in front of MCP servers, A2A agents, or LLM backends instead of exposing them raw · get: https://agentgateway.dev/docs/standalone/latest/setup/install/binary/ · docs: https://agentgateway.dev/docs/standalone/latest/about/introduction/ · updated 2026-12-06
 - [composio](../practices/composio.md) (service) · Giving an agent authenticated GitHub, Gmail, Slack, or other app tools without writing each OAuth flow · get: https://dashboard.composio.dev/login · docs: https://docs.composio.dev/docs · updated 2026-12-08
-- [github-mcp-server](../practices/github-mcp-server.md) (service) · Giving a coding agent GitHub issues, pull requests, and repository tools through GitHub's hosted MCP server · updated 2026-11-16
+- [github-mcp-server](../practices/github-mcp-server.md) (service) · Giving a coding agent GitHub issues, pull requests, and repository tools through GitHub's hosted MCP server · get: https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/customize-copilot/extend-copilot-with-tools-and-context/set-up-the-github-mcp-server · docs: https://github.com/github/github-mcp-server · updated 2026-11-16
 - [nango](../practices/nango.md) (service) · Giving an agent a user's SaaS tools through a scoped session, without handing it provider credentials · get: https://app.nango.dev/signup · docs: https://nango.dev/docs/guides/agent-sessions · pitfalls: [nango-session-cap-and-timeout](../failure-modes/nango-session-cap-and-timeout.md) · updated 2026-11-26
 - [nlweb-site-mcp](../practices/nlweb-site-mcp.md) (service) · Exposing a website’s catalog to agents via natural language instead of scraping HTML · get: https://github.com/nlweb-ai/NLWeb · docs: https://github.com/nlweb-ai/NLWeb/blob/main/docs/nlweb-rest-api.md · updated 2026-12-05
 

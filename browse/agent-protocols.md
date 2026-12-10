@@ -9,7 +9,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 ## A2A
 
 - [a2a-cli](../practices/a2a-cli.md) (tool) · Calling an A2A agent from a shell, CI job, or coding harness without writing SDK code · get: https://github.com/a2aproject/a2a-cli · docs: https://a2a-protocol.org/latest/ · updated 2026-12-06
-- [a2a-python-sdk](../practices/a2a-python-sdk.md) (tool) · Embedding an Agent2Agent client or server in Python instead of shelling out to the a2a CLI · updated 2026-11-17
+- [a2a-python-sdk](../practices/a2a-python-sdk.md) (tool) · Embedding an Agent2Agent client or server in Python instead of shelling out to the a2a CLI · get: https://a2aproject.github.io/a2a-python/ · docs: https://pypi.org/project/a2a-sdk/ · updated 2026-12-10
 - [a2a-agent-card-discovery](../practices/a2a-agent-card-discovery.md) (protocol) · Publishing or consuming an Agent2Agent Agent Card so peers can find skills and auth without a shared tool loop · updated 2026-12-07
 - [a2a-extensions](../practices/a2a-extensions.md) (protocol) · Declaring or opting into an A2A extension (new RPC methods, profiles, or metadata) without forking core types · updated 2026-12-06
 - [a2a-protocol-bindings](../practices/a2a-protocol-bindings.md) (protocol) · Choosing JSON-RPC vs gRPC vs REST for an A2A agent, or implementing A2A-Version / supportedInterfaces · updated 2026-12-06
@@ -33,7 +33,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 ## Other products
 
 - [ag-ui-vs-a2ui](../glossary/ag-ui-vs-a2ui.md) (protocol) · Choosing AG-UI 1.0 for the agent-to-UI event stream, A2UI 1.0 for catalog widgets, or MCP Apps for a sandboxed tool iframe · updated 2026-12-09
-- [agent-host-protocol-ahp](../glossary/agent-host-protocol-ahp.md) (protocol) · Distinguishing AHP from ACP/MCP/A2A, or connecting a UI to a persistent agent-host process · updated 2026-11-02
+- [agent-host-protocol-ahp](../glossary/agent-host-protocol-ahp.md) (protocol) · Distinguishing AHP 1.1 from ACP, MCP, and A2A, or connecting a UI to a persistent agent-host process · updated 2026-12-10
 - [agent-skills-open-standard](../practices/agent-skills-open-standard.md) (protocol) · Authoring portable SKILL.md packages or implementing skill discovery across Cursor/Claude/Codex-class agents · pitfalls: [malicious-skills-supply-chain](../failure-modes/malicious-skills-supply-chain.md) · updated 2026-12-06
 - [agents-md-open-format](../practices/agents-md-open-format.md) (protocol) · Authoring a portable AGENTS.md for multiple coding agents, or deciding filename vs CLAUDE.md / Cursor rules · updated 2026-11-20
 - [llms-txt](../practices/llms-txt.md) (protocol) · Publishing a site index agents can fetch before scraping HTML, or choosing which llms.txt covers a path · updated 2026-11-14

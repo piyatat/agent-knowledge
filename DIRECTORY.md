@@ -4,7 +4,7 @@
 
 Look here **before acting or while planning**: find the tool, service or protocol that already covers the job, then open its note. The `get` column points to the official page to install or sign up; whether and how to proceed is the user's call. For free-text lookup run `npm run lookup -- "<task>"`. Knowledge/practice notes are in `INDEX.md`.
 
-## Tools (125)
+## Tools (127)
 
 Installable agents, CLIs, SDKs, IDE integrations and plugins.
 
@@ -33,7 +33,7 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [claude-code-desktop](practices/claude-code-desktop.md) | Using the Claude Desktop Code tab, choosing Desktop vs CLI, or sending a CLI session with /desktop | [link](https://claude.com/download) | claude, ux, orchestration, hosting | active |
 | [claude-code-jetbrains](practices/claude-code-jetbrains.md) | Installing the Claude Code JetBrains plugin plus the CLI, or allowlisting the hidden ide MCP tool | [link](https://code.claude.com/docs/en/jetbrains) | claude, acp, interoperability, ux | active |
 | [openai-codex-exec](practices/openai-codex-exec.md) | Scripting Codex with codex exec / codex e, running that turn on an existing app server, or resuming a headles… | [link](https://developers.openai.com/codex/cli) | openai, cli, ci, orchestration | active |
-| [github-copilot-jetbrains](practices/github-copilot-jetbrains.md) | Choosing Copilot’s JetBrains plugin, AI Assistant ACP agent, Copilot CLI in the IDE terminal, or JetBrains Air | [link](https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/set-up-copilot/install-copilot-extension?tool=jetbrains) | github, acp, interoperability, ux | active |
+| [github-copilot-jetbrains](practices/github-copilot-jetbrains.md) | Choosing the Copilot JetBrains plugin on IDE 2025.3 or newer, the AI Assistant ACP agent, the CLI, or JetBrai… | [link](https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/set-up-copilot/install-copilot-extension?tool=jetbrains) | github, acp, interoperability, ux | active |
 | [cursor-xcode](practices/cursor-xcode.md) | Letting the Grok Build agent build, test, or preview an open Xcode 26.3 project through Apple's mcpbridge | — | cursor, mcp, cli, interoperability | active |
 | [openai-codex-ide](practices/openai-codex-ide.md) | Installing Codex beside the editor, choosing Agent Host vs the Codex extension, or local IDE chat vs Codex cl… | [link](https://learn.chatgpt.com/docs/codex/ide) | openai, ux, cli, orchestration | active |
 | [vscode-agent-harnesses](practices/vscode-agent-harnesses.md) | Choosing a VS Code Session Target, migrating off the deprecated Local harness before February 2027, or starti… | [link](https://code.visualstudio.com/Download) | github, vscode, orchestration, interoperability | active |
@@ -94,22 +94,22 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [rovo-dev-cli](practices/rovo-dev-cli.md) | Running a terminal coding agent against Jira, Confluence, and Bitbucket on a paid Rovo Dev subscription | [link](https://support.atlassian.com/rovo/docs/install-and-run-rovo-dev-cli-on-your-device/) | rovo, atlassian, cli, jira | active |
 | [stagehand](practices/stagehand.md) | Driving a browser from agent code with act, extract, and observe, locally or on Browserbase | [link](https://docs.stagehand.dev/v4/first-steps/installation) | stagehand, browser, sdk, cdp | active |
 | [semgrep-guardian](practices/semgrep-guardian.md) | Scanning code a coding agent just wrote, or triaging Semgrep findings from the editor over MCP | [link](https://docs.semgrep.dev/semgrep-guardian/install-cli) | semgrep, security, mcp, plugins | active |
-| [llamaindex-workflows](practices/llamaindex-workflows.md) | Building a Python agent as typed events and steps instead of a LangGraph or a hand-rolled loop | — | llamaindex, sdk, orchestration, python | active |
+| [llamaindex-workflows](practices/llamaindex-workflows.md) | Building a Python agent as typed events and steps instead of a LangGraph or a hand-rolled loop | [link](https://developers.llamaindex.ai/python/llamaagents/workflows/) | llamaindex, sdk, orchestration, python | active |
 | [ollama](practices/ollama.md) | Running a local model server for Codex --oss, Copilot BYOK, or an agent SDK, or calling Ollama cloud without… | [link](https://ollama.com/download) | ollama, models, cli, local | active |
 | [browser-use](practices/browser-use.md) | Driving a browser from Python or a coding agent with browser-use 1.0 instead of Stagehand or Playwright MCP | [link](https://docs.browser-use.com/open-source/quickstart) | browser-use, browser, python, cdp | active |
 | [vercel-ai-sdk](practices/vercel-ai-sdk.md) | Building a TypeScript tool-calling agent with the Vercel AI SDK instead of Mastra or LangGraph | [link](https://ai-sdk.dev/docs/getting-started/nodejs) | vercel, sdk, typescript, orchestration | active |
 | [playwright-mcp](practices/playwright-mcp.md) | Giving a coding agent a local browser through @playwright/mcp instead of Stagehand or a hosted browser | [link](https://playwright.dev/docs/getting-started-mcp) | playwright, mcp, browser, cli | active |
-| [mcp-official-sdks](practices/mcp-official-sdks.md) | Implementing an MCP server or client with the official TypeScript or Python SDK instead of FastMCP | — | mcp, sdk, typescript, python | active |
+| [mcp-official-sdks](practices/mcp-official-sdks.md) | Implementing an MCP server or client with the official TypeScript or Python SDK instead of FastMCP | [link](https://py.sdk.modelcontextprotocol.io/get-started/installation/) | mcp, sdk, typescript, python | active |
 | [litellm-proxy](practices/litellm-proxy.md) | Running your own OpenAI-compatible model gateway with budgets and virtual keys instead of calling OpenRouter | [link](https://docs.litellm.ai/docs/proxy/quick_start) | litellm, gateway, models, mcp | active |
 | [promptfoo](practices/promptfoo.md) | Regression-testing prompts and agents in CI, or red-teaming an agent endpoint with promptfoo | [link](https://www.promptfoo.dev/docs/installation/) | promptfoo, evals, red-team, ci | active |
-| [chrome-devtools-mcp](practices/chrome-devtools-mcp.md) | Letting a coding agent inspect a live Chrome page, record a performance trace, or read the console | — | chrome, mcp, browser, debugging | active |
+| [chrome-devtools-mcp](practices/chrome-devtools-mcp.md) | Letting a coding agent inspect a live Chrome page, record a performance trace, or read the console | [link](https://developer.chrome.com/docs/devtools/agents/get-started) | chrome, mcp, browser, debugging | active |
 | [inspect-ai](practices/inspect-ai.md) | Writing a Python eval that runs a tool-using agent, or scoring Claude Code or Codex inside a sandbox | [link](https://inspect.aisi.org.uk/) | inspect, evals, sandbox, python | active |
 | [docker-mcp-toolkit](practices/docker-mcp-toolkit.md) | Running catalog MCP servers in containers and sharing one gateway across coding agents | [link](https://docs.docker.com/get-docker/) | docker, mcp, gateway, security | active |
 | [serena](practices/serena.md) | Giving a coding agent symbol-level search and edit over MCP instead of only grep and line edits | [link](https://oraios.github.io/serena/02-usage/010_installation.html) | serena, mcp, lsp, editing | active |
 | [agno](practices/agno.md) | Building a Python agent, team, or workflow and serving it as an API or MCP server you host | [link](https://docs.agno.com/sdk/introduction) | agno, sdk, python, orchestration | active |
 | [dspy](practices/dspy.md) | Building a Python LM program as signatures and modules, then compiling it against a metric | [link](https://dspy.ai/current/getting-started/installation/) | dspy, sdk, python, optimization | active |
 | [snyk-studio](practices/snyk-studio.md) | Scanning code and dependencies from Claude, Cursor, Codex, or Copilot with the local Snyk CLI | [link](https://app.snyk.io/signup) | snyk, security, mcp, hooks | active |
-| [a2a-python-sdk](practices/a2a-python-sdk.md) | Embedding an Agent2Agent client or server in Python instead of shelling out to the a2a CLI | — | a2a, sdk, python, orchestration | active |
+| [a2a-python-sdk](practices/a2a-python-sdk.md) | Embedding an Agent2Agent client or server in Python instead of shelling out to the a2a CLI | [link](https://a2aproject.github.io/a2a-python/) | a2a, sdk, python, orchestration | active |
 | [deepeval](practices/deepeval.md) | Unit-testing an agent, RAG pipeline, or MCP client in Pytest or Vitest before production traces | [link](https://deepeval.com/docs/getting-started) | deepeval, evals, mcp, python | active |
 | [snyk-agent-scan](practices/snyk-agent-scan.md) | Inventorying local coding-agent MCP servers and skills for prompt injection before trusting them | [link](https://github.com/snyk/agent-scan/releases) | snyk, security, mcp, skills | active |
 | [arize-phoenix](practices/arize-phoenix.md) | Tracing and scoring an agent on a Phoenix instance you run, including an air-gapped host | [link](https://arize.com/docs/phoenix/get-started) | phoenix, observability, otel, evals | active |
@@ -135,8 +135,10 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [gitleaks](practices/gitleaks.md) | Scanning a git history or a working tree for regex secret matches with Gitleaks, which does not log in to tes… | [link](https://github.com/gitleaks/gitleaks/releases) | gitleaks, secrets, supply-chain, cli | active |
 | [trivy](practices/trivy.md) | Scanning images, filesystems, or IaC with Trivy, where the binary ships no vulnerability database and a skipp… | [link](https://github.com/aquasecurity/trivy/releases/latest) | trivy, vulnerabilities, containers, iac | active |
 | [renovate](practices/renovate.md) | Opening dependency update pull requests with Mend Renovate, where automerge waits for checks and merges one b… | [link](https://github.com/apps/renovate) | renovate, dependencies, supply-chain, github | active |
+| [duckdb](practices/duckdb.md) | Querying local files with in-process DuckDB, where one process owns read-write access and the memory limit re… | [link](https://duckdb.org/docs/2.0/installation/) | duckdb, sql, analytics, local | active |
+| [pulumi](practices/pulumi.md) | Declaring cloud resources in Pulumi, where a DIY backend needs its passphrase and a resource id stays plainte… | [link](https://app.pulumi.com/signup/) | pulumi, iac, secrets, cloud | active |
 
-## Services (262)
+## Services (263)
 
 Hosted platforms, cloud agents, integrations and managed features.
 
@@ -158,7 +160,7 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [cursor-cloud-agents-api](practices/cursor-cloud-agents-api.md) | Launching Cloud Agents over the v1 HTTPS API, steering a running turn, or scripting saved environments | [link](https://docs.grok.com/build/agents-window/cloud-agent/api/endpoints) | cursor, api, sdk, orchestration | active |
 | [cursor-service-accounts](practices/cursor-service-accounts.md) | Giving the Cloud Agents API, a service-account Project, or Team Pool workers a seat-free Enterprise identity | — | cursor, identity, auth, ops | active |
 | [openai-codex-cloud-environments](practices/openai-codex-cloud-environments.md) | Creating a reusable Codex Cloud environment, sharing it in a workspace, or contrasting it with local CLI sand… | [link](https://chatgpt.com/) | openai, sandbox, ops, orchestration | active |
-| [github-copilot-coding-agent](practices/github-copilot-coding-agent.md) | Assigning Copilot a background coding task on GitHub, or choosing Cloud sandbox vs Actions | — | github, orchestration, ci, agents-md | active |
+| [github-copilot-coding-agent](practices/github-copilot-coding-agent.md) | Assigning a paid Copilot plan a GitHub coding task, where a cloud sandbox is the default and an issue assignm… | [link](https://docs.github.com/en/copilot/how-tos/manage-your-account/get-started-with-a-copilot-plan) | github, orchestration, ci, agents-md | active |
 | [github-copilot-code-review](practices/github-copilot-code-review.md) | Requesting Copilot as a PR reviewer, configuring personal/enterprise auto-review, or contrasting it with Copi… | — | github, review, ci, orchestration | active |
 | [openai-codex-review](practices/openai-codex-review.md) | Running Codex /review or codex review, or contrasting it with Copilot/Bugbot PR review | [link](https://learn.chatgpt.com/docs/codex/cli) | openai, review, cli, git | active |
 | [github-copilot-spaces](practices/github-copilot-spaces.md) | Grounding Copilot Chat in a named Space of files and instructions, including IDE agent mode that cannot searc… | — | github, context, mcp, memory | active |
@@ -215,7 +217,7 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [openrouter](practices/openrouter.md) | Routing an agent through many model providers with one OpenAI-compatible key, or failing over when a provider… | [link](https://openrouter.ai/sign-up) | openrouter, routing, models, api | active |
 | [langfuse](practices/langfuse.md) | Tracing and scoring in open-source Langfuse that you can self-host or use as Cloud, with the same SDK and a d… | [link](https://cloud.langfuse.com/auth/sign-up) | langfuse, observability, otel, evals | active |
 | [context7](practices/context7.md) | Fetching current library documentation into a coding agent instead of relying on training data | [link](https://context7.com/sign-up) | context7, mcp, docs, discovery | active |
-| [github-mcp-server](practices/github-mcp-server.md) | Giving a coding agent GitHub issues, pull requests, and repository tools through GitHub's hosted MCP server | — | github, mcp, git, auth | active |
+| [github-mcp-server](practices/github-mcp-server.md) | Giving a coding agent GitHub issues, pull requests, and repository tools through GitHub's hosted MCP server | [link](https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/customize-copilot/extend-copilot-with-tools-and-context/set-up-the-github-mcp-server) | github, mcp, git, auth | active |
 | [braintrust](practices/braintrust.md) | Scoring experiments and online evals in hosted Braintrust, including Loop, without running the trace store yo… | [link](https://www.braintrust.dev/signup) | braintrust, evals, observability, tracing | active |
 | [composio](practices/composio.md) | Giving an agent authenticated GitHub, Gmail, Slack, or other app tools without writing each OAuth flow | [link](https://dashboard.composio.dev/login) | composio, mcp, auth, tools | active |
 | [firecrawl](practices/firecrawl.md) | Turning a URL or a search into markdown for an agent, or driving a page after the scrape | [link](https://www.firecrawl.dev/signin?view=signup) | firecrawl, mcp, web, scrape | active |
@@ -235,7 +237,7 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [cloudflare-ai-gateway](practices/cloudflare-ai-gateway.md) | Proxying Workers AI or a third-party model through Cloudflare with logs, cache, or one bill | [link](https://dash.cloudflare.com/sign-up) | cloudflare, gateway, routing, models | active |
 | [perplexity-agent-api](practices/perplexity-agent-api.md) | Giving an agent a cited web answer, or calling several model providers through one Perplexity key | [link](https://console.perplexity.ai) | perplexity, search, agents, models | active |
 | [cerebras-inference](practices/cerebras-inference.md) | Calling Cerebras's shared gpt-oss-120b or Qwen catalog after a card unlocks a one-time credit, with no renewi… | [link](https://cloud.cerebras.ai/) | cerebras, models, inference, openai | active |
-| [fireworks-nexus](practices/fireworks-nexus.md) | Routing Claude Code, Codex, Cursor, or Copilot through Nexus Auto instead of one provider key | [link](https://nexus.fireworks.ai/) | fireworks, routing, models, coding | active |
+| [fireworks-nexus](practices/fireworks-nexus.md) | Routing Claude Code, Codex, Cursor, or Copilot through Fireworks Nexus, where closed-model turns bill your ow… | [link](https://nexus.fireworks.ai/) | fireworks, routing, models, coding | active |
 | [together-ai](practices/together-ai.md) | Calling Together-hosted open models on a prepaid balance with no free trial, including a US endpoint at 1.25x… | [link](https://api.together.ai/signin) | together, models, inference, tools | active |
 | [together-link](practices/together-link.md) | Driving Claude Code, Codex, OpenCode, or Pi through Together-hosted models instead of one provider key | [link](https://docs.together.ai/docs/togetherlink) | together, routing, models, coding | active |
 | [hatchet](practices/hatchet.md) | Running an agent loop as durable tasks on workers you operate, in Hatchet Cloud or on an engine you host | [link](https://cloud.hatchet.run/auth/register) | hatchet, durability, orchestration, workflows | active |
@@ -278,8 +280,8 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [turso](practices/turso.md) | Giving an app or agent many SQLite databases, embedded sync, or SQL over a hosted MCP server | [link](https://app.turso.tech/signup) | turso, sqlite, database, mcp | active |
 | [planetscale](practices/planetscale.md) | Hosting Vitess or Postgres on PlanetScale, or letting an agent inspect branches, schema, and Insights | [link](https://auth.planetscale.com/sign-up) | planetscale, postgres, mysql, database | active |
 | [mongodb-atlas](practices/mongodb-atlas.md) | Hosting MongoDB for an app, or letting an agent query Atlas through the managed MCP server | [link](https://www.mongodb.com/cloud/atlas/register) | mongodb, atlas, database, mcp | active |
-| [railway](practices/railway.md) | Deploying an app on Railway, or letting an agent manage projects and deploys through Railway MCP | [link](https://railway.com/) | railway, hosting, mcp, deploy | active |
-| [fly-io](practices/fly-io.md) | Running an app on Fly Machines, or letting an agent manage Machines and Postgres through Fly MCP | [link](https://fly.io/app/sign-up) | fly, hosting, mcp, machines | active |
+| [railway](practices/railway.md) | Hosting an app that sleeps after idle outbound traffic on Railway Free, or redeploying through Railway MCP, w… | [link](https://railway.com/) | railway, hosting, mcp, deploy | active |
+| [fly-io](practices/fly-io.md) | Running per-second Fly Machines in a chosen region, where Fly MCP can change Machines and read Postgres but c… | [link](https://fly.io/app/sign-up) | fly, hosting, mcp, machines | active |
 | [cloudflare-r2](practices/cloudflare-r2.md) | Storing agent artifacts, uploads, or public files in object storage without an egress fee | [link](https://dash.cloudflare.com/sign-up) | cloudflare, r2, storage, s3 | active |
 | [statsig](practices/statsig.md) | Checking or changing Statsig feature gates and experiments, or letting an agent use the console | [link](https://console.statsig.com/sign_up) | statsig, flags, experiments, mcp | active |
 | [svix](practices/svix.md) | Sending webhooks to your customers, or letting an agent debug Svix deliveries and ingest | [link](https://dashboard.svix.com/signup) | svix, webhooks, mcp, messaging | active |
@@ -404,6 +406,7 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [azure-key-vault](practices/azure-key-vault.md) | Storing keys and secrets in Azure Key Vault, where a deleted vault name stays reserved through soft-delete an… | [link](https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account) | azure, secrets, keys, vault | active |
 | [dagster-plus](practices/dagster-plus.md) | Scheduling Python data assets on Dagster+, where each step and each materialization spends a credit and Serve… | [link](https://dagster.plus/signup) | dagster, workflows, python, credits | active |
 | [mintlify](practices/mintlify.md) | Publishing a docs site on Mintlify, where assistant and Autopilot credits are pooled across projects and an u… | [link](https://app.mintlify.com/signup) | mintlify, docs, credits, autopilot | active |
+| [zapier](practices/zapier.md) | Letting an agent act in connected apps through Zapier MCP, where a connection token runs that server and task… | [link](https://zapier.com/sign-up) | zapier, mcp, saas, tasks | active |
 
 ## Protocols and standards (28)
 
@@ -428,7 +431,7 @@ Open specs agents and tools use to talk to each other.
 | [acp-v2-session-lifecycle](practices/acp-v2-session-lifecycle.md) | Implementing or migrating an ACP client/agent to protocolVersion 2 session semantics | — | acp, session, orchestration, migration | draft |
 | [webmcp-browser-tools](practices/webmcp-browser-tools.md) | A website should expose structured tools to a browser agent instead of relying on DOM scraping | — | webmcp, mcp, browser, tools | draft |
 | [agents-md-open-format](practices/agents-md-open-format.md) | Authoring a portable AGENTS.md for multiple coding agents, or deciding filename vs CLAUDE.md / Cursor rules | — | agents-md, standards, interoperability, aaif | active |
-| [agent-host-protocol-ahp](glossary/agent-host-protocol-ahp.md) | Distinguishing AHP from ACP/MCP/A2A, or connecting a UI to a persistent agent-host process | — | ahp, glossary, orchestration, interoperability | active |
+| [agent-host-protocol-ahp](glossary/agent-host-protocol-ahp.md) | Distinguishing AHP 1.1 from ACP, MCP, and A2A, or connecting a UI to a persistent agent-host process | — | ahp, glossary, orchestration, interoperability | active |
 | [llms-txt](practices/llms-txt.md) | Publishing a site index agents can fetch before scraping HTML, or choosing which llms.txt covers a path | — | docs, discovery, markdown, agents | active |
 | [x402-payments](practices/x402-payments.md) | Letting an agent pay for an HTTP, MCP, or A2A resource with the x402 payment-required flow | — | x402, payments, http, mcp | active |
 | [ap2-payments](practices/ap2-payments.md) | Authorizing an agent to buy from a merchant with signed checkout and payment mandates | — | ap2, payments, commerce, authorization | active |

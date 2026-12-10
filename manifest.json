@@ -4309,7 +4309,7 @@
     {
       "id": "github-copilot-coding-agent",
       "path": "practices/github-copilot-coding-agent.md",
-      "title": "GitHub Copilot cloud agent — Actions-hosted coding",
+      "title": "GitHub Copilot cloud agent — sandbox, Actions, or remote",
       "kind": "service",
       "category": "cloud-coding-agents",
       "product": "GitHub Copilot",
@@ -4320,8 +4320,12 @@
         "agents-md"
       ],
       "status": "active",
-      "updated": "2026-11-01",
-      "when_to_use": "Assigning Copilot a background coding task on GitHub, or choosing Cloud sandbox vs Actions",
+      "updated": "2026-12-10",
+      "when_to_use": "Assigning a paid Copilot plan a GitHub coding task, where a cloud sandbox is the default and an issue assignment still runs on Actions",
+      "links": {
+        "get": "https://docs.github.com/en/copilot/how-tos/manage-your-account/get-started-with-a-copilot-plan",
+        "docs": "https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-on-github"
+      },
       "related": [
         "cursor-github-cloud-agents",
         "claude-code-github-action",
@@ -6415,8 +6419,8 @@
         "ux"
       ],
       "status": "active",
-      "updated": "2026-11-03",
-      "when_to_use": "Choosing Copilot’s JetBrains plugin, AI Assistant ACP agent, Copilot CLI in the IDE terminal, or JetBrains Air",
+      "updated": "2026-12-10",
+      "when_to_use": "Choosing the Copilot JetBrains plugin on IDE 2025.3 or newer, the AI Assistant ACP agent, the CLI, or JetBrains Air",
       "related": [
         "cursor-jetbrains-acp",
         "claude-code-jetbrains",
@@ -7320,8 +7324,8 @@
         "interoperability"
       ],
       "status": "active",
-      "updated": "2026-11-02",
-      "when_to_use": "Distinguishing AHP from ACP/MCP/A2A, or connecting a UI to a persistent agent-host process",
+      "updated": "2026-12-10",
+      "when_to_use": "Distinguishing AHP 1.1 from ACP, MCP, and A2A, or connecting a UI to a persistent agent-host process",
       "related": [
         "a2a-vs-mcp",
         "agent-client-protocol-acp",
@@ -12983,6 +12987,10 @@
       "status": "active",
       "updated": "2026-11-16",
       "when_to_use": "Building a Python agent as typed events and steps instead of a LangGraph or a hand-rolled loop",
+      "links": {
+        "get": "https://developers.llamaindex.ai/python/llamaagents/workflows/",
+        "docs": "https://developers.llamaindex.ai/python/framework/use_cases/agents/"
+      },
       "related": [
         "langgraph",
         "pydantic-ai",
@@ -13157,6 +13165,10 @@
       "status": "active",
       "updated": "2026-11-16",
       "when_to_use": "Implementing an MCP server or client with the official TypeScript or Python SDK instead of FastMCP",
+      "links": {
+        "get": "https://py.sdk.modelcontextprotocol.io/get-started/installation/",
+        "docs": "https://ts.sdk.modelcontextprotocol.io/v2/"
+      },
       "related": [
         "fastmcp",
         "mcp-inspector",
@@ -13316,6 +13328,10 @@
       "status": "active",
       "updated": "2026-11-16",
       "when_to_use": "Giving a coding agent GitHub issues, pull requests, and repository tools through GitHub's hosted MCP server",
+      "links": {
+        "get": "https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/customize-copilot/extend-copilot-with-tools-and-context/set-up-the-github-mcp-server",
+        "docs": "https://github.com/github/github-mcp-server"
+      },
       "related": [
         "github-copilot-coding-agent",
         "github-copilot-spaces",
@@ -13339,6 +13355,10 @@
       "status": "active",
       "updated": "2026-11-16",
       "when_to_use": "Letting a coding agent inspect a live Chrome page, record a performance trace, or read the console",
+      "links": {
+        "get": "https://developer.chrome.com/docs/devtools/agents/get-started",
+        "docs": "https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/main/README.md"
+      },
       "related": [
         "chrome-devtools-mcp-profile",
         "playwright-mcp",
@@ -13743,8 +13763,13 @@
       "category": "agent-protocols",
       "product": "A2A",
       "status": "active",
-      "updated": "2026-11-17",
+      "updated": "2026-12-10",
       "when_to_use": "Embedding an Agent2Agent client or server in Python instead of shelling out to the a2a CLI",
+      "links": {
+        "get": "https://a2aproject.github.io/a2a-python/",
+        "docs": "https://pypi.org/project/a2a-sdk/",
+        "home": "https://a2aproject.github.io/a2a-python/"
+      },
       "related": [
         "a2a-cli",
         "agent-to-agent-a2a-protocol",
@@ -14792,7 +14817,7 @@
       "category": "model-gateways",
       "status": "active",
       "updated": "2026-11-18",
-      "when_to_use": "Routing Claude Code, Codex, Cursor, or Copilot through Nexus Auto instead of one provider key",
+      "when_to_use": "Routing Claude Code, Codex, Cursor, or Copilot through Fireworks Nexus, where closed-model turns bill your own provider key",
       "links": {
         "get": "https://nexus.fireworks.ai/",
         "docs": "https://docs.fireworks.ai/nexus/quickstart",
@@ -17462,7 +17487,7 @@
       "category": "hosting",
       "status": "active",
       "updated": "2026-11-24",
-      "when_to_use": "Deploying an app on Railway, or letting an agent manage projects and deploys through Railway MCP",
+      "when_to_use": "Hosting an app that sleeps after idle outbound traffic on Railway Free, or redeploying through Railway MCP, which rejects project tokens",
       "links": {
         "get": "https://railway.com/",
         "docs": "https://docs.railway.com/ai/mcp-server",
@@ -17514,7 +17539,7 @@
       "category": "hosting",
       "status": "active",
       "updated": "2026-11-23",
-      "when_to_use": "Running an app on Fly Machines, or letting an agent manage Machines and Postgres through Fly MCP",
+      "when_to_use": "Running per-second Fly Machines in a chosen region, where Fly MCP can change Machines and read Postgres but cannot create apps",
       "links": {
         "get": "https://fly.io/app/sign-up",
         "docs": "https://fly.io/mcp/",
@@ -18312,6 +18337,7 @@
       },
       "related": [
         "motherduck-mcp-write-and-unclaimed",
+        "duckdb",
         "clickhouse-cloud",
         "neon",
         "supabase"
@@ -24459,6 +24485,90 @@
       "updated": "2026-12-10",
       "when_to_use": "Renovate automerge left a green pull request open, or it merged an update that had no tests because ignoreTests was on",
       "related": ["renovate"]
+    },
+    {
+      "id": "duckdb",
+      "path": "practices/duckdb.md",
+      "title": "DuckDB — in-process analytical SQL",
+      "kind": "tool",
+      "category": "data-warehouses",
+      "tags": ["duckdb", "sql", "analytics", "local"],
+      "status": "active",
+      "updated": "2026-12-10",
+      "when_to_use": "Querying local files with in-process DuckDB, where one process owns read-write access and the memory limit resets when that process exits",
+      "links": {
+        "get": "https://duckdb.org/docs/2.0/installation/",
+        "docs": "https://duckdb.org/docs/2.0/configuration/overview",
+        "home": "https://duckdb.org/docs/2.0/connect/concurrency"
+      },
+      "related": ["duckdb-writer-and-memory-limit", "motherduck", "clickhouse-cloud", "google-bigquery"]
+    },
+    {
+      "id": "duckdb-writer-and-memory-limit",
+      "path": "failure-modes/duckdb-writer-and-memory-limit.md",
+      "title": "A second process could not write a DuckDB file, or a new process forgot the memory limit",
+      "tags": ["duckdb", "concurrency", "memory", "files"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-10",
+      "when_to_use": "A second process could not write a DuckDB file, or a query hit the memory limit after a new process forgot the previous setting",
+      "related": ["duckdb"]
+    },
+    {
+      "id": "pulumi",
+      "path": "practices/pulumi.md",
+      "title": "Pulumi — infrastructure code and encrypted stack state",
+      "kind": "tool",
+      "category": "hosting",
+      "tags": ["pulumi", "iac", "secrets", "cloud"],
+      "status": "active",
+      "updated": "2026-12-10",
+      "when_to_use": "Declaring cloud resources in Pulumi, where a DIY backend needs its passphrase and a resource id stays plaintext in state",
+      "links": {
+        "get": "https://app.pulumi.com/signup/",
+        "docs": "https://www.pulumi.com/docs/iac/concepts/secrets/",
+        "home": "https://www.pulumi.com/docs/install/"
+      },
+      "related": ["pulumi-passphrase-and-resource-id", "railway", "fly-io", "hashicorp-vault", "google-cloud-run"]
+    },
+    {
+      "id": "pulumi-passphrase-and-resource-id",
+      "path": "failure-modes/pulumi-passphrase-and-resource-id.md",
+      "title": "Pulumi could not decrypt stack secrets, or a secret still showed up as a resource id",
+      "tags": ["pulumi", "secrets", "state", "passphrase"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-10",
+      "when_to_use": "Pulumi could not decrypt stack secrets, or a value marked secret still appeared as a resource id in state",
+      "related": ["pulumi"]
+    },
+    {
+      "id": "zapier",
+      "path": "practices/zapier.md",
+      "title": "Zapier MCP — hosted actions across connected apps",
+      "kind": "service",
+      "category": "saas-integrations",
+      "tags": ["zapier", "mcp", "saas", "tasks"],
+      "status": "active",
+      "updated": "2026-12-10",
+      "when_to_use": "Letting an agent act in connected apps through Zapier MCP, where a connection token runs that server and task billing starts on 5 January 2027",
+      "links": {
+        "get": "https://zapier.com/sign-up",
+        "docs": "https://docs.zapier.com/mcp/overview/usage",
+        "home": "https://docs.zapier.com/mcp/get-started/quickstart"
+      },
+      "related": ["zapier-mcp-token-and-tasks", "composio", "nango", "pipedream", "mcp-server-trust-failures"]
+    },
+    {
+      "id": "zapier-mcp-token-and-tasks",
+      "path": "failure-modes/zapier-mcp-token-and-tasks.md",
+      "title": "A Zapier MCP call stopped at the task limit, or a connection token was reused",
+      "tags": ["zapier", "mcp", "tasks", "tokens"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-10",
+      "when_to_use": "A Zapier MCP call failed after the task allowance was spent, or a connection token was reused outside the client that created it",
+      "related": ["zapier"]
     }
   ]
 }

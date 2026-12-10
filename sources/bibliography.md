@@ -4862,3 +4862,32 @@ Sources consulted for initial seed (2026-08-06). Notes in this repo are summarie
 | Installing and onboarding Renovate | https://docs.renovatebot.com/getting-started/installing-onboarding/ |
 | Mend Renovate GitHub App | https://github.com/apps/renovate |
 | Renovate automerge | https://docs.renovatebot.com/key-concepts/automerge/ |
+
+## Daily ingest 2026-12-10 (Copilot cloud agent, AHP 1.1, JetBrains, DuckDB, Pulumi, Zapier)
+
+| Topic | URL |
+| --- | --- |
+| Copilot on GitHub.com and GitHub Mobile | https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-on-github |
+| What changed with Copilot in the cloud | https://docs.github.com/en/copilot/get-started/whats-changing-with-copilot-in-the-cloud |
+| Billing for cloud and local sandboxes | https://docs.github.com/en/billing/concepts/product-billing/cloud-and-local-sandboxes |
+| Getting started with a GitHub Copilot plan | https://docs.github.com/en/copilot/how-tos/manage-your-account/get-started-with-a-copilot-plan |
+| Agent Host Protocol | https://microsoft.github.io/agent-host-protocol/ |
+| Automation and more in GitHub Copilot for JetBrains | https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/ |
+| DuckDB installation | https://duckdb.org/docs/2.0/installation/ |
+| DuckDB configuration | https://duckdb.org/docs/2.0/configuration/overview |
+| DuckDB SET and RESET | https://duckdb.org/docs/2.0/sql/statements/set |
+| DuckDB concurrency | https://duckdb.org/docs/2.0/connect/concurrency |
+| Pulumi sign-up | https://app.pulumi.com/signup/ |
+| Download and install Pulumi | https://www.pulumi.com/docs/install/ |
+| pulumi new | https://www.pulumi.com/docs/iac/cli/commands/pulumi_new/ |
+| Pulumi secrets | https://www.pulumi.com/docs/iac/concepts/secrets/ |
+| Pulumi environment variables | https://www.pulumi.com/docs/iac/cli/environment-variables/ |
+| Zapier sign-up | https://zapier.com/sign-up |
+| Zapier MCP quickstart | https://docs.zapier.com/mcp/get-started/quickstart |
+| Zapier MCP usage and billing | https://docs.zapier.com/mcp/overview/usage |
+| A2A Python SDK | https://a2aproject.github.io/a2a-python/ |
+| a2a-sdk on PyPI | https://pypi.org/project/a2a-sdk/ |
+| LlamaIndex Workflows | https://developers.llamaindex.ai/python/llamaagents/workflows/ |
+| MCP Python SDK installation | https://py.sdk.modelcontextprotocol.io/get-started/installation/ |
+| Setting up the GitHub MCP Server | https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/customize-copilot/extend-copilot-with-tools-and-context/set-up-the-github-mcp-server |
+| Chrome DevTools for agents | https://developer.chrome.com/docs/devtools/agents/get-started |

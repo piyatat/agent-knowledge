@@ -16,6 +16,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 - [mintlify](../practices/mintlify.md) (service) · Publishing a docs site on Mintlify, where assistant and Autopilot credits are pooled across projects and an unclaimed agent deploy expires in a day · get: https://app.mintlify.com/signup · docs: https://www.mintlify.com/docs/credits · pitfalls: [mintlify-unclaimed-site-and-credits](../failure-modes/mintlify-unclaimed-site-and-credits.md) · updated 2026-12-10
 - [notion-mcp](../practices/notion-mcp.md) (service) · Giving a coding agent Notion pages and databases through Notion's hosted MCP server · get: https://www.notion.com/signup · docs: https://developers.notion.com/guides/mcp/get-started-with-mcp · pitfalls: [notion-mcp-plan-and-rate-limit](../failure-modes/notion-mcp-plan-and-rate-limit.md) · updated 2026-11-21
 - [sanity](../practices/sanity.md) (service) · Editing structured content in a Sanity dataset, or letting an agent query and publish documents · get: https://www.sanity.io/get-started · docs: https://www.sanity.io/docs/ai/mcp-server · pitfalls: [sanity-mcp-writes-and-public-dataset](../failure-modes/sanity-mcp-writes-and-public-dataset.md) · updated 2026-11-25
+- [zapier](../practices/zapier.md) (service) · Letting an agent act in connected apps through Zapier MCP, where a connection token runs that server and task billing starts on 5 January 2027 · get: https://zapier.com/sign-up · docs: https://docs.zapier.com/mcp/overview/usage · pitfalls: [zapier-mcp-token-and-tasks](../failure-modes/zapier-mcp-token-and-tasks.md) · updated 2026-12-10
 
 ## Related practices
 
@@ -23,4 +24,5 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 - [prompt-injection-agent-defense](../failure-modes/prompt-injection-agent-defense.md) · Threat-modeling agents that read untrusted content or call powerful tools (shell, email, MCP)
 - [airtable-api-grace-and-mcp-write](../failure-modes/airtable-api-grace-and-mcp-write.md) · Airtable API calls returned 429, a base stopped accepting records, or an agent changed schema
 - [intercom-region-and-operator-apply](../failure-modes/intercom-region-and-operator-apply.md) · Intercom MCP connected and returned nothing, a note reopened a conversation, or Fin Operator published a change
+- [mcp-server-trust-failures](../failure-modes/mcp-server-trust-failures.md) · Threat-modeling remote MCP servers that proxy third-party APIs or can change their tool list after install
 - [sanity-mcp-writes-and-public-dataset](../failure-modes/sanity-mcp-writes-and-public-dataset.md) · A Sanity agent published a draft, opened a dataset to the public, or a read-only content call returned 403

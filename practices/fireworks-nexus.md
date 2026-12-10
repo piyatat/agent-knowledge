@@ -5,7 +5,7 @@ kind: service
 tags: [fireworks, routing, models, coding]
 status: active
 updated: 2026-11-18
-when_to_use: Routing Claude Code, Codex, Cursor, or Copilot through Nexus Auto instead of one provider key
+when_to_use: Routing Claude Code, Codex, Cursor, or Copilot through Fireworks Nexus, where closed-model turns bill your own provider key
 ---
 
 ## Summary

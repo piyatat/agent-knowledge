@@ -38,7 +38,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 ## GitHub Copilot
 
 - [github-copilot-automations](../practices/github-copilot-automations.md) (service) · Creating a personal or shared Copilot automation, or contrasting it with VS Code local automations / Agentic Workflows · updated 2026-12-10
-- [github-copilot-coding-agent](../practices/github-copilot-coding-agent.md) (service) · Assigning Copilot a background coding task on GitHub, or choosing Cloud sandbox vs Actions · updated 2026-11-01
+- [github-copilot-coding-agent](../practices/github-copilot-coding-agent.md) (service) · Assigning a paid Copilot plan a GitHub coding task, where a cloud sandbox is the default and an issue assignment still runs on Actions · get: https://docs.github.com/en/copilot/how-tos/manage-your-account/get-started-with-a-copilot-plan · docs: https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-on-github · updated 2026-12-10
 - [github-copilot-jira](../practices/github-copilot-jira.md) (service) · Starting GitHub Copilot's cloud agent from Jira by assigning the issue, mentioning @GitHub Copilot, or a Jira Automation rule · updated 2026-12-07
 - [github-copilot-sentry](../practices/github-copilot-sentry.md) (service) · Sending a Sentry Seer RCA to Copilot cloud agent, or fixing crashes from the Copilot app Sentry canvas · pitfalls: [sentry-quota-and-seer-billing](../failure-modes/sentry-quota-and-seer-billing.md) · updated 2026-12-07
 - [github-copilot-slack-teams](../practices/github-copilot-slack-teams.md) (service) · Starting or steering a Copilot cloud agent from Slack or Microsoft Teams, or installing the consolidated GitHub Teams app · updated 2026-11-07

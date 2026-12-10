@@ -5,7 +5,7 @@ kind: service
 tags: [railway, hosting, mcp, deploy]
 status: active
 updated: 2026-11-24
-when_to_use: Deploying an app on Railway, or letting an agent manage projects and deploys through Railway MCP
+when_to_use: Hosting an app that sleeps after idle outbound traffic on Railway Free, or redeploying through Railway MCP, which rejects project tokens
 ---
 
 ## Summary

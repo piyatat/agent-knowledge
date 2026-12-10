@@ -5,7 +5,7 @@ kind: service
 tags: [fly, hosting, mcp, machines]
 status: active
 updated: 2026-11-23
-when_to_use: Running an app on Fly Machines, or letting an agent manage Machines and Postgres through Fly MCP
+when_to_use: Running per-second Fly Machines in a chosen region, where Fly MCP can change Machines and read Postgres but cannot create apps
 ---
 
 ## Summary
