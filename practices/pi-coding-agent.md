@@ -4,7 +4,7 @@ title: Pi — minimal terminal coding agent
 kind: tool
 tags: [pi, cli, skills, extensions]
 status: active
-updated: 2026-12-06
+updated: 2026-12-10
 when_to_use: Running a minimal terminal coding agent you extend with packages, or embedding the Pi SDK
 ---
 
@@ -23,7 +23,7 @@ when_to_use: Running a minimal terminal coding agent you extend with packages, o
 
 ## Sources
 
-- [Pi quickstart](https://pi.dev/docs/latest/quickstart) — accessed 2026-11-14
+- [Pi quickstart](https://pi.dev/docs/latest/quickstart) — accessed 2026-12-10
 - [Run Pi safely](https://pi.dev/docs/latest/security) — accessed 2026-11-14
 - [Providers](https://pi.dev/docs/latest/providers) — accessed 2026-11-14
 - [Pi packages](https://pi.dev/docs/latest/packages) — accessed 2026-11-14

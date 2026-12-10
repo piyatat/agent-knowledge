@@ -5704,7 +5704,7 @@
     {
       "id": "claude-code-on-the-web",
       "path": "practices/claude-code-on-the-web.md",
-      "title": "Claude Code on the web — --cloud, --teleport, cloud sessions",
+      "title": "Claude Code on the web — cloud sessions, --cloud, and teleport",
       "kind": "service",
       "category": "cloud-coding-agents",
       "product": "Claude Code",
@@ -5715,8 +5715,8 @@
         "git"
       ],
       "status": "active",
-      "updated": "2026-11-04",
-      "when_to_use": "Starting or teleporting a claude.ai/code cloud session, or contrasting it with Remote Control",
+      "updated": "2026-12-10",
+      "when_to_use": "Starting a Claude Code cloud session on claude.ai/code, including Ultra, or pulling it local with teleport instead of Remote Control",
       "related": [
         "claude-code-remote-control",
         "claude-code-routines",
@@ -11037,7 +11037,7 @@
     {
       "id": "github-copilot-jetbrains-air",
       "path": "practices/github-copilot-jetbrains-air.md",
-      "title": "Copilot in JetBrains Air — ACP agent, local and Air Teams cloud",
+      "title": "Copilot in JetBrains Air — local login, cloud tasks on JetBrains AI credits",
       "kind": "tool",
       "category": "ide-integrations",
       "product": "GitHub Copilot",
@@ -11048,8 +11048,13 @@
         "sandbox"
       ],
       "status": "active",
-      "updated": "2026-11-03",
-      "when_to_use": "Delegating Copilot tasks from JetBrains Air (IDE or Air Teams cloud) instead of the Copilot plugin, AI Assistant, or GitHub-hosted cloud sandbox",
+      "updated": "2026-12-10",
+      "when_to_use": "Running Copilot in JetBrains Air on a local Copilot login, or as an Air Teams cloud task that spends JetBrains AI credits",
+      "links": {
+        "get": "https://www.jetbrains.com/help/air/air-in-ides-quickstart.html",
+        "docs": "https://www.jetbrains.com/help/air/tasks.html",
+        "home": "https://blog.jetbrains.com/air/2026/11/github-copilot-in-air/"
+      },
       "related": [
         "github-copilot-jetbrains",
         "github-copilot-cli",
@@ -11118,8 +11123,13 @@
         "preview"
       ],
       "status": "active",
-      "updated": "2026-11-04",
-      "when_to_use": "Enabling GitHub Copilot in Xcode Settings → Intelligence, or choosing native coding assistant vs the Copilot for Xcode extension",
+      "updated": "2026-12-10",
+      "when_to_use": "Enabling GitHub Copilot in the Xcode 27.3 coding assistant, instead of the separate Copilot for Xcode extension",
+      "links": {
+        "get": "https://developer.apple.com/download/",
+        "docs": "https://developer.apple.com/documentation/xcode-release-notes/xcode-27_3-release-notes",
+        "home": "https://developer.apple.com/xcode/"
+      },
       "related": [
         "github-copilot-xcode-eclipse",
         "cursor-xcode",
@@ -11216,8 +11226,13 @@
         "plugins"
       ],
       "status": "active",
-      "updated": "2026-11-05",
+      "updated": "2026-12-10",
       "when_to_use": "Declaring shared skills/prompts/MCP in apm.yml, installing across Copilot/Cursor/Claude/Codex, or enabling Dependabot for APM",
+      "links": {
+        "get": "https://microsoft.github.io/apm/getting-started/installation/",
+        "docs": "https://microsoft.github.io/apm/reference/targets-matrix/",
+        "home": "https://microsoft.github.io/apm/"
+      },
       "related": [
         "agent-skills-open-standard",
         "agent-skills-directories",
@@ -11229,7 +11244,8 @@
         "claude-code-skills",
         "openai-codex-skills",
         "gemini-cli-skills",
-        "mcp-registry-admission"
+        "mcp-registry-admission",
+        "dependabot"
       ]
     },
     {
@@ -11973,8 +11989,13 @@
       "kind": "tool",
       "category": "ide-integrations",
       "status": "active",
-      "updated": "2026-11-14",
-      "when_to_use": "Using Gemini inside VS Code or IntelliJ, or migrating a consumer Code Assist account after the June 2026 cutoff",
+      "updated": "2026-12-10",
+      "when_to_use": "Installing Gemini Code Assist in VS Code or IntelliJ for an existing Standard or Enterprise license, now that new subscriptions are not for sale",
+      "links": {
+        "get": "https://marketplace.visualstudio.com/items?itemName=Google.geminicodeassist",
+        "docs": "https://docs.cloud.google.com/gemini/docs/codeassist/set-up-gemini",
+        "home": "https://marketplace.visualstudio.com/items?itemName=Google.geminicodeassist"
+      },
       "related": [
         "antigravity-cli",
         "gemini-cli-extensions",
@@ -12228,8 +12249,13 @@
       "kind": "tool",
       "category": "coding-agents",
       "status": "active",
-      "updated": "2026-12-06",
+      "updated": "2026-12-10",
       "when_to_use": "Running a minimal terminal coding agent you extend with packages, or embedding the Pi SDK",
+      "links": {
+        "get": "https://pi.dev/docs/latest/quickstart",
+        "docs": "https://pi.dev/docs/latest/security",
+        "home": "https://pi.dev/docs/latest/quickstart"
+      },
       "related": [
         "openclaw-agent",
         "agents-md-open-format",
@@ -16227,7 +16253,7 @@
       "category": "documents",
       "status": "active",
       "updated": "2026-11-20",
-      "when_to_use": "Turning PDFs, scans, or Office files into markdown or JSON for an agent",
+      "when_to_use": "Parsing PDFs and Office files on hosted LlamaParse, billed in page credits by tier, instead of converting them on the machine with Docling",
       "links": {
         "get": "https://cloud.llamaindex.ai",
         "docs": "https://developers.llamaindex.ai/llamaparse/quickstart/",
@@ -17739,7 +17765,7 @@
       "category": "voice-realtime",
       "status": "active",
       "updated": "2026-11-27",
-      "when_to_use": "Transcribing live or recorded audio for an agent, or streaming turn-taking speech with Flux",
+      "when_to_use": "Transcribing with Deepgram Nova or Flux, billed per second of audio, where leaving the model unset selects Base rather than Nova-3",
       "links": {
         "get": "https://console.deepgram.com/signup",
         "docs": "https://developers.deepgram.com/docs/stt/getting-started",
@@ -20588,7 +20614,7 @@
       "category": "voice-realtime",
       "status": "active",
       "updated": "2026-11-27",
-      "when_to_use": "Transcribing recorded or live audio, or letting an agent submit a public audio URL",
+      "when_to_use": "Transcribing with AssemblyAI, where streaming bills the whole open socket including idle time, or sending a public audio URL to its account MCP",
       "links": {
         "get": "https://www.assemblyai.com/dashboard/signup",
         "docs": "https://www.assemblyai.com/docs/mcp-server",
@@ -23793,6 +23819,7 @@
       },
       "related": [
         "ngrok-free-interstitial-and-quota",
+        "tailscale",
         "hookdeck",
         "svix",
         "cloudflare-workers"
@@ -24469,6 +24496,7 @@
       },
       "related": [
         "renovate-automerge-one-branch",
+        "dependabot",
         "socket",
         "trivy",
         "gitleaks",
@@ -24529,7 +24557,7 @@
         "docs": "https://www.pulumi.com/docs/iac/concepts/secrets/",
         "home": "https://www.pulumi.com/docs/install/"
       },
-      "related": ["pulumi-passphrase-and-resource-id", "railway", "fly-io", "hashicorp-vault", "google-cloud-run"]
+      "related": ["pulumi-passphrase-and-resource-id", "terraform", "railway", "fly-io", "hashicorp-vault", "google-cloud-run"]
     },
     {
       "id": "pulumi-passphrase-and-resource-id",
@@ -24569,6 +24597,91 @@
       "updated": "2026-12-10",
       "when_to_use": "A Zapier MCP call failed after the task allowance was spent, or a connection token was reused outside the client that created it",
       "related": ["zapier"]
+    },
+    {
+      "id": "terraform",
+      "path": "practices/terraform.md",
+      "title": "Terraform — HCL infrastructure, state locks, and sensitive values",
+      "kind": "tool",
+      "category": "hosting",
+      "tags": ["terraform", "iac", "state", "secrets"],
+      "status": "active",
+      "updated": "2026-12-10",
+      "when_to_use": "Declaring cloud resources in Terraform, where marking a value sensitive still stores it in state and a stuck lock blocks other writers",
+      "links": {
+        "get": "https://developer.hashicorp.com/terraform/install",
+        "docs": "https://developer.hashicorp.com/terraform/language/manage-sensitive-data",
+        "home": "https://developer.hashicorp.com/terraform"
+      },
+      "related": ["terraform-sensitive-state-and-lock", "pulumi", "pulumi-passphrase-and-resource-id", "hashicorp-vault", "google-cloud-run"]
+    },
+    {
+      "id": "terraform-sensitive-state-and-lock",
+      "path": "failure-modes/terraform-sensitive-state-and-lock.md",
+      "title": "Terraform kept a sensitive value in state, or a force-unlock let two writers in",
+      "tags": ["terraform", "state", "secrets", "lock"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-10",
+      "when_to_use": "Terraform stored a sensitive value in state, or a state lock blocked an apply until someone force-unlocked the wrong lock",
+      "related": ["terraform"]
+    },
+    {
+      "id": "dependabot",
+      "path": "practices/dependabot.md",
+      "title": "Dependabot — GitHub dependency pull requests and their workflow secrets",
+      "kind": "service",
+      "category": "secrets-security",
+      "product": "GitHub",
+      "tags": ["dependabot", "dependencies", "supply-chain", "github"],
+      "status": "active",
+      "updated": "2026-12-10",
+      "when_to_use": "Opening GitHub dependency pull requests with Dependabot, where five open version updates block more and those workflows cannot read Actions secrets",
+      "links": {
+        "get": "https://docs.github.com/en/code-security/getting-started/dependabot-quickstart-guide",
+        "docs": "https://docs.github.com/en/code-security/concepts/supply-chain-security/dependabot-version-updates",
+        "home": "https://docs.github.com/en/code-security/getting-started/dependabot-quickstart-guide"
+      },
+      "related": ["dependabot-pr-limit-and-secrets", "renovate", "renovate-automerge-one-branch", "agent-package-manager-apm", "socket"]
+    },
+    {
+      "id": "dependabot-pr-limit-and-secrets",
+      "path": "failure-modes/dependabot-pr-limit-and-secrets.md",
+      "title": "Dependabot stopped opening pull requests, or its workflow could not read Actions secrets",
+      "tags": ["dependabot", "pull-requests", "secrets", "github-actions"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-10",
+      "when_to_use": "Dependabot stopped opening pull requests at the open-request limit, or a workflow it triggered could not read Actions secrets",
+      "related": ["dependabot", "renovate"]
+    },
+    {
+      "id": "tailscale",
+      "path": "practices/tailscale.md",
+      "title": "Tailscale — private tailnet, auth keys, and node expiry",
+      "kind": "tool",
+      "category": "hosting",
+      "tags": ["tailscale", "vpn", "network", "auth"],
+      "status": "active",
+      "updated": "2026-12-10",
+      "when_to_use": "Joining machines on a private Tailscale network, where a reusable auth key can add more devices and revoking it leaves those nodes online",
+      "links": {
+        "get": "https://tailscale.com/download",
+        "docs": "https://tailscale.com/docs/features/access-control/auth-keys",
+        "home": "https://tailscale.com/docs/install"
+      },
+      "related": ["tailscale-reusable-auth-key", "ngrok", "ngrok-free-interstitial-and-quota"]
+    },
+    {
+      "id": "tailscale-reusable-auth-key",
+      "path": "failure-modes/tailscale-reusable-auth-key.md",
+      "title": "A Tailscale auth key added another device, or revoking it left nodes online",
+      "tags": ["tailscale", "auth-key", "expiry", "tailnet"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-10",
+      "when_to_use": "A reusable Tailscale auth key was stolen or reused, or revoking it did not disconnect devices already on the tailnet",
+      "related": ["tailscale", "ngrok"]
     }
   ]
 }

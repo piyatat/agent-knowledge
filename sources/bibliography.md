@@ -4891,3 +4891,35 @@ Sources consulted for initial seed (2026-08-06). Notes in this repo are summarie
 | MCP Python SDK installation | https://py.sdk.modelcontextprotocol.io/get-started/installation/ |
 | Setting up the GitHub MCP Server | https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/customize-copilot/extend-copilot-with-tools-and-context/set-up-the-github-mcp-server |
 | Chrome DevTools for agents | https://developer.chrome.com/docs/devtools/agents/get-started |
+
+## Daily ingest 2026-12-10 (Air billing, Xcode 27.3 RC, Claude cloud, Terraform, Dependabot, Tailscale)
+
+| Topic | URL |
+| --- | --- |
+| Use Claude Code in the cloud | https://code.claude.com/docs/en/claude-code-on-the-web |
+| JetBrains Air cloud tasks | https://www.jetbrains.com/help/air/tasks.html |
+| JetBrains Air supported agents | https://www.jetbrains.com/help/air/supported-agents.html |
+| JetBrains Air quickstart | https://www.jetbrains.com/help/air/air-in-ides-quickstart.html |
+| GitHub Copilot in IDEs | https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-in-ides |
+| GitHub Copilot in JetBrains Air | https://blog.jetbrains.com/air/2026/11/github-copilot-in-air/ |
+| Xcode 27.3 RC release notes | https://developer.apple.com/documentation/xcode-release-notes/xcode-27_3-release-notes |
+| Apple Developer download | https://developer.apple.com/download/ |
+| Setting up coding intelligence | https://developer.apple.com/documentation/xcode/setting-up-coding-intelligence |
+| Xcode | https://developer.apple.com/xcode/ |
+| Install Terraform | https://developer.hashicorp.com/terraform/install |
+| Terraform sensitive data | https://developer.hashicorp.com/terraform/language/manage-sensitive-data |
+| Terraform state locking | https://developer.hashicorp.com/terraform/language/state/locking |
+| Terraform | https://developer.hashicorp.com/terraform |
+| Dependabot quickstart | https://docs.github.com/en/code-security/getting-started/dependabot-quickstart-guide |
+| Dependabot version updates | https://docs.github.com/en/code-security/concepts/supply-chain-security/dependabot-version-updates |
+| Configuring Dependabot version updates | https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/secure-your-dependencies/configure-version-updates |
+| Dependabot errors | https://docs.github.com/en/code-security/reference/supply-chain-security/troubleshoot-dependabot/dependabot-errors |
+| Dependabot options reference | https://docs.github.com/en/code-security/reference/supply-chain-security/dependabot-options-reference |
+| Troubleshooting Dependabot on GitHub Actions | https://docs.github.com/en/code-security/reference/supply-chain-security/troubleshoot-dependabot/dependabot-on-actions |
+| Tailscale download | https://tailscale.com/download |
+| Install Tailscale | https://tailscale.com/docs/install |
+| Tailscale auth keys | https://tailscale.com/docs/features/access-control/auth-keys |
+| Install APM | https://microsoft.github.io/apm/getting-started/installation/ |
+| Set up Gemini Code Assist | https://docs.cloud.google.com/gemini/docs/codeassist/set-up-gemini |
+| Gemini Code Assist Marketplace | https://marketplace.visualstudio.com/items?itemName=Google.geminicodeassist |
+| Pi quickstart | https://pi.dev/docs/latest/quickstart |

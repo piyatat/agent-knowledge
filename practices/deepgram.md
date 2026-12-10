@@ -5,7 +5,7 @@ kind: service
 tags: [deepgram, speech, voice, transcription]
 status: active
 updated: 2026-11-27
-when_to_use: Transcribing live or recorded audio for an agent, or streaming turn-taking speech with Flux
+when_to_use: Transcribing with Deepgram Nova or Flux, billed per second of audio, where leaving the model unset selects Base rather than Nova-3
 ---
 
 ## Summary

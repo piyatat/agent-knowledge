@@ -5,7 +5,7 @@ kind: service
 tags: [assemblyai, speech, transcription, mcp]
 status: active
 updated: 2026-11-27
-when_to_use: Transcribing recorded or live audio, or letting an agent submit a public audio URL
+when_to_use: Transcribing with AssemblyAI, where streaming bills the whole open socket including idle time, or sending a public audio URL to its account MCP
 ---
 
 ## Summary

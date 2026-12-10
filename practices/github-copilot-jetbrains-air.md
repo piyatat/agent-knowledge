@@ -1,27 +1,28 @@
 ---
 id: github-copilot-jetbrains-air
-title: Copilot in JetBrains Air — ACP agent, local and Air Teams cloud
+title: Copilot in JetBrains Air — local login, cloud tasks on JetBrains AI credits
 tags: [github, acp, jetbrains, sandbox]
 status: active
-updated: 2026-11-03
-when_to_use: Delegating Copilot tasks from JetBrains Air (IDE or Air Teams cloud) instead of the Copilot plugin, AI Assistant, or GitHub-hosted cloud sandbox
+updated: 2026-12-10
+when_to_use: Running Copilot in JetBrains Air on a local Copilot login, or as an Air Teams cloud task that spends JetBrains AI credits
 ---
 
 ## Summary
 
-**GitHub Copilot in JetBrains Air** (2026-11-03) is Copilot as an **ACP agent** inside Air’s task list. Local tasks run in a JetBrains IDE; **Air Teams** cloud tasks run Copilot in a **fresh VM Docker container** and bill the **Copilot plan**, not JetBrains AI credits. Wire protocol is Copilot CLI’s ACP server ([`github-copilot-cli`](../practices/github-copilot-cli.md)). Not the Copilot plugin / AI Assistant ACP / CLI-in-terminal trio ([`github-copilot-jetbrains`](../practices/github-copilot-jetbrains.md)), not GitHub’s cloud sandbox ([`github-copilot-sandbox`](../practices/github-copilot-sandbox.md)), and not Junie ([`jetbrains-junie`](../practices/jetbrains-junie.md)).
+**GitHub Copilot in JetBrains Air** is Copilot as an ACP agent in Air's task list. Locally, Air in the IDE can use Copilot's own GitHub login and a Copilot subscription, without the Copilot plugin ([`github-copilot-jetbrains`](../practices/github-copilot-jetbrains.md)). Air Teams cloud tasks, including when the selected agent is GitHub Copilot, spend JetBrains AI credits. A Copilot plan or a provider key connected in the IDE does not pay for those cloud runs. The 3 November 2026 announcement said the opposite for cloud tasks (Copilot plan, not JetBrains AI credits) and described a fresh machine with nothing carried over. The cloud-tasks page is the one to plan against. This is not Junie ([`jetbrains-junie`](../practices/jetbrains-junie.md)) and not GitHub's own cloud sandbox ([`github-copilot-sandbox`](../practices/github-copilot-sandbox.md)).
 
 ## Notes
 
-- **Local:** install Air in a JetBrains IDE, pick GitHub Copilot in Air’s agent picker, connect a Copilot account. Track parallel sessions, use project context and IDE tools, review diffs in-editor. Use alongside the Copilot plugin — Air does not replace completions/NES/review.
-- **Cloud (Air Teams):** needs a JetBrains account in an Air Teams-enabled **business** org, a Copilot subscription, and Copilot **enabled by an Air administrator**. Start from the browser (Air → Settings → VCS Providers → GitHub, then repo + remote branch + Copilot) or from the IDE plugin (environment selector → **Cloud**).
-- Cloud isolation: Copilot runs in a Docker container on a fresh VM. All traffic goes through a proxy. **No state carries over** between tasks. The agent can build, test, and install packages without touching the laptop.
-- Billing / governance: connecting Copilot to Air does **not** request GitHub Copilot permissions; Air may only check subscription/credits when the cloud environment starts (missing credits fail the task). You **cannot** pick personal vs org Copilot plan per task. Air governance/analytics **do not** include Copilot usage. Air admins can **disable** Copilot via policy but **cannot** set Copilot spend limits inside Air.
-- ACP: Air runs the official Copilot CLI (`copilot --acp`). Prefer stdio when the IDE spawns the server; `--port` is for a longer-lived socket. `session/new` can set cwd and MCP servers; tool filters and `--effort` are **server-start** flags, not per-session. Interactive slash pickers (`/diff`, `/resume`, `/login`, …) do not run over ACP — if a command is missing from `available_commands_update`, Air will send it to the model as prose.
+- **Install.** The Air quickstart says to install the Air plugin from the JetBrains Marketplace when the IDE does not bundle it, and to enable the bundled Air plugin when it is already there. The plugin is free. The agent still needs its own account. GitHub's IDE page lists Copilot in JetBrains Air as the entry point for chat, agentic tasks, and model selection without a separate Copilot plugin. The Copilot plugin remains the broader IDE integration (completions, review, and the rest).
+- **Local Copilot.** The 3 November announcement still matches local use: pick GitHub Copilot in Air's agent picker and sign in with GitHub. A Copilot subscription is required. Air Teams is not. Air's authorization page lists Copilot as Sign in with GitHub (OAuth) or a device code, and says a provider login bills that provider. Air can reuse a Copilot login it already finds on the machine.
+- **Air Teams cloud.** Supported cloud agents include Claude, Codex, GitHub Copilot, and Junie. Cloud tasks and automations always use the JetBrains AI provider and spend JetBrains AI credits from the subscription, whichever of those agents you pick. A provider account works for local tasks only. An organization admin sets the credit limit and which agents are allowed. You start a cloud task signed in with a JetBrains account, from air.jetbrains.cloud, from Air in the IDE, or from the Air phone app.
+- **What a cloud task keeps.** The environment is a container. It shallow-clones the latest commit, then commits the agent's result to a task branch and pushes after every turn. After 75 minutes idle the environment is suspended; after 24 hours idle the task is archived and cannot be resumed, while the branch remains. Resuming the same task restores disk state, including uncommitted files and installed packages, but not running processes. A new task on the same repository may reuse a personal snapshot of that prepared environment and still checks the repository out fresh. Snapshots expire, so a run can start cold. Treat the November announcement's "nothing carries over" line as out of date.
+- **Wire protocol.** The announcement says Air runs the official Copilot CLI over ACP ([`github-copilot-cli`](../practices/github-copilot-cli.md), [`agent-client-protocol-acp`](../practices/agent-client-protocol-acp.md)). Agents added only through `acp.json` stay on the machine and are not available for Air Teams cloud tasks.
 
 ## Sources
 
-- [GitHub Copilot is now available in JetBrains Air](https://github.blog/changelog/2026-11-03-github-copilot-is-now-available-in-jetbrains-air/) — accessed 2026-11-03
-- [Copilot CLI ACP server](https://docs.github.com/en/copilot/reference/copilot-cli-reference/acp-server) — accessed 2026-11-03
-- [GitHub Copilot in IDEs](https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-in-ides) — accessed 2026-11-03
-- [ACP protocol overview](https://agentclientprotocol.com/protocol/overview) — accessed 2026-11-03
+- [Cloud tasks](https://www.jetbrains.com/help/air/tasks.html) — accessed 2026-12-10
+- [Supported agents](https://www.jetbrains.com/help/air/supported-agents.html) — accessed 2026-12-10
+- [Quickstart guide](https://www.jetbrains.com/help/air/air-in-ides-quickstart.html) — accessed 2026-12-10
+- [GitHub Copilot in IDEs](https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-in-ides) — accessed 2026-12-10
+- [Use your GitHub Copilot plan in JetBrains Air](https://blog.jetbrains.com/air/2026/11/github-copilot-in-air/) — accessed 2026-12-10

@@ -5,7 +5,7 @@ kind: service
 tags: [llamaparse, documents, parse, mcp]
 status: active
 updated: 2026-11-20
-when_to_use: Turning PDFs, scans, or Office files into markdown or JSON for an agent
+when_to_use: Parsing PDFs and Office files on hosted LlamaParse, billed in page credits by tier, instead of converting them on the machine with Docling
 ---
 
 ## Summary
