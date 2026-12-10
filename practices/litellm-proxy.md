@@ -22,7 +22,7 @@ The **LiteLLM proxy** (`litellm`) is a gateway you run. One OpenAI-compatible ba
 
 ## Sources
 
-- [LiteLLM proxy CLI quick start](https://docs.litellm.ai/docs/proxy/quick_start) — accessed 2026-11-16
+- [LiteLLM proxy CLI quick start](https://docs.litellm.ai/docs/proxy/quick_start) — accessed 2026-12-10
 - [Virtual keys](https://docs.litellm.ai/docs/proxy/virtual_keys) — accessed 2026-11-16
 - [Grant MCP access](https://docs.litellm.ai/docs/mcp_grant_access) — accessed 2026-11-16
 - [MCP configuration reference](https://docs.litellm.ai/docs/mcp_config_reference) — accessed 2026-11-16

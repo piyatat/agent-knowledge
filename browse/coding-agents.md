@@ -11,7 +11,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 - [claude-code-desktop](../practices/claude-code-desktop.md) (tool) · Using the Claude Desktop Code tab, choosing Desktop vs CLI, or sending a CLI session with /desktop · get: https://claude.com/download · docs: https://code.claude.com/docs/en/desktop · updated 2026-11-08
 - [claude-code-headless](../practices/claude-code-headless.md) (tool) · Scripting Claude Code in CI, or choosing --bare vs --permission-prompts none · get: https://code.claude.com/docs/en/setup · docs: https://code.claude.com/docs/en/headless · updated 2026-12-05
 - [claude-code-hooks](../practices/claude-code-hooks.md) (tool) · Authoring .claude/settings.json hooks, including MCP elicitation gates, or choosing command/http/prompt hooks instead of CLAUDE.md advice · get: https://code.claude.com/docs/en/setup · docs: https://code.claude.com/docs/en/hooks · pitfalls: [claude-code-336-org-url-and-cloud-hook](../failure-modes/claude-code-336-org-url-and-cloud-hook.md), [claude-code-mode-hook-fail-open](../failure-modes/claude-code-mode-hook-fail-open.md) · updated 2026-12-05
-- [claude-code-subagents](../practices/claude-code-subagents.md) (tool) · Authoring .claude/agents markdown, setting subagent effort, or choosing isolation: worktree · get: https://claude.com/download · docs: https://code.claude.com/docs/en/sub-agents · updated 2026-10-31
+- [claude-code-subagents](../practices/claude-code-subagents.md) (tool) · Authoring .claude/agents markdown, setting subagent effort, or choosing isolation: worktree · get: https://claude.com/download · docs: https://code.claude.com/docs/en/sub-agents · updated 2026-12-10
 
 ## GitHub Copilot
 

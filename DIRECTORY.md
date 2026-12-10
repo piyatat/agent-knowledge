@@ -4,7 +4,7 @@
 
 Look here **before acting or while planning**: find the tool, service or protocol that already covers the job, then open its note. The `get` column points to the official page to install or sign up; whether and how to proceed is the user's call. For free-text lookup run `npm run lookup -- "<task>"`. Knowledge/practice notes are in `INDEX.md`.
 
-## Tools (122)
+## Tools (125)
 
 Installable agents, CLIs, SDKs, IDE integrations and plugins.
 
@@ -87,7 +87,7 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [langgraph](practices/langgraph.md) | Building a Python or TypeScript agent as an explicit graph that can pause, resume, and survive a crash | [link](https://docs.langchain.com/oss/python/langgraph/quickstart) | langgraph, sdk, orchestration, durability | active |
 | [mastra](practices/mastra.md) | Building a TypeScript agent with tools, approval gates, and workflows in one framework | [link](https://mastra.ai/docs/getting-started/installation) | mastra, sdk, orchestration, mcp | active |
 | [crewai](practices/crewai.md) | Building a Python multi-agent crew with Flows, or scaffolding one with the crewai CLI | [link](https://docs.crewai.com/en/installation) | crewai, sdk, orchestration, python | active |
-| [smolagents](practices/smolagents.md) | Running a small Python agent that acts by writing code, or sandboxing that code off the host | — | smolagents, sdk, sandbox, python | active |
+| [smolagents](practices/smolagents.md) | Running a small Python agent that acts by writing code, or sandboxing that code off the host | [link](https://huggingface.co/docs/smolagents/installation) | smolagents, sdk, sandbox, python | active |
 | [letta-code](practices/letta-code.md) | Running a terminal coding agent that keeps memory across machines, or calling Letta agents from another MCP c… | [link](https://docs.letta.com/platform/cli/) | letta, cli, memory, skills | active |
 | [fastmcp](practices/fastmcp.md) | Building a Python MCP server or client that must speak the 2026-07-28 revision and older clients | [link](https://gofastmcp.com/docs/getting-started/installation) | fastmcp, mcp, sdk, python | active |
 | [mcp-inspector](practices/mcp-inspector.md) | Debugging an MCP server from a shell, CI job, or browser, including tool lists and skill checks | — | mcp, inspector, cli, security | active |
@@ -97,10 +97,10 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [llamaindex-workflows](practices/llamaindex-workflows.md) | Building a Python agent as typed events and steps instead of a LangGraph or a hand-rolled loop | — | llamaindex, sdk, orchestration, python | active |
 | [ollama](practices/ollama.md) | Running a local model server for Codex --oss, Copilot BYOK, or an agent SDK, or calling Ollama cloud without… | [link](https://ollama.com/download) | ollama, models, cli, local | active |
 | [browser-use](practices/browser-use.md) | Driving a browser from Python or a coding agent with browser-use 1.0 instead of Stagehand or Playwright MCP | [link](https://docs.browser-use.com/open-source/quickstart) | browser-use, browser, python, cdp | active |
-| [vercel-ai-sdk](practices/vercel-ai-sdk.md) | Building a TypeScript tool-calling agent with the Vercel AI SDK instead of Mastra or LangGraph | — | vercel, sdk, typescript, orchestration | active |
+| [vercel-ai-sdk](practices/vercel-ai-sdk.md) | Building a TypeScript tool-calling agent with the Vercel AI SDK instead of Mastra or LangGraph | [link](https://ai-sdk.dev/docs/getting-started/nodejs) | vercel, sdk, typescript, orchestration | active |
 | [playwright-mcp](practices/playwright-mcp.md) | Giving a coding agent a local browser through @playwright/mcp instead of Stagehand or a hosted browser | [link](https://playwright.dev/docs/getting-started-mcp) | playwright, mcp, browser, cli | active |
 | [mcp-official-sdks](practices/mcp-official-sdks.md) | Implementing an MCP server or client with the official TypeScript or Python SDK instead of FastMCP | — | mcp, sdk, typescript, python | active |
-| [litellm-proxy](practices/litellm-proxy.md) | Running your own OpenAI-compatible model gateway with budgets and virtual keys instead of calling OpenRouter | — | litellm, gateway, models, mcp | active |
+| [litellm-proxy](practices/litellm-proxy.md) | Running your own OpenAI-compatible model gateway with budgets and virtual keys instead of calling OpenRouter | [link](https://docs.litellm.ai/docs/proxy/quick_start) | litellm, gateway, models, mcp | active |
 | [promptfoo](practices/promptfoo.md) | Regression-testing prompts and agents in CI, or red-teaming an agent endpoint with promptfoo | [link](https://www.promptfoo.dev/docs/installation/) | promptfoo, evals, red-team, ci | active |
 | [chrome-devtools-mcp](practices/chrome-devtools-mcp.md) | Letting a coding agent inspect a live Chrome page, record a performance trace, or read the console | — | chrome, mcp, browser, debugging | active |
 | [inspect-ai](practices/inspect-ai.md) | Writing a Python eval that runs a tool-using agent, or scoring Claude Code or Codex inside a sandbox | [link](https://inspect.aisi.org.uk/) | inspect, evals, sandbox, python | active |
@@ -132,6 +132,9 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [ngrok](practices/ngrok.md) | Exposing a local port as a public HTTPS endpoint for webhooks or a dev server, on a free ngrok dev domain rat… | [link](https://ngrok.com/download) | ngrok, tunnel, webhooks, ingress | active |
 | [trufflehog](practices/trufflehog.md) | Scanning git history or files for credentials with TruffleHog, where a verified-only filter hides unverified… | [link](https://github.com/trufflesecurity/trufflehog/releases) | trufflehog, secrets, supply-chain, cli | active |
 | [keycloak](practices/keycloak.md) | Running your own OpenID Connect or SAML server with Keycloak, instead of a hosted auth vendor, and keeping ap… | [link](https://www.keycloak.org/downloads) | keycloak, oidc, saml, realms | active |
+| [gitleaks](practices/gitleaks.md) | Scanning a git history or a working tree for regex secret matches with Gitleaks, which does not log in to tes… | [link](https://github.com/gitleaks/gitleaks/releases) | gitleaks, secrets, supply-chain, cli | active |
+| [trivy](practices/trivy.md) | Scanning images, filesystems, or IaC with Trivy, where the binary ships no vulnerability database and a skipp… | [link](https://github.com/aquasecurity/trivy/releases/latest) | trivy, vulnerabilities, containers, iac | active |
+| [renovate](practices/renovate.md) | Opening dependency update pull requests with Mend Renovate, where automerge waits for checks and merges one b… | [link](https://github.com/apps/renovate) | renovate, dependencies, supply-chain, github | active |
 
 ## Services (262)
 
@@ -195,11 +198,11 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [gitlab-duo-agent-platform](practices/gitlab-duo-agent-platform.md) | Choosing a GitLab Duo flow, running duo / glab duo, or starting work from Slack @GitLab | [link](https://gitlab.com/users/sign_up) | gitlab, orchestration, cli, mcp | active |
 | [cursor-cloud-apps](practices/cursor-cloud-apps.md) | Asking a Cloud Agent to build, preview, or publish a live web app, or contrasting it with Origin marketplace… | — | cursor, hosting, security, ux | active |
 | [foundry-agent-service](practices/foundry-agent-service.md) | Hosting a prompt or containerized agent on Azure without running your own loop | [link](https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account) | microsoft, foundry, hosting, mcp | active |
-| [coderabbit-review](practices/coderabbit-review.md) | Adding a hosted pull-request reviewer on GitHub, GitLab, Bitbucket, or Azure DevOps | [link](https://app.coderabbit.ai/signup) | review, github, gitlab, ci | active |
+| [coderabbit-review](practices/coderabbit-review.md) | Adding CodeRabbit on GitHub, GitLab, Bitbucket, or Azure DevOps, where the free plan only summarizes and appr… | [link](https://app.coderabbit.ai/signup) | review, github, gitlab, ci | active |
 | [mcp-official-registry](practices/mcp-official-registry.md) | Publishing or discovering a public MCP server's install metadata | [link](https://registry.modelcontextprotocol.io/) | mcp, discovery, supply-chain, registry | active |
 | [augment-cosmos](practices/augment-cosmos.md) | Waking an Augment agent on a PR, ticket, Slack message, or schedule in a cloud or self-hosted sandbox | [link](https://www.augmentcode.com/contact) | augment, hosting, automations, sandbox | active |
-| [greptile-review](practices/greptile-review.md) | Adding a hosted reviewer on GitHub, GitLab, Bitbucket, or Cursor Origin, or reviewing a local branch with the… | [link](https://auth.greptile.com/signup) | review, github, gitlab, credits | active |
-| [qodo-platform](practices/qodo-platform.md) | Adding Qodo review on a pull request, or giving a local coding agent Qodo skills | — | qodo, review, github, skills | active |
+| [greptile-review](practices/greptile-review.md) | Spending Greptile credits on a GitHub, GitLab, Bitbucket, or Cursor Origin review, or running the CLI on comm… | [link](https://auth.greptile.com/signup) | review, github, gitlab, credits | active |
+| [qodo-platform](practices/qodo-platform.md) | Adding Qodo review on a pull request, or giving a local coding agent Qodo skills | [link](https://app.qodo.ai/) | qodo, review, github, skills | active |
 | [e2b-sandboxes](practices/e2b-sandboxes.md) | Running agent-generated code in an isolated Linux VM you can pause and resume | [link](https://console.e2b.dev/sign-up) | e2b, sandbox, isolation, sdk | active |
 | [cloudflare-agents](practices/cloudflare-agents.md) | Hosting a durable agent with SQLite state and schedules on Cloudflare | [link](https://dash.cloudflare.com/sign-up) | cloudflare, hosting, durable, pi | active |
 | [daytona-sandboxes](practices/daytona-sandboxes.md) | Running agent code in a Daytona sandbox (container, VM, GPU, or macOS) you can stop, pause, or archive | [link](https://app.daytona.io/) | daytona, sandbox, isolation, sdk | active |
@@ -207,7 +210,7 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [modal-sandboxes](practices/modal-sandboxes.md) | Running agent-generated or user code in a Modal container that can burst CPU and memory | [link](https://modal.com/signup) | modal, sandbox, isolation, sdk | active |
 | [langsmith-agent-server](practices/langsmith-agent-server.md) | Hosting a LangGraph or other framework agent with durable threads, separate from LangSmith tracing | — | langsmith, hosting, orchestration, durability | active |
 | [browserbase](practices/browserbase.md) | Giving an agent a hosted browser, or using Search and Fetch before opening a full session | [link](https://www.browserbase.com/sign-up) | browserbase, browser, sandbox, stagehand | active |
-| [graphite-agent](practices/graphite-agent.md) | Adding a hosted GitHub pull-request reviewer that also stacks PRs, or starting a Cursor Cloud Agent from Grap… | — | graphite, review, github, stacking | active |
+| [graphite-agent](practices/graphite-agent.md) | Adding a hosted GitHub pull-request reviewer that also stacks PRs, or starting a Cursor Cloud Agent from Grap… | [link](https://app.graphite.com/signup) | graphite, review, github, stacking | active |
 | [gemini-agent-runtime](practices/gemini-agent-runtime.md) | Deploying an ADK, LangGraph, or containerized agent on Google Cloud without running the server yourself | — | google, hosting, gemini, a2a | active |
 | [openrouter](practices/openrouter.md) | Routing an agent through many model providers with one OpenAI-compatible key, or failing over when a provider… | [link](https://openrouter.ai/sign-up) | openrouter, routing, models, api | active |
 | [langfuse](practices/langfuse.md) | Tracing and scoring in open-source Langfuse that you can self-host or use as Cloud, with the same SDK and a d… | [link](https://cloud.langfuse.com/auth/sign-up) | langfuse, observability, otel, evals | active |
@@ -287,9 +290,9 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [clickhouse-cloud](practices/clickhouse-cloud.md) | Querying a large event or log table with SQL, or letting an agent run read-only analytics against ClickHouse… | [link](https://console.clickhouse.cloud/signUp) | clickhouse, analytics, database, mcp | active |
 | [twilio](practices/twilio.md) | Sending an SMS or WhatsApp message, placing a call, or checking a phone number from an app | [link](https://www.twilio.com/try-twilio) | twilio, sms, voice, messaging | active |
 | [render](practices/render.md) | Deploying a web service, static site, or Postgres on Render, or letting an agent manage that workspace throug… | [link](https://dashboard.render.com/register) | render, hosting, mcp, deploy | active |
-| [polar](practices/polar.md) | Selling a software product while a merchant of record collects tax, or letting an agent manage Polar products… | [link](https://polar.sh/signup) | polar, payments, billing, mcp | active |
+| [polar](practices/polar.md) | Selling software through Polar as merchant of record, where an unclaimed agent organization cannot touch cust… | [link](https://polar.sh/signup) | polar, payments, billing, mcp | active |
 | [checkly](practices/checkly.md) | Scheduling browser, API, or uptime checks against a deployed app, or letting an agent inspect Checkly results | [link](https://app.checklyhq.com/signup/) | checkly, monitoring, synthetics, mcp | active |
-| [paddle](practices/paddle.md) | Selling software while Paddle is the merchant of record, or letting an agent change a Paddle catalog and subs… | [link](https://login.paddle.com/signup) | paddle, payments, billing, mcp | active |
+| [paddle](practices/paddle.md) | Selling SaaS through Paddle as merchant of record, where the live MCP grant starts read-only and the sandbox… | [link](https://login.paddle.com/signup) | paddle, payments, billing, mcp | active |
 | [motherduck](practices/motherduck.md) | Querying analytical tables with hosted DuckDB, or letting an agent read and write a MotherDuck organization | [link](https://app.motherduck.com/) | motherduck, duckdb, analytics, mcp | active |
 | [launchdarkly](practices/launchdarkly.md) | Changing LaunchDarkly flags or experiments from an agent, or checking a flag before a release | [link](https://app.launchdarkly.com/signup) | launchdarkly, flags, experiments, mcp | active |
 | [loops](practices/loops.md) | Sending product email and lifecycle campaigns from one audience, or letting an agent manage Loops contacts an… | [link](https://app.loops.so/register) | loops, email, mcp, messaging | active |

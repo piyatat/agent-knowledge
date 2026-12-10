@@ -25,7 +25,7 @@ The **AI SDK** (`ai` on npm) is Vercel’s TypeScript toolkit for text, structur
 ## Sources
 
 - [AI SDK introduction](https://ai-sdk.dev/docs/introduction) — accessed 2026-11-16
-- [Node.js quickstart](https://ai-sdk.dev/docs/getting-started/nodejs) — accessed 2026-11-16
+- [Node.js quickstart](https://ai-sdk.dev/docs/getting-started/nodejs) — accessed 2026-12-10
 - [Building agents](https://ai-sdk.dev/docs/agents/building-agents) — accessed 2026-11-16
 - [Agents overview](https://ai-sdk.dev/docs/agents/overview) — accessed 2026-11-16
 - [ToolLoopAgent reference](https://ai-sdk.dev/docs/reference/ai-sdk-core/tool-loop-agent) — accessed 2026-11-16

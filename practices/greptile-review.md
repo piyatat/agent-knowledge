@@ -5,7 +5,7 @@ kind: service
 tags: [review, github, gitlab, credits]
 status: active
 updated: 2026-11-14
-when_to_use: Adding a hosted reviewer on GitHub, GitLab, Bitbucket, or Cursor Origin, or reviewing a local branch with the Greptile CLI
+when_to_use: Spending Greptile credits on a GitHub, GitLab, Bitbucket, or Cursor Origin review, or running the CLI on committed commits only
 ---
 
 ## Summary

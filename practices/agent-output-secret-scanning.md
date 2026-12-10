@@ -13,7 +13,7 @@ Assume agents will occasionally paste secrets into files. Block them with **pre-
 
 ## Notes
 
-- Install Gitleaks (or equivalent) as a pre-commit hook **before** agent-heavy workflows; scan staged diffs. Mirror the same scan in CI/required checks — `git commit --no-verify` bypasses local hooks.
+- Point a pre-commit hook at Gitleaks ([`gitleaks`](../practices/gitleaks.md)), or an equivalent scanner, before agent-heavy workflows, and scan staged diffs. Mirror the same scan in CI. A commit that skips hooks bypasses the local check.
 - Never commit `.env`; keep production keys off laptops; treat `NEXT_PUBLIC_` / `VITE_` as public by design.
 - If a secret lands in git: **rotate first**, then scrub history; deleting the line is not enough. Baselining helps adopt scanners on legacy repos without drowning in old findings.
 - Don't "test" scanners with documented example keys (often allowlisted); use synthetic realistic shapes.

@@ -5,7 +5,7 @@ kind: service
 tags: [review, github, gitlab, ci]
 status: active
 updated: 2026-12-06
-when_to_use: Adding a hosted pull-request reviewer on GitHub, GitLab, Bitbucket, or Azure DevOps
+when_to_use: Adding CodeRabbit on GitHub, GitLab, Bitbucket, or Azure DevOps, where the free plan only summarizes and approvals stay off until enabled
 ---
 
 ## Summary

@@ -776,7 +776,8 @@
         "agent-code-sandboxing",
         "human-in-the-loop-approvals",
         "github-secret-detection-model",
-        "trufflehog"
+        "trufflehog",
+        "gitleaks"
       ]
     },
     {
@@ -4090,7 +4091,7 @@
         "isolation"
       ],
       "status": "active",
-      "updated": "2026-10-31",
+      "updated": "2026-12-10",
       "when_to_use": "Authoring .claude/agents markdown, setting subagent effort, or choosing isolation: worktree",
       "links": {
         "get": "https://claude.com/download",
@@ -6339,7 +6340,7 @@
         "cron"
       ],
       "status": "active",
-      "updated": "2026-10-30",
+      "updated": "2026-12-10",
       "when_to_use": "Creating a personal or shared Copilot automation, or contrasting it with VS Code local automations / Agentic Workflows",
       "related": [
         "github-copilot-coding-agent",
@@ -8969,7 +8970,7 @@
         "orchestration"
       ],
       "status": "active",
-      "updated": "2026-10-30",
+      "updated": "2026-12-10",
       "when_to_use": "Authoring a .md + .lock.yml agentic workflow with gh aw, or contrasting it with Copilot automations",
       "related": [
         "github-copilot-automations",
@@ -10177,7 +10178,8 @@
         "github-copilot-code-review",
         "github-agentic-autofix",
         "github-code-scanning-ai-scan",
-        "trufflehog"
+        "trufflehog",
+        "gitleaks"
       ]
     },
     {
@@ -12022,7 +12024,7 @@
       "category": "code-review",
       "status": "active",
       "updated": "2026-12-06",
-      "when_to_use": "Adding a hosted pull-request reviewer on GitHub, GitLab, Bitbucket, or Azure DevOps",
+      "when_to_use": "Adding CodeRabbit on GitHub, GitLab, Bitbucket, or Azure DevOps, where the free plan only summarizes and approvals stay off until enabled",
       "related": [
         "github-copilot-code-review",
         "cursor-bugbot-review",
@@ -12172,7 +12174,7 @@
       "category": "code-review",
       "status": "active",
       "updated": "2026-11-14",
-      "when_to_use": "Adding a hosted reviewer on GitHub, GitLab, Bitbucket, or Cursor Origin, or reviewing a local branch with the Greptile CLI",
+      "when_to_use": "Spending Greptile credits on a GitHub, GitLab, Bitbucket, or Cursor Origin review, or running the CLI on committed commits only",
       "related": [
         "coderabbit-review",
         "github-copilot-code-review",
@@ -12272,6 +12274,11 @@
       "status": "active",
       "updated": "2026-11-14",
       "when_to_use": "Adding Qodo review on a pull request, or giving a local coding agent Qodo skills",
+      "links": {
+        "get": "https://app.qodo.ai/",
+        "docs": "https://docs.qodo.ai/install-qodo/github",
+        "home": "https://www.qodo.ai/"
+      },
       "related": [
         "coderabbit-review",
         "greptile-review",
@@ -12694,6 +12701,11 @@
       "status": "active",
       "updated": "2026-11-15",
       "when_to_use": "Running a small Python agent that acts by writing code, or sandboxing that code off the host",
+      "links": {
+        "get": "https://huggingface.co/docs/smolagents/installation",
+        "docs": "https://huggingface.co/docs/smolagents/index",
+        "home": "https://huggingface.co/docs/smolagents/tutorials/secure_code_execution"
+      },
       "related": [
         "e2b-sandboxes",
         "modal-sandboxes",
@@ -12829,6 +12841,11 @@
       "status": "active",
       "updated": "2026-11-15",
       "when_to_use": "Adding a hosted GitHub pull-request reviewer that also stacks PRs, or starting a Cursor Cloud Agent from Graphite",
+      "links": {
+        "get": "https://app.graphite.com/signup",
+        "docs": "https://graphite.com/docs/ai-reviews",
+        "home": "https://graphite.com/"
+      },
       "related": [
         "coderabbit-review",
         "greptile-review",
@@ -13051,6 +13068,11 @@
       "status": "active",
       "updated": "2026-11-16",
       "when_to_use": "Building a TypeScript tool-calling agent with the Vercel AI SDK instead of Mastra or LangGraph",
+      "links": {
+        "get": "https://ai-sdk.dev/docs/getting-started/nodejs",
+        "docs": "https://ai-sdk.dev/docs/agents/building-agents",
+        "home": "https://ai-sdk.dev/docs/introduction"
+      },
       "related": [
         "mastra",
         "langgraph",
@@ -13189,6 +13211,11 @@
       "status": "active",
       "updated": "2026-11-16",
       "when_to_use": "Running your own OpenAI-compatible model gateway with budgets and virtual keys instead of calling OpenRouter",
+      "links": {
+        "get": "https://docs.litellm.ai/docs/proxy/quick_start",
+        "docs": "https://docs.litellm.ai/docs/proxy/virtual_keys",
+        "home": "https://docs.litellm.ai/docs/proxy/quick_start"
+      },
       "related": [
         "openrouter",
         "ollama",
@@ -18136,7 +18163,7 @@
       "category": "payments-billing",
       "status": "active",
       "updated": "2026-11-24",
-      "when_to_use": "Selling a software product while a merchant of record collects tax, or letting an agent manage Polar products and orders",
+      "when_to_use": "Selling software through Polar as merchant of record, where an unclaimed agent organization cannot touch customers or payouts until a person claims it",
       "links": {
         "get": "https://polar.sh/signup",
         "docs": "https://polar.sh/docs/integrate/mcp",
@@ -18230,7 +18257,7 @@
       "category": "payments-billing",
       "status": "active",
       "updated": "2026-11-23",
-      "when_to_use": "Selling software while Paddle is the merchant of record, or letting an agent change a Paddle catalog and subscriptions",
+      "when_to_use": "Selling SaaS through Paddle as merchant of record, where the live MCP grant starts read-only and the sandbox account is separate",
       "links": {
         "get": "https://login.paddle.com/signup",
         "docs": "https://developer.paddle.com/sdks/ai/paddle-mcp/",
@@ -23377,7 +23404,9 @@
       "related": [
         "socket-firewall-confirmed-only",
         "github-package-firewall",
-        "malicious-skills-supply-chain"
+        "malicious-skills-supply-chain",
+        "trivy",
+        "renovate"
       ]
     },
     {
@@ -23924,7 +23953,8 @@
       "related": [
         "trufflehog-verified-only-and-unknown",
         "github-secret-detection-model",
-        "agent-output-secret-scanning"
+        "agent-output-secret-scanning",
+        "gitleaks"
       ]
     },
     {
@@ -24328,6 +24358,107 @@
       "updated": "2026-12-10",
       "when_to_use": "A Keycloak server started for a demo was reachable beyond localhost, or an application client was created in the master realm",
       "related": ["keycloak"]
+    },
+    {
+      "id": "gitleaks",
+      "path": "practices/gitleaks.md",
+      "title": "Gitleaks — regex secret scan of git history or files",
+      "kind": "tool",
+      "category": "secrets-security",
+      "tags": ["gitleaks", "secrets", "supply-chain", "cli"],
+      "status": "active",
+      "updated": "2026-12-10",
+      "when_to_use": "Scanning a git history or a working tree for regex secret matches with Gitleaks, which does not log in to test whether a match is live",
+      "links": {
+        "get": "https://github.com/gitleaks/gitleaks/releases",
+        "docs": "https://github.com/gitleaks/gitleaks/blob/master/README.md",
+        "home": "https://github.com/gitleaks/gitleaks"
+      },
+      "related": [
+        "gitleaks-allowlist-and-history",
+        "trufflehog",
+        "github-secret-detection-model",
+        "socket"
+      ]
+    },
+    {
+      "id": "gitleaks-allowlist-and-history",
+      "path": "failure-modes/gitleaks-allowlist-and-history.md",
+      "title": "A Gitleaks git scan reported a deleted secret, or an allowlist hid a live one",
+      "tags": ["gitleaks", "secrets", "allowlist", "history"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-10",
+      "when_to_use": "A Gitleaks git scan reported a deleted secret, or an allowlist hid a finding because one path or stopword matched",
+      "related": ["gitleaks"]
+    },
+    {
+      "id": "trivy",
+      "path": "practices/trivy.md",
+      "title": "Trivy — vulnerability and misconfiguration scanner",
+      "kind": "tool",
+      "category": "secrets-security",
+      "tags": ["trivy", "vulnerabilities", "containers", "iac"],
+      "status": "active",
+      "updated": "2026-12-10",
+      "when_to_use": "Scanning images, filesystems, or IaC with Trivy, where the binary ships no vulnerability database and a skipped update keeps the old one",
+      "links": {
+        "get": "https://github.com/aquasecurity/trivy/releases/latest",
+        "docs": "https://trivy.dev/docs/latest/configuration/db/",
+        "home": "https://trivy.dev/docs/latest/getting-started/installation/"
+      },
+      "related": [
+        "trivy-skip-db-update",
+        "gitleaks",
+        "socket",
+        "semgrep-guardian",
+        "trufflehog"
+      ]
+    },
+    {
+      "id": "trivy-skip-db-update",
+      "path": "failure-modes/trivy-skip-db-update.md",
+      "title": "A Trivy scan missed CVEs because the vulnerability database never updated",
+      "tags": ["trivy", "vulnerabilities", "database", "rate-limit"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-10",
+      "when_to_use": "A Trivy scan reported no CVEs after a database skip, or a custom database repository stopped the public mirrors from being tried",
+      "related": ["trivy"]
+    },
+    {
+      "id": "renovate",
+      "path": "practices/renovate.md",
+      "title": "Mend Renovate — dependency update pull requests",
+      "kind": "tool",
+      "category": "secrets-security",
+      "tags": ["renovate", "dependencies", "supply-chain", "github"],
+      "status": "active",
+      "updated": "2026-12-10",
+      "when_to_use": "Opening dependency update pull requests with Mend Renovate, where automerge waits for checks and merges one branch per target each run",
+      "links": {
+        "get": "https://github.com/apps/renovate",
+        "docs": "https://docs.renovatebot.com/key-concepts/automerge/",
+        "home": "https://docs.renovatebot.com/getting-started/installing-onboarding/"
+      },
+      "related": [
+        "renovate-automerge-one-branch",
+        "socket",
+        "trivy",
+        "gitleaks",
+        "trufflehog"
+      ]
+    },
+    {
+      "id": "renovate-automerge-one-branch",
+      "path": "failure-modes/renovate-automerge-one-branch.md",
+      "title": "Renovate automerge left a green pull request open, or merged with no tests",
+      "tags": ["renovate", "automerge", "dependencies", "checks"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-10",
+      "when_to_use": "Renovate automerge left a green pull request open, or it merged an update that had no tests because ignoreTests was on",
+      "related": ["renovate"]
     }
   ]
 }

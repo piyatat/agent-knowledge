@@ -5,7 +5,7 @@ kind: service
 tags: [polar, payments, billing, mcp]
 status: active
 updated: 2026-11-24
-when_to_use: Selling a software product while a merchant of record collects tax, or letting an agent manage Polar products and orders
+when_to_use: Selling software through Polar as merchant of record, where an unclaimed agent organization cannot touch customers or payouts until a person claims it
 ---
 
 ## Summary

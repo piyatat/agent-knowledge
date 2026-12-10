@@ -37,7 +37,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 
 ## GitHub Copilot
 
-- [github-copilot-automations](../practices/github-copilot-automations.md) (service) · Creating a personal or shared Copilot automation, or contrasting it with VS Code local automations / Agentic Workflows · updated 2026-10-30
+- [github-copilot-automations](../practices/github-copilot-automations.md) (service) · Creating a personal or shared Copilot automation, or contrasting it with VS Code local automations / Agentic Workflows · updated 2026-12-10
 - [github-copilot-coding-agent](../practices/github-copilot-coding-agent.md) (service) · Assigning Copilot a background coding task on GitHub, or choosing Cloud sandbox vs Actions · updated 2026-11-01
 - [github-copilot-jira](../practices/github-copilot-jira.md) (service) · Starting GitHub Copilot's cloud agent from Jira by assigning the issue, mentioning @GitHub Copilot, or a Jira Automation rule · updated 2026-12-07
 - [github-copilot-sentry](../practices/github-copilot-sentry.md) (service) · Sending a Sentry Seer RCA to Copilot cloud agent, or fixing crashes from the Copilot app Sentry canvas · pitfalls: [sentry-quota-and-seer-billing](../failure-modes/sentry-quota-and-seer-billing.md) · updated 2026-12-07
@@ -55,7 +55,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 
 - [augment-cosmos](../practices/augment-cosmos.md) (service) · Waking an Augment agent on a PR, ticket, Slack message, or schedule in a cloud or self-hosted sandbox · get: https://www.augmentcode.com/contact · docs: https://docs.augmentcode.com/cosmos/getting-started · updated 2026-12-09
 - [bolt-new](../practices/bolt-new.md) (service) · Building a website or app in the browser with Bolt and StackBlitz WebContainers, when there is no public API to drive it · get: https://bolt.new/ · docs: https://support.bolt.new/account/tokens · pitfalls: [bolt-new-token-caps](../failure-modes/bolt-new-token-caps.md) · updated 2026-12-09
-- [github-agentic-workflows](../practices/github-agentic-workflows.md) (service) · Authoring a .md + .lock.yml agentic workflow with gh aw, or contrasting it with Copilot automations · updated 2026-10-30
+- [github-agentic-workflows](../practices/github-agentic-workflows.md) (service) · Authoring a .md + .lock.yml agentic workflow with gh aw, or contrasting it with Copilot automations · updated 2026-12-10
 - [gitlab-duo-agent-platform](../practices/gitlab-duo-agent-platform.md) (service) · Choosing a GitLab Duo flow, running duo / glab duo, or starting work from Slack @GitLab · get: https://gitlab.com/users/sign_up · docs: https://docs.gitlab.com/user/duo_agent_platform/ · updated 2026-12-09
 - [linear-loops-agent](../practices/linear-loops-agent.md) (service) · Scheduling or triggering Linear Agent with Automations, formerly Loops, including Slack reactions and inbound webhooks · get: https://linear.app/signup · docs: https://linear.app/docs/automations · pitfalls: [linear-mcp-token-and-readonly](../failure-modes/linear-mcp-token-and-readonly.md) · updated 2026-12-10
 - [lovable](../practices/lovable.md) (service) · Building an app in Lovable where one workspace credit balance also pays Cloud, deployed AI calls, and named connectors, and publishing is free · get: https://lovable.dev/signup · docs: https://docs.lovable.dev/introduction/credits-and-usage · pitfalls: [lovable-credit-grants-and-daily-cap](../failure-modes/lovable-credit-grants-and-daily-cap.md) · updated 2026-12-09

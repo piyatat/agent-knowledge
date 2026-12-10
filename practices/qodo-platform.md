@@ -23,6 +23,8 @@ when_to_use: Adding Qodo review on a pull request, or giving a local coding agen
 
 ## Sources
 
+- [Qodo](https://www.qodo.ai/) — accessed 2026-12-10
+- [Qodo app](https://app.qodo.ai/) — accessed 2026-12-10
 - [Install Qodo on GitHub](https://docs.qodo.ai/install-qodo/github) — accessed 2026-11-14
 - [Git provider feature support](https://docs.qodo.ai/install-qodo/git-provider-feature-support) — accessed 2026-11-14
 - [Pull request command reference](https://docs.qodo.ai/code-review/pr-command-and-interaction-reference) — accessed 2026-11-14

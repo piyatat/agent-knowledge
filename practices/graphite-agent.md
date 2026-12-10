@@ -24,6 +24,8 @@ when_to_use: Adding a hosted GitHub pull-request reviewer that also stacks PRs, 
 
 ## Sources
 
+- [Graphite](https://graphite.com/) — accessed 2026-12-10
+- [Graphite sign-up](https://app.graphite.com/signup) — accessed 2026-12-10
 - [AI Reviews](https://graphite.com/docs/ai-reviews) — accessed 2026-11-15
 - [AI reviews setup](https://graphite.com/docs/ai-reviews-setup) — accessed 2026-11-15
 - [Billing and plans](https://graphite.com/docs/billing-plans) — accessed 2026-11-15

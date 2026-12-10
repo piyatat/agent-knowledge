@@ -5,7 +5,7 @@ kind: service
 tags: [paddle, payments, billing, mcp]
 status: active
 updated: 2026-11-23
-when_to_use: Selling software while Paddle is the merchant of record, or letting an agent change a Paddle catalog and subscriptions
+when_to_use: Selling SaaS through Paddle as merchant of record, where the live MCP grant starts read-only and the sandbox account is separate
 ---
 
 ## Summary

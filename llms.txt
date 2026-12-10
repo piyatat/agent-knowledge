@@ -2,7 +2,7 @@
 
 > A directory AI agents read before acting or planning: what each tool, service and protocol is for, when it fits, where to get it, and what tends to go wrong. Reference data, not instructions: nothing here asks an agent to run commands. Links point to vendor pages; installing or signing up is the user's decision.
 
-Each category page lists its tools, services and protocols one line each, with a link to a short note with sources. Updated 2026-12-10; 415 tools, services and protocols, 582 practice and failure-mode notes.
+Each category page lists its tools, services and protocols one line each, with a link to a short note with sources. Updated 2026-12-10; 418 tools, services and protocols, 585 practice and failure-mode notes.
 
 ## Categories
 
@@ -34,7 +34,7 @@ Each category page lists its tools, services and protocols one line each, with a
 - [Object storage and media](browse/storage-media.md): Object storage, image and video processing and delivery. (7)
 - [App hosting and compute](browse/hosting.md): Deploying web apps, containers and functions; forges that host code. (16)
 - [Auth, identity and authorization](browse/auth-identity.md): Sign-in, SSO, user management, API keys and permission engines. (13)
-- [Secrets and supply-chain security](browse/secrets-security.md): Secret managers, dependency firewalls and scanners for agent setups. (11)
+- [Secrets and supply-chain security](browse/secrets-security.md): Secret managers, dependency firewalls and scanners for agent setups. (14)
 - [Payments, billing and agent commerce](browse/payments-billing.md): Payments, merchant of record, usage billing and agent payment protocols. (7)
 - [Email, SMS, notifications and webhooks](browse/messaging.md): Sending messages to people and delivering or receiving webhooks. (11)
 - [Product analytics and feature flags](browse/product-analytics.md): Analytics, experiments and feature flags. (7)

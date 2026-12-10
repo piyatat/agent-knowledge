@@ -24,4 +24,5 @@ when_to_use: Running a small Python agent that acts by writing code, or sandboxi
 ## Sources
 
 - [smolagents](https://huggingface.co/docs/smolagents/index) — accessed 2026-11-15
+- [Installation options](https://huggingface.co/docs/smolagents/installation) — accessed 2026-12-10
 - [Secure code execution](https://huggingface.co/docs/smolagents/tutorials/secure_code_execution) — accessed 2026-11-15

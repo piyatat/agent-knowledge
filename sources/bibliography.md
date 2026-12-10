@@ -4834,3 +4834,31 @@ Sources consulted for initial seed (2026-08-06). Notes in this repo are summarie
 | Keycloak downloads | https://www.keycloak.org/downloads |
 | Keycloak zip getting started | https://www.keycloak.org/getting-started/getting-started-zip |
 | Keycloak token exchange | https://www.keycloak.org/securing-apps/token-exchange |
+
+## Daily ingest 2026-12-10 (Copilot automations, Agentic Workflows, subagents, Gitleaks, Trivy, Renovate)
+
+| Topic | URL |
+| --- | --- |
+| Copilot automations | https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/about-automations |
+| Creating automations with Copilot cloud agent | https://docs.github.com/en/copilot/how-tos/use-copilot-agents/cloud-agent/create-automations |
+| Shared Copilot automations changelog | https://github.blog/changelog/2026-10-28-build-shared-workflows-for-your-team-with-copilot-automations/ |
+| GitHub Agentic Workflows generally available | https://github.blog/changelog/2026-10-28-github-agentic-workflows-generally-available/ |
+| About GitHub Agentic Workflows | https://docs.github.com/en/copilot/concepts/agents/about-github-agentic-workflows |
+| Creating GitHub Agentic Workflows | https://docs.github.com/en/copilot/how-tos/github-agentic-workflows/creating-github-agentic-workflows |
+| Claude Code subagents | https://code.claude.com/docs/en/sub-agents |
+| Claude Code changelog | https://code.claude.com/docs/en/changelog |
+| AI SDK Node.js quickstart | https://ai-sdk.dev/docs/getting-started/nodejs |
+| LiteLLM proxy quick start | https://docs.litellm.ai/docs/proxy/quick_start |
+| smolagents installation | https://huggingface.co/docs/smolagents/installation |
+| Graphite | https://graphite.com/ |
+| Graphite sign-up | https://app.graphite.com/signup |
+| Qodo | https://www.qodo.ai/ |
+| Qodo app | https://app.qodo.ai/ |
+| Gitleaks README | https://github.com/gitleaks/gitleaks/blob/master/README.md |
+| Gitleaks releases | https://github.com/gitleaks/gitleaks/releases |
+| Installing Trivy | https://trivy.dev/docs/latest/getting-started/installation/ |
+| Trivy databases | https://trivy.dev/docs/latest/configuration/db/ |
+| Trivy v0.77.0 | https://github.com/aquasecurity/trivy/releases/latest |
+| Installing and onboarding Renovate | https://docs.renovatebot.com/getting-started/installing-onboarding/ |
+| Mend Renovate GitHub App | https://github.com/apps/renovate |
+| Renovate automerge | https://docs.renovatebot.com/key-concepts/automerge/ |
