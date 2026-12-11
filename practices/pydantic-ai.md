@@ -5,7 +5,7 @@ kind: tool
 tags: [pydantic, sdk, orchestration, mcp]
 status: active
 updated: 2026-11-24
-when_to_use: Building a typed Python agent with Pydantic AI, including MCP tools and approval gates
+when_to_use: Building a Python 3.11 agent in Pydantic AI whose outputs are typed models and whose tool approval waits until a deferred call is resumed
 ---
 
 ## Summary

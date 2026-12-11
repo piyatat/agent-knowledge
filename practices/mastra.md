@@ -5,7 +5,7 @@ kind: tool
 tags: [mastra, sdk, orchestration, mcp]
 status: active
 updated: 2026-11-15
-when_to_use: Building a TypeScript agent with tools, approval gates, and workflows in one framework
+when_to_use: Building a TypeScript agent in Mastra whose workflows can suspend for approval, where the ee packages need an enterprise license in production
 ---
 
 ## Summary

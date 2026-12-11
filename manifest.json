@@ -4202,7 +4202,7 @@
         "ops"
       ],
       "status": "active",
-      "updated": "2026-12-09",
+      "updated": "2026-12-11",
       "when_to_use": "Giving the Cloud Agents API, a service-account Project, or Team Pool workers a seat-free Enterprise identity",
       "related": [
         "cursor-cloud-agents-api",
@@ -4211,6 +4211,7 @@
         "cursor-cloud-oidc-identity"
       ],
       "links": {
+        "get": "https://cursor.com/enterprise",
         "docs": "https://cursor.com/docs/account/enterprise/service-accounts",
         "home": "https://cursor.com/docs/account/enterprise/service-accounts"
       }
@@ -4695,7 +4696,7 @@
         "skills"
       ],
       "status": "active",
-      "updated": "2026-11-10",
+      "updated": "2026-12-11",
       "when_to_use": "Packaging or installing a Gemini CLI extension instead of loose settings.json MCP or skills",
       "related": [
         "gemini-cli-mcp",
@@ -5900,7 +5901,7 @@
         "hosting"
       ],
       "status": "active",
-      "updated": "2026-11-08",
+      "updated": "2026-12-11",
       "when_to_use": "Using the Claude Desktop Code tab, choosing Desktop vs CLI, or sending a CLI session with /desktop",
       "links": {
         "get": "https://claude.com/download",
@@ -6937,8 +6938,12 @@
         "interoperability"
       ],
       "status": "active",
-      "updated": "2026-12-07",
+      "updated": "2026-12-11",
       "when_to_use": "Letting the Grok Build agent build, test, or preview an open Xcode 26.3 project through Apple's mcpbridge",
+      "links": {
+        "get": "https://developer.apple.com/download/",
+        "docs": "https://docs.grok.com/build/agents-window/integrations/xcode"
+      },
       "related": [
         "cursor-mcp-json",
         "cursor-cli-mcp",
@@ -7004,8 +7009,12 @@
         "security"
       ],
       "status": "active",
-      "updated": "2026-12-07",
+      "updated": "2026-12-11",
       "when_to_use": "Publishing a ChatGPT Site from a prompt or a local project on Plus, Pro, Business, Enterprise, or Edu, with D1, R2, and optional third-party checkout",
+      "links": {
+        "get": "https://chatgpt.com/",
+        "docs": "https://developers.openai.com/codex/sites"
+      },
       "related": [
         "openai-codex-apps",
         "openai-codex-plugins",
@@ -8146,7 +8155,7 @@
         "automations"
       ],
       "status": "active",
-      "updated": "2026-11-08",
+      "updated": "2026-12-11",
       "when_to_use": "Distinguishing Claude Cowork from Claude Code, or configuring Cowork cloud tasks, browser, or permissions",
       "related": [
         "claude-code-desktop",
@@ -12393,7 +12402,8 @@
         "openai-sandbox-agents",
         "daytona-sandboxes",
         "vercel-sandbox",
-        "modal-sandboxes"
+        "modal-sandboxes",
+        "docker-sandboxes"
       ],
       "links": {
         "get": "https://console.e2b.dev/sign-up",
@@ -12539,7 +12549,7 @@
       "category": "agent-frameworks",
       "status": "active",
       "updated": "2026-11-24",
-      "when_to_use": "Building a typed Python agent with Pydantic AI, including MCP tools and approval gates",
+      "when_to_use": "Building a Python 3.11 agent in Pydantic AI whose outputs are typed models and whose tool approval waits until a deferred call is resumed",
       "links": {
         "get": "https://pydantic.dev/docs/ai/overview/install/",
         "docs": "https://pydantic.dev/docs/ai/overview/",
@@ -12627,7 +12637,7 @@
       "category": "agent-frameworks",
       "status": "active",
       "updated": "2026-11-15",
-      "when_to_use": "Building a TypeScript agent with tools, approval gates, and workflows in one framework",
+      "when_to_use": "Building a TypeScript agent in Mastra whose workflows can suspend for approval, where the ee packages need an enterprise license in production",
       "links": {
         "get": "https://mastra.ai/docs/getting-started/installation",
         "docs": "https://mastra.ai/docs/getting-started/installation",
@@ -12904,8 +12914,12 @@
       "category": "mcp-tooling",
       "product": "MCP",
       "status": "active",
-      "updated": "2026-11-15",
+      "updated": "2026-12-11",
       "when_to_use": "Debugging an MCP server from a shell, CI job, or browser, including tool lists and skill checks",
+      "links": {
+        "get": "https://www.npmjs.com/package/@modelcontextprotocol/inspector",
+        "docs": "https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector"
+      },
       "related": [
         "mcp-local-server-security",
         "mcp-stdio-transport",
@@ -13013,8 +13027,13 @@
       "kind": "service",
       "category": "agent-hosting",
       "status": "active",
-      "updated": "2026-11-16",
+      "updated": "2026-12-11",
       "when_to_use": "Deploying an ADK, LangGraph, or containerized agent on Google Cloud without running the server yourself",
+      "links": {
+        "get": "https://console.cloud.google.com/freetrial",
+        "docs": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/build/runtime",
+        "home": "https://cloud.google.com/products/gemini-enterprise-agent-platform/pricing"
+      },
       "related": [
         "google-adk",
         "google-jules",
@@ -13549,6 +13568,7 @@
       "when_to_use": "Running catalog MCP servers in containers and sharing one gateway across coding agents",
       "related": [
         "docker-mcp-dynamic-tools",
+        "docker-sandboxes",
         "mcp-official-registry",
         "mcp-stdio-transport",
         "mcp-local-server-security",
@@ -17184,6 +17204,7 @@
       },
       "related": [
         "upstash-redis-token-and-plan",
+        "redis-cloud",
         "upstash-vector",
         "qstash",
         "neon",
@@ -19178,7 +19199,7 @@
       "category": "product-analytics",
       "status": "active",
       "updated": "2026-11-26",
-      "when_to_use": "Running feature flags and experiments on GrowthBook, or letting an agent change them",
+      "when_to_use": "Running seat-priced or self-hosted flags and experiments on GrowthBook Cloud or your own server, instead of a product-analytics suite",
       "links": {
         "get": "https://www.growthbook.io/get-started",
         "docs": "https://docs.growthbook.io/integrations/mcp",
@@ -24869,7 +24890,7 @@
         "get": "https://docs.github.com/en/actions/get-started/quickstart",
         "docs": "https://docs.github.com/en/actions/reference/security/securely-using-pull_request_target"
       },
-      "related": ["github-actions-fork-secrets", "gitlab-ci", "circleci", "dependabot", "github-codespaces"]
+      "related": ["github-actions-fork-secrets", "gitlab-ci", "circleci", "buildkite", "dependabot", "github-codespaces"]
     },
     {
       "id": "github-actions-fork-secrets",
@@ -24925,7 +24946,7 @@
         "docs": "https://circleci.com/docs/guides/getting-started/first-steps/",
         "home": "https://circleci.com/pricing/"
       },
-      "related": ["circleci-free-credits-expire", "github-actions", "gitlab-ci", "cursor-origin-apps"]
+      "related": ["circleci-free-credits-expire", "github-actions", "gitlab-ci", "buildkite", "cursor-origin-apps"]
     },
     {
       "id": "circleci-free-credits-expire",
@@ -24937,6 +24958,90 @@
       "updated": "2026-12-11",
       "when_to_use": "A CircleCI build stopped after the free monthly credits expired, or a Performance plan refilled credits and charged for another block",
       "related": ["circleci", "github-actions", "gitlab-ci"]
+    },
+    {
+      "id": "docker-sandboxes",
+      "path": "practices/docker-sandboxes.md",
+      "title": "Docker Sandboxes — sbx microVMs for coding agents",
+      "tags": ["docker", "sandbox", "agents", "isolation"],
+      "kind": "tool",
+      "category": "sandboxes",
+      "status": "active",
+      "updated": "2026-12-11",
+      "when_to_use": "Running a coding agent in a local or cloud Docker microVM, where the project directory is mounted read-write unless clone mode is on",
+      "links": {
+        "get": "https://docs.docker.com/ai/sandboxes/install",
+        "docs": "https://docs.docker.com/ai/sandboxes/",
+        "home": "https://docs.docker.com/get-docker/"
+      },
+      "related": ["docker-sandboxes-host-workspace", "docker-mcp-toolkit", "e2b-sandboxes", "daytona-sandboxes", "modal-sandboxes", "computer-use-containment"]
+    },
+    {
+      "id": "docker-sandboxes-host-workspace",
+      "path": "failure-modes/docker-sandboxes-host-workspace.md",
+      "title": "A Docker Sandbox wrote the host tree, or the next run reused that sandbox",
+      "tags": ["docker", "sandbox", "workspace", "isolation"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-11",
+      "when_to_use": "A Docker Sandbox agent edited the host working tree, or a later run reconnected to the same sandbox and its installed packages",
+      "related": ["docker-sandboxes", "e2b-sandboxes", "computer-use-containment"]
+    },
+    {
+      "id": "buildkite",
+      "path": "practices/buildkite.md",
+      "title": "Buildkite Pipelines — hosted or self-hosted agents",
+      "tags": ["buildkite", "ci", "agents", "secrets"],
+      "kind": "service",
+      "category": "ci-cd",
+      "status": "active",
+      "updated": "2026-12-11",
+      "when_to_use": "Running Buildkite Pipelines on self-hosted or Buildkite-hosted agents, where a third-party fork can rewrite steps if fork builds are enabled",
+      "links": {
+        "get": "https://buildkite.com/signup",
+        "docs": "https://buildkite.com/docs/platform/security/checklist",
+        "home": "https://buildkite.com/pricing"
+      },
+      "related": ["buildkite-fork-builds-and-secrets", "github-actions", "gitlab-ci", "circleci"]
+    },
+    {
+      "id": "buildkite-fork-builds-and-secrets",
+      "path": "failure-modes/buildkite-fork-builds-and-secrets.md",
+      "title": "A Buildkite fork build rewrote the pipeline or read a secret",
+      "tags": ["buildkite", "ci", "forks", "secrets"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-11",
+      "when_to_use": "A Buildkite job from a third-party fork rewrote the pipeline or read a secret, or a short secret value appeared in the log",
+      "related": ["buildkite", "github-actions-fork-secrets", "gitlab-ci"]
+    },
+    {
+      "id": "redis-cloud",
+      "path": "practices/redis-cloud.md",
+      "title": "Redis Cloud — Essentials, Flex, and Pro databases",
+      "tags": ["redis", "cache", "database", "eviction"],
+      "kind": "service",
+      "category": "databases",
+      "status": "active",
+      "updated": "2026-12-11",
+      "when_to_use": "Hosting Redis on Redis Cloud, where free Essentials is 30 MB and the default policy evicts only keys that have an expiration",
+      "links": {
+        "get": "https://redis.io/try-free/",
+        "docs": "https://redis.io/docs/latest/operate/rc/databases/configuration/data-eviction-policies/",
+        "home": "https://redis.io/docs/latest/operate/rc/subscriptions/"
+      },
+      "related": ["redis-cloud-eviction", "upstash-redis", "neon"]
+    },
+    {
+      "id": "redis-cloud-eviction",
+      "path": "failure-modes/redis-cloud-eviction.md",
+      "title": "Redis Cloud evicted expiring keys or refused a write at the memory limit",
+      "tags": ["redis", "eviction", "memory", "cache"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-11",
+      "when_to_use": "Redis Cloud dropped keys or refused a write because the database hit its memory limit under the default eviction policy",
+      "related": ["redis-cloud", "upstash-redis", "upstash-redis-token-and-plan"]
     }
   ]
 }

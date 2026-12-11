@@ -4,7 +4,7 @@ title: Gemini Enterprise Agent Runtime — hosted agent deploy
 kind: service
 tags: [google, hosting, gemini, a2a]
 status: active
-updated: 2026-11-16
+updated: 2026-12-11
 when_to_use: Deploying an ADK, LangGraph, or containerized agent on Google Cloud without running the server yourself
 ---
 
@@ -14,7 +14,7 @@ when_to_use: Deploying an ADK, LangGraph, or containerized agent on Google Cloud
 
 ## Notes
 
-- **Access.** A Google Cloud project plus the Agent Platform SDK for Python. SDK **2.0.1** moved `vertexai.agent_engines` to `google-cloud-agentplatform` (`agentplatform.Client(project=…, location=…).runtimes`). The **Agents CLI** scaffolds templates, evaluates, deploys with Terraform and Cloud Build, and wires Cloud Trace and Cloud Logging. Query the deployed agent over the platform API.
+- **Access.** A Google account starts at the Google Cloud welcome page (`links.get`). That page, read 2026-12-11, says to sign in or create an account. The project then needs the Agent Platform SDK for Python. SDK **2.0.1** moved `vertexai.agent_engines` to `google-cloud-agentplatform` (`agentplatform.Client(project=…, location=…).runtimes`). The **Agents CLI** scaffolds templates, evaluates, deploys with Terraform and Cloud Build, and wires Cloud Trace and Cloud Logging. Query the deployed agent over the platform API.
 - **What you can deploy.** In-memory object, local source, a **public** Git URL, and Developer Connect are **Python only**. A private Git repo needs Developer Connect, not the public-URL method. A **Dockerfile** or an Artifact Registry image can be **any language** if the container meets the runtime contract (`google-cloud-aiplatform` **≥ 1.144** for a prebuilt image). ADK Python deploys with the `adk` CLI; ADK Go with `adkgo`. The SDK ships templates for LangChain, LangGraph, AG2, and LlamaIndex. CrewAI is a custom-template path. Agent2Agent deploy is marked **Preview**.
 - **Identity.** Set a custom service account by **email only** (not the full `projects/…/serviceAccounts/…` URI), or use agent identity / the default identity. Secret Manager access needs `roles/secretmanager.secretAccessor` on that identity. VPC Service Controls and a Private Service Connect interface are supported. **CMEK** on a deployed runtime works on **single-region** endpoints only, not multi-region `us` or `eu`.
 - **Size.** `min_instances` is **0–75**, default **1**. `max_instances` is **1–1000**, default **100** (capped at **100** when VPC-SC or PSC-I is on). `cpu` is one of **1, 2, 4, 6, 8**; `memory` is **1Gi–32Gi**. Defaults are **4 CPU** and **4Gi**. `container_concurrency` defaults to **9**. Build scripts under `installation_scripts` run as **root**.
@@ -24,6 +24,7 @@ when_to_use: Deploying an ADK, LangGraph, or containerized agent on Google Cloud
 
 ## Sources
 
+- [Google Cloud welcome](https://console.cloud.google.com/freetrial) — accessed 2026-12-11
 - [Agent Runtime](https://docs.cloud.google.com/gemini-enterprise-agent-platform/build/runtime) — accessed 2026-11-16
 - [Deploy an agent](https://docs.cloud.google.com/gemini-enterprise-agent-platform/scale/runtime/deploy-an-agent) — accessed 2026-11-16
 - [Scale your agents](https://docs.cloud.google.com/gemini-enterprise-agent-platform/scale) — accessed 2026-11-16

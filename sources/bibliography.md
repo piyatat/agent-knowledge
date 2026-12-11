@@ -4988,3 +4988,37 @@ Sources consulted for initial seed (2026-08-06). Notes in this repo are summarie
 | Sign up and try CircleCI | https://circleci.com/docs/guides/getting-started/first-steps/ |
 | CircleCI pricing | https://circleci.com/pricing/ |
 | CircleCI contexts | https://circleci.com/docs/guides/security/contexts/ |
+
+## Daily ingest 2026-12-11 (Desktop, Cowork, Gemini extensions, Docker Sandboxes, Buildkite, Redis Cloud)
+
+| Topic | URL |
+| --- | --- |
+| Claude Code desktop | https://code.claude.com/docs/en/desktop |
+| Unified Claude in Claude Desktop on 3P | https://claude.com/docs/third-party/claude-desktop/unified-claude |
+| Get started with Claude Cowork | https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork |
+| Use Claude Cowork on Team and Enterprise plans | https://support.claude.com/en/articles/13455879-use-claude-cowork-on-team-and-enterprise-plans |
+| Gemini CLI v0.73.0 | https://geminicli.com/docs/changelogs/latest/ |
+| Gemini CLI extension reference | https://geminicli.com/docs/extensions/reference/ |
+| Gemini CLI extensions | https://geminicli.com/docs/extensions/ |
+| MCP Inspector on npm | https://www.npmjs.com/package/@modelcontextprotocol/inspector |
+| Google Cloud welcome | https://console.cloud.google.com/freetrial |
+| ChatGPT | https://chatgpt.com/ |
+| Apple Developer download | https://developer.apple.com/download/ |
+| Xcode in Grok Build | https://docs.grok.com/build/agents-window/integrations/xcode |
+| Cursor for Enterprise | https://cursor.com/enterprise |
+| Docker Sandboxes | https://docs.docker.com/ai/sandboxes/ |
+| Install Docker Sandboxes | https://docs.docker.com/ai/sandboxes/install |
+| Get started with local Docker Sandboxes | https://docs.docker.com/ai/sandboxes/get-started/ |
+| Docker Sandboxes usage | https://docs.docker.com/ai/sandboxes/usage/ |
+| Get Docker | https://docs.docker.com/get-docker/ |
+| Buildkite signup | https://buildkite.com/signup |
+| Buildkite pricing | https://buildkite.com/pricing |
+| Buildkite GitHub source control | https://buildkite.com/docs/pipelines/source-control/github |
+| Buildkite security checklist | https://buildkite.com/docs/platform/security/checklist |
+| Buildkite first production pipeline | https://buildkite.com/docs/platform/security/first-production-pipeline |
+| Buildkite enforcing security controls | https://buildkite.com/docs/platform/security/enforcing-security-controls |
+| Buildkite secret access policies | https://buildkite.com/docs/pipelines/security/secrets/buildkite-secrets/access-policies |
+| Try Redis Cloud | https://redis.io/try-free/ |
+| Redis Cloud quick start | https://redis.io/docs/latest/operate/rc/rc-quickstart/ |
+| Redis Cloud subscriptions | https://redis.io/docs/latest/operate/rc/subscriptions/ |
+| Redis Cloud data eviction | https://redis.io/docs/latest/operate/rc/databases/configuration/data-eviction-policies/ |

@@ -14,7 +14,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 ## Cursor
 
 - [cursor-jetbrains-acp](../practices/cursor-jetbrains-acp.md) (tool) · Running the Grok Build agent inside a JetBrains IDE, where the ACP registry still lists that agent as Cursor · get: https://docs.grok.com/build/agents-window/integrations/jetbrains · docs: https://docs.grok.com/build/agents-window/integrations/jetbrains · updated 2026-12-06
-- [cursor-xcode](../practices/cursor-xcode.md) (tool) · Letting the Grok Build agent build, test, or preview an open Xcode 26.3 project through Apple's mcpbridge · updated 2026-12-07
+- [cursor-xcode](../practices/cursor-xcode.md) (tool) · Letting the Grok Build agent build, test, or preview an open Xcode 26.3 project through Apple's mcpbridge · get: https://developer.apple.com/download/ · docs: https://docs.grok.com/build/agents-window/integrations/xcode · updated 2026-12-11
 
 ## GitHub Copilot
 

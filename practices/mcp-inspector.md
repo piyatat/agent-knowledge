@@ -4,7 +4,7 @@ title: MCP Inspector — debug MCP servers from shell or browser
 kind: tool
 tags: [mcp, inspector, cli, security]
 status: active
-updated: 2026-11-15
+updated: 2026-12-11
 when_to_use: Debugging an MCP server from a shell, CI job, or browser, including tool lists and skill checks
 ---
 
@@ -14,7 +14,8 @@ The **MCP Inspector** (`@modelcontextprotocol/inspector`) is the reference tool 
 
 ## Notes
 
-- **Run.** Node.js **22.19.0+**. No install required: `npx @modelcontextprotocol/inspector` (web), add `--cli` or `--tui`. The mode flag must be first; a later `--cli` is passed to the server. Point it at a stdio command (`npx @modelcontextprotocol/inspector --cli node server.js --method tools/list`) or `--server-url` with `--transport http`. Read the server’s own README before guessing the command.
+- **Package.** The npm page for `@modelcontextprotocol/inspector` is where the package is published. Version 2.19.0, read there on 2026-12-11, declares Node `^22.23.4`, `^24.22.1`, or `>=26.12.1`. The same page is the install entry (`links.get`). No separate installer: the package name is what the docs launch with `npx`.
+- **Run.** Web is the default. Add `--cli` or `--tui`. The mode flag must be first; a later `--cli` is passed to the server. Point it at a stdio command (`npx @modelcontextprotocol/inspector --cli node server.js --method tools/list`) or `--server-url` with `--transport http`. Read the server’s own README before guessing the command.
 - **CLI for agents and CI.** Each run does one `--method` and exits. Useful methods include `tools/list`, `tools/call`, `resources/list`, `resources/read`, `prompts/list`, `skills/list`, and `skills/get`. `--format json` is a single JSON object on stdout. `--strict` on `tools/list` exits **6** on an error-severity schema portability problem. `--verify` on skills checks SEP-2640 (exit **7** violation, **8** bounds, **9** with `--require-digests` when a skill has no digests). Exit **3** is auth required, **4** unreachable, **5** tool error or missing tool, **11** HTTP 429. Non-zero exits also print one JSON error line on stderr. `--tool-arg key=value` JSON-parses values, so `zip=012` can become a number; use `--tool-args-json` when the schema must see a string.
 - **Auth in scripts.** Default OAuth opens a browser on a loopback callback. With no TTY it fails fast as `auth_required` instead of waiting. `--stored-auth-only` never starts interactive OAuth (the CI flag). `--use-stored-auth` reuses a token the web Inspector already stored for that `--server-url`.
 - **Web bind.** The Node backend can spawn stdio processes. Every `/api/*` route needs a per-launch bearer token, which `GET /` injects into the HTML — anyone who can load the page can read it. Default bind is `127.0.0.1`. `HOST=0.0.0.0` is refused unless `DANGEROUSLY_BIND_ALL_INTERFACES=true`. `DANGEROUSLY_OMIT_AUTH=true` (or `1`) removes the token check. Open the URL the launcher prints; do not assume a remembered port. Set `MCP_AUTO_OPEN_ENABLED=false` in a headless environment.
@@ -25,6 +26,7 @@ The **MCP Inspector** (`@modelcontextprotocol/inspector`) is the reference tool 
 
 ## Sources
 
+- [@modelcontextprotocol/inspector on npm](https://www.npmjs.com/package/@modelcontextprotocol/inspector) — accessed 2026-12-11
 - [MCP Inspector](https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector) — accessed 2026-11-15
 - [CLI client](https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/cli) — accessed 2026-11-15
 - [Web client](https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/web) — accessed 2026-11-15

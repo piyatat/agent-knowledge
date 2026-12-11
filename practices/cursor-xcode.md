@@ -3,13 +3,13 @@ id: cursor-xcode
 title: Grok Build and Xcode — MCP bridge (xcrun mcpbridge)
 tags: [cursor, mcp, cli, interoperability]
 status: active
-updated: 2026-12-07
+updated: 2026-12-11
 when_to_use: Letting the Grok Build agent build, test, or preview an open Xcode 26.3 project through Apple's mcpbridge
 ---
 
 ## Summary
 
-Xcode 26.3 and later ship a built-in MCP server. `xcrun mcpbridge` translates MCP into Xcode's XPC layer so the Agents Window can use 20 tools (files, build and test, diagnostics, SwiftUI preview, docs search) without leaving the editor. A paid Grok Build plan is required. Xcode must be running with a project open. This is stdio MCP ([`cursor-mcp-json`](../practices/cursor-mcp-json.md)), separate from the JetBrains ACP connection ([`cursor-jetbrains-acp`](../practices/cursor-jetbrains-acp.md)).
+Xcode 26.3 and later ship a built-in MCP server. Apple’s download page (`links.get`), read 2026-12-11, lists the current Xcode on the App Store and a separate link for beta versions. The Grok Build page still requires 26.3 or later. `xcrun mcpbridge` translates MCP into Xcode's XPC layer so the Agents Window can use 20 tools (files, build and test, diagnostics, SwiftUI preview, docs search) without leaving the editor. A paid Grok Build plan is required. Xcode must be running with a project open. This is stdio MCP ([`cursor-mcp-json`](../practices/cursor-mcp-json.md)), separate from the JetBrains ACP connection ([`cursor-jetbrains-acp`](../practices/cursor-jetbrains-acp.md)).
 
 ## Notes
 
@@ -21,4 +21,5 @@ Xcode 26.3 and later ship a built-in MCP server. `xcrun mcpbridge` translates MC
 
 ## Sources
 
-- [Xcode (Grok Build docs)](https://docs.grok.com/build/agents-window/integrations/xcode) — accessed 2026-12-07
+- [Download - Apple Developer](https://developer.apple.com/download/) — accessed 2026-12-11
+- [Xcode (Grok Build docs)](https://docs.grok.com/build/agents-window/integrations/xcode) — accessed 2026-12-11

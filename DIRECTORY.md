@@ -4,7 +4,7 @@
 
 Look here **before acting or while planning**: find the tool, service or protocol that already covers the job, then open its note. The `get` column points to the official page to install or sign up; whether and how to proceed is the user's call. For free-text lookup run `npm run lookup -- "<task>"`. Knowledge/practice notes are in `INDEX.md`.
 
-## Tools (130)
+## Tools (131)
 
 Installable agents, CLIs, SDKs, IDE integrations and plugins.
 
@@ -34,7 +34,7 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [claude-code-jetbrains](practices/claude-code-jetbrains.md) | Installing the Claude Code JetBrains plugin plus the CLI, or allowlisting the hidden ide MCP tool | [link](https://code.claude.com/docs/en/jetbrains) | claude, acp, interoperability, ux | active |
 | [openai-codex-exec](practices/openai-codex-exec.md) | Scripting Codex with codex exec / codex e, running that turn on an existing app server, or resuming a headles… | [link](https://developers.openai.com/codex/cli) | openai, cli, ci, orchestration | active |
 | [github-copilot-jetbrains](practices/github-copilot-jetbrains.md) | Choosing the Copilot JetBrains plugin on IDE 2025.3 or newer, the AI Assistant ACP agent, the CLI, or JetBrai… | [link](https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/set-up-copilot/install-copilot-extension?tool=jetbrains) | github, acp, interoperability, ux | active |
-| [cursor-xcode](practices/cursor-xcode.md) | Letting the Grok Build agent build, test, or preview an open Xcode 26.3 project through Apple's mcpbridge | — | cursor, mcp, cli, interoperability | active |
+| [cursor-xcode](practices/cursor-xcode.md) | Letting the Grok Build agent build, test, or preview an open Xcode 26.3 project through Apple's mcpbridge | [link](https://developer.apple.com/download/) | cursor, mcp, cli, interoperability | active |
 | [openai-codex-ide](practices/openai-codex-ide.md) | Installing Codex beside the editor, choosing Agent Host vs the Codex extension, or local IDE chat vs Codex cl… | [link](https://learn.chatgpt.com/docs/codex/ide) | openai, ux, cli, orchestration | active |
 | [vscode-agent-harnesses](practices/vscode-agent-harnesses.md) | Choosing a VS Code Session Target, migrating off the deprecated Local harness before February 2027, or starti… | [link](https://code.visualstudio.com/Download) | github, vscode, orchestration, interoperability | active |
 | [cursor-ios](practices/cursor-ios.md) | Starting or steering a Grok Build cloud agent from the iPhone or iPad app, or handing a desktop session to th… | [link](https://apps.apple.com/app/cursor/id6767085653) | cursor, ux, mobile, orchestration | active |
@@ -83,14 +83,14 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [pi-coding-agent](practices/pi-coding-agent.md) | Running a minimal terminal coding agent you extend with packages, or embedding the Pi SDK | [link](https://pi.dev/docs/latest/quickstart) | pi, cli, skills, extensions | active |
 | [grok-build](practices/grok-build.md) | Running xAI's local grok CLI in ask, auto, or always-approve mode, including headless CI and ACP, instead of… | [link](https://docs.x.ai/build/overview) | grok, cli, acp, permissions | active |
 | [strands-agents](practices/strands-agents.md) | Building a Python or TypeScript agent loop with Strands instead of Google ADK or a hand-rolled Bedrock loop | [link](https://strandsagents.com/docs/user-guide/sdk/quickstart/python/) | strands, sdk, orchestration, amazon | active |
-| [pydantic-ai](practices/pydantic-ai.md) | Building a typed Python agent with Pydantic AI, including MCP tools and approval gates | [link](https://pydantic.dev/docs/ai/overview/install/) | pydantic, sdk, orchestration, mcp | active |
+| [pydantic-ai](practices/pydantic-ai.md) | Building a Python 3.11 agent in Pydantic AI whose outputs are typed models and whose tool approval waits unti… | [link](https://pydantic.dev/docs/ai/overview/install/) | pydantic, sdk, orchestration, mcp | active |
 | [langgraph](practices/langgraph.md) | Building a Python or TypeScript agent as an explicit graph that can pause, resume, and survive a crash | [link](https://docs.langchain.com/oss/python/langgraph/quickstart) | langgraph, sdk, orchestration, durability | active |
-| [mastra](practices/mastra.md) | Building a TypeScript agent with tools, approval gates, and workflows in one framework | [link](https://mastra.ai/docs/getting-started/installation) | mastra, sdk, orchestration, mcp | active |
+| [mastra](practices/mastra.md) | Building a TypeScript agent in Mastra whose workflows can suspend for approval, where the ee packages need an… | [link](https://mastra.ai/docs/getting-started/installation) | mastra, sdk, orchestration, mcp | active |
 | [crewai](practices/crewai.md) | Building a Python multi-agent crew with Flows, or scaffolding one with the crewai CLI | [link](https://docs.crewai.com/en/installation) | crewai, sdk, orchestration, python | active |
 | [smolagents](practices/smolagents.md) | Running a small Python agent that acts by writing code, or sandboxing that code off the host | [link](https://huggingface.co/docs/smolagents/installation) | smolagents, sdk, sandbox, python | active |
 | [letta-code](practices/letta-code.md) | Running a terminal coding agent that keeps memory across machines, or calling Letta agents from another MCP c… | [link](https://docs.letta.com/platform/cli/) | letta, cli, memory, skills | active |
 | [fastmcp](practices/fastmcp.md) | Building a Python MCP server or client that must speak the 2026-07-28 revision and older clients | [link](https://gofastmcp.com/docs/getting-started/installation) | fastmcp, mcp, sdk, python | active |
-| [mcp-inspector](practices/mcp-inspector.md) | Debugging an MCP server from a shell, CI job, or browser, including tool lists and skill checks | — | mcp, inspector, cli, security | active |
+| [mcp-inspector](practices/mcp-inspector.md) | Debugging an MCP server from a shell, CI job, or browser, including tool lists and skill checks | [link](https://www.npmjs.com/package/@modelcontextprotocol/inspector) | mcp, inspector, cli, security | active |
 | [rovo-dev-cli](practices/rovo-dev-cli.md) | Running a terminal coding agent against Jira, Confluence, and Bitbucket on a paid Rovo Dev subscription | [link](https://support.atlassian.com/rovo/docs/install-and-run-rovo-dev-cli-on-your-device/) | rovo, atlassian, cli, jira | active |
 | [stagehand](practices/stagehand.md) | Driving a browser from agent code with act, extract, and observe, locally or on Browserbase | [link](https://docs.stagehand.dev/v4/first-steps/installation) | stagehand, browser, sdk, cdp | active |
 | [semgrep-guardian](practices/semgrep-guardian.md) | Scanning code a coding agent just wrote, or triaging Semgrep findings from the editor over MCP | [link](https://docs.semgrep.dev/semgrep-guardian/install-cli) | semgrep, security, mcp, plugins | active |
@@ -140,8 +140,9 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [terraform](practices/terraform.md) | Declaring cloud resources in Terraform, where marking a value sensitive still stores it in state and a stuck… | [link](https://developer.hashicorp.com/terraform/install) | terraform, iac, state, secrets | active |
 | [tailscale](practices/tailscale.md) | Joining machines on a private Tailscale network, where a reusable auth key can add more devices and revoking… | [link](https://tailscale.com/download) | tailscale, vpn, network, auth | active |
 | [cloudflare-tunnel](practices/cloudflare-tunnel.md) | Exposing a local service through Cloudflare Tunnel, where a quick tunnel hostname changes every start and any… | [link](https://developers.cloudflare.com/tunnel/downloads/) | cloudflare, tunnel, cloudflared, ingress | active |
+| [docker-sandboxes](practices/docker-sandboxes.md) | Running a coding agent in a local or cloud Docker microVM, where the project directory is mounted read-write… | [link](https://docs.docker.com/ai/sandboxes/install) | docker, sandbox, agents, isolation | active |
 
-## Services (270)
+## Services (272)
 
 Hosted platforms, cloud agents, integrations and managed features.
 
@@ -161,7 +162,7 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [cursor-linear-cloud-agents](practices/cursor-linear-cloud-agents.md) | Delegating a Linear issue to Build or mentioning @Build, where the Linear app was renamed from Cursor and tri… | [link](https://docs.grok.com/build/agents-window/integrations/linear) | cursor, linear, automations, orchestration | active |
 | [cursor-github-cloud-agents](practices/cursor-github-cloud-agents.md) | Connecting the Cursor GitHub App, or starting a Cloud Agent with @cursor / @cursoragent on an issue or PR | [link](https://docs.grok.com/build/agents-window/integrations/github) | cursor, github, automations, orchestration | active |
 | [cursor-cloud-agents-api](practices/cursor-cloud-agents-api.md) | Launching Cloud Agents over the v1 HTTPS API, steering a running turn, or scripting saved environments | [link](https://docs.grok.com/build/agents-window/cloud-agent/api/endpoints) | cursor, api, sdk, orchestration | active |
-| [cursor-service-accounts](practices/cursor-service-accounts.md) | Giving the Cloud Agents API, a service-account Project, or Team Pool workers a seat-free Enterprise identity | — | cursor, identity, auth, ops | active |
+| [cursor-service-accounts](practices/cursor-service-accounts.md) | Giving the Cloud Agents API, a service-account Project, or Team Pool workers a seat-free Enterprise identity | [link](https://cursor.com/enterprise) | cursor, identity, auth, ops | active |
 | [openai-codex-cloud-environments](practices/openai-codex-cloud-environments.md) | Creating a reusable Codex Cloud environment, sharing it in a workspace, or contrasting it with local CLI sand… | [link](https://chatgpt.com/) | openai, sandbox, ops, orchestration | active |
 | [github-copilot-coding-agent](practices/github-copilot-coding-agent.md) | Assigning a paid Copilot plan a GitHub coding task, where a cloud sandbox is the default and an issue assignm… | [link](https://docs.github.com/en/copilot/how-tos/manage-your-account/get-started-with-a-copilot-plan) | github, orchestration, ci, agents-md | active |
 | [github-copilot-code-review](practices/github-copilot-code-review.md) | Requesting Copilot code review on a pull request, where an unsaved billing choice charges the owning organiza… | [link](https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/configure-code-review) | github, review, ci, orchestration | active |
@@ -182,7 +183,7 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [cursor-grok-bot](practices/cursor-grok-bot.md) | Running named Grok Bots on one shared cloud computer, included on Premium and above or a legacy paid plan, in… | [link](https://x.ai/bot) | cursor, computer-use, orchestration, security | active |
 | [cursor-jira](practices/cursor-jira.md) | Starting a Grok Build Cloud Agent from a Jira work item on a Teams or Enterprise plan, by assigning the Curso… | — | cursor, automations, orchestration, ux | active |
 | [cursor-notion](practices/cursor-notion.md) | Delegating a Notion spec or task to a Grok Build agent that uses a personal API key, on a Notion Business or… | — | cursor, automations, orchestration, ux | active |
-| [openai-codex-sites](practices/openai-codex-sites.md) | Publishing a ChatGPT Site from a prompt or a local project on Plus, Pro, Business, Enterprise, or Edu, with D… | — | openai, hosting, ux, security | active |
+| [openai-codex-sites](practices/openai-codex-sites.md) | Publishing a ChatGPT Site from a prompt or a local project on Plus, Pro, Business, Enterprise, or Edu, with D… | [link](https://chatgpt.com/) | openai, hosting, ux, security | active |
 | [claude-code-self-hosted](practices/claude-code-self-hosted.md) | Running Claude Code cloud sessions on hosts you operate, with Anthropic, Bedrock, or Agent Platform inference… | [link](https://code.claude.com/docs/en/self-hosted-environments) | claude, ops, isolation, hosting | active |
 | [github-copilot-hydrafusion](practices/github-copilot-hydrafusion.md) | Choosing Copilot Fusion Standard, High, or Max, where High and Max are absent from the Free and Pro individua… | [link](https://docs.github.com/en/copilot/how-tos/manage-your-account/get-started-with-a-copilot-plan) | github, routing, models, cost | active |
 | [cursor-sentry](practices/cursor-sentry.md) | Starting a Cursor Cloud Agent from a Sentry issue, or wiring Sentry triggers on an Automation | [link](https://docs.sentry.io/integrations/coding-agents/cursor/) | cursor, automations, orchestration, ops | active |
@@ -216,7 +217,7 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [langsmith-agent-server](practices/langsmith-agent-server.md) | Hosting a LangGraph or other framework agent with durable threads, separate from LangSmith tracing | [link](https://smith.langchain.com/) | langsmith, hosting, orchestration, durability | active |
 | [browserbase](practices/browserbase.md) | Giving an agent a hosted browser, or using Search and Fetch before opening a full session | [link](https://www.browserbase.com/sign-up) | browserbase, browser, sandbox, stagehand | active |
 | [graphite-agent](practices/graphite-agent.md) | Adding a hosted GitHub pull-request reviewer that also stacks PRs, or starting a Cursor Cloud Agent from Grap… | [link](https://app.graphite.com/signup) | graphite, review, github, stacking | active |
-| [gemini-agent-runtime](practices/gemini-agent-runtime.md) | Deploying an ADK, LangGraph, or containerized agent on Google Cloud without running the server yourself | — | google, hosting, gemini, a2a | active |
+| [gemini-agent-runtime](practices/gemini-agent-runtime.md) | Deploying an ADK, LangGraph, or containerized agent on Google Cloud without running the server yourself | [link](https://console.cloud.google.com/freetrial) | google, hosting, gemini, a2a | active |
 | [openrouter](practices/openrouter.md) | Routing an agent through many model providers with one OpenAI-compatible key, or failing over when a provider… | [link](https://openrouter.ai/sign-up) | openrouter, routing, models, api | active |
 | [langfuse](practices/langfuse.md) | Tracing and scoring in open-source Langfuse that you can self-host or use as Cloud, with the same SDK and a d… | [link](https://cloud.langfuse.com/auth/sign-up) | langfuse, observability, otel, evals | active |
 | [context7](practices/context7.md) | Fetching current library documentation into a coding agent instead of relying on training data | [link](https://context7.com/sign-up) | context7, mcp, docs, discovery | active |
@@ -313,7 +314,7 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [unkey](practices/unkey.md) | Issuing and verifying keys for your own API, or letting an agent manage those keys and a Compute deployment | [link](https://app.unkey.com/auth/sign-up) | unkey, api-keys, mcp, hosting | active |
 | [orb](practices/orb.md) | Rating raw usage events into invoices and credits, or letting an agent inspect a bill and change a plan | [link](https://app.withorb.com/signup) | orb, billing, usage, mcp | active |
 | [sanity](practices/sanity.md) | Editing structured content in a Sanity dataset, or letting an agent query and publish documents | [link](https://www.sanity.io/get-started) | sanity, cms, content, mcp | active |
-| [growthbook](practices/growthbook.md) | Running feature flags and experiments on GrowthBook, or letting an agent change them | [link](https://www.growthbook.io/get-started) | growthbook, flags, experiments, mcp | active |
+| [growthbook](practices/growthbook.md) | Running seat-priced or self-hosted flags and experiments on GrowthBook Cloud or your own server, instead of a… | [link](https://www.growthbook.io/get-started) | growthbook, flags, experiments, mcp | active |
 | [postmark](practices/postmark.md) | Sending transactional application email through Postmark after a domain is verified | [link](https://account.postmarkapp.com/sign_up) | postmark, email, messaging, deliverability | active |
 | [fal](practices/fal.md) | Generating or editing images, video, or audio through fal Model APIs or the fal MCP server | [link](https://fal.ai/login) | fal, media, inference, mcp | active |
 | [cartesia](practices/cartesia.md) | Speaking or transcribing with Cartesia Sonic or Ink, or letting an agent call the Cartesia MCP server | [link](https://play.cartesia.ai/sign-up) | cartesia, speech, voice, mcp | active |
@@ -417,6 +418,8 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [github-actions](practices/github-actions.md) | Running tests or deploys from a GitHub Actions workflow, where a pull request from a fork gets no secrets and… | [link](https://docs.github.com/en/actions/get-started/quickstart) | github, ci, actions, security | active |
 | [gitlab-ci](practices/gitlab-ci.md) | Running GitLab CI on GitLab-hosted runners, where a protected variable is missing off a protected branch and… | [link](https://gitlab.com/users/sign_up) | gitlab, ci, variables, runners | active |
 | [circleci](practices/circleci.md) | Running CircleCI on credits that expire monthly on the free plan, for a project on GitHub, GitLab, or Cursor… | [link](https://circleci.com/signup/) | circleci, ci, credits, billing | active |
+| [buildkite](practices/buildkite.md) | Running Buildkite Pipelines on self-hosted or Buildkite-hosted agents, where a third-party fork can rewrite s… | [link](https://buildkite.com/signup) | buildkite, ci, agents, secrets | active |
+| [redis-cloud](practices/redis-cloud.md) | Hosting Redis on Redis Cloud, where free Essentials is 30 MB and the default policy evicts only keys that hav… | [link](https://redis.io/try-free/) | redis, cache, database, eviction | active |
 
 ## Protocols and standards (28)
 

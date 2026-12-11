@@ -5,7 +5,7 @@ kind: service
 tags: [growthbook, flags, experiments, mcp]
 status: active
 updated: 2026-11-26
-when_to_use: Running feature flags and experiments on GrowthBook, or letting an agent change them
+when_to_use: Running seat-priced or self-hosted flags and experiments on GrowthBook Cloud or your own server, instead of a product-analytics suite
 ---
 
 ## Summary

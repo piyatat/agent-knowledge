@@ -3,13 +3,13 @@ id: openai-codex-sites
 title: ChatGPT Sites — hosted web apps from Codex/ChatGPT
 tags: [openai, hosting, ux, security]
 status: active
-updated: 2026-12-07
+updated: 2026-12-11
 when_to_use: Publishing a ChatGPT Site from a prompt or a local project on Plus, Pro, Business, Enterprise, or Edu, with D1, R2, and optional third-party checkout
 ---
 
 ## Summary
 
-**Sites** lets ChatGPT or Codex create, host, and share a website, lightweight app, or game. Plus, Pro, Business, Enterprise, and Edu can use it. Free and Go cannot. Create it from Work on the web, or from Work or Codex in the desktop app. It is not a Codex plugin ([`openai-codex-plugins`](../practices/openai-codex-plugins.md)), not a connector under `/apps` ([`openai-codex-apps`](../practices/openai-codex-apps.md)), and not Cursor Origin ([`cursor-origin`](../practices/cursor-origin.md)).
+**Sites** lets ChatGPT or Codex create, host, and share a website, lightweight app, or game. Plus, Pro, Business, Enterprise, and Edu can use it. Free and Go cannot. A ChatGPT account starts at chatgpt.com (`links.get`). That URL, read 2026-12-11, opened the ChatGPT app. Create it from Work on the web, or from Work or Codex in the desktop app. It is not a Codex plugin ([`openai-codex-plugins`](../practices/openai-codex-plugins.md)), not a connector under `/apps` ([`openai-codex-apps`](../practices/openai-codex-apps.md)), and not Cursor Origin ([`cursor-origin`](../practices/cursor-origin.md)).
 
 ## Notes
 
@@ -24,6 +24,7 @@ when_to_use: Publishing a ChatGPT Site from a prompt or a local project on Plus,
 
 ## Sources
 
+- [ChatGPT](https://chatgpt.com/) — accessed 2026-12-11
 - [Sites (ChatGPT Learn)](https://developers.openai.com/codex/sites) — accessed 2026-12-07
 - [Data and connections](https://learn.chatgpt.com/docs/sites/data-and-connections) — accessed 2026-12-07
 - [Creating and using ChatGPT Sites](https://help.openai.com/en/articles/20001339-creating-and-using-chatgpt-sites) — accessed 2026-12-07

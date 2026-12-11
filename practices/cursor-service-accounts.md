@@ -3,13 +3,13 @@ id: cursor-service-accounts
 title: Cursor service accounts — Enterprise automation keys
 tags: [cursor, identity, auth, ops]
 status: active
-updated: 2026-12-09
+updated: 2026-12-11
 when_to_use: Giving the Cloud Agents API, a service-account Project, or Team Pool workers a seat-free Enterprise identity
 ---
 
 ## Summary
 
-A Cursor **service account** is an Enterprise, seat-free identity for automations. It can call the Cloud Agents API, open chats in a Project, and authenticate Team Pool workers. It is not a user API key, not OIDC ([`cursor-cloud-oidc-identity`](../practices/cursor-cloud-oidc-identity.md)), and not a personal My Machines login. Usage draws from the team pool. Admins can see every run the account starts. Headless Grok Build TUI runs in CI use `XAI_API_KEY`, not this key ([`cursor-cli-headless`](../practices/cursor-cli-headless.md)).
+A Cursor **service account** is an Enterprise, seat-free identity for automations. The plan is sales-led: the enterprise page (`links.get`), read 2026-12-11, describes per-seat pricing, SSO, and SCIM, and is not a self-serve form for this key. The key is created in the dashboard after the organization is on Enterprise. It can call the Cloud Agents API, open chats in a Project, and authenticate Team Pool workers. It is not a user API key, not OIDC ([`cursor-cloud-oidc-identity`](../practices/cursor-cloud-oidc-identity.md)), and not a personal My Machines login. Usage draws from the team pool. Admins can see every run the account starts. Headless Grok Build TUI runs in CI use `XAI_API_KEY`, not this key ([`cursor-cli-headless`](../practices/cursor-cli-headless.md)).
 
 ## Notes
 
@@ -23,6 +23,7 @@ A Cursor **service account** is an Enterprise, seat-free identity for automation
 
 ## Sources
 
+- [Cursor for Enterprise](https://cursor.com/enterprise) — accessed 2026-12-11
 - [Service Accounts](https://cursor.com/docs/account/enterprise/service-accounts) — accessed 2026-12-09
 - [Cloud Agents API](https://cursor.com/docs/cloud-agent/api/endpoints) — accessed 2026-12-09
 - [Grok Build TUI headless](https://docs.grok.com/build/cli/headless-scripting) — accessed 2026-12-08
