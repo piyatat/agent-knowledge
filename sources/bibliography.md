@@ -4923,3 +4923,40 @@ Sources consulted for initial seed (2026-08-06). Notes in this repo are summarie
 | Set up Gemini Code Assist | https://docs.cloud.google.com/gemini/docs/codeassist/set-up-gemini |
 | Gemini Code Assist Marketplace | https://marketplace.visualstudio.com/items?itemName=Google.geminicodeassist |
 | Pi quickstart | https://pi.dev/docs/latest/quickstart |
+
+## Daily ingest 2026-12-11 (Cloud Agents, Grok Bot, Apps, Shopify, Codespaces, dbt, Cloudflare Tunnel)
+
+| Topic | URL |
+| --- | --- |
+| Cloud Agent capabilities | https://docs.grok.com/build/agents-window/cloud-agent/capabilities |
+| What can Cloud Agents do? | https://docs.grok.com/build/agents-window/help/ai-features/cloud-agents |
+| Grok Build agent overview | https://docs.grok.com/build/agents-window/agent/overview |
+| Agents Window subagents | https://docs.grok.com/build/agents-window/subagents |
+| Grok Build Apps | https://docs.grok.com/build/agents-window/cloud-agent/apps |
+| Grok Bot get started | https://docs.grok.com/grok-bot/get-started |
+| Download Grok Bot | https://x.ai/bot |
+| Grok Bot on The X Subscription | https://docs.grok.com/x-subscription/grok-bot |
+| Grok Bot computer and apps | https://docs.grok.com/grok-bot/computer-and-apps |
+| Shopify sign-up | https://accounts.shopify.com/signup |
+| Shopify Partners | https://www.shopify.com/partners |
+| Shopify API versioning | https://shopify.dev/docs/api/usage/versioning |
+| Shopify protected customer data | https://shopify.dev/docs/apps/launch/protected-customer-data |
+| Shopify custom apps and protected customer data | https://shopify.dev/changelog/posts/new-custom-apps-must-enable-access-to-protected-customer-data |
+| Shopify AI Toolkit | https://shopify.dev/docs/api/ai-toolkit |
+| GitHub Codespaces quickstart | https://docs.github.com/en/codespaces/quickstart |
+| What are GitHub Codespaces? | https://docs.github.com/en/codespaces/about-codespaces/what-are-codespaces |
+| Codespace lifecycle | https://docs.github.com/en/codespaces/about-codespaces/understanding-the-codespace-lifecycle |
+| Codespaces idle timeout | https://docs.github.com/en/codespaces/setting-your-user-preferences/setting-your-timeout-period-for-github-codespaces |
+| GitHub Codespaces billing | https://docs.github.com/en/billing/concepts/product-billing/github-codespaces |
+| dbt sign-up | https://www.getdbt.com/signup |
+| dbt pricing | https://www.getdbt.com/pricing |
+| dbt plans and billing | https://docs.getdbt.com/docs/platform/billing/plans-and-billing |
+| How dbt pricing works | https://docs.getdbt.com/docs/platform/billing/how-pricing-works |
+| dbt job scheduler | https://docs.getdbt.com/docs/deploy/job-scheduler |
+| cloudflared downloads | https://developers.cloudflare.com/tunnel/downloads/ |
+| Cloudflare Quick Tunnels | https://developers.cloudflare.com/tunnel/get-started/quick-tunnels/ |
+| Cloudflare Tunnel tokens | https://developers.cloudflare.com/tunnel/reference/tunnel-tokens/ |
+| GitHub Copilot app download | https://github.com/features/ai/github-app |
+| Getting started with the GitHub Copilot app | https://docs.github.com/en/copilot/get-started/quickstart-copilot-app |
+| Replit sign-up | https://replit.com/login |
+| LangSmith | https://smith.langchain.com/ |

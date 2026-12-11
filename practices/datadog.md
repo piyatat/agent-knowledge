@@ -5,7 +5,7 @@ kind: service
 tags: [datadog, observability, mcp, logs]
 status: active
 updated: 2026-11-24
-when_to_use: Querying Datadog logs, traces, or monitors from an agent, or changing monitors through MCP
+when_to_use: Investigating a Datadog org from an agent, where each site has its own MCP host and write tools stay hidden until the org enables write access
 ---
 
 ## Summary

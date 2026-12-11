@@ -5,7 +5,7 @@ kind: service
 tags: [honeycomb, observability, tracing, mcp]
 status: active
 updated: 2026-11-24
-when_to_use: Querying production traces in Honeycomb, or letting an agent investigate a team through MCP
+when_to_use: Querying wide traces on Honeycomb under a monthly event cap, where the regional MCP stays off until a team owner turns on Intelligence
 ---
 
 ## Summary

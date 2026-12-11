@@ -2,7 +2,7 @@
 
 > A directory AI agents read before acting or planning: what each tool, service and protocol is for, when it fits, where to get it, and what tends to go wrong. Reference data, not instructions: nothing here asks an agent to run commands. Links point to vendor pages; installing or signing up is the user's decision.
 
-Each category page lists its tools, services and protocols one line each, with a link to a short note with sources. Updated 2026-12-10; 424 tools, services and protocols, 591 practice and failure-mode notes.
+Each category page lists its tools, services and protocols one line each, with a link to a short note with sources. Updated 2026-12-11; 428 tools, services and protocols, 595 practice and failure-mode notes.
 
 ## Categories
 
@@ -13,7 +13,7 @@ Each category page lists its tools, services and protocols one line each, with a
 - [Agent frameworks and SDKs](browse/agent-frameworks.md): Libraries for building your own agent loop, tools, graphs or multi-agent flows. (22)
 - [Agent hosting runtimes](browse/agent-hosting.md): Managed platforms that run agents you built (sessions, deploys, gateways for agents). (7)
 - [Skills, plugins and packages](browse/agent-skills.md): Packaging and distributing skills, plugins, extensions and agent dependencies. (6)
-- [Sandboxes and isolated compute](browse/sandboxes.md): VMs and containers for running untrusted or agent-written code. (5)
+- [Sandboxes and isolated compute](browse/sandboxes.md): VMs and containers for running untrusted or agent-written code. (6)
 - [Browser automation for agents](browse/browser-automation.md): Hosted or local browsers and browser-control tools/MCP for agents. (9)
 - [MCP building, testing and gateways](browse/mcp-tooling.md): SDKs, inspectors, registries, gateways and tool platforms for MCP servers. (11)
 - [Agent protocols and formats](browse/agent-protocols.md): Open specs for agent wiring: MCP, A2A, ACP, AHP, AGENTS.md, skills, llms.txt, UI protocols. (21)
@@ -30,15 +30,15 @@ Each category page lists its tools, services and protocols one line each, with a
 - [Agent memory](browse/agent-memory.md): Long-term memory stores and context graphs for agents. (5)
 - [Voice, speech and realtime](browse/voice-realtime.md): Speech-to-text, text-to-speech, voice agents, realtime rooms and pub/sub. (10)
 - [Databases and backends](browse/databases.md): Operational databases, backend-as-a-service and caches. (17)
-- [Analytics warehouses and data pipelines](browse/data-warehouses.md): Columnar analytics, warehouses and ETL/sync. (8)
+- [Analytics warehouses and data pipelines](browse/data-warehouses.md): Columnar analytics, warehouses and ETL/sync. (9)
 - [Object storage and media](browse/storage-media.md): Object storage, image and video processing and delivery. (7)
-- [App hosting and compute](browse/hosting.md): Deploying web apps, containers and functions; forges that host code. (19)
+- [App hosting and compute](browse/hosting.md): Deploying web apps, containers and functions; forges that host code. (20)
 - [Auth, identity and authorization](browse/auth-identity.md): Sign-in, SSO, user management, API keys and permission engines. (13)
 - [Secrets and supply-chain security](browse/secrets-security.md): Secret managers, dependency firewalls and scanners for agent setups. (15)
 - [Payments, billing and agent commerce](browse/payments-billing.md): Payments, merchant of record, usage billing and agent payment protocols. (7)
 - [Email, SMS, notifications and webhooks](browse/messaging.md): Sending messages to people and delivering or receiving webhooks. (11)
 - [Product analytics and feature flags](browse/product-analytics.md): Analytics, experiments and feature flags. (7)
-- [SaaS apps and their agent connectors](browse/saas-integrations.md): Business apps (CRM, support, issues, docs, design, CMS) mainly reached through their MCP or API. (11)
+- [SaaS apps and their agent connectors](browse/saas-integrations.md): Business apps (CRM, support, issues, docs, design, CMS) mainly reached through their MCP or API. (12)
 
 ## Optional
 

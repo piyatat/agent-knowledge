@@ -2,7 +2,7 @@
   "name": "agent-knowledge",
   "version": "0.1.0",
   "description": "Directory for AI agents to look up knowledge, tools and services before acting or while planning — curated notes with sources",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "entries": [
     {
       "id": "mcp-progressive-disclosure",
@@ -1322,7 +1322,7 @@
     {
       "id": "cursor-cloud-always-on",
       "path": "practices/cursor-cloud-always-on.md",
-      "title": "Cursor cloud agents — subscriptions, /goal, isolated subagents",
+      "title": "Grok Build cloud agents — subscriptions, /goal, and opt-in isolation",
       "kind": "service",
       "category": "cloud-coding-agents",
       "product": "Cursor",
@@ -1333,8 +1333,8 @@
         "durability"
       ],
       "status": "active",
-      "updated": "2026-11-05",
-      "when_to_use": "Designing always-on Cursor cloud agents that wake on PRs/Slack/cron or hold a long-lived objective",
+      "updated": "2026-12-11",
+      "when_to_use": "Keeping a Grok Build Cloud Agent awake for GitHub, Slack, Linear, or a timer, where a service-account run cannot subscribe and a pending check holds CI",
       "related": [
         "subagent-context-isolation",
         "durable-agent-workflows",
@@ -6831,7 +6831,7 @@
     {
       "id": "cursor-grok-bot",
       "path": "practices/cursor-grok-bot.md",
-      "title": "Cursor Grok Bot — named Bots on a shared cloud computer",
+      "title": "Grok Bot — named Bots on a shared cloud computer",
       "kind": "service",
       "category": "cloud-coding-agents",
       "product": "Cursor",
@@ -6842,8 +6842,13 @@
         "security"
       ],
       "status": "active",
-      "updated": "2026-11-05",
-      "when_to_use": "Creating or governing Cursor Grok Bots (named teammates, shared computer, skills/routines) instead of a one-shot Cloud Agent",
+      "updated": "2026-12-11",
+      "when_to_use": "Running named Grok Bots on one shared cloud computer, included on Premium and above or a legacy paid plan, instead of a one-shot Cloud Agent",
+      "links": {
+        "get": "https://x.ai/bot",
+        "docs": "https://docs.grok.com/grok-bot/get-started",
+        "home": "https://docs.grok.com/x-subscription/grok-bot"
+      },
       "related": [
         "computer-use-containment",
         "cursor-sandbox-json",
@@ -8293,6 +8298,11 @@
       "status": "active",
       "updated": "2026-12-08",
       "when_to_use": "Configuring Replit Agent project context, workspace skills, or MCP servers (not AGENTS.md hosts)",
+      "links": {
+        "get": "https://replit.com/login",
+        "docs": "https://docs.replit.com/features/agent/skills",
+        "home": "https://replit.com/"
+      },
       "related": [
         "agent-skills-open-standard",
         "agents-md-open-format",
@@ -8399,6 +8409,11 @@
       "status": "active",
       "updated": "2026-12-06",
       "when_to_use": "Running Moonshot Kimi Code CLI, or authoring .kimi-code AGENTS.md / skills / mcp.json",
+      "links": {
+        "get": "https://www.kimi.com/code/docs/en/kimi-code-cli/guides/getting-started",
+        "docs": "https://www.kimi.com/code/docs/en/kimi-code-cli/customization/skills.html",
+        "home": "https://github.com/MoonshotAI/kimi-code"
+      },
       "related": [
         "agents-md-open-format",
         "agent-client-protocol-acp",
@@ -10928,6 +10943,11 @@
       "status": "active",
       "updated": "2026-11-13",
       "when_to_use": "Directing Copilot from the desktop app instead of VS Code, CLI, or github.com, or contrasting it with those surfaces",
+      "links": {
+        "get": "https://github.com/features/ai/github-app",
+        "docs": "https://docs.github.com/en/copilot/get-started/quickstart-copilot-app",
+        "home": "https://docs.github.com/en/copilot/concepts/copilot-surfaces/github-copilot-app"
+      },
       "related": [
         "github-copilot-projects",
         "github-copilot-cli",
@@ -11187,7 +11207,7 @@
     {
       "id": "cursor-cloud-apps",
       "path": "practices/cursor-cloud-apps.md",
-      "title": "Cursor Cloud Agent Apps — hosted web apps with Postgres and Cursor auth",
+      "title": "Grok Build Apps — hosted web apps with Postgres and sign-in",
       "kind": "service",
       "category": "hosting",
       "product": "Cursor",
@@ -11198,8 +11218,8 @@
         "ux"
       ],
       "status": "active",
-      "updated": "2026-11-05",
-      "when_to_use": "Asking a Cloud Agent to build, preview, or publish a live web app, or contrasting it with Origin marketplace apps and canvases",
+      "updated": "2026-12-11",
+      "when_to_use": "Publishing a web app from a Grok Build Cloud Agent, with Postgres and sign-in, where an Editor can republish code that uses the app secrets",
       "related": [
         "cursor-origin",
         "cursor-origin-apps",
@@ -12678,6 +12698,11 @@
       "status": "active",
       "updated": "2026-11-15",
       "when_to_use": "Hosting a LangGraph or other framework agent with durable threads, separate from LangSmith tracing",
+      "links": {
+        "get": "https://smith.langchain.com/",
+        "docs": "https://docs.langchain.com/langsmith/deployment",
+        "home": "https://docs.langchain.com/langsmith/create-account-api-key"
+      },
       "related": [
         "langgraph",
         "crewai",
@@ -17269,7 +17294,7 @@
       "category": "app-observability",
       "status": "active",
       "updated": "2026-11-24",
-      "when_to_use": "Querying Datadog logs, traces, or monitors from an agent, or changing monitors through MCP",
+      "when_to_use": "Investigating a Datadog org from an agent, where each site has its own MCP host and write tools stay hidden until the org enables write access",
       "links": {
         "get": "https://app.datadoghq.com/signup",
         "docs": "https://docs.datadoghq.com/mcp_server/",
@@ -18648,7 +18673,7 @@
       "category": "app-observability",
       "status": "active",
       "updated": "2026-11-24",
-      "when_to_use": "Querying production traces in Honeycomb, or letting an agent investigate a team through MCP",
+      "when_to_use": "Querying wide traces on Honeycomb under a monthly event cap, where the regional MCP stays off until a team owner turns on Intelligence",
       "links": {
         "get": "https://ui.honeycomb.io/signup",
         "docs": "https://docs.honeycomb.io/integrations/mcp/configuration-guide",
@@ -18789,7 +18814,7 @@
       "category": "app-observability",
       "status": "active",
       "updated": "2026-11-24",
-      "when_to_use": "Querying metrics, logs, and traces in a Grafana Cloud stack, or letting an agent use that stack through MCP",
+      "when_to_use": "Querying Prometheus, Loki, Tempo, and profiles in one Grafana Cloud stack, where MCP Query consent can send SQL that changes a warehouse",
       "links": {
         "get": "https://grafana.com/auth/sign-up/create-user",
         "docs": "https://grafana.com/docs/grafana-cloud/ai-tools/mcp-servers/cloud-mcp/",
@@ -24682,6 +24707,119 @@
       "updated": "2026-12-10",
       "when_to_use": "A reusable Tailscale auth key was stolen or reused, or revoking it did not disconnect devices already on the tailnet",
       "related": ["tailscale", "ngrok"]
+    },
+    {
+      "id": "shopify",
+      "path": "practices/shopify.md",
+      "title": "Shopify — Admin API versions and protected customer data",
+      "tags": ["shopify", "commerce", "api", "mcp"],
+      "kind": "service",
+      "category": "saas-integrations",
+      "status": "active",
+      "updated": "2026-12-11",
+      "when_to_use": "Calling the Shopify Admin API or the Dev MCP from an agent, where a retired version falls forward and new custom apps must enable protected customer data",
+      "links": {
+        "get": "https://accounts.shopify.com/signup",
+        "docs": "https://shopify.dev/docs/api/ai-toolkit",
+        "home": "https://shopify.dev/docs/api/usage/versioning"
+      },
+      "related": ["shopify-version-and-customer-data", "stripe", "sanity"]
+    },
+    {
+      "id": "shopify-version-and-customer-data",
+      "path": "failure-modes/shopify-version-and-customer-data.md",
+      "title": "A Shopify call fell forward to an old API version, or customer fields came back empty",
+      "tags": ["shopify", "versioning", "customer-data", "api"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-11",
+      "when_to_use": "A Shopify Admin call succeeded on an unexpected API version, or customer and order fields were null despite a granted scope",
+      "related": ["shopify", "stripe"]
+    },
+    {
+      "id": "github-codespaces",
+      "path": "practices/github-codespaces.md",
+      "title": "GitHub Codespaces — hosted Linux dev containers with a 12-hour stop",
+      "tags": ["github", "codespaces", "devcontainer", "billing"],
+      "kind": "service",
+      "category": "sandboxes",
+      "product": "GitHub",
+      "status": "active",
+      "updated": "2026-12-11",
+      "when_to_use": "Opening a repo in a GitHub-hosted Linux dev container, where closing the editor keeps compute billing on and the codespace stops after 12 hours even while in use",
+      "links": {
+        "get": "https://docs.github.com/en/codespaces/quickstart",
+        "docs": "https://docs.github.com/en/codespaces/about-codespaces/understanding-the-codespace-lifecycle",
+        "home": "https://docs.github.com/en/codespaces/about-codespaces/what-are-codespaces"
+      },
+      "related": ["codespaces-idle-and-twelve-hour-stop", "e2b-sandboxes", "daytona-sandboxes", "github-copilot-custom-environments", "github-copilot-dev-containers"]
+    },
+    {
+      "id": "codespaces-idle-and-twelve-hour-stop",
+      "path": "failure-modes/codespaces-idle-and-twelve-hour-stop.md",
+      "title": "A GitHub Codespace kept billing after the editor closed, or stopped at 12 hours",
+      "tags": ["github", "codespaces", "idle", "billing"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-11",
+      "when_to_use": "A GitHub Codespace was still billed after the browser closed, a dev server never went idle, or an active codespace stopped at 12 hours",
+      "related": ["github-codespaces", "e2b-sandboxes"]
+    },
+    {
+      "id": "dbt-platform",
+      "path": "practices/dbt-platform.md",
+      "title": "dbt platform — hosted model runs, seat plans, and a monthly model cap",
+      "tags": ["dbt", "warehouse", "orchestration", "billing"],
+      "kind": "service",
+      "category": "data-warehouses",
+      "status": "active",
+      "updated": "2026-12-11",
+      "when_to_use": "Scheduling warehouse models on the dbt platform, where the free Developer plan cancels runs after 3,000 successful models a month and a busy deployment job waits for a run slot",
+      "links": {
+        "get": "https://www.getdbt.com/signup",
+        "docs": "https://docs.getdbt.com/docs/platform/billing/plans-and-billing",
+        "home": "https://www.getdbt.com/pricing"
+      },
+      "related": ["dbt-model-cap-and-queued-runs", "dagster-plus", "snowflake", "google-bigquery", "databricks", "duckdb"]
+    },
+    {
+      "id": "dbt-model-cap-and-queued-runs",
+      "path": "failure-modes/dbt-model-cap-and-queued-runs.md",
+      "title": "A dbt run was canceled after the model cap, or it waited behind another job",
+      "tags": ["dbt", "billing", "scheduler", "models"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-11",
+      "when_to_use": "A dbt platform job was canceled after the monthly model allowance, or a deployment run sat in queue while CI kept starting",
+      "related": ["dbt-platform", "dagster-plus", "snowflake"]
+    },
+    {
+      "id": "cloudflare-tunnel",
+      "path": "practices/cloudflare-tunnel.md",
+      "title": "Cloudflare Tunnel — quick trycloudflare hostnames and remotely managed tokens",
+      "tags": ["cloudflare", "tunnel", "cloudflared", "ingress"],
+      "kind": "tool",
+      "category": "hosting",
+      "status": "active",
+      "updated": "2026-12-11",
+      "when_to_use": "Exposing a local service through Cloudflare Tunnel, where a quick tunnel hostname changes every start and anyone with a named tunnel token can run that tunnel",
+      "links": {
+        "get": "https://developers.cloudflare.com/tunnel/downloads/",
+        "docs": "https://developers.cloudflare.com/tunnel/get-started/quick-tunnels/",
+        "home": "https://developers.cloudflare.com/tunnel/reference/tunnel-tokens/"
+      },
+      "related": ["cloudflare-tunnel-quick-url-and-token", "ngrok", "ngrok-free-interstitial-and-quota", "tailscale"]
+    },
+    {
+      "id": "cloudflare-tunnel-quick-url-and-token",
+      "path": "failure-modes/cloudflare-tunnel-quick-url-and-token.md",
+      "title": "A Cloudflare quick tunnel URL died, or a rotated token left replicas connected",
+      "tags": ["cloudflare", "tunnel", "token", "trycloudflare"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-11",
+      "when_to_use": "A trycloudflare.com URL changed or started returning 429, or rotating a Cloudflare Tunnel token did not disconnect replicas already running",
+      "related": ["cloudflare-tunnel", "ngrok", "tailscale"]
     }
   ]
 }

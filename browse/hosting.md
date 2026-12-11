@@ -8,12 +8,13 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 
 ## Cursor
 
-- [cursor-cloud-apps](../practices/cursor-cloud-apps.md) (service) · Asking a Cloud Agent to build, preview, or publish a live web app, or contrasting it with Origin marketplace apps and canvases · updated 2026-11-05
+- [cursor-cloud-apps](../practices/cursor-cloud-apps.md) (service) · Publishing a web app from a Grok Build Cloud Agent, with Postgres and sign-in, where an Editor can republish code that uses the app secrets · updated 2026-12-11
 - [cursor-origin](../practices/cursor-origin.md) (service) · Hosting or mirroring repos on Cursor Origin, using the origin CLI, or starting a Cloud Agent without a third-party SCM · updated 2026-11-10
 - [cursor-origin-apps](../practices/cursor-origin-apps.md) (service) · Installing an Origin marketplace app, publishing one for review, or calling the Origin API with app JWTs · updated 2026-11-05
 
 ## Other products
 
+- [cloudflare-tunnel](../practices/cloudflare-tunnel.md) (tool) · Exposing a local service through Cloudflare Tunnel, where a quick tunnel hostname changes every start and anyone with a named tunnel token can run that tunnel · get: https://developers.cloudflare.com/tunnel/downloads/ · docs: https://developers.cloudflare.com/tunnel/get-started/quick-tunnels/ · pitfalls: [cloudflare-tunnel-quick-url-and-token](../failure-modes/cloudflare-tunnel-quick-url-and-token.md) · updated 2026-12-11
 - [ngrok](../practices/ngrok.md) (tool) · Exposing a local port as a public HTTPS endpoint for webhooks or a dev server, on a free ngrok dev domain rather than a deployed host · get: https://ngrok.com/download · docs: https://ngrok.com/docs/pricing-limits/free-plan-limits · pitfalls: [ngrok-free-interstitial-and-quota](../failure-modes/ngrok-free-interstitial-and-quota.md) · updated 2026-12-09
 - [pulumi](../practices/pulumi.md) (tool) · Declaring cloud resources in Pulumi, where a DIY backend needs its passphrase and a resource id stays plaintext in state · get: https://app.pulumi.com/signup/ · docs: https://www.pulumi.com/docs/iac/concepts/secrets/ · pitfalls: [pulumi-passphrase-and-resource-id](../failure-modes/pulumi-passphrase-and-resource-id.md) · updated 2026-12-10
 - [tailscale](../practices/tailscale.md) (tool) · Joining machines on a private Tailscale network, where a reusable auth key can add more devices and revoking it leaves those nodes online · get: https://tailscale.com/download · docs: https://tailscale.com/docs/features/access-control/auth-keys · pitfalls: [tailscale-reusable-auth-key](../failure-modes/tailscale-reusable-auth-key.md) · updated 2026-12-10
@@ -34,10 +35,10 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 ## Related practices
 
 - [azure-functions-timeout-and-grant](../failure-modes/azure-functions-timeout-and-grant.md) · An HTTP function died near 230 seconds, a move to Flex cut the free grant, or the MCP webhook no longer requires a key
+- [cloudflare-tunnel-quick-url-and-token](../failure-modes/cloudflare-tunnel-quick-url-and-token.md) · A trycloudflare.com URL changed or started returning 429, or rotating a Cloudflare Tunnel token did not disconnect replicas already running
 - [netlify-credit-pause-and-token](../failure-modes/netlify-credit-pause-and-token.md) · A Netlify URL says Site not available, a deploy is refused, or MCP returns 401 after a password change
+- [ngrok-free-interstitial-and-quota](../failure-modes/ngrok-free-interstitial-and-quota.md) · A browser or fetch to a free ngrok URL returned an ngrok warning page, or the endpoint died after the monthly quota
 - [render-free-expiry-and-mcp-env](../failure-modes/render-free-expiry-and-mcp-env.md) · A Render URL sat on a loading page, a free database vanished, or an agent deploy replaced environment variables
 - [cloud-run-cpu-and-mcp-deploy](../failure-modes/cloud-run-cpu-and-mcp-deploy.md) · A Cloud Run handler stopped after the response, a request returned 504 or 5xx, or an agent deployed a service
 - [cursor-origin-migrations](../practices/cursor-origin-migrations.md) · Scripting a GitHub ↔ Origin mirror cutover, detach, or forced inbound adoption
 - [cursor-privacy-mode](../practices/cursor-privacy-mode.md) · Enabling Cloud Agents under Privacy Mode, explaining ZDR vs training, or reviewing Legacy Privacy Mode blocks
-- [fly-free-overage-and-mcp-grant](../failure-modes/fly-free-overage-and-mcp-grant.md) · Fly usage crossed the free allowance, a stopped Machine still costs money, or MCP refused a write
-- [ngrok-free-interstitial-and-quota](../failure-modes/ngrok-free-interstitial-and-quota.md) · A browser or fetch to a free ngrok URL returned an ngrok warning page, or the endpoint died after the monthly quota

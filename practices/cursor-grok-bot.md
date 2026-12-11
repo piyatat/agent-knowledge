@@ -1,28 +1,28 @@
 ---
 id: cursor-grok-bot
-title: Cursor Grok Bot — named Bots on a shared cloud computer
+title: Grok Bot — named Bots on a shared cloud computer
 tags: [cursor, computer-use, orchestration, security]
+kind: service
 status: active
-updated: 2026-11-05
-when_to_use: Creating or governing Cursor Grok Bots (named teammates, shared computer, skills/routines) instead of a one-shot Cloud Agent
+updated: 2026-12-11
+when_to_use: Running named Grok Bots on one shared cloud computer, included on Premium and above or a legacy paid plan, instead of a one-shot Cloud Agent
 ---
 
 ## Summary
 
-**Grok Bot** is a Cursor product for durable named **Bots** that keep memory, files, and browser sessions on a **shared cloud computer** (browser, filesystem, terminal). Included on paid individual Cursor plans and Cursor Teams, or via a linked SuperGrok account. This is not a Cloud Agent run ([`cursor-cloud-always-on`](../practices/cursor-cloud-always-on.md)), not the Grok **model** in the Agent panel, and not a local Cursor chat.
+**Grok Bot** is a desktop app of named Bots that keep working on a cloud computer after the laptop is closed. Every Bot on your account shares that computer's files, browser sessions, and logins. Each Bot has its own screen, and those screens are not a security boundary. On The X Subscription, Grok Bot is included on Premium, Super, and Ultra, for an individual or a team seat, and usage draws from the same weekly pool as Grok and Grok Build. Plus and Free do not include it. A legacy paid individual plan and self-serve Teams still include it, and a legacy account can still link SuperGrok. This is not a Cloud Agent run ([`cursor-cloud-always-on`](../practices/cursor-cloud-always-on.md)) and not the local `grok` CLI ([`grok-build`](../practices/grok-build.md)).
 
 ## Notes
 
-- All of *your* Bots share **one** computer (files, logins, plugins). Screens are not a security boundary. Isolation is strict **between users**. Privacy Mode (Legacy) must switch to Privacy Mode — Grok Bot needs cloud storage. Computers run in the US today; Cursor’s US-only residency program does not apply by default.
-- Work continues with the laptop closed. Create a Bot with a name, one job, and operational boundaries (“never change production”). Teach a browser workflow once (up to 10 min, no mic) → draft **skill**; `/` to invoke. A **routine** is a schedule or event (Slack/GitHub notification) owned by one Bot (cap 50; 20 recent runs). Test runs do real work.
-- Approvals + **Auto Review** (independent model) gate shell, plugins, computer use, routine writes, and Cloud Agent/subagent launches. Enterprise can enforce Auto-review and team rules; personal Ask-first wins over Allow. Network Controls, audit logs, Action Recording (`cursor.surface=grok_bot` via OTel), SCIM, and computer terminate are Enterprise-only. Shared static egress IPs identify Grok Bot traffic, not your tenant.
-- Bots act as the signed-in member; connector tokens stay on Cursor’s backend. Hand the computer for passwords/2FA; never paste secrets in chat. Local-machine execution is a separate policy (default: ask every time). Outside content is untrusted ([`prompt-injection-agent-defense`](../failure-modes/prompt-injection-agent-defense.md)). Public Bot-template links expose config — strip keys first.
-- **2026-11-05:** a Cloud Agent **App** behind Cursor sign-in is unreachable to Grok Bot/scripts unless you send a Cursor API key as **`x-cursor-app-token`** ([`cursor-cloud-apps`](../practices/cursor-cloud-apps.md)). Personal keys follow the owner’s app access; team keys only the team apps they were granted. Header only — no query param. Admins can disable API-key access to apps.
+- **Where to get it.** The get-started guide says to download the desktop app from x.ai/bot (`links.get`). It runs on macOS (Apple silicon and Intel), Windows (x64 and Arm64), and Linux (x64 and Arm64). Sign-in is the Grok Build account. There is no separate Grok Bot login. Phone apps (iOS 18 or later, Android 9 or later) reach the same Bots and computer.
+- **Plans.** New customers start on The X Subscription. Premium and above include Grok Bot; Plus does not. Super and Ultra are larger weekly pools, not a separate Bot allowance. On a legacy Grok Build plan, every paid individual plan and self-serve Teams include it, and you can link an individual SuperGrok, SuperGrok Plus, SuperGrok Heavy, or X Premium+ subscription. SuperGrok Lite cannot link. On Enterprise, an admin enables Grok Bot. Unifying onto The X Subscription cancels the old subscriptions and is permanent.
+- **One computer.** The computer is per user, not per Bot. Do not put a credential on it if another of your Bots should not use it. Several Bots can use the desktop at once, but one Bot runs only one computer-use task on its screen at a time. Isolation between users is separate from that shared computer. A command on your own desktop is a different setting and asks each time by default.
+- **Privacy.** Grok Bot needs cloud storage. If the account is on Privacy Mode (Legacy), the app asks for a switch to Privacy Mode first. On a team, an admin changes that setting ([`cursor-privacy-mode`](../practices/cursor-privacy-mode.md)).
+- **Work.** Give each Bot one job. A routine is a schedule or event owned by one Bot and runs in the cloud. Outside content is untrusted ([`prompt-injection-agent-defense`](../failure-modes/prompt-injection-agent-defense.md)). A published Cloud Agent app behind sign-in is unreachable unless the caller sends a Grok Build API key as `x-cursor-app-token` ([`cursor-cloud-apps`](../practices/cursor-cloud-apps.md)).
 
 ## Sources
 
-- [Apps (Cloud Agents)](https://cursor.com/docs/cloud-agent/apps) — accessed 2026-11-05
-- [Grok Bot](https://cursor.com/docs/grok-bot) — accessed 2026-09-17
-- [Get started with Grok Bot](https://cursor.com/docs/grok-bot/get-started) — accessed 2026-09-17
-- [Work with Grok Bot](https://cursor.com/docs/grok-bot/work) — accessed 2026-09-17
-- [Grok Bot security](https://cursor.com/docs/grok-bot/security) — accessed 2026-09-17
+- [Get started](https://docs.grok.com/grok-bot/get-started) — accessed 2026-12-11
+- [Download Grok Bot](https://x.ai/bot) — accessed 2026-12-11
+- [Grok Bot on The X Subscription](https://docs.grok.com/x-subscription/grok-bot) — accessed 2026-12-11
+- [Use the computer and apps](https://docs.grok.com/grok-bot/computer-and-apps) — accessed 2026-12-11

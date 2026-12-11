@@ -5,7 +5,7 @@ kind: service
 tags: [grafana, observability, mcp, metrics]
 status: active
 updated: 2026-11-24
-when_to_use: Querying metrics, logs, and traces in a Grafana Cloud stack, or letting an agent use that stack through MCP
+when_to_use: Querying Prometheus, Loki, Tempo, and profiles in one Grafana Cloud stack, where MCP Query consent can send SQL that changes a warehouse
 ---
 
 ## Summary
