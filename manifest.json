@@ -2801,8 +2801,13 @@
         "hosting"
       ],
       "status": "active",
-      "updated": "2026-11-10",
+      "updated": "2026-12-11",
       "when_to_use": "Hosting or mirroring repos on Cursor Origin, using the origin CLI, or starting a Cloud Agent without a third-party SCM",
+      "links": {
+        "get": "https://cursor.com/docs/origin/cli",
+        "docs": "https://cursor.com/docs/origin",
+        "home": "https://cursor.com/docs/origin/cli"
+      },
       "related": [
         "cursor-privacy-mode",
         "cursor-cloud-always-on",
@@ -3837,15 +3842,21 @@
         "marketplace"
       ],
       "status": "active",
-      "updated": "2026-11-05",
-      "when_to_use": "Installing an Origin marketplace app, publishing one for review, or calling the Origin API with app JWTs",
+      "updated": "2026-12-11",
+      "when_to_use": "Installing or publishing an Origin marketplace app, including on a GitHub mirror where those apps can read but cannot write",
+      "links": {
+        "get": "https://cursor.com/docs/origin/apps",
+        "docs": "https://cursor.com/docs/origin/apps/publish",
+        "home": "https://cursor.com/docs/release-notes/origin"
+      },
       "related": [
         "cursor-origin",
         "cursor-cloud-always-on",
         "cursor-automations",
         "cursor-sdk",
         "cursor-origin-migrations",
-        "cursor-cloud-apps"
+        "cursor-cloud-apps",
+        "circleci"
       ]
     },
     {
@@ -4996,8 +5007,12 @@
         "orchestration"
       ],
       "status": "active",
-      "updated": "2026-11-07",
-      "when_to_use": "Requesting Copilot as a PR reviewer, configuring personal/enterprise auto-review, or contrasting it with Copilot cloud agent / Cursor Bugbot",
+      "updated": "2026-12-11",
+      "when_to_use": "Requesting Copilot code review on a pull request, where an unsaved billing choice charges the owning organization and Copilot Free is excluded",
+      "links": {
+        "get": "https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/configure-code-review",
+        "docs": "https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review"
+      },
       "related": [
         "github-copilot-coding-agent",
         "github-copilot-instructions",
@@ -8546,8 +8561,12 @@
         "automations"
       ],
       "status": "active",
-      "updated": "2026-11-07",
+      "updated": "2026-12-11",
       "when_to_use": "Starting or steering a Copilot cloud agent from Slack or Microsoft Teams, or installing the consolidated GitHub Teams app",
+      "links": {
+        "get": "https://docs.github.com/en/integrations/how-tos/slack/integrate-github-with-slack",
+        "docs": "https://docs.github.com/en/copilot/how-tos/use-copilot-agents/cloud-agent/integrate-cloud-agent-with-slack"
+      },
       "related": [
         "github-copilot-coding-agent",
         "cursor-slack-cloud-agents",
@@ -9817,8 +9836,12 @@
         "ci"
       ],
       "status": "active",
-      "updated": "2026-11-14",
+      "updated": "2026-12-11",
       "when_to_use": "Enabling AI Scan on PRs or a repo backlog, budgeting Code Security AI Credits, or PATCHing repository_scan",
+      "links": {
+        "get": "https://docs.github.com/en/code-security/how-tos/secure-at-scale/configure-organization-security/establish-complete-coverage/configure-global-settings",
+        "docs": "https://docs.github.com/en/code-security/concepts/code-scanning/ai-scan-for-repositories"
+      },
       "related": [
         "github-agentic-autofix",
         "github-copilot-code-review",
@@ -10650,8 +10673,12 @@
         "evals"
       ],
       "status": "active",
-      "updated": "2026-11-09",
+      "updated": "2026-12-11",
       "when_to_use": "Defining a Cursor agent as a bot/ TypeScript project with evals, or choosing it instead of Automations or @cursor/sdk",
+      "links": {
+        "get": "https://cursor.com/docs/agent-sdk",
+        "docs": "https://cursor.com/docs/agent-sdk/guides/convert-automation"
+      },
       "related": [
         "cursor-sdk-typescript",
         "cursor-sdk",
@@ -11295,7 +11322,7 @@
     {
       "id": "hermes-agent",
       "path": "practices/hermes-agent.md",
-      "title": "Hermes Agent — gateway-owned sessions, MCP, skills",
+      "title": "Hermes Agent — desktop, CLI, and a no-account free model",
       "kind": "tool",
       "category": "coding-agents",
       "tags": [
@@ -11305,11 +11332,12 @@
         "skills"
       ],
       "status": "active",
-      "updated": "2026-11-06",
-      "when_to_use": "Installing Nous Hermes Agent, attaching MCP/skills, or contrasting its single-gateway sessions with Cursor/Claude/Codex",
+      "updated": "2026-12-11",
+      "when_to_use": "Running Nous Hermes Agent on your own machine, including a no-account free model from an interactive terminal, instead of Cursor, Claude, or Codex",
       "links": {
         "get": "https://hermes-agent.nousresearch.com/docs/getting-started/installation",
-        "docs": "https://hermes-agent.nousresearch.com/docs/user-guide/features/overview"
+        "docs": "https://hermes-agent.nousresearch.com/docs/getting-started/quickstart",
+        "home": "https://github.com/NousResearch/hermes-agent/releases"
       },
       "related": [
         "goose-aaif-agent",
@@ -12298,8 +12326,13 @@
       "kind": "tool",
       "category": "coding-agents",
       "status": "active",
-      "updated": "2026-11-14",
+      "updated": "2026-12-11",
       "when_to_use": "Running xAI's local grok CLI in ask, auto, or always-approve mode, including headless CI and ACP, instead of hosted Grok Bot",
+      "links": {
+        "get": "https://docs.x.ai/build/overview",
+        "docs": "https://docs.x.ai/build/cli/reference",
+        "home": "https://docs.x.ai/build/overview"
+      },
       "related": [
         "cursor-grok-bot",
         "agent-client-protocol-acp",
@@ -15526,7 +15559,7 @@
       "category": "vector-retrieval",
       "status": "active",
       "updated": "2026-11-19",
-      "when_to_use": "Storing and querying vectors for an agent on Qdrant Cloud, or moving an open-source Qdrant server there",
+      "when_to_use": "Running Qdrant in the cloud on a cluster you size, or on a free shared node that is deleted after four idle weeks",
       "links": {
         "get": "https://cloud.qdrant.io/",
         "docs": "https://qdrant.tech/documentation/cloud-getting-started/",
@@ -15625,7 +15658,7 @@
       "category": "vector-retrieval",
       "status": "active",
       "updated": "2026-11-19",
-      "when_to_use": "Storing text or vectors for an agent and searching them by meaning or by exact terms",
+      "when_to_use": "Searching text Pinecone embeds for you, or vectors you bring, on a free Starter index that stops reads after the monthly egress cap",
       "links": {
         "get": "https://app.pinecone.io/",
         "docs": "https://docs.pinecone.io/guides/get-started/quickstart",
@@ -15894,7 +15927,7 @@
       "category": "vector-retrieval",
       "status": "active",
       "updated": "2026-11-20",
-      "when_to_use": "Storing and searching embeddings on hosted Chroma instead of a local Chroma database",
+      "when_to_use": "Searching a serverless Chroma collection billed per GiB written and per query, with five dollars of starting credit and no free tier",
       "links": {
         "get": "https://www.trychroma.com/signup",
         "docs": "https://docs.trychroma.com/cloud/getting-started",
@@ -24820,6 +24853,90 @@
       "updated": "2026-12-11",
       "when_to_use": "A trycloudflare.com URL changed or started returning 429, or rotating a Cloudflare Tunnel token did not disconnect replicas already running",
       "related": ["cloudflare-tunnel", "ngrok", "tailscale"]
+    },
+    {
+      "id": "github-actions",
+      "path": "practices/github-actions.md",
+      "title": "GitHub Actions — workflows, fork tokens, and pull_request_target",
+      "tags": ["github", "ci", "actions", "security"],
+      "kind": "service",
+      "category": "ci-cd",
+      "product": "GitHub",
+      "status": "active",
+      "updated": "2026-12-11",
+      "when_to_use": "Running tests or deploys from a GitHub Actions workflow, where a pull request from a fork gets no secrets and pull_request_target does",
+      "links": {
+        "get": "https://docs.github.com/en/actions/get-started/quickstart",
+        "docs": "https://docs.github.com/en/actions/reference/security/securely-using-pull_request_target"
+      },
+      "related": ["github-actions-fork-secrets", "gitlab-ci", "circleci", "dependabot", "github-codespaces"]
+    },
+    {
+      "id": "github-actions-fork-secrets",
+      "path": "failure-modes/github-actions-fork-secrets.md",
+      "title": "A fork pull request had no secrets, or pull_request_target ran the fork's code",
+      "tags": ["github", "actions", "secrets", "forks"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-11",
+      "when_to_use": "A fork pull request could not read repository secrets, or a pull_request_target job ran the fork's code with the base repository's token",
+      "related": ["github-actions", "gitlab-ci-protected-variables-and-forks", "dependabot"]
+    },
+    {
+      "id": "gitlab-ci",
+      "path": "practices/gitlab-ci.md",
+      "title": "GitLab CI — compute minutes and protected variables",
+      "tags": ["gitlab", "ci", "variables", "runners"],
+      "kind": "service",
+      "category": "ci-cd",
+      "status": "active",
+      "updated": "2026-12-11",
+      "when_to_use": "Running GitLab CI on GitLab-hosted runners, where a protected variable is missing off a protected branch and Free namespaces get 400 compute minutes",
+      "links": {
+        "get": "https://gitlab.com/users/sign_up",
+        "docs": "https://docs.gitlab.com/ci/variables/",
+        "home": "https://docs.gitlab.com/ci/pipelines/compute_minutes/"
+      },
+      "related": ["gitlab-ci-protected-variables-and-forks", "github-actions", "circleci"]
+    },
+    {
+      "id": "gitlab-ci-protected-variables-and-forks",
+      "path": "failure-modes/gitlab-ci-protected-variables-and-forks.md",
+      "title": "A GitLab CI job missed a protected variable, or a fork pipeline saw all of them",
+      "tags": ["gitlab", "ci", "variables", "forks"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-11",
+      "when_to_use": "A GitLab CI job could not see a protected variable, or a merge request pipeline from a fork suddenly could see every parent variable",
+      "related": ["gitlab-ci", "github-actions-fork-secrets"]
+    },
+    {
+      "id": "circleci",
+      "path": "practices/circleci.md",
+      "title": "CircleCI — credits that expire, and projects on several forges",
+      "tags": ["circleci", "ci", "credits", "billing"],
+      "kind": "service",
+      "category": "ci-cd",
+      "status": "active",
+      "updated": "2026-12-11",
+      "when_to_use": "Running CircleCI on credits that expire monthly on the free plan, for a project on GitHub, GitLab, or Cursor Origin",
+      "links": {
+        "get": "https://circleci.com/signup/",
+        "docs": "https://circleci.com/docs/guides/getting-started/first-steps/",
+        "home": "https://circleci.com/pricing/"
+      },
+      "related": ["circleci-free-credits-expire", "github-actions", "gitlab-ci", "cursor-origin-apps"]
+    },
+    {
+      "id": "circleci-free-credits-expire",
+      "path": "failure-modes/circleci-free-credits-expire.md",
+      "title": "CircleCI stopped at the end of the month, or Performance bought another credit block",
+      "tags": ["circleci", "credits", "billing", "ci"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-11",
+      "when_to_use": "A CircleCI build stopped after the free monthly credits expired, or a Performance plan refilled credits and charged for another block",
+      "related": ["circleci", "github-actions", "gitlab-ci"]
     }
   ]
 }

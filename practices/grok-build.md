@@ -4,7 +4,7 @@ title: Grok Build — xAI terminal coding agent
 kind: tool
 tags: [grok, cli, acp, permissions]
 status: active
-updated: 2026-11-14
+updated: 2026-12-11
 when_to_use: Running xAI's local grok CLI in ask, auto, or always-approve mode, including headless CI and ACP, instead of hosted Grok Bot
 ---
 
@@ -14,7 +14,7 @@ when_to_use: Running xAI's local grok CLI in ask, auto, or always-approve mode, 
 
 ## Notes
 
-- **Install:** the official install script from xAI's CLI docs (Windows: a PowerShell installer), or the npm package `@xai-official/grok` when the shell hosts are blocked. Binary lands under `~/.grok/bin`. The shell installer warns that a Cursor CLI switch file can leave the `grok` and `agent` commands running the Cursor build; it says to run `cursor-agent update --channel cursor` to point those names back at this Grok binary, or delete Cursor’s `grok-switch.json` if the Cursor CLI is gone. `grok update` (`--check`, `--version`, `--alpha`, `--stable`) updates this CLI.
+- **Install:** the Terminal UI overview is the install entry (it shows Grok Build **1.0.77** stable on **Grok 4.7**). It needs macOS or Linux with glibc 2.28 or later; Alpine and other musl distributions are not supported. Windows uses PowerShell or WSL. Sign-in is a SpaceXSI account or an API key. The npm package `@xai-official/grok` remains the path when the shell hosts are blocked. Binary lands under `~/.grok/bin`. The shell installer warns that a Cursor CLI switch file can leave the `grok` and `agent` commands running the Cursor build; it says to run `cursor-agent update --channel cursor` to point those names back at this Grok binary, or delete Cursor’s `grok-switch.json` if the Cursor CLI is gone. `grok update` (`--check`, `--version`, `--alpha`, `--stable`) updates this CLI.
 - **Auth:** `grok login` (browser OIDC, refreshable). `grok login --device-auth` for SSH. Headless: `XAI_API_KEY` (not refreshable), or `model.api_key` in `~/.grok/config.toml`. Enterprise can use `auth_provider_command`. Inference for signed-in sessions uses `cli-chat-proxy.grok.com` and `auth.x.ai` (HTTPS). `api.x.ai` is the direct API-key path. `code.grok.com` is remote session sync; blocking it keeps sessions local.
 - **Permissions:** default mode is **ask**. **Auto** (`/auto` when the feature is on) lets a classifier approve safe tools. **Always-approve** (`grok --always-approve`, `/always-approve`) approves tool calls. `deny` rules and PreToolUse hooks still apply in auto and always-approve. `deny` wins over `allow`. `[ui] permission_mode` is **user or managed config only** — a project `.grok/config.toml` cannot set it. A remembered “always allow” still prompts for patterns such as `rm` and `git push` unless an explicit config or CLI allow names them. Plan mode still limits edits and still shows plan review under auto or always-approve.
 - **Sandbox:** off by default. Profiles: `workspace` (write CWD, `~/.grok/`, temp; network on), `read-only`, `strict` (read limited to CWD and system paths; child network blocked). Linux uses Landlock, macOS Seatbelt. **Child-network limits are Linux-only** — a no-op on macOS for `read-only` and `strict`. Model API and web tools are not blocked by the child-network setting. `~/.grok/` stays writable so sessions can persist. Built-ins do not permanently hide `~/.ssh`; add a custom `deny` list. Set with `--sandbox`, `[sandbox] profile`, or `GROK_SANDBOX`.
@@ -25,7 +25,7 @@ when_to_use: Running xAI's local grok CLI in ask, auto, or always-approve mode, 
 
 ## Sources
 
-- [Grok Build overview](https://docs.x.ai/build/overview) — accessed 2026-11-14
+- [Grok Build overview](https://docs.x.ai/build/overview) — accessed 2026-12-11
 - [Permissions](https://docs.x.ai/build/features/permissions) — accessed 2026-11-14
 - [Sandbox](https://docs.x.ai/build/features/sandbox) — accessed 2026-11-14
 - [Skills, plugins, and marketplaces](https://docs.x.ai/build/features/skills-plugins-marketplaces) — accessed 2026-11-14

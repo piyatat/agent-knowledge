@@ -5,7 +5,7 @@ kind: service
 tags: [pinecone, vectors, search, memory]
 status: active
 updated: 2026-11-19
-when_to_use: Storing text or vectors for an agent and searching them by meaning or by exact terms
+when_to_use: Searching text Pinecone embeds for you, or vectors you bring, on a free Starter index that stops reads after the monthly egress cap
 ---
 
 ## Summary

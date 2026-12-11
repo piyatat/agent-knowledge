@@ -8,7 +8,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 
 ## Cursor
 
-- [cursor-agent-sdk](../practices/cursor-agent-sdk.md) (tool) · Defining a Cursor agent as a bot/ TypeScript project with evals, or choosing it instead of Automations or @cursor/sdk · updated 2026-11-09
+- [cursor-agent-sdk](../practices/cursor-agent-sdk.md) (tool) · Defining a Cursor agent as a bot/ TypeScript project with evals, or choosing it instead of Automations or @cursor/sdk · get: https://cursor.com/docs/agent-sdk · docs: https://cursor.com/docs/agent-sdk/guides/convert-automation · updated 2026-12-11
 - [cursor-sdk](../practices/cursor-sdk.md) (tool) · Scripting the same Cursor agent from Python (local cwd or Cloud VM) instead of the CLI or editor · get: https://docs.grok.com/build/agents-window/sdk/python · docs: https://docs.grok.com/build/agents-window/sdk/python · updated 2026-12-07
 - [cursor-sdk-typescript](../practices/cursor-sdk-typescript.md) (tool) · Scripting the Grok Build agent from Node or Bun with the published cursor sdk package, on the machine or in a hosted VM · get: https://docs.grok.com/build/agents-window/sdk/typescript · docs: https://docs.grok.com/build/agents-window/sdk/typescript · updated 2026-12-10
 

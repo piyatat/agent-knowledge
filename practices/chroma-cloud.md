@@ -5,7 +5,7 @@ kind: service
 tags: [chroma, vectors, search, retrieval]
 status: active
 updated: 2026-11-20
-when_to_use: Storing and searching embeddings on hosted Chroma instead of a local Chroma database
+when_to_use: Searching a serverless Chroma collection billed per GiB written and per query, with five dollars of starting credit and no free tier
 ---
 
 ## Summary

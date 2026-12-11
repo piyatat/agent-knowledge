@@ -3,7 +3,7 @@ id: cursor-agent-sdk
 title: Cursor Agent SDK — agents as a versioned bot/ project
 tags: [cursor, sdk, orchestration, evals]
 status: active
-updated: 2026-11-09
+updated: 2026-12-11
 when_to_use: Defining a Cursor agent as a bot/ TypeScript project with evals, or choosing it instead of Automations or @cursor/sdk
 ---
 
@@ -24,7 +24,7 @@ when_to_use: Defining a Cursor agent as a bot/ TypeScript project with evals, or
 
 ## Sources
 
-- [Agent SDK](https://cursor.com/docs/agent-sdk) — accessed 2026-11-09
+- [Agent SDK](https://cursor.com/docs/agent-sdk) — accessed 2026-12-11
 - [Convert a Cursor Automation](https://cursor.com/docs/agent-sdk/guides/convert-automation) — accessed 2026-11-09
 - [Cloud agents](https://cursor.com/docs/agent-sdk/guides/cloud-agents) — accessed 2026-11-09
 - [Peer agents](https://cursor.com/docs/agent-sdk/guides/agent-to-agent) — accessed 2026-11-09

@@ -4960,3 +4960,31 @@ Sources consulted for initial seed (2026-08-06). Notes in this repo are summarie
 | Getting started with the GitHub Copilot app | https://docs.github.com/en/copilot/get-started/quickstart-copilot-app |
 | Replit sign-up | https://replit.com/login |
 | LangSmith | https://smith.langchain.com/ |
+
+## Daily ingest 2026-12-11 (Origin apps, Hermes, Copilot review, CI)
+
+| Topic | URL |
+| --- | --- |
+| Origin apps | https://cursor.com/docs/origin/apps |
+| Origin release notes | https://cursor.com/docs/release-notes/origin |
+| Publish to the App Marketplace | https://cursor.com/docs/origin/apps/publish |
+| Install the Origin CLI | https://cursor.com/docs/origin/cli |
+| Install Hermes Agent | https://hermes-agent.nousresearch.com/docs/getting-started/installation |
+| Hermes Agent quickstart | https://hermes-agent.nousresearch.com/docs/getting-started/quickstart |
+| Hermes Agent releases | https://github.com/NousResearch/hermes-agent/releases |
+| Configuring code review by GitHub Copilot | https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/configure-code-review |
+| GitHub Copilot code review | https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review |
+| Integrating GitHub with Slack | https://docs.github.com/en/integrations/how-tos/slack/integrate-github-with-slack |
+| Agent SDK | https://cursor.com/docs/agent-sdk |
+| Configuring global security settings | https://docs.github.com/en/code-security/how-tos/secure-at-scale/configure-organization-security/establish-complete-coverage/configure-global-settings |
+| Grok Build overview | https://docs.x.ai/build/overview |
+| Quickstart for GitHub Actions | https://docs.github.com/en/actions/get-started/quickstart |
+| Securely using pull_request_target | https://docs.github.com/en/actions/reference/security/securely-using-pull_request_target |
+| GitLab sign-up | https://gitlab.com/users/sign_up |
+| GitLab CI/CD variables | https://docs.gitlab.com/ci/variables/ |
+| GitLab compute minutes | https://docs.gitlab.com/ci/pipelines/compute_minutes/ |
+| GitLab compute minutes administration | https://docs.gitlab.com/administration/cicd/compute_minutes/ |
+| CircleCI sign-up | https://circleci.com/signup/ |
+| Sign up and try CircleCI | https://circleci.com/docs/guides/getting-started/first-steps/ |
+| CircleCI pricing | https://circleci.com/pricing/ |
+| CircleCI contexts | https://circleci.com/docs/guides/security/contexts/ |

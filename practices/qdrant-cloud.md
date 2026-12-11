@@ -5,7 +5,7 @@ kind: service
 tags: [qdrant, vectors, memory, search]
 status: active
 updated: 2026-11-19
-when_to_use: Storing and querying vectors for an agent on Qdrant Cloud, or moving an open-source Qdrant server there
+when_to_use: Running Qdrant in the cloud on a cluster you size, or on a free shared node that is deleted after four idle weeks
 ---
 
 ## Summary

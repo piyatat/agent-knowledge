@@ -1,27 +1,26 @@
 ---
 id: hermes-agent
-title: Hermes Agent — gateway-owned sessions, MCP, skills
+title: Hermes Agent — desktop, CLI, and a no-account free model
 tags: [hermes, cli, mcp, skills]
+kind: tool
 status: active
-updated: 2026-11-06
-when_to_use: Installing Nous Hermes Agent, attaching MCP/skills, or contrasting its single-gateway sessions with Cursor/Claude/Codex
+updated: 2026-12-11
+when_to_use: Running Nous Hermes Agent on your own machine, including a no-account free model from an interactive terminal, instead of Cursor, Claude, or Codex
 ---
 
 ## Summary
 
-**Hermes Agent** (Nous Research; `hermes`) is a multi-surface coding agent: classic CLI, TUI (`hermes --tui`), Desktop, optional **Webapp**, ACP editors, messaging bots, and cron. **v0.23.0** (2026-11-05, “Hearth”) makes **one gateway per machine own every session** — CLI/TUI/Desktop/ACP/bots/cron attach as clients instead of each running its own agent against the same chat. Not Cursor Cloud Agents, not goose ([`goose-aaif-agent`](../practices/goose-aaif-agent.md)), not Crush ([`crush-agent`](../practices/crush-agent.md)).
+**Hermes Agent** (Nous Research) is a local coding agent with a desktop app, a CLI, a TUI, a Webapp, messaging, and cron. **v1.0.2** (2026-12-10) ships desktop builds for macOS, Windows, and Linux at the same version as the CLI. **v1.0.0** (2026-12-08) replaced the old multi-screen setup with one question, including a free model that needs no account. It is not goose ([`goose-aaif-agent`](../practices/goose-aaif-agent.md)) and not Crush ([`crush-agent`](../practices/crush-agent.md)).
 
 ## Notes
 
-- First run: `hermes setup --portal` then `hermes` / `hermes chat`. One-shot: `hermes chat -q "…"` or `--query-file` (stdin with `-`). Isolated git worktree: `hermes -w` (interactive) or `hermes -w -z "…"`. Resume: `-r` / `--resume` by id or title; `-c` continues the latest. Skills: Agent Skills `SKILL.md` (`hermes skills`, `hermes chat -s name`). Context files auto-load: `.hermes.md`, `AGENTS.md`, `CLAUDE.md`, `SOUL.md`, `.cursorrules`. Default model when unset: **GLM-5.3**.
-- MCP in `~/.hermes/config.yaml` `mcp_servers` (stdio `command`/`args` or remote HTTP). `hermes mcp` installs from a Nous-reviewed catalog (disabled until you pick one); `hermes mcp add` for custom servers. **v0.23.0:** paid MCP tools can declare a per-call cost and a **per-chat spend limit** — the approval prompt shows price + running total and still asks over-limit even in YOLO. `hermes mcp serve` moved to the **`mcp-serve` plugin** (`hermes mcp-serve`); clients must change the command. Treat MCP output as untrusted ([`mcp-server-trust-failures`](../failure-modes/mcp-server-trust-failures.md)).
-- Gateway: every local surface shares one queue and history per profile. **Webapp** serves the Desktop workspace from that gateway (`webapp.enabled` / Settings → Web Access) — **off by default**; Docker/Nix ship it. Desktop keeps every registered gateway connected (this machine, SSH, URL). Rewind: Esc Esc or `/rewind` in TUI/classic CLI (edit/resend or fork; original session unchanged).
-- Breaking on upgrade: old built-in `browser_*` tools are gone — use `browser_exec` (Camofox homes get the plugin auto-installed). Desktop needs **macOS 13+** / 64-bit Windows (Electron 44). Word/PowerPoint/Excel skills merged into `microsoft-office`. Plugin catalog grew to 1,050+ entries with a **Verified** vendor tier. ACP: VS Code / Zed / JetBrains ([`agent-client-protocol-acp`](../glossary/agent-client-protocol-acp.md)).
+- **Where to get it.** The installation page publishes desktop packages and a CLI-only path. The macOS desktop bundle needs macOS 13 or later on Apple Silicon; Intel Macs use the CLI path on that page. The Windows desktop bundle needs Windows 11 22H2 or later; Windows 10 uses the source installer path or WSL2. Linux AppImages are built, but that page says no download page lists them yet, so Linux uses the CLI path there. Current first-party installs run on Python 3.14. Nix is best-effort only. A new install follows the stable channel.
+- **Setup.** A fresh `hermes setup` asks how you want to power Hermes. **Free, start now** uses the `nous/welcome` model with no account and no API key, once per OS user, and only when you answer in a terminal. It is not offered in a container, in CI, or in a scripted run. Nous Portal is a subscription with 300+ models and the Tool Gateway. You can also bring another provider, including a ChatGPT or Codex subscription, Claude, or OpenRouter. The one-question path does not install a background service you did not ask for. Separately, new installs can start Hermes at login; opt out in setup or under Settings, System, Startup.
+- **v1.0.** The plugin catalog is over 2,900 entries. Desktop and the Webapp open on the redesigned layout; the classic layout is a switch under Appearance. A remote or Hermes Cloud agent can run commands on the computer where Desktop is open only after you turn that on; it is off by default. Group chats run on a gateway, so they continue without Desktop open. MCP servers are steered from one screen (`hermes mcp` or `/mcp`). v1.0.2 adds the desktop packages v1.0.1 did not ship; those apps update themselves.
+- **Alternatives.** Cursor, Claude Code, or Codex when the subscription and editor you already use should own the session. The quickstart can import a setup it finds from those tools.
 
 ## Sources
 
-- [Hermes Agent v0.23.0](https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.0) — accessed 2026-11-06
-- [Features overview](https://hermes-agent.nousresearch.com/docs/user-guide/features/overview) — accessed 2026-11-06
-- [MCP](https://hermes-agent.nousresearch.com/docs/user-guide/features/mcp) — accessed 2026-11-06
-- [CLI interface](https://hermes-agent.nousresearch.com/docs/user-guide/cli) — accessed 2026-11-06
-- [Install Hermes Agent](https://hermes-agent.nousresearch.com/docs/getting-started/installation) — accessed 2026-12-08
+- [Install Hermes Agent](https://hermes-agent.nousresearch.com/docs/getting-started/installation) — accessed 2026-12-11
+- [Quickstart](https://hermes-agent.nousresearch.com/docs/getting-started/quickstart) — accessed 2026-12-11
+- [Hermes Agent releases](https://github.com/NousResearch/hermes-agent/releases) — accessed 2026-12-11

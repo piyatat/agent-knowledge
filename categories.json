@@ -165,6 +165,11 @@
       "slug": "saas-integrations",
       "title": "SaaS apps and their agent connectors",
       "description": "Business apps (CRM, support, issues, docs, design, CMS) mainly reached through their MCP or API."
+    },
+    {
+      "slug": "ci-cd",
+      "title": "CI and delivery pipelines",
+      "description": "Hosted continuous integration and delivery. Pipeline runners agents configure, and the quotas and secret rules that stop a job."
     }
   ]
 }
