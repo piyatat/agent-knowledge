@@ -2,7 +2,7 @@
   "name": "agent-knowledge",
   "version": "0.1.0",
   "description": "Directory for AI agents to look up knowledge, tools and services before acting or while planning — curated notes with sources",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "entries": [
     {
       "id": "mcp-progressive-disclosure",
@@ -1164,7 +1164,7 @@
         "mcp"
       ],
       "status": "active",
-      "updated": "2026-11-14",
+      "updated": "2026-12-12",
       "when_to_use": "Delegating work to peer agents via Agent2Agent instead of stuffing everything into one tool loop",
       "related": [
         "a2a-vs-mcp",
@@ -5319,9 +5319,10 @@
         "memory"
       ],
       "status": "active",
-      "updated": "2026-12-06",
+      "updated": "2026-12-12",
       "when_to_use": "Grounding Copilot Chat in a named Space of files and instructions, including IDE agent mode that cannot search the whole repo or read uploads",
       "links": {
+        "get": "https://docs.github.com/en/copilot/how-tos/manage-your-account/get-started-with-a-copilot-plan",
         "docs": "https://docs.github.com/en/copilot/concepts/prompting-and-context/spaces",
         "home": "https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/copilot-spaces/create-copilot-spaces"
       },
@@ -6360,8 +6361,12 @@
         "cron"
       ],
       "status": "active",
-      "updated": "2026-12-10",
+      "updated": "2026-12-12",
       "when_to_use": "Creating a personal or shared Copilot automation, or contrasting it with VS Code local automations / Agentic Workflows",
+      "links": {
+        "get": "https://docs.github.com/en/copilot/how-tos/manage-your-account/get-started-with-a-copilot-plan",
+        "docs": "https://docs.github.com/en/copilot/how-tos/use-copilot-agents/cloud-agent/create-automations"
+      },
       "related": [
         "github-copilot-coding-agent",
         "cursor-automations",
@@ -6736,8 +6741,12 @@
         "ux"
       ],
       "status": "active",
-      "updated": "2026-12-06",
+      "updated": "2026-12-12",
       "when_to_use": "Starting a shared Cloud Agent from Microsoft Teams with @Build, on a team service account, while the app is still named Cursor",
+      "links": {
+        "get": "https://docs.grok.com/build/agents-window/integrations/microsoft-teams",
+        "docs": "https://docs.grok.com/build/agents-window/integrations/microsoft-teams"
+      },
       "related": [
         "cursor-slack-cloud-agents",
         "cursor-linear-cloud-agents",
@@ -6914,8 +6923,12 @@
         "ux"
       ],
       "status": "active",
-      "updated": "2026-12-07",
+      "updated": "2026-12-12",
       "when_to_use": "Delegating a Notion spec or task to a Grok Build agent that uses a personal API key, on a Notion Business or Enterprise plan",
+      "links": {
+        "get": "https://docs.grok.com/build/agents-window/integrations/notion",
+        "docs": "https://docs.grok.com/build/agents-window/integrations/notion"
+      },
       "related": [
         "cursor-sdk",
         "cursor-cloud-always-on",
@@ -7243,8 +7256,12 @@
         "ops"
       ],
       "status": "active",
-      "updated": "2026-11-27",
+      "updated": "2026-12-12",
       "when_to_use": "Starting a Cursor Automation from PagerDuty incident events (not a mention-based Cloud Agent)",
+      "links": {
+        "get": "https://docs.grok.com/build/agents-window/cloud-agent/automations",
+        "docs": "https://docs.grok.com/build/agents-window/cloud-agent/automations"
+      },
       "related": [
         "cursor-automations",
         "cursor-sentry",
@@ -7474,8 +7491,8 @@
         "interoperability"
       ],
       "status": "active",
-      "updated": "2026-11-11",
-      "when_to_use": "Choosing a VS Code Session Target, migrating off the deprecated Local harness before February 2027, or starting a cloud sandbox session",
+      "updated": "2026-12-12",
+      "when_to_use": "Choosing a VS Code harness, where Cloud is a Copilot execution target, or leaving the deprecated Local harness before February 2027",
       "related": [
         "github-copilot-ide-agent",
         "agent-host-protocol-ahp",
@@ -8899,8 +8916,8 @@
         "security"
       ],
       "status": "active",
-      "updated": "2026-10-01",
-      "when_to_use": "Enabling /computer in Copilot CLI or the Copilot app, or contrasting it with Claude/Cursor computer use",
+      "updated": "2026-12-12",
+      "when_to_use": "Enabling computer use in Copilot CLI or the desktop app, including Linux in app 1.7.0, or contrasting it with Claude or Cursor",
       "related": [
         "github-copilot-cli",
         "computer-use-containment",
@@ -10977,8 +10994,8 @@
         "cli"
       ],
       "status": "active",
-      "updated": "2026-11-13",
-      "when_to_use": "Directing Copilot from the desktop app instead of VS Code, CLI, or github.com, or contrasting it with those surfaces",
+      "updated": "2026-12-12",
+      "when_to_use": "Directing Copilot from the desktop app, including browser use and Linux computer use in app 1.7.0, instead of VS Code, the CLI, or github.com",
       "links": {
         "get": "https://github.com/features/ai/github-app",
         "docs": "https://docs.github.com/en/copilot/get-started/quickstart-copilot-app",
@@ -19247,7 +19264,7 @@
       "category": "messaging",
       "status": "active",
       "updated": "2026-11-25",
-      "when_to_use": "Sending transactional application email through Postmark after a domain is verified",
+      "when_to_use": "Sending reviewed transactional mail on Postmark, whose free Developer plan stays at 100 emails a month and keeps broadcast mail on a separate stream",
       "links": {
         "get": "https://account.postmarkapp.com/sign_up",
         "docs": "https://postmarkapp.com/developer",
@@ -20398,7 +20415,7 @@
       "category": "messaging",
       "status": "active",
       "updated": "2026-11-27",
-      "when_to_use": "Sending lifecycle email, push, or SMS from one audience, or letting an agent draft a Customer.io campaign",
+      "when_to_use": "Sending email, push, SMS, or WhatsApp from one Customer.io audience on a 14-day trial with no lasting free plan, where an MCP scope can publish live sends",
       "links": {
         "get": "https://fly.customer.io/signup",
         "docs": "https://docs.customer.io/ai/mcp/get-started/",
@@ -20511,7 +20528,8 @@
         "aws-lambda",
         "google-cloud-run",
         "cloudflare-workers",
-        "azure-functions"
+        "azure-functions",
+        "google-cloud-build"
       ]
     },
     {
@@ -20741,7 +20759,7 @@
       "category": "messaging",
       "status": "active",
       "updated": "2026-11-27",
-      "when_to_use": "Sending transactional email from a Twilio account after a sender is verified",
+      "when_to_use": "Sending from a Twilio SendGrid account whose one 60-day trial caps Email API and Marketing Campaigns at 100 messages a day, then stops both until paid",
       "links": {
         "get": "https://signup.sendgrid.com/",
         "docs": "https://www.twilio.com/docs/sendgrid/ui/account-and-settings/upgrading-your-plan",
@@ -24890,7 +24908,7 @@
         "get": "https://docs.github.com/en/actions/get-started/quickstart",
         "docs": "https://docs.github.com/en/actions/reference/security/securely-using-pull_request_target"
       },
-      "related": ["github-actions-fork-secrets", "gitlab-ci", "circleci", "buildkite", "dependabot", "github-codespaces"]
+      "related": ["github-actions-fork-secrets", "gitlab-ci", "circleci", "buildkite", "azure-pipelines", "jenkins", "dependabot", "github-codespaces"]
     },
     {
       "id": "github-actions-fork-secrets",
@@ -25002,7 +25020,7 @@
         "docs": "https://buildkite.com/docs/platform/security/checklist",
         "home": "https://buildkite.com/pricing"
       },
-      "related": ["buildkite-fork-builds-and-secrets", "github-actions", "gitlab-ci", "circleci"]
+      "related": ["buildkite-fork-builds-and-secrets", "github-actions", "gitlab-ci", "circleci", "jenkins"]
     },
     {
       "id": "buildkite-fork-builds-and-secrets",
@@ -25042,6 +25060,118 @@
       "updated": "2026-12-11",
       "when_to_use": "Redis Cloud dropped keys or refused a write because the database hit its memory limit under the default eviction policy",
       "related": ["redis-cloud", "upstash-redis", "upstash-redis-token-and-plan"]
+    },
+    {
+      "id": "azure-pipelines",
+      "path": "practices/azure-pipelines.md",
+      "title": "Azure Pipelines — Microsoft-hosted and self-hosted jobs",
+      "tags": ["azure","ci","devops","secrets"],
+      "kind": "service",
+      "category": "ci-cd",
+      "status": "active",
+      "updated": "2026-12-12",
+      "when_to_use": "Running Azure Pipelines in Azure DevOps, where a new organization needs an Azure subscription and the free Microsoft-hosted job stops at 60 minutes and 1,800 minutes a month",
+      "links": {
+        "get": "https://learn.microsoft.com/en-us/azure/devops/user-guide/sign-up-invite-teammates?view=azure-devops",
+        "docs": "https://learn.microsoft.com/en-us/azure/devops/pipelines/repos/github?view=azure-devops",
+        "home": "https://learn.microsoft.com/en-us/azure/devops/pipelines/licensing/concurrent-jobs?view=azure-devops"
+      },
+      "related": ["azure-pipelines-fork-secrets","github-actions","gitlab-ci","circleci","buildkite","jenkins"]
+    },
+    {
+      "id": "azure-pipelines-fork-secrets",
+      "path": "failure-modes/azure-pipelines-fork-secrets.md",
+      "title": "An Azure Pipelines fork build saw secrets, or the free hosted job never started",
+      "tags": ["azure","ci","forks","secrets"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-12",
+      "when_to_use": "An Azure Pipelines job from a GitHub fork received secrets, or a new organization has no Microsoft-hosted job because billing is not linked",
+      "related": ["azure-pipelines","github-actions-fork-secrets","jenkins-untrusted-jenkinsfile"]
+    },
+    {
+      "id": "google-cloud-build",
+      "path": "practices/google-cloud-build.md",
+      "title": "Cloud Build — hosted builds with a 60-minute default",
+      "tags": ["gcp","ci","containers","service-account"],
+      "kind": "service",
+      "category": "ci-cd",
+      "product": "Google Cloud",
+      "status": "active",
+      "updated": "2026-12-12",
+      "when_to_use": "Building on Google Cloud Build, where 2,500 minutes a month are free, a build stops at 60 minutes, and a GitHub pull request runs unless comment control is on",
+      "links": {
+        "get": "https://console.cloud.google.com/freetrial?redirectPath=/cloud-build",
+        "docs": "https://docs.cloud.google.com/build/docs/cloud-build-service-account",
+        "home": "https://cloud.google.com/build"
+      },
+      "related": ["google-cloud-build-default-account","google-cloud-run","github-actions","azure-pipelines"]
+    },
+    {
+      "id": "google-cloud-build-default-account",
+      "path": "failure-modes/google-cloud-build-default-account.md",
+      "title": "Cloud Build ran as a broad default account, or a pull request started it",
+      "tags": ["gcp","ci","service-account","pull-request"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-12",
+      "when_to_use": "A Cloud Build job used the default service account, built a GitHub pull request without comment control, or stopped at the 60-minute timeout",
+      "related": ["google-cloud-build","azure-pipelines-fork-secrets","github-actions-fork-secrets"]
+    },
+    {
+      "id": "jenkins",
+      "path": "practices/jenkins.md",
+      "title": "Jenkins — self-hosted controller, LTS and weekly",
+      "tags": ["jenkins","ci","jenkinsfile","credentials"],
+      "kind": "tool",
+      "category": "ci-cd",
+      "status": "active",
+      "updated": "2026-12-12",
+      "when_to_use": "Running a self-hosted Jenkins controller, where an untrusted fork still runs the trusted Jenkinsfile and can capture a credential that file binds around repository tests",
+      "links": {
+        "get": "https://www.jenkins.io/download/",
+        "docs": "https://www.jenkins.io/doc/book/security/securing-org-folders-and-multibranch-pipelines/",
+        "home": "https://www.jenkins.io/doc/pipeline/steps/params/multibranch/"
+      },
+      "related": ["jenkins-untrusted-jenkinsfile","github-actions","azure-pipelines","buildkite","google-cloud-build"]
+    },
+    {
+      "id": "jenkins-untrusted-jenkinsfile",
+      "path": "failure-modes/jenkins-untrusted-jenkinsfile.md",
+      "title": "A Jenkins fork build ran the wrong Jenkinsfile or read a bound credential",
+      "tags": ["jenkins","ci","jenkinsfile","credentials"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-12",
+      "when_to_use": "A Jenkins fork build used the pull request Jenkinsfile, or an untrusted fork read a credential the trusted Jenkinsfile bound around tests",
+      "related": ["jenkins","azure-pipelines-fork-secrets","buildkite-fork-builds-and-secrets"]
+    },
+    {
+      "id": "argo-cd",
+      "path": "practices/argo-cd.md",
+      "title": "Argo CD — GitOps sync for Kubernetes",
+      "tags": ["argo","gitops","kubernetes","secrets"],
+      "kind": "tool",
+      "category": "ci-cd",
+      "status": "active",
+      "updated": "2026-12-12",
+      "when_to_use": "Syncing Kubernetes manifests from Git with Argo CD, where automated sync will not delete removed resources unless prune is on and the first admin password is left in a Secret",
+      "links": {
+        "get": "https://argo-cd.readthedocs.io/en/stable/getting_started/",
+        "docs": "https://argo-cd.readthedocs.io/en/stable/user-guide/auto_sync/"
+      },
+      "related": ["argo-cd-admin-secret-and-prune","google-cloud-build","github-actions"]
+    },
+    {
+      "id": "argo-cd-admin-secret-and-prune",
+      "path": "failure-modes/argo-cd-admin-secret-and-prune.md",
+      "title": "Argo CD left the admin password in a Secret, or prune deleted live objects",
+      "tags": ["argo","gitops","secrets","kubernetes"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-12",
+      "when_to_use": "Argo CD still has the initial admin password in a Secret, a cluster add created an admin ServiceAccount, or automated prune deleted live resources",
+      "related": ["argo-cd","google-cloud-build"]
     }
   ]
 }

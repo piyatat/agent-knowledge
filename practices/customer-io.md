@@ -5,7 +5,7 @@ kind: service
 tags: [customer-io, messaging, email, mcp]
 status: active
 updated: 2026-11-27
-when_to_use: Sending lifecycle email, push, or SMS from one audience, or letting an agent draft a Customer.io campaign
+when_to_use: Sending email, push, SMS, or WhatsApp from one Customer.io audience on a 14-day trial with no lasting free plan, where an MCP scope can publish live sends
 ---
 
 ## Summary

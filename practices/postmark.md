@@ -5,7 +5,7 @@ kind: service
 tags: [postmark, email, messaging, deliverability]
 status: active
 updated: 2026-11-25
-when_to_use: Sending transactional application email through Postmark after a domain is verified
+when_to_use: Sending reviewed transactional mail on Postmark, whose free Developer plan stays at 100 emails a month and keeps broadcast mail on a separate stream
 ---
 
 ## Summary

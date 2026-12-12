@@ -3,13 +3,13 @@ id: cursor-notion
 title: Grok Build in Notion — agents from specs and task boards
 tags: [cursor, automations, orchestration, ux]
 status: active
-updated: 2026-12-07
+updated: 2026-12-12
 when_to_use: Delegating a Notion spec or task to a Grok Build agent that uses a personal API key, on a Notion Business or Enterprise plan
 ---
 
 ## Summary
 
-Grok Build in Notion (beta) runs a Cloud Agent from Notion Agents. It is available to every Grok Build user on Notion Business or Enterprise. Setup, mentions, and task assignment stay in Notion. Code and pull requests run in a sandboxed Cloud Agent VM. Usage bills the existing Grok Build account. There is no extra Notion charge. The agent is created in Notion as Grok Build and is tied to one person's API key. This is separate from Grok Bot's Notion plugin ([`cursor-grok-bot`](../practices/cursor-grok-bot.md)) and from Jira or Linear mentions ([`cursor-jira`](../practices/cursor-jira.md), [`cursor-linear-cloud-agents`](../practices/cursor-linear-cloud-agents.md)).
+Grok Build in Notion (beta) runs a Cloud Agent from Notion Agents. It is available to every Grok Build user on Notion Business or Enterprise. The integration page (`links.get`), still dated 2026-11-23 when opened 2026-12-12, is where setup starts: Notion Agents, New Agent, Grok Build. Setup, mentions, and task assignment stay in Notion. Code and pull requests run in a sandboxed Cloud Agent VM. Usage bills the existing Grok Build account. There is no extra Notion charge. The agent is created in Notion as Grok Build and is tied to one person's API key. This is separate from Grok Bot's Notion plugin ([`cursor-grok-bot`](../practices/cursor-grok-bot.md)) and from Jira or Linear mentions ([`cursor-jira`](../practices/cursor-jira.md), [`cursor-linear-cloud-agents`](../practices/cursor-linear-cloud-agents.md)).
 
 ## Notes
 
@@ -21,4 +21,4 @@ Grok Build in Notion (beta) runs a Cloud Agent from Notion Agents. It is availab
 
 ## Sources
 
-- [Notion (Grok Build docs)](https://docs.grok.com/build/agents-window/integrations/notion) — accessed 2026-12-07
+- [Notion (Grok Build docs)](https://docs.grok.com/build/agents-window/integrations/notion) — accessed 2026-12-12

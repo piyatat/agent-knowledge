@@ -3,13 +3,13 @@ id: cursor-microsoft-teams
 title: Cursor Microsoft Teams — @Build Cloud Agents
 tags: [cursor, automations, orchestration, ux]
 status: active
-updated: 2026-12-06
+updated: 2026-12-12
 when_to_use: Starting a shared Cloud Agent from Microsoft Teams with @Build, on a team service account, while the app is still named Cursor
 ---
 
 ## Summary
 
-Microsoft Teams mentions of **`@Build`** start or steer a **Cloud Agent**. The docs call the product Grok Build. The Teams app is still named Cursor, and account linking still signs in at cursor.com. This is not a saved Automation trigger ([`cursor-automations`](../practices/cursor-automations.md)) and not Slack `@cursor` ([`cursor-slack-cloud-agents`](../practices/cursor-slack-cloud-agents.md)). A connected repo provider is still required: GitHub, GitLab, Azure DevOps, or Bitbucket. Channel agents run as a team-owned service account by default, so teammates can follow up in the same thread. Docs last updated this page on 2026-11-27.
+Microsoft Teams mentions of **`@Build`** start or steer a **Cloud Agent**. The docs call the product Grok Build. The Teams app is still named Cursor, and account linking still signs in at cursor.com. This is not a saved Automation trigger ([`cursor-automations`](../practices/cursor-automations.md)) and not Slack `@cursor` ([`cursor-slack-cloud-agents`](../practices/cursor-slack-cloud-agents.md)). A connected repo provider is still required: GitHub, GitLab, Azure DevOps, or Bitbucket. Channel agents run as a team-owned service account by default, so teammates can follow up in the same thread. The integration page was last updated 2026-12-09. Install starts from that page (`links.get`): Grok Build integrations, or the Microsoft Marketplace listing the page names, then the Cursor app in Teams.
 
 ## Notes
 
@@ -20,4 +20,4 @@ Microsoft Teams mentions of **`@Build`** start or steer a **Cloud Agent**. The d
 
 ## Sources
 
-- [Microsoft Teams (Grok Build docs)](https://docs.grok.com/build/agents-window/integrations/microsoft-teams) — accessed 2026-12-06
+- [Microsoft Teams (Grok Build docs)](https://docs.grok.com/build/agents-window/integrations/microsoft-teams) — accessed 2026-12-12

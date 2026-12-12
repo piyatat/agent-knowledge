@@ -4,13 +4,13 @@ title: Using A2A for agent-to-agent delegation
 tags: [a2a, orchestration, mcp]
 kind: protocol
 status: active
-updated: 2026-11-14
+updated: 2026-12-12
 when_to_use: Delegating work to peer agents via Agent2Agent instead of stuffing everything into one tool loop
 ---
 
 ## Summary
 
-Use **A2A (Agent2Agent) v1.0.0** when one opaque agent should collaborate with another: discover via **Agent Cards**, send a message, follow a **task** lifecycle. Keep **MCP** for tools/data *inside* each agent (`mcp-protocol`). Linux Foundation / AAIF Growth Stage. **v1.1** is still a release-candidate on the public roadmap (task timeline, event filtering) — do not treat it as shipping wire.
+Use **A2A (Agent2Agent) v1.0.0** when one opaque agent should collaborate with another: discover via **Agent Cards**, send a message, follow a **task** lifecycle. Keep **MCP** for tools/data *inside* each agent (`mcp-protocol`). Linux Foundation / AAIF Growth Stage. On 2026-12-12 the specification page still lists **1.0.0** as the latest released version. The roadmap, last updated 2026-09-15, still lists v1.1 protocol work, bidirectional streaming, and elicitation as near-term initiatives, not as a shipped release. Do not treat v1.1 as shipping wire.
 
 ## Notes
 
@@ -22,8 +22,8 @@ Use **A2A (Agent2Agent) v1.0.0** when one opaque agent should collaborate with a
 
 ## Sources
 
-- [A2A Protocol Specification](https://a2a-protocol.org/latest/specification/) — accessed 2026-11-14
-- [A2A protocol roadmap](https://a2a-protocol.org/latest/roadmap/) — accessed 2026-11-14
+- [A2A Protocol Specification](https://a2a-protocol.org/latest/specification/) — accessed 2026-12-12
+- [A2A protocol roadmap](https://a2a-protocol.org/latest/roadmap/) — accessed 2026-12-12
 - [A New Chapter for A2A: Joining the Agentic AI Foundation](https://a2a-protocol.org/latest/blog/2026/08/27/a-new-chapter-for-a2a-joining-the-agentic-ai-foundation/) — accessed 2026-11-14
 - [Meet the A2A CLI](https://a2a-protocol.org/latest/blog/2026/10/01/introducing-a2a-cli/) — accessed 2026-11-14
 - [A2A project](https://github.com/a2aproject/A2A) — accessed 2026-08-15

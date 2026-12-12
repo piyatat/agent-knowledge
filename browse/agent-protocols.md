@@ -16,7 +16,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 - [a2a-streaming-async](../practices/a2a-streaming-async.md) (protocol) · Choosing A2A message/stream vs webhook push for long tasks, or threat-modeling Agent Card pushNotifications · updated 2026-12-05
 - [a2a-task-lifecycle](../practices/a2a-task-lifecycle.md) (protocol) · Implementing A2A SendMessage results (Message vs Task) or continuing work after a terminal task · updated 2026-12-05
 - [a2a-vs-mcp](../glossary/a2a-vs-mcp.md) (protocol) · Choosing protocols for tools vs peer agents vs IDE↔agent embedding vs multi-client session hosts, including which ACP is meant · updated 2026-11-15
-- [agent-to-agent-a2a-protocol](../practices/agent-to-agent-a2a-protocol.md) (protocol) · Delegating work to peer agents via Agent2Agent instead of stuffing everything into one tool loop · updated 2026-11-14
+- [agent-to-agent-a2a-protocol](../practices/agent-to-agent-a2a-protocol.md) (protocol) · Delegating work to peer agents via Agent2Agent instead of stuffing everything into one tool loop · updated 2026-12-12
 
 ## ACP
 

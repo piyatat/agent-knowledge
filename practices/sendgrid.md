@@ -5,7 +5,7 @@ kind: service
 tags: [sendgrid, email, twilio, messaging]
 status: active
 updated: 2026-11-27
-when_to_use: Sending transactional email from a Twilio account after a sender is verified
+when_to_use: Sending from a Twilio SendGrid account whose one 60-day trial caps Email API and Marketing Campaigns at 100 messages a day, then stops both until paid
 ---
 
 ## Summary

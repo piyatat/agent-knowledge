@@ -3,8 +3,8 @@ id: github-copilot-app
 title: GitHub Copilot app — desktop agent director
 tags: [github, ux, orchestration, cli]
 status: active
-updated: 2026-11-13
-when_to_use: Directing Copilot from the desktop app instead of VS Code, CLI, or github.com, or contrasting it with those surfaces
+updated: 2026-12-12
+when_to_use: Directing Copilot from the desktop app, including browser use and Linux computer use in app 1.7.0, instead of VS Code, the CLI, or github.com
 ---
 
 ## Summary
@@ -21,10 +21,12 @@ The **GitHub Copilot app** is a desktop director for **parallel agent sessions**
 - Typical loop: start from a repo or issue → agent branch + edits + tests → review diff → Create PR → CI + review **inside the app**. Use **Chats** to scope before opening a full session; start a **new** session when the task changes. `/chronicle` (including `cost tips`) inspects prior session usage.
 - **2026-11-06 weekly (week of Nov 2):** set up **Agent Merge** from a pull request ([`github-copilot-agent-merge`](../practices/github-copilot-agent-merge.md)) — it now **stays enabled** while required checks or rules are pending. Check reviewer status, request extra reviews, and select comment text to quote or discuss. At the context limit, **compact** the conversation or inspect what is using space from the error. Drop files onto **New** in the sidebar to start a session; CSV/TSV open as tables (sticky headers, view source). Archive pinned sessions whose PRs merged or closed; pin/unpin several at once; un-nest chats without losing the thread. My Work supports **more than ten** saved custom views. Opt-in **personal instructions for assisted approval** apply to **local** sessions ([`github-copilot-assisted-permissions`](../practices/github-copilot-assisted-permissions.md)).
 - Treat MCP, skills, canvases, and automations as tools you chose to run. Public-code matching can still appear even when “Suggestions matching public code” is Block.
+- **App 1.7.0 (2026-12-10) and the concept page opened 2026-12-12.** Browser use is documented for the app, and computer use is documented for local sessions on macOS, Windows, and Linux ([`github-copilot-computer-use`](../practices/github-copilot-computer-use.md)). The 1.7.0 release makes Browser Use available on macOS and Windows against the signed-in Chrome or Edge, and Computer Use on Linux x64 and arm64. On Linux, Computer Use turns the desktop accessibility setting on and leaves it on, starts apps on XWayland under Wayland, and, when the app runs as root, starts Chromium browsers without their sandbox. The same concept page adds Office files in a canvas and an Azure DevOps integration in app settings. A session that hits a temporary rate limit shows a countdown and resumes when the limit resets.
 
 ## Sources
 
-- [GitHub Copilot app](https://docs.github.com/en/copilot/concepts/copilot-surfaces/github-copilot-app) — accessed 2026-11-02
+- [GitHub Copilot app](https://docs.github.com/en/copilot/concepts/copilot-surfaces/github-copilot-app) — accessed 2026-12-12
+- [GitHub Copilot app 1.7.0](https://github.com/github/app/releases/tag/v1.7.0) — accessed 2026-12-12
 - [Download the GitHub Copilot app](https://github.com/features/ai/github-app) — accessed 2026-12-11
 - [Getting started with the GitHub Copilot app](https://docs.github.com/en/copilot/get-started/quickstart-copilot-app) — accessed 2026-12-11
 - [Getting started with the GitHub Copilot app](https://docs.github.com/en/copilot/how-tos/github-copilot-app/getting-started) — accessed 2026-11-02

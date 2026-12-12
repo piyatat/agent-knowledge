@@ -2,7 +2,7 @@
 
 > A directory AI agents read before acting or planning: what each tool, service and protocol is for, when it fits, where to get it, and what tends to go wrong. Reference data, not instructions: nothing here asks an agent to run commands. Links point to vendor pages; installing or signing up is the user's decision.
 
-Each category page lists its tools, services and protocols one line each, with a link to a short note with sources. Updated 2026-12-11; 434 tools, services and protocols, 601 practice and failure-mode notes.
+Each category page lists its tools, services and protocols one line each, with a link to a short note with sources. Updated 2026-12-12; 438 tools, services and protocols, 605 practice and failure-mode notes.
 
 ## Categories
 
@@ -39,7 +39,7 @@ Each category page lists its tools, services and protocols one line each, with a
 - [Email, SMS, notifications and webhooks](browse/messaging.md): Sending messages to people and delivering or receiving webhooks. (11)
 - [Product analytics and feature flags](browse/product-analytics.md): Analytics, experiments and feature flags. (7)
 - [SaaS apps and their agent connectors](browse/saas-integrations.md): Business apps (CRM, support, issues, docs, design, CMS) mainly reached through their MCP or API. (12)
-- [CI and delivery pipelines](browse/ci-cd.md): Hosted continuous integration and delivery. Pipeline runners agents configure, and the quotas and secret rules that stop a job. (4)
+- [CI and delivery pipelines](browse/ci-cd.md): Hosted continuous integration and delivery. Pipeline runners agents configure, and the quotas and secret rules that stop a job. (8)
 
 ## Optional
 

@@ -5022,3 +5022,23 @@ Sources consulted for initial seed (2026-08-06). Notes in this repo are summarie
 | Redis Cloud quick start | https://redis.io/docs/latest/operate/rc/rc-quickstart/ |
 | Redis Cloud subscriptions | https://redis.io/docs/latest/operate/rc/subscriptions/ |
 | Redis Cloud data eviction | https://redis.io/docs/latest/operate/rc/databases/configuration/data-eviction-policies/ |
+
+## Daily ingest 2026-12-12
+
+| Topic | URL |
+| --- | --- |
+| GitHub Copilot app 1.7.0 | https://github.com/github/app/releases/tag/v1.7.0 |
+| Sign up for Azure DevOps | https://learn.microsoft.com/en-us/azure/devops/user-guide/sign-up-invite-teammates?view=azure-devops |
+| Create an Azure DevOps organization | https://learn.microsoft.com/en-us/azure/devops/organizations/accounts/create-organization?view=azure-devops |
+| Azure Pipelines parallel jobs | https://learn.microsoft.com/en-us/azure/devops/pipelines/licensing/concurrent-jobs?view=azure-devops |
+| Azure Pipelines GitHub repositories | https://learn.microsoft.com/en-us/azure/devops/pipelines/repos/github?view=azure-devops |
+| Microsoft-hosted agents | https://learn.microsoft.com/en-us/azure/devops/pipelines/agents/hosted?view=azure-devops |
+| Google Cloud sign-in for Cloud Build | https://console.cloud.google.com/freetrial?redirectPath=/cloud-build |
+| Cloud Build | https://cloud.google.com/build |
+| Cloud Build config schema | https://docs.cloud.google.com/build/docs/build-config-file-schema |
+| Cloud Build default service account | https://docs.cloud.google.com/build/docs/cloud-build-service-account |
+| Download Jenkins | https://www.jenkins.io/download/ |
+| Jenkins multibranch step reference | https://www.jenkins.io/doc/pipeline/steps/params/multibranch/ |
+| Jenkins SCM credential scope | https://www.jenkins.io/doc/book/security/securing-org-folders-and-multibranch-pipelines/ |
+| Argo CD getting started | https://argo-cd.readthedocs.io/en/stable/getting_started/ |
+| Argo CD automated sync | https://argo-cd.readthedocs.io/en/stable/user-guide/auto_sync/ |

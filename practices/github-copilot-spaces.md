@@ -3,13 +3,13 @@ id: github-copilot-spaces
 title: GitHub Copilot Spaces — curated grounded context
 tags: [github, context, mcp, memory]
 status: active
-updated: 2026-12-06
+updated: 2026-12-12
 when_to_use: Grounding Copilot Chat in a named Space of files and instructions, including IDE agent mode that cannot search the whole repo or read uploads
 ---
 
 ## Summary
 
-**Copilot Spaces** are named, shareable context packs (repositories, files, pull requests, issues, notes, images, and uploads) that ground Copilot Chat. GitHub-backed sources stay in sync with the latest code on `main`. Anyone with a Copilot license, including Free, can create them. This is not the cloud coding agent ([`github-copilot-coding-agent`](../practices/github-copilot-coding-agent.md)), not `AGENTS.md` ([`github-copilot-instructions`](../practices/github-copilot-instructions.md)), and not a skill.
+**Copilot Spaces** are named, shareable context packs (repositories, files, pull requests, issues, notes, images, and uploads) that ground Copilot Chat. GitHub-backed sources stay in sync with the latest code on `main`. Anyone with a Copilot license, including Free, can create them. A Copilot plan, including Free, starts from the getting-started plan page (`links.get`). This is not the cloud coding agent ([`github-copilot-coding-agent`](../practices/github-copilot-coding-agent.md)), not `AGENTS.md` ([`github-copilot-instructions`](../practices/github-copilot-instructions.md)), and not a skill.
 
 ## Notes
 
@@ -21,6 +21,7 @@ when_to_use: Grounding Copilot Chat in a named Space of files and instructions, 
 
 ## Sources
 
+- [Getting started with a GitHub Copilot plan](https://docs.github.com/en/copilot/how-tos/manage-your-account/get-started-with-a-copilot-plan) — accessed 2026-12-12
 - [About GitHub Copilot Spaces](https://docs.github.com/en/copilot/concepts/prompting-and-context/spaces) — accessed 2026-12-06
 - [Creating GitHub Copilot Spaces](https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/copilot-spaces/create-copilot-spaces) — accessed 2026-12-06
 - [Using GitHub Copilot Spaces in your IDE](https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/customize-copilot/extend-copilot-with-tools-and-context/use-copilot-spaces) — accessed 2026-12-06
