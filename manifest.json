@@ -8311,7 +8311,7 @@
       ],
       "status": "active",
       "updated": "2026-12-07",
-      "when_to_use": "Running the Qwen Code terminal agent, or authoring QWEN.md, skills, and MCP settings that also load AGENTS.md",
+      "when_to_use": "Running Alibaba's Qwen Code CLI, where QWEN.md and AGENTS.md both stay loaded and a subagent can run Claude Code or Codex",
       "related": [
         "gemini-cli-gemini-md",
         "gemini-cli-skills",
@@ -8474,7 +8474,7 @@
       ],
       "status": "active",
       "updated": "2026-12-06",
-      "when_to_use": "Running Moonshot Kimi Code CLI, or authoring .kimi-code AGENTS.md / skills / mcp.json",
+      "when_to_use": "Running Moonshot's Kimi Code CLI, where an agent file can replace the whole system prompt and IDE clients connect through ACP",
       "links": {
         "get": "https://www.kimi.com/code/docs/en/kimi-code-cli/guides/getting-started",
         "docs": "https://www.kimi.com/code/docs/en/kimi-code-cli/customization/skills.html",
@@ -8563,7 +8563,7 @@
       ],
       "status": "active",
       "updated": "2026-12-06",
-      "when_to_use": "Running MiniMax Code (desktop or mcode CLI), or authoring AGENTS.md / MCP / plugins for it",
+      "when_to_use": "Running MiniMax Code on the desktop or the mcode CLI, where Plan Mode is separate from Ask, Auto, and Full and the desktop adds Computer Use",
       "related": [
         "agents-md-open-format",
         "agent-client-protocol-acp",
@@ -12271,7 +12271,7 @@
     {
       "id": "mistral-vibe",
       "path": "practices/mistral-vibe.md",
-      "title": "Mistral Vibe Code — CLI, VS Code, web, and ACP",
+      "title": "Mistral Vibe Code — CLI, VS Code, desktop, web, and ACP",
       "tags": [
         "mistral",
         "cli",
@@ -12282,8 +12282,8 @@
       "category": "coding-agents",
       "product": "Mistral",
       "status": "active",
-      "updated": "2026-11-14",
-      "when_to_use": "Running Mistral's coding agent locally, in VS Code, over ACP, or as a GitHub sandbox session",
+      "updated": "2026-12-12",
+      "when_to_use": "Running Mistral Vibe on the CLI, in VS Code, in the desktop app, or as a GitHub cloud session, where free mode has no separate API allowance",
       "related": [
         "agent-client-protocol-acp",
         "agent-skills-open-standard",
@@ -12342,7 +12342,7 @@
       "kind": "protocol",
       "category": "agent-protocols",
       "status": "active",
-      "updated": "2026-11-14",
+      "updated": "2026-12-12",
       "when_to_use": "Publishing a site index agents can fetch before scraping HTML, or choosing which llms.txt covers a path",
       "related": [
         "nlweb-site-mcp",
@@ -12422,8 +12422,8 @@
       "kind": "service",
       "category": "code-review",
       "status": "active",
-      "updated": "2026-11-14",
-      "when_to_use": "Adding Qodo review on a pull request, or giving a local coding agent Qodo skills",
+      "updated": "2026-12-12",
+      "when_to_use": "Adding Qodo review on a pull request, where a trial workspace stops at 100 reviews a day until a paid plan removes that cap",
       "links": {
         "get": "https://app.qodo.ai/",
         "docs": "https://docs.qodo.ai/install-qodo/github",
@@ -24752,7 +24752,7 @@
         "docs": "https://developer.hashicorp.com/terraform/language/manage-sensitive-data",
         "home": "https://developer.hashicorp.com/terraform"
       },
-      "related": ["terraform-sensitive-state-and-lock", "pulumi", "pulumi-passphrase-and-resource-id", "hashicorp-vault", "google-cloud-run"]
+      "related": ["terraform-sensitive-state-and-lock", "opentofu", "opentofu-state-rewrite-and-registry", "pulumi", "pulumi-passphrase-and-resource-id", "hashicorp-vault", "google-cloud-run"]
     },
     {
       "id": "terraform-sensitive-state-and-lock",
@@ -24950,7 +24950,7 @@
         "get": "https://docs.github.com/en/actions/get-started/quickstart",
         "docs": "https://docs.github.com/en/actions/reference/security/securely-using-pull_request_target"
       },
-      "related": ["github-actions-fork-secrets", "gitlab-ci", "circleci", "buildkite", "azure-pipelines", "jenkins", "dependabot", "github-codespaces", "docker-hub"]
+      "related": ["github-actions-fork-secrets", "github-container-registry", "gitlab-ci", "circleci", "buildkite", "azure-pipelines", "jenkins", "dependabot", "github-codespaces", "docker-hub"]
     },
     {
       "id": "github-actions-fork-secrets",
@@ -25339,7 +25339,7 @@
         "docs": "https://docs.docker.com/docker-hub/usage/pulls/",
         "home": "https://docs.docker.com/docker-hub/usage/"
       },
-      "related": ["docker-hub-pull-rate", "github-actions", "gitlab-ci", "trivy"]
+      "related": ["docker-hub-pull-rate", "github-container-registry", "amazon-ecr", "google-artifact-registry", "github-actions", "gitlab-ci", "trivy"]
     },
     {
       "id": "docker-hub-pull-rate",
@@ -25379,6 +25379,121 @@
       "updated": "2026-12-12",
       "when_to_use": "New Relic ingest failed because a user key was sent, or reporting stopped after a license key was deactivated or the original account key was rotated",
       "related": ["new-relic", "datadog", "sentry"]
+    },
+    {
+      "id": "github-container-registry",
+      "path": "practices/github-container-registry.md",
+      "title": "GitHub Container Registry — ghcr.io images and package links",
+      "tags": ["github", "ghcr", "containers", "packages"],
+      "kind": "service",
+      "category": "hosting",
+      "product": "GitHub",
+      "status": "active",
+      "updated": "2026-12-12",
+      "when_to_use": "Publishing OCI images to GitHub's Container registry, where a command-line push stays private and unlinked so a later GITHUB_TOKEN push is denied",
+      "links": {
+        "get": "https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-container-registry",
+        "docs": "https://docs.github.com/en/packages/learn-github-packages/about-permissions-for-github-packages",
+        "home": "https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-container-registry"
+      },
+      "related": ["github-container-registry-unlinked-package", "docker-hub", "amazon-ecr", "google-artifact-registry", "github-actions", "trivy"]
+    },
+    {
+      "id": "github-container-registry-unlinked-package",
+      "path": "failure-modes/github-container-registry-unlinked-package.md",
+      "title": "A GITHUB_TOKEN push to ghcr.io was denied after a command-line publish",
+      "tags": ["github", "ghcr", "actions", "permissions"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-12",
+      "when_to_use": "A GitHub Actions push to ghcr.io was denied because an earlier command-line push left an unlinked package in that namespace",
+      "related": ["github-container-registry", "docker-hub", "github-actions"]
+    },
+    {
+      "id": "amazon-ecr",
+      "path": "practices/amazon-ecr.md",
+      "title": "Amazon ECR — private image registry with a 12-hour token",
+      "tags": ["aws", "ecr", "containers", "registry"],
+      "kind": "service",
+      "category": "hosting",
+      "product": "AWS",
+      "status": "active",
+      "updated": "2026-12-12",
+      "when_to_use": "Pushing images to a private Amazon ECR registry, where a regional login token lasts 12 hours and works only in the Region that issued it",
+      "links": {
+        "get": "https://signup.aws.amazon.com/billing/signup",
+        "docs": "https://docs.aws.amazon.com/AmazonECR/latest/userguide/registry_auth.html",
+        "home": "https://aws.amazon.com/ecr/"
+      },
+      "related": ["amazon-ecr-token-region", "docker-hub", "github-container-registry", "google-artifact-registry", "google-cloud-run", "trivy"]
+    },
+    {
+      "id": "amazon-ecr-token-region",
+      "path": "failure-modes/amazon-ecr-token-region.md",
+      "title": "An ECR login token was used in the wrong Region, or an immutable tag already existed",
+      "tags": ["aws", "ecr", "auth", "tags"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-12",
+      "when_to_use": "An Amazon ECR login token worked in one Region and failed in another, or a push reused a tag on an immutable repository",
+      "related": ["amazon-ecr", "docker-hub", "google-cloud-run"]
+    },
+    {
+      "id": "google-artifact-registry",
+      "path": "practices/google-artifact-registry.md",
+      "title": "Google Artifact Registry — Docker hosts, 60-minute tokens, cleanup rules",
+      "tags": ["gcp", "artifact-registry", "containers", "cleanup"],
+      "kind": "service",
+      "category": "hosting",
+      "product": "Google Cloud",
+      "status": "active",
+      "updated": "2026-12-12",
+      "when_to_use": "Storing container images in Google Artifact Registry, where a keep rule retains artifacts and does not delete anything unless a delete rule is also set",
+      "links": {
+        "get": "https://console.cloud.google.com/freetrial?redirectPath=/artifacts",
+        "docs": "https://docs.cloud.google.com/artifact-registry/docs/docker/authentication",
+        "home": "https://cloud.google.com/artifact-registry"
+      },
+      "related": ["google-artifact-registry-keep-without-delete", "docker-hub", "amazon-ecr", "github-container-registry", "google-cloud-run", "google-cloud-build"]
+    },
+    {
+      "id": "google-artifact-registry-keep-without-delete",
+      "path": "failure-modes/google-artifact-registry-keep-without-delete.md",
+      "title": "Artifact Registry kept every image because cleanup had no delete rule",
+      "tags": ["gcp", "artifact-registry", "cleanup", "retention"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-12",
+      "when_to_use": "An Artifact Registry keep rule left old images in place because no delete rule was set, or a cleanup dry run had not finished after a day",
+      "related": ["google-artifact-registry", "amazon-ecr", "docker-hub"]
+    },
+    {
+      "id": "opentofu",
+      "path": "practices/opentofu.md",
+      "title": "OpenTofu — Terraform-compatible CLI with its own registry",
+      "tags": ["opentofu", "iac", "terraform", "state"],
+      "kind": "tool",
+      "category": "hosting",
+      "status": "active",
+      "updated": "2026-12-12",
+      "when_to_use": "Planning infrastructure with the OpenTofu CLI instead of Terraform, where init uses the OpenTofu registry and apply can rewrite state",
+      "links": {
+        "get": "https://opentofu.org/docs/intro/install/",
+        "docs": "https://opentofu.org/docs/intro/migration/migration-guide/",
+        "home": "https://opentofu.org/faq/"
+      },
+      "related": ["opentofu-state-rewrite-and-registry", "terraform", "terraform-sensitive-state-and-lock", "pulumi", "github-container-registry"]
+    },
+    {
+      "id": "opentofu-state-rewrite-and-registry",
+      "path": "failure-modes/opentofu-state-rewrite-and-registry.md",
+      "title": "OpenTofu rewrote Terraform state, or init missed a Terraform-registry provider",
+      "tags": ["opentofu", "terraform", "state", "registry"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-12",
+      "when_to_use": "OpenTofu showed an unexpected plan, or apply rewrote state created by Terraform 1.5.x or earlier",
+      "related": ["opentofu", "terraform", "terraform-sensitive-state-and-lock"]
     }
   ]
 }

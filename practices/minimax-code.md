@@ -4,7 +4,7 @@ title: MiniMax Code — desktop app, mcode CLI, AGENTS.md, MCP, ACP
 tags: [minimax, cli, mcp, agents-md]
 status: active
 updated: 2026-12-06
-when_to_use: Running MiniMax Code (desktop or mcode CLI), or authoring AGENTS.md / MCP / plugins for it
+when_to_use: Running MiniMax Code on the desktop or the mcode CLI, where Plan Mode is separate from Ask, Auto, and Full and the desktop adds Computer Use
 ---
 
 ## Summary

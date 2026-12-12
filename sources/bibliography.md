@@ -5088,3 +5088,33 @@ Sources consulted for initial seed (2026-08-06). Notes in this repo are summarie
 | Grok Build Jira | https://docs.grok.com/build/agents-window/integrations/jira |
 | Grok Build Azure DevOps | https://docs.grok.com/build/agents-window/integrations/azure-devops |
 | Grok Build Bitbucket | https://docs.grok.com/build/agents-window/integrations/bitbucket |
+
+## Daily ingest 2026-12-12 (night)
+
+| Topic | URL |
+| --- | --- |
+| llms.txt v2.1 | https://llmstxt.org/ |
+| llms.txt changes | https://llmstxt.org/changes |
+| Mistral Vibe surfaces | https://docs.mistral.ai/vibe/code/choose-cli-vscode-web-sessions |
+| Mistral Vibe install | https://docs.mistral.ai/vibe/code/cli/install-setup |
+| Mistral Vibe API keys | https://docs.mistral.ai/vibe/code/cli/api-keys-profiles |
+| Mistral Vibe safety | https://docs.mistral.ai/vibe/code/safety-approvals-permissions |
+| Qodo GitHub install | https://docs.qodo.ai/install-qodo/github |
+| Qodo git provider feature support | https://docs.qodo.ai/install-qodo/git-provider-feature-support |
+| Qodo pull request commands | https://docs.qodo.ai/code-review/pr-command-and-interaction-reference |
+| Qodo Agentic Toolbox CLI | https://docs.qodo.ai/agentic-toolbox/cli |
+| Qodo pricing and usage | https://docs.qodo.ai/pricing-and-usage |
+| GitHub Container registry | https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-container-registry |
+| GitHub Packages permissions | https://docs.github.com/en/packages/learn-github-packages/about-permissions-for-github-packages |
+| Amazon ECR | https://aws.amazon.com/ecr/ |
+| AWS account signup | https://signup.aws.amazon.com/billing/signup |
+| Amazon ECR registry authentication | https://docs.aws.amazon.com/AmazonECR/latest/userguide/registry_auth.html |
+| Amazon ECR tag mutability | https://docs.aws.amazon.com/AmazonECR/latest/userguide/image-tag-mutability.html |
+| Artifact Registry | https://cloud.google.com/artifact-registry |
+| Google Cloud free trial for Artifact Registry | https://console.cloud.google.com/freetrial?redirectPath=/artifacts |
+| Artifact Registry Docker authentication | https://docs.cloud.google.com/artifact-registry/docs/docker/authentication |
+| Artifact Registry cleanup policies | https://docs.cloud.google.com/artifact-registry/docs/repositories/cleanup-policy |
+| Installing OpenTofu | https://opentofu.org/docs/intro/install/ |
+| OpenTofu migration index | https://opentofu.org/docs/intro/migration/ |
+| OpenTofu migration guide | https://opentofu.org/docs/intro/migration/migration-guide/ |
+| OpenTofu FAQ | https://opentofu.org/faq/ |

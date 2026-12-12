@@ -4,7 +4,7 @@ title: Kimi Code CLI — AGENTS.md, skills, MCP, ACP
 tags: [kimi, cli, mcp, skills]
 status: active
 updated: 2026-12-06
-when_to_use: Running Moonshot Kimi Code CLI, or authoring .kimi-code AGENTS.md / skills / mcp.json
+when_to_use: Running Moonshot's Kimi Code CLI, where an agent file can replace the whole system prompt and IDE clients connect through ACP
 ---
 
 ## Summary

@@ -4,7 +4,7 @@ title: Qwen Code — QWEN.md, skills, MCP, subagents
 tags: [qwen, cli, mcp, skills]
 status: active
 updated: 2026-12-07
-when_to_use: Running the Qwen Code terminal agent, or authoring QWEN.md, skills, and MCP settings that also load AGENTS.md
+when_to_use: Running Alibaba's Qwen Code CLI, where QWEN.md and AGENTS.md both stay loaded and a subagent can run Claude Code or Codex
 ---
 
 ## Summary

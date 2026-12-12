@@ -4,7 +4,7 @@
 
 Look here **before acting or while planning**: find the tool, service or protocol that already covers the job, then open its note. The `get` column points to the official page to install or sign up; whether and how to proceed is the user's call. For free-text lookup run `npm run lookup -- "<task>"`. Knowledge/practice notes are in `INDEX.md`.
 
-## Tools (137)
+## Tools (138)
 
 Installable agents, CLIs, SDKs, IDE integrations and plugins.
 
@@ -53,14 +53,14 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [aider-agent](practices/aider-agent.md) | Running Aider in a git repo, or loading AGENTS.md / conventions instead of a skills/MCP host | [link](https://aider.chat/docs/install.html) | aider, agents-md, cli, git | active |
 | [warp-agent](practices/warp-agent.md) | Configuring Warp Agent (app or CLI) rules, skills, or MCP, or migrating WARP.md / third-party skill dirs | [link](https://www.warp.dev/download) | warp, mcp, agents-md, skills | active |
 | [devin-cli](practices/devin-cli.md) | Running Cognition Devin in the terminal, handing a session to Devin Cloud, or configuring .devin MCP / plugin… | [link](https://devin.ai/download) | devin, cli, mcp, agents-md | active |
-| [qwen-code](practices/qwen-code.md) | Running the Qwen Code terminal agent, or authoring QWEN.md, skills, and MCP settings that also load AGENTS.md | [link](https://qwenlm.github.io/qwen-code-docs/en/users/overview/) | qwen, cli, mcp, skills | active |
+| [qwen-code](practices/qwen-code.md) | Running Alibaba's Qwen Code CLI, where QWEN.md and AGENTS.md both stay loaded and a subagent can run Claude C… | [link](https://qwenlm.github.io/qwen-code-docs/en/users/overview/) | qwen, cli, mcp, skills | active |
 | [replit-agent](practices/replit-agent.md) | Configuring Replit Agent project context, workspace skills, or MCP servers (not AGENTS.md hosts) | [link](https://replit.com/login) | replit, skills, mcp, memory | active |
 | [trae-agent](practices/trae-agent.md) | Configuring ByteDance Trae IDE or traecli rules/skills/MCP, or distinguishing them from the OSS trae-agent re… | [link](https://www.trae.ai/download) | trae, cli, mcp, skills | active |
 | [kilo-code](practices/kilo-code.md) | Installing Kilo Code (VS Code/CLI/cloud) or migrating archived Roo Code rules, modes, and MCP | [link](https://kilo.ai/docs/getting-started/installing) | kilo, cli, mcp, skills | active |
-| [kimi-code](practices/kimi-code.md) | Running Moonshot Kimi Code CLI, or authoring .kimi-code AGENTS.md / skills / mcp.json | [link](https://www.kimi.com/code/docs/en/kimi-code-cli/guides/getting-started) | kimi, cli, mcp, skills | active |
+| [kimi-code](practices/kimi-code.md) | Running Moonshot's Kimi Code CLI, where an agent file can replace the whole system prompt and IDE clients con… | [link](https://www.kimi.com/code/docs/en/kimi-code-cli/guides/getting-started) | kimi, cli, mcp, skills | active |
 | [crush-agent](practices/crush-agent.md) | Running Charm Crush in a repo, or configuring crush.json context paths and MCP | [link](https://crush.charm.land/) | crush, cli, mcp, agents-md | active |
 | [antigravity-cli](practices/antigravity-cli.md) | Configuring Antigravity (2.0 / CLI / IDE) rules, skills, MCP, or plugins instead of Gemini CLI settings.json | [link](https://antigravity.google/download) | antigravity, gemini, cli, mcp | active |
-| [minimax-code](practices/minimax-code.md) | Running MiniMax Code (desktop or mcode CLI), or authoring AGENTS.md / MCP / plugins for it | [link](https://code.minimax.io/docs/code/get-started/download) | minimax, cli, mcp, agents-md | active |
+| [minimax-code](practices/minimax-code.md) | Running MiniMax Code on the desktop or the mcode CLI, where Plan Mode is separate from Ask, Auto, and Full an… | [link](https://code.minimax.io/docs/code/get-started/download) | minimax, cli, mcp, agents-md | active |
 | [github-copilot-xcode-eclipse](practices/github-copilot-xcode-eclipse.md) | Enabling Copilot agent/chat/MCP in Xcode or Eclipse, or checking which features those IDEs still lack vs VS C… | [link](https://docs.github.com/en/copilot/how-tos/set-up/install-copilot-extension) | github, ux, mcp, interoperability | active |
 | [github-copilot-visual-studio](practices/github-copilot-visual-studio.md) | Using Copilot Ask, Plan, or Agent in Visual Studio, including the SDK chat that version 18.12 turns on by def… | [link](https://docs.github.com/en/copilot/how-tos/set-up/install-copilot-extension) | github, ux, mcp, orchestration | active |
 | [github-spec-kit](practices/github-spec-kit.md) | Installing Spec Kit so a coding agent follows a checked-in specify-plan-tasks process instead of Conductor or… | [link](https://github.github.com/spec-kit/installation.html) | github, skills, orchestration, planning | active |
@@ -79,7 +79,7 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [gemini-code-assist](practices/gemini-code-assist.md) | Installing Gemini Code Assist in VS Code or IntelliJ for an existing Standard or Enterprise license, now that… | [link](https://marketplace.visualstudio.com/items?itemName=Google.geminicodeassist) | gemini, google, ux, deprecation | active |
 | [jetbrains-ai-assistant](practices/jetbrains-ai-assistant.md) | Choosing an agent inside a JetBrains IDE, or installing one from the ACP registry versus Junie or the Copilot… | [link](https://www.jetbrains.com/idea/download/) | jetbrains, acp, ux, orchestration | active |
 | [augment-auggie](practices/augment-auggie.md) | Running Augment's coding agent in a terminal, CI job, or ACP editor instead of Cosmos cloud | [link](https://docs.augmentcode.com/cli/setup-auggie/install-auggie-cli) | augment, cli, acp, permissions | active |
-| [mistral-vibe](practices/mistral-vibe.md) | Running Mistral's coding agent locally, in VS Code, over ACP, or as a GitHub sandbox session | [link](https://docs.mistral.ai/vibe/code/cli/install-setup) | mistral, cli, acp, skills | active |
+| [mistral-vibe](practices/mistral-vibe.md) | Running Mistral Vibe on the CLI, in VS Code, in the desktop app, or as a GitHub cloud session, where free mod… | [link](https://docs.mistral.ai/vibe/code/cli/install-setup) | mistral, cli, acp, skills | active |
 | [pi-coding-agent](practices/pi-coding-agent.md) | Running a minimal terminal coding agent you extend with packages, or embedding the Pi SDK | [link](https://pi.dev/docs/latest/quickstart) | pi, cli, skills, extensions | active |
 | [grok-build](practices/grok-build.md) | Running xAI's local grok CLI in ask, auto, or always-approve mode, including headless CI and ACP, instead of… | [link](https://docs.x.ai/build/overview) | grok, cli, acp, permissions | active |
 | [strands-agents](practices/strands-agents.md) | Building an in-process Python or TypeScript agent that defaults to Amazon Bedrock, with no hosted control pla… | [link](https://strandsagents.com/docs/user-guide/sdk/quickstart/python/) | strands, sdk, orchestration, amazon | active |
@@ -147,8 +147,9 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [dagger](practices/dagger.md) | Running Dagger checks in a repository, where a Vault or Doppler secret stays cached in the CLI until a ttl is… | [link](https://docs.dagger.io/getting-started/install/) | dagger, ci, secrets, cli | active |
 | [tekton](practices/tekton.md) | Running Tekton Tasks on your Kubernetes cluster, where a PipelineRun without a ServiceAccount uses the namesp… | [link](https://tekton.dev/docs/pipelines/install/) | tekton, kubernetes, ci, secrets | active |
 | [helm](practices/helm.md) | Packaging a Kubernetes app as a Helm release, where a hook Job is not part of the release and uninstall does… | [link](https://helm.sh/docs/intro/install/) | helm, kubernetes, charts, hooks | active |
+| [opentofu](practices/opentofu.md) | Planning infrastructure with the OpenTofu CLI instead of Terraform, where init uses the OpenTofu registry and… | [link](https://opentofu.org/docs/intro/install/) | opentofu, iac, terraform, state | active |
 
-## Services (276)
+## Services (279)
 
 Hosted platforms, cloud agents, integrations and managed features.
 
@@ -214,7 +215,7 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [mcp-official-registry](practices/mcp-official-registry.md) | Publishing or discovering a public MCP server's install metadata | [link](https://registry.modelcontextprotocol.io/) | mcp, discovery, supply-chain, registry | active |
 | [augment-cosmos](practices/augment-cosmos.md) | Waking an Augment agent on a PR, ticket, Slack message, or schedule in a cloud or self-hosted sandbox | [link](https://www.augmentcode.com/contact) | augment, hosting, automations, sandbox | active |
 | [greptile-review](practices/greptile-review.md) | Spending Greptile credits on a GitHub, GitLab, Bitbucket, or Cursor Origin review, or running the CLI on comm… | [link](https://auth.greptile.com/signup) | review, github, gitlab, credits | active |
-| [qodo-platform](practices/qodo-platform.md) | Adding Qodo review on a pull request, or giving a local coding agent Qodo skills | [link](https://app.qodo.ai/) | qodo, review, github, skills | active |
+| [qodo-platform](practices/qodo-platform.md) | Adding Qodo review on a pull request, where a trial workspace stops at 100 reviews a day until a paid plan re… | [link](https://app.qodo.ai/) | qodo, review, github, skills | active |
 | [e2b-sandboxes](practices/e2b-sandboxes.md) | Running agent-generated code in an isolated Linux VM you can pause and resume | [link](https://console.e2b.dev/sign-up) | e2b, sandbox, isolation, sdk | active |
 | [cloudflare-agents](practices/cloudflare-agents.md) | Hosting a durable agent with SQLite state and schedules on Cloudflare | [link](https://dash.cloudflare.com/sign-up) | cloudflare, hosting, durable, pi | active |
 | [daytona-sandboxes](practices/daytona-sandboxes.md) | Running agent code in a Daytona sandbox (container, VM, GPU, or macOS) you can stop, pause, or archive | [link](https://app.daytona.io/) | daytona, sandbox, isolation, sdk | active |
@@ -430,6 +431,9 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [google-cloud-build](practices/google-cloud-build.md) | Building on Google Cloud Build, where 2,500 minutes a month are free, a build stops at 60 minutes, and a GitH… | [link](https://console.cloud.google.com/freetrial?redirectPath=/cloud-build) | gcp, ci, containers, service-account | active |
 | [docker-hub](practices/docker-hub.md) | Publishing or pulling images on Docker Hub, where an unauthenticated address gets 100 pulls per six hours and… | [link](https://hub.docker.com/signup) | docker, registry, images, rate-limit | active |
 | [new-relic](practices/new-relic.md) | Reporting telemetry to New Relic, where the free tier includes 100 GB a month and one full user, a license ke… | [link](https://newrelic.com/signup) | new-relic, observability, ingest, api-keys | active |
+| [github-container-registry](practices/github-container-registry.md) | Publishing OCI images to GitHub's Container registry, where a command-line push stays private and unlinked so… | [link](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-container-registry) | github, ghcr, containers, packages | active |
+| [amazon-ecr](practices/amazon-ecr.md) | Pushing images to a private Amazon ECR registry, where a regional login token lasts 12 hours and works only i… | [link](https://signup.aws.amazon.com/billing/signup) | aws, ecr, containers, registry | active |
+| [google-artifact-registry](practices/google-artifact-registry.md) | Storing container images in Google Artifact Registry, where a keep rule retains artifacts and does not delete… | [link](https://console.cloud.google.com/freetrial?redirectPath=/artifacts) | gcp, artifact-registry, containers, cleanup | active |
 
 ## Protocols and standards (28)
 

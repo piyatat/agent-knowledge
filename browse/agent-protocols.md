@@ -36,7 +36,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 - [agent-host-protocol-ahp](../glossary/agent-host-protocol-ahp.md) (protocol) · Distinguishing AHP 1.1 from ACP, MCP, and A2A, or connecting a UI to a persistent agent-host process · updated 2026-12-10
 - [agent-skills-open-standard](../practices/agent-skills-open-standard.md) (protocol) · Authoring portable SKILL.md packages or implementing skill discovery across Cursor/Claude/Codex-class agents · pitfalls: [malicious-skills-supply-chain](../failure-modes/malicious-skills-supply-chain.md) · updated 2026-12-06
 - [agents-md-open-format](../practices/agents-md-open-format.md) (protocol) · Authoring a portable AGENTS.md for multiple coding agents, or deciding filename vs CLAUDE.md / Cursor rules · updated 2026-11-20
-- [llms-txt](../practices/llms-txt.md) (protocol) · Publishing a site index agents can fetch before scraping HTML, or choosing which llms.txt covers a path · updated 2026-11-14
+- [llms-txt](../practices/llms-txt.md) (protocol) · Publishing a site index agents can fetch before scraping HTML, or choosing which llms.txt covers a path · updated 2026-12-12
 - [webmcp-browser-tools](../practices/webmcp-browser-tools.md) (protocol, draft) · A website should expose structured tools to a browser agent instead of relying on DOM scraping · updated 2026-11-16
 
 ## Related practices

@@ -27,7 +27,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 - [github-copilot-code-review](../practices/github-copilot-code-review.md) (service) · Requesting Copilot code review on a pull request, where an unsaved billing choice charges the owning organization and Copilot Free is excluded · get: https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/configure-code-review · docs: https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review · updated 2026-12-11
 - [graphite-agent](../practices/graphite-agent.md) (service) · Adding a hosted GitHub pull-request reviewer that also stacks PRs, or starting a Cursor Cloud Agent from Graphite · get: https://app.graphite.com/signup · docs: https://graphite.com/docs/ai-reviews · updated 2026-11-15
 - [greptile-review](../practices/greptile-review.md) (service) · Spending Greptile credits on a GitHub, GitLab, Bitbucket, or Cursor Origin review, or running the CLI on committed commits only · get: https://auth.greptile.com/signup · docs: https://www.greptile.com/docs/quickstart · updated 2026-12-12
-- [qodo-platform](../practices/qodo-platform.md) (service) · Adding Qodo review on a pull request, or giving a local coding agent Qodo skills · get: https://app.qodo.ai/ · docs: https://docs.qodo.ai/install-qodo/github · updated 2026-11-14
+- [qodo-platform](../practices/qodo-platform.md) (service) · Adding Qodo review on a pull request, where a trial workspace stops at 100 reviews a day until a paid plan removes that cap · get: https://app.qodo.ai/ · docs: https://docs.qodo.ai/install-qodo/github · updated 2026-12-12
 
 ## Related practices
 
