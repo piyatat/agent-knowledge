@@ -5,7 +5,7 @@ kind: service
 tags: [restate, durability, orchestration, workflows]
 status: active
 updated: 2026-11-19
-when_to_use: Running an agent loop on Restate so each model call and tool call survives a crash
+when_to_use: Journaling each agent step on Restate Cloud or a server you operate, where a call outside ctx.run runs again and parallel tool calls break the journal
 ---
 
 ## Summary

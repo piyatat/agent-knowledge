@@ -5042,3 +5042,16 @@ Sources consulted for initial seed (2026-08-06). Notes in this repo are summarie
 | Jenkins SCM credential scope | https://www.jenkins.io/doc/book/security/securing-org-folders-and-multibranch-pipelines/ |
 | Argo CD getting started | https://argo-cd.readthedocs.io/en/stable/getting_started/ |
 | Argo CD automated sync | https://argo-cd.readthedocs.io/en/stable/user-guide/auto_sync/ |
+| Copilot CLI releases | https://github.com/github/copilot-cli/releases/ |
+| Kiro CLI changelog | https://kiro.dev/changelog/cli/ |
+| Antigravity rules | https://antigravity.google/docs/rules/ |
+| Grok Build GitLab integration | https://docs.grok.com/build/agents-window/integrations/gitlab |
+| Flux installation | https://fluxcd.io/flux/installation/ |
+| Flux multi-tenancy | https://fluxcd.io/flux/installation/configuration/multitenancy/ |
+| Flux Kustomization | https://fluxcd.io/flux/components/kustomize/kustomizations/ |
+| Install the Dagger CLI | https://docs.dagger.io/getting-started/install/ |
+| Dagger quickstart | https://docs.dagger.io/getting-started/quickstart/ |
+| Dagger secrets | https://docs.dagger.io/config/secrets/ |
+| Install Tekton Pipelines | https://tekton.dev/docs/pipelines/install/ |
+| Tekton PipelineRuns | https://tekton.dev/docs/pipelines/pipelineruns/ |
+| Tekton authentication | https://tekton.dev/docs/pipelines/auth/ |

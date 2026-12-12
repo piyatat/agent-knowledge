@@ -5,7 +5,7 @@ kind: tool
 tags: [dbos, durability, orchestration, postgres]
 status: active
 updated: 2026-11-19
-when_to_use: Checkpointing an agent loop in Postgres you operate, with optional Conductor recovery across workers
+when_to_use: Checkpointing steps in Postgres or SQLite you run with DBOS, where a second worker cannot adopt a crashed run until Conductor is connected
 ---
 
 ## Summary

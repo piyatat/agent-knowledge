@@ -8,7 +8,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 
 ## Cursor
 
-- [cursor-cloud-apps](../practices/cursor-cloud-apps.md) (service) · Publishing a web app from a Grok Build Cloud Agent, with Postgres and sign-in, where an Editor can republish code that uses the app secrets · updated 2026-12-11
+- [cursor-cloud-apps](../practices/cursor-cloud-apps.md) (service) · Publishing a web app from a Grok Build Cloud Agent, with Postgres and sign-in, where an Editor can republish code that uses the app secrets · get: https://docs.grok.com/build/agents-window/cloud-agent/apps · docs: https://docs.grok.com/build/agents-window/help/ai-features/cloud-agents · updated 2026-12-11
 - [cursor-origin](../practices/cursor-origin.md) (service) · Hosting or mirroring repos on Cursor Origin, using the origin CLI, or starting a Cloud Agent without a third-party SCM · get: https://cursor.com/docs/origin/cli · docs: https://cursor.com/docs/origin · updated 2026-12-11
 - [cursor-origin-apps](../practices/cursor-origin-apps.md) (service) · Installing or publishing an Origin marketplace app, including on a GitHub mirror where those apps can read but cannot write · get: https://cursor.com/docs/origin/apps · docs: https://cursor.com/docs/origin/apps/publish · updated 2026-12-11
 

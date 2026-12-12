@@ -4546,7 +4546,7 @@
         "sandbox"
       ],
       "status": "active",
-      "updated": "2026-11-14",
+      "updated": "2026-12-12",
       "when_to_use": "Running copilot in a terminal or -p script, rewinding a session, or contrasting it with Copilot cloud agent",
       "links": {
         "get": "https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/install-copilot-cli",
@@ -6723,8 +6723,9 @@
         "openai-codex-gitlab"
       ],
       "links": {
-        "docs": "https://cursor.com/docs/integrations/gitlab",
-        "home": "https://cursor.com/docs/integrations/gitlab"
+        "get": "https://docs.grok.com/build/agents-window/integrations/gitlab",
+        "docs": "https://docs.grok.com/build/agents-window/integrations/gitlab",
+        "home": "https://docs.grok.com/build/agents-window/integrations/gitlab"
       }
     },
     {
@@ -7864,7 +7865,7 @@
         "amazon"
       ],
       "status": "active",
-      "updated": "2026-11-14",
+      "updated": "2026-12-12",
       "when_to_use": "Installing kiro-cli, choosing V3 vs --v2, or replacing an Amazon Q Developer IDE plugin before its 2027-04-30 end of support",
       "links": {
         "get": "https://kiro.dev/docs/getting-started/installation/",
@@ -8506,7 +8507,7 @@
         "plugins"
       ],
       "status": "active",
-      "updated": "2026-11-14",
+      "updated": "2026-12-12",
       "when_to_use": "Configuring Antigravity (2.0 / CLI / IDE) rules, skills, MCP, or plugins instead of Gemini CLI settings.json",
       "links": {
         "get": "https://antigravity.google/download",
@@ -9036,6 +9037,10 @@
       "status": "active",
       "updated": "2026-12-10",
       "when_to_use": "Authoring a .md + .lock.yml agentic workflow with gh aw, or contrasting it with Copilot automations",
+      "links": {
+        "get": "https://docs.github.com/en/copilot/how-tos/github-agentic-workflows/creating-github-agentic-workflows",
+        "docs": "https://docs.github.com/en/copilot/concepts/agents/about-github-agentic-workflows"
+      },
       "related": [
         "github-copilot-automations",
         "github-copilot-dynamic-workflows",
@@ -9891,6 +9896,10 @@
       "status": "active",
       "updated": "2026-12-09",
       "when_to_use": "Assigning code scanning alerts to Copilot, enabling the Agentic autofix policy, or choosing it vs Copilot Autofix suggestions",
+      "links": {
+        "get": "https://docs.github.com/en/code-security/how-tos/manage-security-alerts/manage-code-scanning-alerts/managing-access-to-agentic-autofix-for-code-scanning",
+        "docs": "https://docs.github.com/en/code-security/concepts/code-scanning/autofix-for-code-scanning"
+      },
       "related": [
         "github-copilot-coding-agent",
         "github-code-scanning-ai-scan",
@@ -10241,6 +10250,10 @@
       "status": "active",
       "updated": "2026-12-09",
       "when_to_use": "Enabling GitHub AI secret alerts or push protection, or adding Copilot /security-review secret checks beside gitleaks",
+      "links": {
+        "get": "https://docs.github.com/en/code-security/how-tos/secure-your-secrets/prevent-future-leaks/enable-ai-push-protection",
+        "docs": "https://docs.github.com/en/code-security/how-tos/secure-your-secrets/prevent-future-leaks/enable-ai-push-protection"
+      },
       "related": [
         "agent-output-secret-scanning",
         "github-copilot-code-review",
@@ -11284,7 +11297,11 @@
         "openai-codex-sites",
         "cursor-privacy-mode",
         "prompt-injection-agent-defense"
-      ]
+      ],
+      "links": {
+        "get": "https://docs.grok.com/build/agents-window/cloud-agent/apps",
+        "docs": "https://docs.grok.com/build/agents-window/help/ai-features/cloud-agents"
+      }
     },
     {
       "id": "agent-package-manager-apm",
@@ -15124,7 +15141,7 @@
       "category": "workflows-queues",
       "status": "active",
       "updated": "2026-11-18",
-      "when_to_use": "Running an agent loop as durable tasks on workers you operate, in Hatchet Cloud or on an engine you host",
+      "when_to_use": "Scheduling Python, TypeScript, Go, or Ruby tasks on workers you run, against Hatchet Cloud or a self-hosted engine, where durable-function code runs again after eviction",
       "links": {
         "get": "https://cloud.hatchet.run/auth/register",
         "docs": "https://docs.hatchet.run/v1/quickstart",
@@ -15180,7 +15197,7 @@
       "category": "workflows-queues",
       "status": "active",
       "updated": "2026-11-19",
-      "when_to_use": "Running an agent loop on Restate so each model call and tool call survives a crash",
+      "when_to_use": "Journaling each agent step on Restate Cloud or a server you operate, where a call outside ctx.run runs again and parallel tool calls break the journal",
       "links": {
         "get": "https://cloud.restate.dev/",
         "docs": "https://docs.restate.dev/cloud/getting-started",
@@ -15237,7 +15254,7 @@
       "category": "workflows-queues",
       "status": "active",
       "updated": "2026-11-19",
-      "when_to_use": "Checkpointing an agent loop in Postgres you operate, with optional Conductor recovery across workers",
+      "when_to_use": "Checkpointing steps in Postgres or SQLite you run with DBOS, where a second worker cannot adopt a crashed run until Conductor is connected",
       "links": {
         "get": "https://docs.dbos.dev/quickstart",
         "docs": "https://docs.dbos.dev/ai/ai-quickstart",
@@ -25160,7 +25177,7 @@
         "get": "https://argo-cd.readthedocs.io/en/stable/getting_started/",
         "docs": "https://argo-cd.readthedocs.io/en/stable/user-guide/auto_sync/"
       },
-      "related": ["argo-cd-admin-secret-and-prune","google-cloud-build","github-actions"]
+      "related": ["argo-cd-admin-secret-and-prune","flux-cd","google-cloud-build","github-actions"]
     },
     {
       "id": "argo-cd-admin-secret-and-prune",
@@ -25171,7 +25188,88 @@
       "status": "active",
       "updated": "2026-12-12",
       "when_to_use": "Argo CD still has the initial admin password in a Secret, a cluster add created an admin ServiceAccount, or automated prune deleted live resources",
-      "related": ["argo-cd","google-cloud-build"]
+      "related": ["argo-cd","flux-cd","google-cloud-build"]
+    },
+    {
+      "id": "flux-cd",
+      "path": "practices/flux-cd.md",
+      "title": "Flux — GitOps controllers for Kubernetes",
+      "tags": ["flux", "gitops", "kubernetes", "rbac"],
+      "kind": "tool",
+      "category": "ci-cd",
+      "status": "active",
+      "updated": "2026-12-12",
+      "when_to_use": "Syncing a Kubernetes cluster from Git with Flux, where a Kustomization applies as cluster-admin unless it names a ServiceAccount, and prune deletes objects missing from that revision",
+      "links": {
+        "get": "https://fluxcd.io/flux/installation/",
+        "docs": "https://fluxcd.io/flux/installation/configuration/multitenancy/"
+      },
+      "related": ["flux-cluster-admin-and-prune", "argo-cd", "github-actions"]
+    },
+    {
+      "id": "flux-cluster-admin-and-prune",
+      "path": "failure-modes/flux-cluster-admin-and-prune.md",
+      "title": "Flux applied as cluster-admin, or prune deleted live objects",
+      "tags": ["flux", "gitops", "kubernetes", "rbac"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-12",
+      "when_to_use": "A Flux Kustomization applied as cluster-admin, prune deleted live objects, or a tenant could reference another namespace source",
+      "related": ["flux-cd", "argo-cd"]
+    },
+    {
+      "id": "dagger",
+      "path": "practices/dagger.md",
+      "title": "Dagger — checks and generators in the repository",
+      "tags": ["dagger", "ci", "secrets", "cli"],
+      "kind": "tool",
+      "category": "ci-cd",
+      "status": "active",
+      "updated": "2026-12-12",
+      "when_to_use": "Running Dagger checks in a repository, where a Vault or Doppler secret stays cached in the CLI until a ttl is set and the address must use a full scheme",
+      "links": {
+        "get": "https://docs.dagger.io/getting-started/install/",
+        "docs": "https://docs.dagger.io/config/secrets/"
+      },
+      "related": ["dagger-secret-ttl-and-scheme", "github-actions", "flux-cd"]
+    },
+    {
+      "id": "dagger-secret-ttl-and-scheme",
+      "path": "failure-modes/dagger-secret-ttl-and-scheme.md",
+      "title": "Dagger kept a rotated secret, or rejected the address",
+      "tags": ["dagger", "secrets", "ci"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-12",
+      "when_to_use": "A Dagger run kept a rotated Vault or Doppler secret, or a secret address without a full scheme was rejected",
+      "related": ["dagger", "github-actions"]
+    },
+    {
+      "id": "tekton",
+      "path": "practices/tekton.md",
+      "title": "Tekton Pipelines — Tasks on your Kubernetes cluster",
+      "tags": ["tekton", "kubernetes", "ci", "secrets"],
+      "kind": "tool",
+      "category": "ci-cd",
+      "status": "active",
+      "updated": "2026-12-12",
+      "when_to_use": "Running Tekton Tasks on your Kubernetes cluster, where a PipelineRun without a ServiceAccount uses the namespace default and an unannotated Git or Docker Secret is ignored",
+      "links": {
+        "get": "https://tekton.dev/docs/pipelines/install/",
+        "docs": "https://tekton.dev/docs/pipelines/auth/"
+      },
+      "related": ["tekton-default-account-and-annotations", "flux-cd", "github-actions"]
+    },
+    {
+      "id": "tekton-default-account-and-annotations",
+      "path": "failure-modes/tekton-default-account-and-annotations.md",
+      "title": "Tekton ran as the default account, or ignored a Secret",
+      "tags": ["tekton", "kubernetes", "ci", "secrets"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-12",
+      "when_to_use": "A Tekton Task ran as the namespace default account, or a Git or image pull failed because the Secret had no tekton.dev annotation",
+      "related": ["tekton", "flux-cd"]
     }
   ]
 }

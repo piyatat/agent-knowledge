@@ -5,7 +5,7 @@ kind: service
 tags: [hatchet, durability, orchestration, workflows]
 status: active
 updated: 2026-11-18
-when_to_use: Running an agent loop as durable tasks on workers you operate, in Hatchet Cloud or on an engine you host
+when_to_use: Scheduling Python, TypeScript, Go, or Ruby tasks on workers you run, against Hatchet Cloud or a self-hosted engine, where durable-function code runs again after eviction
 ---
 
 ## Summary

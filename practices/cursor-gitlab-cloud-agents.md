@@ -22,4 +22,5 @@ The **GitLab** integration is the SCM connect so Cloud Agents, Bugbot, and Autom
 ## Sources
 
 - [GitLab (Cursor docs)](https://cursor.com/docs/integrations/gitlab) — accessed 2026-12-09
+- [GitLab (Grok Build docs)](https://docs.grok.com/build/agents-window/integrations/gitlab) — accessed 2026-12-12
 - [Grok Build Automations](https://docs.grok.com/build/agents-window/cloud-agent/automations) — accessed 2026-12-09

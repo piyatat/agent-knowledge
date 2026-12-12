@@ -8,9 +8,9 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 
 ## GitHub
 
-- [github-agentic-autofix](../practices/github-agentic-autofix.md) (service) · Assigning code scanning alerts to Copilot, enabling the Agentic autofix policy, or choosing it vs Copilot Autofix suggestions · updated 2026-12-09
+- [github-agentic-autofix](../practices/github-agentic-autofix.md) (service) · Assigning code scanning alerts to Copilot, enabling the Agentic autofix policy, or choosing it vs Copilot Autofix suggestions · get: https://docs.github.com/en/code-security/how-tos/manage-security-alerts/manage-code-scanning-alerts/managing-access-to-agentic-autofix-for-code-scanning · docs: https://docs.github.com/en/code-security/concepts/code-scanning/autofix-for-code-scanning · updated 2026-12-09
 - [github-code-scanning-ai-scan](../practices/github-code-scanning-ai-scan.md) (service) · Enabling AI Scan on PRs or a repo backlog, budgeting Code Security AI Credits, or PATCHing repository_scan · get: https://docs.github.com/en/code-security/how-tos/secure-at-scale/configure-organization-security/establish-complete-coverage/configure-global-settings · docs: https://docs.github.com/en/code-security/concepts/code-scanning/ai-scan-for-repositories · updated 2026-12-11
-- [github-secret-detection-model](../practices/github-secret-detection-model.md) (service) · Enabling GitHub AI secret alerts or push protection, or adding Copilot /security-review secret checks beside gitleaks · updated 2026-12-09
+- [github-secret-detection-model](../practices/github-secret-detection-model.md) (service) · Enabling GitHub AI secret alerts or push protection, or adding Copilot /security-review secret checks beside gitleaks · get: https://docs.github.com/en/code-security/how-tos/secure-your-secrets/prevent-future-leaks/enable-ai-push-protection · docs: https://docs.github.com/en/code-security/how-tos/secure-your-secrets/prevent-future-leaks/enable-ai-push-protection · updated 2026-12-09
 
 ## OpenAI Codex
 
