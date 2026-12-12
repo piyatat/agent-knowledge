@@ -5,7 +5,7 @@ kind: tool
 tags: [letta, cli, memory, skills]
 status: active
 updated: 2026-11-15
-when_to_use: Running a terminal coding agent that keeps memory across machines, or calling Letta agents from another MCP client
+when_to_use: Running Letta's coding CLI with memory kept on disk, or signing in so that agent is reachable from the hosted app and other MCP clients
 ---
 
 ## Summary

@@ -3,7 +3,7 @@ id: cursor-bitbucket-cloud-agents
 title: Cursor Bitbucket — Cloud vs Data Center identities
 tags: [cursor, git, automations, orchestration]
 status: active
-updated: 2026-12-06
+updated: 2026-12-12
 when_to_use: Connecting Bitbucket Cloud to Cloud Agents and Bugbot, or Bugbot on Data Center with a service account and application link
 ---
 
@@ -20,5 +20,5 @@ when_to_use: Connecting Bitbucket Cloud to Cloud Agents and Bugbot, or Bugbot on
 
 ## Sources
 
-- [Bitbucket (Grok Build docs)](https://docs.grok.com/build/agents-window/integrations/bitbucket) — accessed 2026-12-06
+- [Bitbucket (Grok Build docs)](https://docs.grok.com/build/agents-window/integrations/bitbucket) — accessed 2026-12-12
 - [Cloud Agent Automations](https://docs.grok.com/build/agents-window/cloud-agent/automations) — accessed 2026-12-06

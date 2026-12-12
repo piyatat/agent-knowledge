@@ -5055,3 +5055,36 @@ Sources consulted for initial seed (2026-08-06). Notes in this repo are summarie
 | Install Tekton Pipelines | https://tekton.dev/docs/pipelines/install/ |
 | Tekton PipelineRuns | https://tekton.dev/docs/pipelines/pipelineruns/ |
 | Tekton authentication | https://tekton.dev/docs/pipelines/auth/ |
+
+## Daily ingest 2026-12-12 (evening)
+
+| Topic | URL |
+| --- | --- |
+| Greptile pricing | https://www.greptile.com/pricing |
+| Greptile CLI | https://www.greptile.com/docs/code-review/greptile-cli |
+| Greptile review tiers | https://www.greptile.com/docs/code-review/review-tiers |
+| Greptile billing | https://www.greptile.com/docs/account/billing-seats |
+| Greptile auto-approve | https://www.greptile.com/docs/code-review/auto-approve-prs |
+| JetBrains AI plans and usage | https://www.jetbrains.com/help/ai-assistant/licensing-and-subscriptions.html |
+| JetBrains ACP | https://www.jetbrains.com/help/ai-assistant/acp.html |
+| MCP Registry about | https://modelcontextprotocol.io/registry/about |
+| MCP Registry authentication | https://modelcontextprotocol.io/registry/authentication |
+| MCP Registry quickstart | https://modelcontextprotocol.io/registry/quickstart |
+| Installing Helm | https://helm.sh/docs/intro/install/ |
+| Helm chart hooks | https://helm.sh/docs/topics/charts_hooks/ |
+| helm upgrade | https://helm.sh/docs/helm/helm_upgrade/ |
+| Docker Hub signup | https://hub.docker.com/signup |
+| Docker Hub usage and limits | https://docs.docker.com/docker-hub/usage/ |
+| Docker Hub pull usage and limits | https://docs.docker.com/docker-hub/usage/pulls/ |
+| New Relic signup | https://newrelic.com/signup |
+| New Relic free tier | https://newrelic.com/pricing/free-tier |
+| New Relic API keys | https://docs.newrelic.com/docs/apis/intro-apis/new-relic-api-keys/ |
+| New Relic pricing | https://docs.newrelic.com/docs/accounts/accounts-billing/new-relic-one-pricing-billing/new-relic-one-pricing-billing/ |
+| New Relic usage plan | https://docs.newrelic.com/docs/licenses/license-information/usage-plans/new-relic-usage-plan/ |
+| New Relic account setup | https://docs.newrelic.com/docs/accounts/accounts-billing/account-setup/create-your-new-relic-account/ |
+| GitHub Copilot for Jira | https://marketplace.atlassian.com/apps/1582455624/github-copilot-for-jira |
+| Copilot cloud agent with Jira | https://docs.github.com/en/copilot/how-tos/use-copilot-agents/cloud-agent/integrate-cloud-agent-with-jira |
+| Sentry GitHub Copilot agent | https://docs.sentry.io/integrations/coding-agents/copilot/ |
+| Grok Build Jira | https://docs.grok.com/build/agents-window/integrations/jira |
+| Grok Build Azure DevOps | https://docs.grok.com/build/agents-window/integrations/azure-devops |
+| Grok Build Bitbucket | https://docs.grok.com/build/agents-window/integrations/bitbucket |

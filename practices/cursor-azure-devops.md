@@ -3,7 +3,7 @@ id: cursor-azure-devops
 title: Cursor Azure DevOps — Cloud Agents and Bugbot (public beta)
 tags: [cursor, git, review, automations]
 status: active
-updated: 2026-12-06
+updated: 2026-12-12
 when_to_use: Connecting Azure DevOps Services to Cloud Agents or Bugbot, where Automations and Security Review still need GitHub
 ---
 
@@ -21,5 +21,5 @@ The **Azure DevOps** integration (public beta) connects **Azure DevOps Services*
 
 ## Sources
 
-- [Azure DevOps (Grok Build docs)](https://docs.grok.com/build/agents-window/integrations/azure-devops) — accessed 2026-12-06
+- [Azure DevOps (Grok Build docs)](https://docs.grok.com/build/agents-window/integrations/azure-devops) — accessed 2026-12-12
 - [Cloud Agent Automations](https://docs.grok.com/build/agents-window/cloud-agent/automations) — accessed 2026-12-06

@@ -4,7 +4,7 @@ title: Grok Build cloud agents — subscriptions, /goal, and opt-in isolation
 tags: [cursor, orchestration, subagent, durability]
 kind: service
 status: active
-updated: 2026-12-11
+updated: 2026-12-12
 when_to_use: Keeping a Grok Build Cloud Agent awake for GitHub, Slack, Linear, or a timer, where a service-account run cannot subscribe and a pending check holds CI
 ---
 
@@ -24,7 +24,7 @@ A Grok Build Cloud Agent can wait on events and wake in the same conversation. S
 
 ## Sources
 
-- [Cloud Agent capabilities](https://docs.grok.com/build/agents-window/cloud-agent/capabilities) — accessed 2026-12-11
+- [Cloud Agent capabilities](https://docs.grok.com/build/agents-window/cloud-agent/capabilities) — accessed 2026-12-12
 - [What can Cloud Agents do?](https://docs.grok.com/build/agents-window/help/ai-features/cloud-agents) — accessed 2026-12-11
 - [Agent overview](https://docs.grok.com/build/agents-window/agent/overview) — accessed 2026-12-11
 - [Agents Window subagents](https://docs.grok.com/build/agents-window/subagents) — accessed 2026-12-11

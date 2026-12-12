@@ -3,7 +3,7 @@ id: github-copilot-sentry
 title: Copilot × Sentry — Seer send-to-agent and Copilot-app canvas
 tags: [github, automations, orchestration, ops]
 status: active
-updated: 2026-12-07
+updated: 2026-12-12
 when_to_use: Sending a Sentry Seer RCA to Copilot cloud agent, or fixing crashes from the Copilot app Sentry canvas
 ---
 
@@ -19,6 +19,6 @@ Sentry can hand a **Seer** root-cause packet to **Copilot cloud agent** (Actions
 
 ## Sources
 
-- [GitHub Copilot Agent (Sentry)](https://docs.sentry.io/integrations/coding-agents/copilot/) — accessed 2026-12-07
+- [GitHub Copilot Agent (Sentry)](https://docs.sentry.io/integrations/coding-agents/copilot/) — accessed 2026-12-12
 - [GitHub Copilot weekly releases — September 14](https://github.blog/changelog/2026-09-18-github-copilot-weekly-releases-september-14/) — accessed 2026-12-07
 - [Configure MCP servers for Copilot (Sentry example)](https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/configure-mcp-servers) — accessed 2026-09-18

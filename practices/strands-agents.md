@@ -5,7 +5,7 @@ kind: tool
 tags: [strands, sdk, orchestration, amazon]
 status: active
 updated: 2026-12-08
-when_to_use: Building a Python or TypeScript agent loop with Strands instead of Google ADK or a hand-rolled Bedrock loop
+when_to_use: Building an in-process Python or TypeScript agent that defaults to Amazon Bedrock, with no hosted control plane to provision first
 ---
 
 ## Summary

@@ -5,7 +5,7 @@ kind: service
 tags: [weaviate, vectors, search, mcp]
 status: active
 updated: 2026-11-20
-when_to_use: Storing vectors for an agent on Weaviate Cloud, or asking the Query Agent over those collections
+when_to_use: Storing hybrid-search objects on Weaviate Cloud, including one free AWS cluster and a Query Agent that turns a question into searches
 ---
 
 ## Summary

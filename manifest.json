@@ -1333,8 +1333,12 @@
         "durability"
       ],
       "status": "active",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "when_to_use": "Keeping a Grok Build Cloud Agent awake for GitHub, Slack, Linear, or a timer, where a service-account run cannot subscribe and a pending check holds CI",
+      "links": {
+        "get": "https://docs.grok.com/build/agents-window/cloud-agent/capabilities",
+        "docs": "https://docs.grok.com/build/agents-window/cloud-agent/capabilities"
+      },
       "related": [
         "subagent-context-isolation",
         "durable-agent-workflows",
@@ -6770,8 +6774,12 @@
         "orchestration"
       ],
       "status": "active",
-      "updated": "2026-12-06",
+      "updated": "2026-12-12",
       "when_to_use": "Connecting Bitbucket Cloud to Cloud Agents and Bugbot, or Bugbot on Data Center with a service account and application link",
+      "links": {
+        "get": "https://docs.grok.com/build/agents-window/integrations/bitbucket",
+        "docs": "https://docs.grok.com/build/agents-window/integrations/bitbucket"
+      },
       "related": [
         "cursor-github-cloud-agents",
         "cursor-gitlab-cloud-agents",
@@ -6794,8 +6802,12 @@
         "automations"
       ],
       "status": "active",
-      "updated": "2026-12-06",
+      "updated": "2026-12-12",
       "when_to_use": "Connecting Azure DevOps Services to Cloud Agents or Bugbot, where Automations and Security Review still need GitHub",
+      "links": {
+        "get": "https://docs.grok.com/build/agents-window/integrations/azure-devops",
+        "docs": "https://docs.grok.com/build/agents-window/integrations/azure-devops"
+      },
       "related": [
         "cursor-bugbot-review",
         "cursor-github-cloud-agents",
@@ -6818,8 +6830,12 @@
         "ux"
       ],
       "status": "active",
-      "updated": "2026-12-07",
+      "updated": "2026-12-12",
       "when_to_use": "Starting GitHub Copilot's cloud agent from Jira by assigning the issue, mentioning @GitHub Copilot, or a Jira Automation rule",
+      "links": {
+        "get": "https://marketplace.atlassian.com/apps/1582455624/github-copilot-for-jira",
+        "docs": "https://docs.github.com/en/copilot/how-tos/use-copilot-agents/cloud-agent/integrate-cloud-agent-with-jira"
+      },
       "related": [
         "github-copilot-coding-agent",
         "github-copilot-automations",
@@ -6899,8 +6915,12 @@
         "ux"
       ],
       "status": "active",
-      "updated": "2026-12-07",
+      "updated": "2026-12-12",
       "when_to_use": "Starting a Grok Build Cloud Agent from a Jira work item on a Teams or Enterprise plan, by assigning the Cursor app or mentioning @Cursor",
+      "links": {
+        "get": "https://docs.grok.com/build/agents-window/integrations/jira",
+        "docs": "https://docs.grok.com/build/agents-window/integrations/jira"
+      },
       "related": [
         "cursor-linear-cloud-agents",
         "github-copilot-jira",
@@ -7213,8 +7233,12 @@
         "ops"
       ],
       "status": "active",
-      "updated": "2026-12-07",
+      "updated": "2026-12-12",
       "when_to_use": "Sending a Sentry Seer RCA to Copilot cloud agent, or fixing crashes from the Copilot app Sentry canvas",
+      "links": {
+        "get": "https://docs.sentry.io/integrations/coding-agents/copilot/",
+        "docs": "https://docs.sentry.io/integrations/coding-agents/copilot/"
+      },
       "related": [
         "github-copilot-coding-agent",
         "cursor-sentry",
@@ -12109,7 +12133,7 @@
       "category": "ide-integrations",
       "product": "JetBrains",
       "status": "active",
-      "updated": "2026-11-14",
+      "updated": "2026-12-12",
       "when_to_use": "Choosing an agent inside a JetBrains IDE, or installing one from the ACP registry versus Junie or the Copilot plugin",
       "related": [
         "jetbrains-junie",
@@ -12168,7 +12192,7 @@
       "category": "mcp-tooling",
       "product": "MCP",
       "status": "active",
-      "updated": "2026-11-14",
+      "updated": "2026-12-12",
       "when_to_use": "Publishing or discovering a public MCP server's install metadata",
       "related": [
         "smithery-proxy-shutdown",
@@ -12289,7 +12313,7 @@
       "kind": "service",
       "category": "code-review",
       "status": "active",
-      "updated": "2026-11-14",
+      "updated": "2026-12-12",
       "when_to_use": "Spending Greptile credits on a GitHub, GitLab, Bitbucket, or Cursor Origin review, or running the CLI on committed commits only",
       "related": [
         "coderabbit-review",
@@ -12553,7 +12577,7 @@
       "category": "agent-frameworks",
       "status": "active",
       "updated": "2026-12-08",
-      "when_to_use": "Building a Python or TypeScript agent loop with Strands instead of Google ADK or a hand-rolled Bedrock loop",
+      "when_to_use": "Building an in-process Python or TypeScript agent that defaults to Amazon Bedrock, with no hosted control plane to provision first",
       "related": [
         "google-adk",
         "microsoft-agent-framework",
@@ -12888,7 +12912,7 @@
       "category": "coding-agents",
       "status": "active",
       "updated": "2026-11-15",
-      "when_to_use": "Running a terminal coding agent that keeps memory across machines, or calling Letta agents from another MCP client",
+      "when_to_use": "Running Letta's coding CLI with memory kept on disk, or signing in so that agent is reachable from the hosted app and other MCP clients",
       "links": {
         "get": "https://docs.letta.com/platform/cli/",
         "docs": "https://docs.letta.com/platform/cli/",
@@ -15880,7 +15904,7 @@
       "category": "vector-retrieval",
       "status": "active",
       "updated": "2026-11-20",
-      "when_to_use": "Storing vectors for an agent on Weaviate Cloud, or asking the Query Agent over those collections",
+      "when_to_use": "Storing hybrid-search objects on Weaviate Cloud, including one free AWS cluster and a Query Agent that turns a question into searches",
       "links": {
         "get": "https://console.weaviate.cloud/",
         "docs": "https://docs.weaviate.io/cloud/manage-clusters/create",
@@ -17395,7 +17419,8 @@
         "langfuse",
         "axiom",
         "honeycomb",
-        "grafana-cloud"
+        "grafana-cloud",
+        "new-relic"
       ]
     },
     {
@@ -24925,7 +24950,7 @@
         "get": "https://docs.github.com/en/actions/get-started/quickstart",
         "docs": "https://docs.github.com/en/actions/reference/security/securely-using-pull_request_target"
       },
-      "related": ["github-actions-fork-secrets", "gitlab-ci", "circleci", "buildkite", "azure-pipelines", "jenkins", "dependabot", "github-codespaces"]
+      "related": ["github-actions-fork-secrets", "gitlab-ci", "circleci", "buildkite", "azure-pipelines", "jenkins", "dependabot", "github-codespaces", "docker-hub"]
     },
     {
       "id": "github-actions-fork-secrets",
@@ -25177,7 +25202,7 @@
         "get": "https://argo-cd.readthedocs.io/en/stable/getting_started/",
         "docs": "https://argo-cd.readthedocs.io/en/stable/user-guide/auto_sync/"
       },
-      "related": ["argo-cd-admin-secret-and-prune","flux-cd","google-cloud-build","github-actions"]
+      "related": ["argo-cd-admin-secret-and-prune","flux-cd","helm","google-cloud-build","github-actions"]
     },
     {
       "id": "argo-cd-admin-secret-and-prune",
@@ -25204,7 +25229,7 @@
         "get": "https://fluxcd.io/flux/installation/",
         "docs": "https://fluxcd.io/flux/installation/configuration/multitenancy/"
       },
-      "related": ["flux-cluster-admin-and-prune", "argo-cd", "github-actions"]
+      "related": ["flux-cluster-admin-and-prune", "argo-cd", "helm", "github-actions"]
     },
     {
       "id": "flux-cluster-admin-and-prune",
@@ -25270,6 +25295,90 @@
       "updated": "2026-12-12",
       "when_to_use": "A Tekton Task ran as the namespace default account, or a Git or image pull failed because the Secret had no tekton.dev annotation",
       "related": ["tekton", "flux-cd"]
+    },
+    {
+      "id": "helm",
+      "path": "practices/helm.md",
+      "title": "Helm — package and upgrade Kubernetes releases",
+      "tags": ["helm", "kubernetes", "charts", "hooks"],
+      "kind": "tool",
+      "category": "ci-cd",
+      "status": "active",
+      "updated": "2026-12-12",
+      "when_to_use": "Packaging a Kubernetes app as a Helm release, where a hook Job is not part of the release and uninstall does not delete it",
+      "links": {
+        "get": "https://helm.sh/docs/intro/install/",
+        "docs": "https://helm.sh/docs/topics/charts_hooks/",
+        "home": "https://helm.sh/docs/helm/helm_upgrade/"
+      },
+      "related": ["helm-hook-resources-and-history", "flux-cd", "argo-cd", "tekton"]
+    },
+    {
+      "id": "helm-hook-resources-and-history",
+      "path": "failure-modes/helm-hook-resources-and-history.md",
+      "title": "Helm left a hook Job behind, or dropped revisions past the history limit",
+      "tags": ["helm", "kubernetes", "hooks", "rollback"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-12",
+      "when_to_use": "A Helm uninstall left a hook Job in the cluster, or a rollback could not find a revision older than the ten kept by default",
+      "related": ["helm", "flux-cd", "argo-cd"]
+    },
+    {
+      "id": "docker-hub",
+      "path": "practices/docker-hub.md",
+      "title": "Docker Hub — image registry with a six-hour pull limit",
+      "tags": ["docker", "registry", "images", "rate-limit"],
+      "kind": "service",
+      "category": "hosting",
+      "status": "active",
+      "updated": "2026-12-12",
+      "when_to_use": "Publishing or pulling images on Docker Hub, where an unauthenticated address gets 100 pulls per six hours and a Personal account gets 200 and one private repository",
+      "links": {
+        "get": "https://hub.docker.com/signup",
+        "docs": "https://docs.docker.com/docker-hub/usage/pulls/",
+        "home": "https://docs.docker.com/docker-hub/usage/"
+      },
+      "related": ["docker-hub-pull-rate", "github-actions", "gitlab-ci", "trivy"]
+    },
+    {
+      "id": "docker-hub-pull-rate",
+      "path": "failure-modes/docker-hub-pull-rate.md",
+      "title": "Docker Hub returned 429 on an image pull",
+      "tags": ["docker", "registry", "rate-limit", "ci"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-12",
+      "when_to_use": "An image pull from Docker Hub returned 429, either the six-hour pull allowance or the separate per-address abuse limit",
+      "related": ["docker-hub", "github-actions", "gitlab-ci"]
+    },
+    {
+      "id": "new-relic",
+      "path": "practices/new-relic.md",
+      "title": "New Relic — free 100 GB ingest, license key versus user key",
+      "tags": ["new-relic", "observability", "ingest", "api-keys"],
+      "kind": "service",
+      "category": "app-observability",
+      "status": "active",
+      "updated": "2026-12-12",
+      "when_to_use": "Reporting telemetry to New Relic, where the free tier includes 100 GB a month and one full user, a license key ingests, and a user key only calls NerdGraph",
+      "links": {
+        "get": "https://newrelic.com/signup",
+        "docs": "https://docs.newrelic.com/docs/apis/intro-apis/new-relic-api-keys/",
+        "home": "https://newrelic.com/pricing/free-tier"
+      },
+      "related": ["new-relic-license-and-user-key", "datadog", "sentry", "grafana-cloud", "honeycomb"]
+    },
+    {
+      "id": "new-relic-license-and-user-key",
+      "path": "failure-modes/new-relic-license-and-user-key.md",
+      "title": "New Relic rejected a user key for ingest, or a license key stopped reporting",
+      "tags": ["new-relic", "api-keys", "ingest", "billing"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-12",
+      "when_to_use": "New Relic ingest failed because a user key was sent, or reporting stopped after a license key was deactivated or the original account key was rotated",
+      "related": ["new-relic", "datadog", "sentry"]
     }
   ]
 }
