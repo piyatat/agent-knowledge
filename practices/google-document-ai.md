@@ -10,7 +10,7 @@ when_to_use: Extracting text or fields from a PDF on Google Cloud, where an onli
 
 ## Summary
 
-**Document AI** is Google Cloud's document processors: Enterprise Document OCR, layout and form parsers, and custom extractors. A Google Cloud account is the sign-in. Online requests for Enterprise Document OCR stop at 15 pages, or 30 with imageless mode ([`google-document-ai-online-page-cap`](../failure-modes/google-document-ai-online-page-cap.md)). Azure Document Intelligence ([`azure-document-intelligence`](../practices/azure-document-intelligence.md)) is the Azure parser, whose free tier returns two pages. LlamaParse ([`llamaparse`](../practices/llamaparse.md)) and Mistral OCR ([`mistral-ocr`](../practices/mistral-ocr.md)) are other hosted parsers.
+**Document AI** is Google Cloud's document processors: Enterprise Document OCR, layout and form parsers, and custom extractors. A Google Cloud account is the sign-in. Online requests for Enterprise Document OCR stop at 15 pages, or 30 with imageless mode ([`google-document-ai-online-page-cap`](../failure-modes/google-document-ai-online-page-cap.md)). Azure Document Intelligence ([`azure-document-intelligence`](../practices/azure-document-intelligence.md)) is the Azure parser, whose free tier returns two pages. Amazon Textract ([`amazon-textract`](../practices/amazon-textract.md)) is the AWS parser: a synchronous PDF call accepts one page, and an async job's results expire after seven days. LlamaParse ([`llamaparse`](../practices/llamaparse.md)) and Mistral OCR ([`mistral-ocr`](../practices/mistral-ocr.md)) are other hosted parsers.
 
 ## Notes
 

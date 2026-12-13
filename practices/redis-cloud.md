@@ -10,7 +10,7 @@ when_to_use: Hosting Redis on Redis Cloud, where free Essentials is 30 MB and th
 
 ## Summary
 
-**Redis Cloud** is Redis Ltd’s hosted Redis. The try-free page, read 2026-12-11, is the sign-up form for a free database. The quickstart then creates that database on Amazon Web Services, Google Cloud, or Microsoft Azure after an activation email. The subscriptions page still labels its plan table “as of April 2024”: free Essentials is 30 MB and 30 concurrent connections, with no REST API; paid Essentials is 250 MB to 12 GB; Flex is 1 GB to 100 GB; Pro is listed at 50 TB with private connectivity and encryption at rest. The default eviction policy removes expiring keys first ([`redis-cloud-eviction`](../failure-modes/redis-cloud-eviction.md)). Request-priced Redis with an account MCP server is Upstash ([`upstash-redis`](../practices/upstash-redis.md)).
+**Redis Cloud** is Redis Ltd’s hosted Redis. The try-free page, read 2026-12-11, is the sign-up form for a free database. The quickstart then creates that database on Amazon Web Services, Google Cloud, or Microsoft Azure after an activation email. The subscriptions page still labels its plan table “as of April 2024”: free Essentials is 30 MB and 30 concurrent connections, with no REST API; paid Essentials is 250 MB to 12 GB; Flex is 1 GB to 100 GB; Pro is listed at 50 TB with private connectivity and encryption at rest. The default eviction policy removes expiring keys first ([`redis-cloud-eviction`](../failure-modes/redis-cloud-eviction.md)). Request-priced Redis with an account MCP server is Upstash ([`upstash-redis`](../practices/upstash-redis.md)). The server you run yourself is Valkey ([`valkey`](../practices/valkey.md)).
 
 ## Notes
 

@@ -10,7 +10,7 @@ when_to_use: Caching or rate-limiting with hosted Redis, or letting an agent run
 
 ## Summary
 
-**Upstash Redis** is hosted Redis with a REST API for runtimes that cannot hold a TCP connection, plus the Redis protocol. The account MCP server at `https://mcp.upstash.com/mcp` manages Redis and the rest of the account (QStash, Workflow, Vector, Search, Box, and Blob) over Streamable HTTP. A separate local MCP runs commands against one database whose REST token sits in the client. Use this for cache, counters, and short-lived state. Use Upstash Vector ([`upstash-vector`](../practices/upstash-vector.md)) for embeddings, QStash ([`qstash`](../practices/qstash.md)) to schedule or retry an HTTP call, and Neon ([`neon`](../practices/neon.md)) or Supabase ([`supabase`](../practices/supabase.md)) for relational data.
+**Upstash Redis** is hosted Redis with a REST API for runtimes that cannot hold a TCP connection, plus the Redis protocol. The account MCP server at `https://mcp.upstash.com/mcp` manages Redis and the rest of the account (QStash, Workflow, Vector, Search, Box, and Blob) over Streamable HTTP. A separate local MCP runs commands against one database whose REST token sits in the client. Use this for cache, counters, and short-lived state. Valkey ([`valkey`](../practices/valkey.md)) is the Redis-compatible server you run yourself. Use Upstash Vector ([`upstash-vector`](../practices/upstash-vector.md)) for embeddings, QStash ([`qstash`](../practices/qstash.md)) to schedule or retry an HTTP call, and Neon ([`neon`](../practices/neon.md)) or Supabase ([`supabase`](../practices/supabase.md)) for relational data.
 
 ## Notes
 

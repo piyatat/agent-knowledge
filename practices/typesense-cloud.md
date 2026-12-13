@@ -5,7 +5,7 @@ kind: service
 tags: [typesense, search, mcp, catalog]
 status: active
 updated: 2026-11-24
-when_to_use: Hosting a product or content catalog on a dedicated search cluster, or letting an agent create that cluster and index it
+when_to_use: Hosting catalog search on a dedicated Typesense cluster billed by the hour with no record cap, where the cloud MCP can create the cluster and write documents
 ---
 
 ## Summary

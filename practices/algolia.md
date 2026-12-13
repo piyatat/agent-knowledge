@@ -5,7 +5,7 @@ kind: service
 tags: [algolia, search, catalog, mcp]
 status: active
 updated: 2026-12-04
-when_to_use: Searching a product or content catalog, or letting an agent query an Algolia index through MCP
+when_to_use: Searching a catalog on Algolia's multi-tenant API, where the public MCP is read-only and one request can bundle up to 50 queries
 ---
 
 ## Summary

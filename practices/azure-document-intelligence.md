@@ -10,7 +10,7 @@ when_to_use: Extracting text, layout, or fields from PDFs and Office files with 
 
 ## Summary
 
-**Azure Document Intelligence** (in Foundry Tools) reads PDFs, images, and some Office files and returns text, layout, or fields from prebuilt and custom models. The account page is an Azure free account or pay-as-you-go subscription, not a separate product signup. The free F0 tier is 500 pages a month and an analyze response that covers only the first two pages ([`azure-document-intelligence-f0-two-pages`](../failure-modes/azure-document-intelligence-f0-two-pages.md)). LlamaParse ([`llamaparse`](../practices/llamaparse.md)), Reducto ([`reducto`](../practices/reducto.md)), and Unstructured ([`unstructured`](../practices/unstructured.md)) are other hosted parsers. Docling ([`docling`](../practices/docling.md)) runs on the machine.
+**Azure Document Intelligence** (in Foundry Tools) reads PDFs, images, and some Office files and returns text, layout, or fields from prebuilt and custom models. The account page is an Azure free account or pay-as-you-go subscription, not a separate product signup. The free F0 tier is 500 pages a month and an analyze response that covers only the first two pages ([`azure-document-intelligence-f0-two-pages`](../failure-modes/azure-document-intelligence-f0-two-pages.md)). Amazon Textract ([`amazon-textract`](../practices/amazon-textract.md)) is the AWS parser. LlamaParse ([`llamaparse`](../practices/llamaparse.md)), Reducto ([`reducto`](../practices/reducto.md)), and Unstructured ([`unstructured`](../practices/unstructured.md)) are other hosted parsers. Docling ([`docling`](../practices/docling.md)) runs on the machine.
 
 ## Notes
 

@@ -5,7 +5,7 @@ kind: service
 tags: [meilisearch, search, catalog, mcp]
 status: active
 updated: 2026-11-24
-when_to_use: Hosting typo-tolerant catalog search, or letting an agent search a Meilisearch project over MCP
+when_to_use: Hosting typo-tolerant search you can also run yourself, where the cloud MCP is experimental and read-only and a query keeps only the first ten words
 ---
 
 ## Summary

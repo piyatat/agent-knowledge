@@ -4,7 +4,7 @@
 
 Look here **before acting or while planning**: find the tool, service or protocol that already covers the job, then open its note. The `get` column points to the official page to install or sign up; whether and how to proceed is the user's call. For free-text lookup run `npm run lookup -- "<task>"`. Knowledge/practice notes are in `INDEX.md`.
 
-## Tools (139)
+## Tools (141)
 
 Installable agents, CLIs, SDKs, IDE integrations and plugins.
 
@@ -85,7 +85,7 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [strands-agents](practices/strands-agents.md) | Building an in-process Python or TypeScript agent that defaults to Amazon Bedrock, with no hosted control pla… | [link](https://strandsagents.com/docs/user-guide/sdk/quickstart/python/) | strands, sdk, orchestration, amazon | active |
 | [pydantic-ai](practices/pydantic-ai.md) | Building a Python 3.11 agent in Pydantic AI whose outputs are typed models and whose tool approval waits unti… | [link](https://pydantic.dev/docs/ai/overview/install/) | pydantic, sdk, orchestration, mcp | active |
 | [langgraph](practices/langgraph.md) | Building a Python or TypeScript agent as an explicit graph that can pause, resume, and survive a crash | [link](https://docs.langchain.com/oss/python/langgraph/quickstart) | langgraph, sdk, orchestration, durability | active |
-| [mastra](practices/mastra.md) | Building a TypeScript agent in Mastra whose workflows can suspend for approval, where the ee packages need an… | [link](https://mastra.ai/docs/getting-started/installation) | mastra, sdk, orchestration, mcp | active |
+| [mastra](practices/mastra.md) | Building a TypeScript agent in Mastra that can suspend a tool call for approval, where production RBAC, FGA,… | [link](https://mastra.ai/docs/getting-started/installation) | mastra, sdk, orchestration, mcp | active |
 | [crewai](practices/crewai.md) | Building a Python multi-agent crew with Flows, or scaffolding one with the crewai CLI | [link](https://docs.crewai.com/en/installation) | crewai, sdk, orchestration, python | active |
 | [smolagents](practices/smolagents.md) | Running a small Python agent that acts by writing code, or sandboxing that code off the host | [link](https://huggingface.co/docs/smolagents/installation) | smolagents, sdk, sandbox, python | active |
 | [letta-code](practices/letta-code.md) | Running Letta's coding CLI with memory kept on disk, or signing in so that agent is reachable from the hosted… | [link](https://docs.letta.com/platform/cli/) | letta, cli, memory, skills | active |
@@ -149,8 +149,10 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [helm](practices/helm.md) | Packaging a Kubernetes app as a Helm release, where a hook Job is not part of the release and uninstall does… | [link](https://helm.sh/docs/intro/install/) | helm, kubernetes, charts, hooks | active |
 | [opentofu](practices/opentofu.md) | Planning infrastructure with the OpenTofu CLI instead of Terraform, where init uses the OpenTofu registry and… | [link](https://opentofu.org/docs/intro/install/) | opentofu, iac, terraform, state | active |
 | [podman](practices/podman.md) | Running containers with Podman instead of a Docker daemon, where a rootless engine cannot publish host ports… | [link](https://podman.io/docs/installation) | podman, containers, rootless, docker | active |
+| [valkey](practices/valkey.md) | Running a Redis-compatible server yourself, where the default user has no password and a crash drops writes s… | [link](https://valkey.io/download/) | valkey, redis, cache, database | active |
+| [opensearch](practices/opensearch.md) | Running the Apache-2.0 OpenSearch engine yourself instead of Elastic Cloud, where a new cluster will not star… | [link](https://opensearch.org/downloads/) | opensearch, search, lucene, security | active |
 
-## Services (279)
+## Services (280)
 
 Hosted platforms, cloud agents, integrations and managed features.
 
@@ -221,7 +223,7 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [cloudflare-agents](practices/cloudflare-agents.md) | Hosting a durable agent with SQLite state and schedules on Cloudflare | [link](https://dash.cloudflare.com/sign-up) | cloudflare, hosting, durable, pi | active |
 | [daytona-sandboxes](practices/daytona-sandboxes.md) | Running agent code in a Daytona sandbox (container, VM, GPU, or macOS) you can stop, pause, or archive | [link](https://app.daytona.io/) | daytona, sandbox, isolation, sdk | active |
 | [vercel-sandbox](practices/vercel-sandbox.md) | Running untrusted or agent-generated code in a Vercel Firecracker microVM with Active CPU billing | [link](https://vercel.com/signup) | vercel, sandbox, isolation, sdk | active |
-| [modal-sandboxes](practices/modal-sandboxes.md) | Running agent-generated or user code in a Modal container that can burst CPU and memory | [link](https://modal.com/signup) | modal, sandbox, isolation, sdk | active |
+| [modal-sandboxes](practices/modal-sandboxes.md) | Running agent code in a Modal sandbox billed at the max of the reserved request and the burst, where a GPU sa… | [link](https://modal.com/signup) | modal, sandbox, isolation, sdk | active |
 | [langsmith-agent-server](practices/langsmith-agent-server.md) | Hosting a LangGraph or other framework agent with durable threads, separate from LangSmith tracing | [link](https://smith.langchain.com/) | langsmith, hosting, orchestration, durability | active |
 | [browserbase](practices/browserbase.md) | Giving an agent a hosted browser, or using Search and Fetch before opening a full session | [link](https://www.browserbase.com/sign-up) | browserbase, browser, sandbox, stagehand | active |
 | [graphite-agent](practices/graphite-agent.md) | Adding a hosted GitHub pull-request reviewer that also stacks PRs, or starting a Cursor Cloud Agent from Grap… | [link](https://app.graphite.com/signup) | graphite, review, github, stacking | active |
@@ -298,7 +300,7 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [statsig](practices/statsig.md) | Checking or changing Statsig feature gates and experiments, or letting an agent use the console | [link](https://console.statsig.com/sign_up) | statsig, flags, experiments, mcp | active |
 | [svix](practices/svix.md) | Sending webhooks to your customers, or letting an agent debug Svix deliveries and ingest | [link](https://dashboard.svix.com/signup) | svix, webhooks, mcp, messaging | active |
 | [deepgram](practices/deepgram.md) | Transcribing with Deepgram Nova or Flux, billed per second of audio, where leaving the model unset selects Ba… | [link](https://console.deepgram.com/signup) | deepgram, speech, voice, transcription | active |
-| [algolia](practices/algolia.md) | Searching a product or content catalog, or letting an agent query an Algolia index through MCP | [link](https://dashboard.algolia.com/users/sign_up) | algolia, search, catalog, mcp | active |
+| [algolia](practices/algolia.md) | Searching a catalog on Algolia's multi-tenant API, where the public MCP is read-only and one request can bund… | [link](https://dashboard.algolia.com/users/sign_up) | algolia, search, catalog, mcp | active |
 | [infisical](practices/infisical.md) | Giving an agent API access without placing credentials in its environment, or administering Infisical secrets | [link](https://app.infisical.com/signup) | infisical, secrets, mcp, agents | active |
 | [qstash](practices/qstash.md) | Scheduling or retrying an HTTP call without operating a queue, or pacing deliveries to an agent endpoint | [link](https://console.upstash.com/) | qstash, upstash, queues, webhooks | active |
 | [clickhouse-cloud](practices/clickhouse-cloud.md) | Querying a large event or log table with SQL, or letting an agent run read-only analytics against ClickHouse… | [link](https://console.clickhouse.cloud/signUp) | clickhouse, analytics, database, mcp | active |
@@ -310,10 +312,10 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [motherduck](practices/motherduck.md) | Querying analytical tables with hosted DuckDB, or letting an agent read and write a MotherDuck organization | [link](https://app.motherduck.com/) | motherduck, duckdb, analytics, mcp | active |
 | [launchdarkly](practices/launchdarkly.md) | Changing LaunchDarkly flags or experiments from an agent, or checking a flag before a release | [link](https://app.launchdarkly.com/signup) | launchdarkly, flags, experiments, mcp | active |
 | [loops](practices/loops.md) | Sending product email and lifecycle campaigns from one audience, or letting an agent manage Loops contacts an… | [link](https://app.loops.so/register) | loops, email, mcp, messaging | active |
-| [typesense-cloud](practices/typesense-cloud.md) | Hosting a product or content catalog on a dedicated search cluster, or letting an agent create that cluster a… | [link](https://cloud.typesense.org/signup) | typesense, search, mcp, catalog | active |
+| [typesense-cloud](practices/typesense-cloud.md) | Hosting catalog search on a dedicated Typesense cluster billed by the hour with no record cap, where the clou… | [link](https://cloud.typesense.org/signup) | typesense, search, mcp, catalog | active |
 | [axiom](practices/axiom.md) | Storing and querying event data in Axiom, or letting an agent investigate datasets and manage monitors | [link](https://app.axiom.co/register) | axiom, observability, logs, mcp | active |
 | [honeycomb](practices/honeycomb.md) | Querying wide traces on Honeycomb under a monthly event cap, where the regional MCP stays off until a team ow… | [link](https://ui.honeycomb.io/signup) | honeycomb, observability, tracing, mcp | active |
-| [meilisearch-cloud](practices/meilisearch-cloud.md) | Hosting typo-tolerant catalog search, or letting an agent search a Meilisearch project over MCP | [link](https://cloud.meilisearch.com/register) | meilisearch, search, catalog, mcp | active |
+| [meilisearch-cloud](practices/meilisearch-cloud.md) | Hosting typo-tolerant search you can also run yourself, where the cloud MCP is experimental and read-only and… | [link](https://cloud.meilisearch.com/register) | meilisearch, search, catalog, mcp | active |
 | [netlify](practices/netlify.md) | Deploying a site or serverless app on Netlify, or letting an agent publish it through Netlify MCP | [link](https://app.netlify.com/signup) | netlify, hosting, mcp, deploy | active |
 | [grafana-cloud](practices/grafana-cloud.md) | Querying Prometheus, Loki, Tempo, and profiles in one Grafana Cloud stack, where MCP Query consent can send S… | [link](https://grafana.com/auth/sign-up/create-user) | grafana, observability, mcp, metrics | active |
 | [auth0](practices/auth0.md) | Adding Auth0 sign-in to an app, or letting an agent change that tenant through the Auth0 MCP server | [link](https://auth0.com/signup) | auth0, auth, mcp, users | active |
@@ -435,6 +437,7 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [github-container-registry](practices/github-container-registry.md) | Publishing OCI images to GitHub's Container registry, where a command-line push stays private and unlinked so… | [link](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-container-registry) | github, ghcr, containers, packages | active |
 | [amazon-ecr](practices/amazon-ecr.md) | Pushing images to a private Amazon ECR registry, where a regional login token lasts 12 hours and works only i… | [link](https://signup.aws.amazon.com/billing/signup) | aws, ecr, containers, registry | active |
 | [google-artifact-registry](practices/google-artifact-registry.md) | Storing container images in Google Artifact Registry, where a keep rule retains artifacts and does not delete… | [link](https://console.cloud.google.com/freetrial?redirectPath=/artifacts) | gcp, artifact-registry, containers, cleanup | active |
+| [amazon-textract](practices/amazon-textract.md) | Extracting text or forms from a document on AWS, where a synchronous PDF call accepts one page and async resu… | [link](https://signup.aws.amazon.com/billing/signup) | aws, textract, documents, ocr | active |
 
 ## Protocols and standards (30)
 
@@ -461,7 +464,7 @@ Open specs agents and tools use to talk to each other.
 | [agents-md-open-format](practices/agents-md-open-format.md) | Authoring a portable AGENTS.md for multiple coding agents, or deciding filename vs CLAUDE.md / Cursor rules | — | agents-md, standards, interoperability, aaif | active |
 | [agent-host-protocol-ahp](glossary/agent-host-protocol-ahp.md) | Distinguishing AHP 1.1 from ACP, MCP, and A2A, or connecting a UI to a persistent agent-host process | — | ahp, glossary, orchestration, interoperability | active |
 | [llms-txt](practices/llms-txt.md) | Publishing a site index agents can fetch before scraping HTML, or choosing which llms.txt covers a path | — | docs, discovery, markdown, agents | active |
-| [x402-payments](practices/x402-payments.md) | Letting an agent pay for an HTTP, MCP, or A2A resource with the x402 payment-required flow | — | x402, payments, http, mcp | active |
+| [x402-payments](practices/x402-payments.md) | Letting an agent pay for an HTTP, MCP, or A2A resource with x402 v2, where a browser cannot read the 402 unle… | — | x402, payments, http, mcp | active |
 | [ap2-payments](practices/ap2-payments.md) | Authorizing an agent to buy from a merchant with signed checkout and payment mandates | — | ap2, payments, commerce, authorization | active |
 | [ucp-commerce](practices/ucp-commerce.md) | Letting an agent discover a merchant and check out over UCP instead of scraping a storefront | — | ucp, commerce, checkout, discovery | active |
 | [standard-webhooks](practices/standard-webhooks.md) | Verifying or sending webhooks with Standard Webhooks headers instead of a vendor-specific signature | — | webhooks, signatures, http, interoperability | active |

@@ -12637,15 +12637,19 @@
       "kind": "protocol",
       "category": "payments-billing",
       "status": "active",
-      "updated": "2026-11-15",
-      "when_to_use": "Letting an agent pay for an HTTP, MCP, or A2A resource with the x402 payment-required flow",
+      "updated": "2026-12-13",
+      "when_to_use": "Letting an agent pay for an HTTP, MCP, or A2A resource with x402 v2, where a browser cannot read the 402 unless the server exposes the payment headers",
       "related": [
         "agent-to-agent-a2a-protocol",
         "mcp-streamable-http-transport",
         "prompt-injection-agent-defense",
         "ap2-payments",
         "stripe"
-      ]
+      ],
+      "links": {
+        "docs": "https://github.com/x402-foundation/x402/blob/main/specs/x402-specification-v2.md",
+        "home": "https://docs.x402.org/"
+      }
     },
     {
       "id": "langgraph",
@@ -12694,8 +12698,8 @@
       "kind": "tool",
       "category": "agent-frameworks",
       "status": "active",
-      "updated": "2026-11-15",
-      "when_to_use": "Building a TypeScript agent in Mastra whose workflows can suspend for approval, where the ee packages need an enterprise license in production",
+      "updated": "2026-12-13",
+      "when_to_use": "Building a TypeScript agent in Mastra that can suspend a tool call for approval, where production RBAC, FGA, and Agent Builder need an enterprise license",
       "links": {
         "get": "https://mastra.ai/docs/getting-started/installation",
         "docs": "https://mastra.ai/docs/getting-started/installation",
@@ -12723,8 +12727,8 @@
       "kind": "service",
       "category": "sandboxes",
       "status": "active",
-      "updated": "2026-11-15",
-      "when_to_use": "Running agent-generated or user code in a Modal container that can burst CPU and memory",
+      "updated": "2026-12-13",
+      "when_to_use": "Running agent code in a Modal sandbox billed at the max of the reserved request and the burst, where a GPU sandbox is preemptible",
       "links": {
         "get": "https://modal.com/signup",
         "docs": "https://modal.com/docs/guide/sandboxes",
@@ -17271,7 +17275,8 @@
         "upstash-vector",
         "qstash",
         "neon",
-        "supabase"
+        "supabase",
+        "valkey"
       ]
     },
     {
@@ -18003,7 +18008,7 @@
       "category": "app-search",
       "status": "active",
       "updated": "2026-12-04",
-      "when_to_use": "Searching a product or content catalog, or letting an agent query an Algolia index through MCP",
+      "when_to_use": "Searching a catalog on Algolia's multi-tenant API, where the public MCP is read-only and one request can bundle up to 50 queries",
       "links": {
         "get": "https://dashboard.algolia.com/users/sign_up",
         "docs": "https://www.algolia.com/doc/guides/model-context-protocol",
@@ -18017,7 +18022,8 @@
         "pinecone",
         "typesense-cloud",
         "meilisearch-cloud",
-        "elastic-cloud"
+        "elastic-cloud",
+        "opensearch"
       ]
     },
     {
@@ -18678,7 +18684,7 @@
       "category": "app-search",
       "status": "active",
       "updated": "2026-11-24",
-      "when_to_use": "Hosting a product or content catalog on a dedicated search cluster, or letting an agent create that cluster and index it",
+      "when_to_use": "Hosting catalog search on a dedicated Typesense cluster billed by the hour with no record cap, where the cloud MCP can create the cluster and write documents",
       "links": {
         "get": "https://cloud.typesense.org/signup",
         "docs": "https://typesense.org/docs/guide/typesense-cloud/mcp-server.html",
@@ -18687,7 +18693,8 @@
       "related": [
         "typesense-free-tier-and-mcp",
         "algolia",
-        "meilisearch-cloud"
+        "meilisearch-cloud",
+        "opensearch"
       ]
     },
     {
@@ -18838,7 +18845,7 @@
       "category": "app-search",
       "status": "active",
       "updated": "2026-11-24",
-      "when_to_use": "Hosting typo-tolerant catalog search, or letting an agent search a Meilisearch project over MCP",
+      "when_to_use": "Hosting typo-tolerant search you can also run yourself, where the cloud MCP is experimental and read-only and a query keeps only the first ten words",
       "links": {
         "get": "https://cloud.meilisearch.com/register",
         "docs": "https://www.meilisearch.com/docs/getting_started/integrations/mcp",
@@ -18847,7 +18854,8 @@
       "related": [
         "meilisearch-mcp-key-and-samples",
         "algolia",
-        "typesense-cloud"
+        "typesense-cloud",
+        "opensearch"
       ]
     },
     {
@@ -21293,7 +21301,8 @@
         "elastic-trial-and-mcp-write",
         "algolia",
         "typesense-cloud",
-        "meilisearch-cloud"
+        "meilisearch-cloud",
+        "opensearch"
       ]
     },
     {
@@ -24200,7 +24209,8 @@
         "reducto",
         "unstructured",
         "docling",
-        "mistral-ocr"
+        "mistral-ocr",
+        "amazon-textract"
       ]
     },
     {
@@ -24322,7 +24332,12 @@
       "kind": "service",
       "category": "sandboxes",
       "product": "Cloudflare",
-      "tags": ["cloudflare", "sandbox", "containers", "isolation"],
+      "tags": [
+        "cloudflare",
+        "sandbox",
+        "containers",
+        "isolation"
+      ],
       "status": "active",
       "updated": "2026-12-09",
       "when_to_use": "Running agent or user code in a Cloudflare container, where work inside the instance does not keep it alive and an idle instance is still billed",
@@ -24344,12 +24359,19 @@
       "id": "cloudflare-sandboxes-inactivity-stop",
       "path": "failure-modes/cloudflare-sandboxes-inactivity-stop.md",
       "title": "A Cloudflare sandbox stopped while its command was still running",
-      "tags": ["cloudflare", "sandbox", "timeout", "billing"],
+      "tags": [
+        "cloudflare",
+        "sandbox",
+        "timeout",
+        "billing"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-09",
       "when_to_use": "A Cloudflare sandbox lost its files or dev server while a build was still running, or an idle instance kept a memory and disk bill",
-      "related": ["cloudflare-sandboxes"]
+      "related": [
+        "cloudflare-sandboxes"
+      ]
     },
     {
       "id": "google-document-ai",
@@ -24358,7 +24380,12 @@
       "kind": "service",
       "category": "documents",
       "product": "Google Cloud",
-      "tags": ["gcp", "documents", "ocr", "layout"],
+      "tags": [
+        "gcp",
+        "documents",
+        "ocr",
+        "layout"
+      ],
       "status": "active",
       "updated": "2026-12-09",
       "when_to_use": "Extracting text or fields from a PDF on Google Cloud, where an online request stops at 15 pages unless imageless mode raises it to 30",
@@ -24373,19 +24400,27 @@
         "llamaparse",
         "reducto",
         "mistral-ocr",
-        "docling"
+        "docling",
+        "amazon-textract"
       ]
     },
     {
       "id": "google-document-ai-online-page-cap",
       "path": "failure-modes/google-document-ai-online-page-cap.md",
       "title": "Document AI rejected an online file for too many pages",
-      "tags": ["gcp", "documents", "quota", "pages"],
+      "tags": [
+        "gcp",
+        "documents",
+        "quota",
+        "pages"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-09",
       "when_to_use": "A Google Document AI online call failed past 15 pages, or a Word file billed more pages than a viewer shows",
-      "related": ["google-document-ai"]
+      "related": [
+        "google-document-ai"
+      ]
     },
     {
       "id": "prefect",
@@ -24393,7 +24428,12 @@
       "title": "Prefect Cloud — hosted workflow control plane",
       "kind": "service",
       "category": "workflows-queues",
-      "tags": ["prefect", "workflows", "python", "scheduling"],
+      "tags": [
+        "prefect",
+        "workflows",
+        "python",
+        "scheduling"
+      ],
       "status": "active",
       "updated": "2026-12-09",
       "when_to_use": "Scheduling Python workflows on Prefect Cloud, where the free Hobby plan stops at five deployments and 500 serverless minutes a month",
@@ -24415,12 +24455,19 @@
       "id": "prefect-hobby-deployment-cap",
       "path": "failure-modes/prefect-hobby-deployment-cap.md",
       "title": "Prefect Hobby refused a sixth deployment or ran out of serverless minutes",
-      "tags": ["prefect", "deployments", "serverless", "quota"],
+      "tags": [
+        "prefect",
+        "deployments",
+        "serverless",
+        "quota"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-09",
       "when_to_use": "A Prefect Cloud Hobby workspace could not create another deployment, or serverless runs stopped inside the 500 minute monthly credit",
-      "related": ["prefect"]
+      "related": [
+        "prefect"
+      ]
     },
     {
       "id": "azure-key-vault",
@@ -24428,7 +24475,12 @@
       "title": "Azure Key Vault — keys and secrets with soft-delete",
       "kind": "service",
       "category": "secrets-security",
-      "tags": ["azure", "secrets", "keys", "vault"],
+      "tags": [
+        "azure",
+        "secrets",
+        "keys",
+        "vault"
+      ],
       "status": "active",
       "updated": "2026-12-09",
       "when_to_use": "Storing keys and secrets in Azure Key Vault, where a deleted vault name stays reserved through soft-delete and a burst of writes returns 429",
@@ -24450,12 +24502,19 @@
       "id": "azure-key-vault-soft-delete-and-throttle",
       "path": "failure-modes/azure-key-vault-soft-delete-and-throttle.md",
       "title": "Azure Key Vault kept a deleted name, or returned 429 on a write burst",
-      "tags": ["azure", "key-vault", "soft-delete", "throttle"],
+      "tags": [
+        "azure",
+        "key-vault",
+        "soft-delete",
+        "throttle"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-09",
       "when_to_use": "A new Azure Key Vault or secret failed because the name is still soft-deleted, or secret creates returned 429 inside a 10-second window",
-      "related": ["azure-key-vault"]
+      "related": [
+        "azure-key-vault"
+      ]
     },
     {
       "id": "dagster-plus",
@@ -24463,7 +24522,12 @@
       "title": "Dagster+ — hosted control plane for Python data assets",
       "kind": "service",
       "category": "workflows-queues",
-      "tags": ["dagster", "workflows", "python", "credits"],
+      "tags": [
+        "dagster",
+        "workflows",
+        "python",
+        "credits"
+      ],
       "status": "active",
       "updated": "2026-12-10",
       "when_to_use": "Scheduling Python data assets on Dagster+, where each step and each materialization spends a credit and Serverless also bills per minute",
@@ -24485,12 +24549,19 @@
       "id": "dagster-plus-credit-and-rerun",
       "path": "failure-modes/dagster-plus-credit-and-rerun.md",
       "title": "Dagster+ charged a credit per partition, and a rerun charged them again",
-      "tags": ["dagster", "credits", "backfill", "serverless"],
+      "tags": [
+        "dagster",
+        "credits",
+        "backfill",
+        "serverless"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-10",
       "when_to_use": "A Dagster+ bill jumped after a partitioned backfill or a re-executed run, or a failed step still consumed a credit",
-      "related": ["dagster-plus"]
+      "related": [
+        "dagster-plus"
+      ]
     },
     {
       "id": "mintlify",
@@ -24498,7 +24569,12 @@
       "title": "Mintlify — hosted docs with a shared AI credit pool",
       "kind": "service",
       "category": "saas-integrations",
-      "tags": ["mintlify", "docs", "credits", "autopilot"],
+      "tags": [
+        "mintlify",
+        "docs",
+        "credits",
+        "autopilot"
+      ],
       "status": "active",
       "updated": "2026-12-10",
       "when_to_use": "Publishing a docs site on Mintlify, where assistant and Autopilot credits are pooled across projects and an unclaimed agent deploy expires in a day",
@@ -24517,12 +24593,19 @@
       "id": "mintlify-unclaimed-site-and-credits",
       "path": "failure-modes/mintlify-unclaimed-site-and-credits.md",
       "title": "A Mintlify site vanished after a day, or the assistant stopped on a shared credit pool",
-      "tags": ["mintlify", "credits", "claim", "autopilot"],
+      "tags": [
+        "mintlify",
+        "credits",
+        "claim",
+        "autopilot"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-10",
       "when_to_use": "A Mintlify preview disappeared overnight, or the assistant and Slack agent stopped while another project in the org was still publishing",
-      "related": ["mintlify"]
+      "related": [
+        "mintlify"
+      ]
     },
     {
       "id": "keycloak",
@@ -24530,7 +24613,12 @@
       "title": "Keycloak — self-hosted OpenID Connect and SAML server",
       "kind": "tool",
       "category": "auth-identity",
-      "tags": ["keycloak", "oidc", "saml", "realms"],
+      "tags": [
+        "keycloak",
+        "oidc",
+        "saml",
+        "realms"
+      ],
       "status": "active",
       "updated": "2026-12-10",
       "when_to_use": "Running your own OpenID Connect or SAML server with Keycloak, instead of a hosted auth vendor, and keeping apps out of the master realm",
@@ -24552,12 +24640,19 @@
       "id": "keycloak-dev-bind-and-master-realm",
       "path": "failure-modes/keycloak-dev-bind-and-master-realm.md",
       "title": "Keycloak dev mode was reachable on the network, or the app lived in master",
-      "tags": ["keycloak", "dev-mode", "realm", "oidc"],
+      "tags": [
+        "keycloak",
+        "dev-mode",
+        "realm",
+        "oidc"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-10",
       "when_to_use": "A Keycloak server started for a demo was reachable beyond localhost, or an application client was created in the master realm",
-      "related": ["keycloak"]
+      "related": [
+        "keycloak"
+      ]
     },
     {
       "id": "gitleaks",
@@ -24565,7 +24660,12 @@
       "title": "Gitleaks — regex secret scan of git history or files",
       "kind": "tool",
       "category": "secrets-security",
-      "tags": ["gitleaks", "secrets", "supply-chain", "cli"],
+      "tags": [
+        "gitleaks",
+        "secrets",
+        "supply-chain",
+        "cli"
+      ],
       "status": "active",
       "updated": "2026-12-10",
       "when_to_use": "Scanning a git history or a working tree for regex secret matches with Gitleaks, which does not log in to test whether a match is live",
@@ -24585,12 +24685,19 @@
       "id": "gitleaks-allowlist-and-history",
       "path": "failure-modes/gitleaks-allowlist-and-history.md",
       "title": "A Gitleaks git scan reported a deleted secret, or an allowlist hid a live one",
-      "tags": ["gitleaks", "secrets", "allowlist", "history"],
+      "tags": [
+        "gitleaks",
+        "secrets",
+        "allowlist",
+        "history"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-10",
       "when_to_use": "A Gitleaks git scan reported a deleted secret, or an allowlist hid a finding because one path or stopword matched",
-      "related": ["gitleaks"]
+      "related": [
+        "gitleaks"
+      ]
     },
     {
       "id": "trivy",
@@ -24598,7 +24705,12 @@
       "title": "Trivy — vulnerability and misconfiguration scanner",
       "kind": "tool",
       "category": "secrets-security",
-      "tags": ["trivy", "vulnerabilities", "containers", "iac"],
+      "tags": [
+        "trivy",
+        "vulnerabilities",
+        "containers",
+        "iac"
+      ],
       "status": "active",
       "updated": "2026-12-10",
       "when_to_use": "Scanning images, filesystems, or IaC with Trivy, where the binary ships no vulnerability database and a skipped update keeps the old one",
@@ -24619,12 +24731,19 @@
       "id": "trivy-skip-db-update",
       "path": "failure-modes/trivy-skip-db-update.md",
       "title": "A Trivy scan missed CVEs because the vulnerability database never updated",
-      "tags": ["trivy", "vulnerabilities", "database", "rate-limit"],
+      "tags": [
+        "trivy",
+        "vulnerabilities",
+        "database",
+        "rate-limit"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-10",
       "when_to_use": "A Trivy scan reported no CVEs after a database skip, or a custom database repository stopped the public mirrors from being tried",
-      "related": ["trivy"]
+      "related": [
+        "trivy"
+      ]
     },
     {
       "id": "renovate",
@@ -24632,7 +24751,12 @@
       "title": "Mend Renovate — dependency update pull requests",
       "kind": "tool",
       "category": "secrets-security",
-      "tags": ["renovate", "dependencies", "supply-chain", "github"],
+      "tags": [
+        "renovate",
+        "dependencies",
+        "supply-chain",
+        "github"
+      ],
       "status": "active",
       "updated": "2026-12-10",
       "when_to_use": "Opening dependency update pull requests with Mend Renovate, where automerge waits for checks and merges one branch per target each run",
@@ -24654,12 +24778,19 @@
       "id": "renovate-automerge-one-branch",
       "path": "failure-modes/renovate-automerge-one-branch.md",
       "title": "Renovate automerge left a green pull request open, or merged with no tests",
-      "tags": ["renovate", "automerge", "dependencies", "checks"],
+      "tags": [
+        "renovate",
+        "automerge",
+        "dependencies",
+        "checks"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-10",
       "when_to_use": "Renovate automerge left a green pull request open, or it merged an update that had no tests because ignoreTests was on",
-      "related": ["renovate"]
+      "related": [
+        "renovate"
+      ]
     },
     {
       "id": "duckdb",
@@ -24667,7 +24798,12 @@
       "title": "DuckDB — in-process analytical SQL",
       "kind": "tool",
       "category": "data-warehouses",
-      "tags": ["duckdb", "sql", "analytics", "local"],
+      "tags": [
+        "duckdb",
+        "sql",
+        "analytics",
+        "local"
+      ],
       "status": "active",
       "updated": "2026-12-10",
       "when_to_use": "Querying local files with in-process DuckDB, where one process owns read-write access and the memory limit resets when that process exits",
@@ -24676,18 +24812,30 @@
         "docs": "https://duckdb.org/docs/2.0/configuration/overview",
         "home": "https://duckdb.org/docs/2.0/connect/concurrency"
       },
-      "related": ["duckdb-writer-and-memory-limit", "motherduck", "clickhouse-cloud", "google-bigquery"]
+      "related": [
+        "duckdb-writer-and-memory-limit",
+        "motherduck",
+        "clickhouse-cloud",
+        "google-bigquery"
+      ]
     },
     {
       "id": "duckdb-writer-and-memory-limit",
       "path": "failure-modes/duckdb-writer-and-memory-limit.md",
       "title": "A second process could not write a DuckDB file, or a new process forgot the memory limit",
-      "tags": ["duckdb", "concurrency", "memory", "files"],
+      "tags": [
+        "duckdb",
+        "concurrency",
+        "memory",
+        "files"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-10",
       "when_to_use": "A second process could not write a DuckDB file, or a query hit the memory limit after a new process forgot the previous setting",
-      "related": ["duckdb"]
+      "related": [
+        "duckdb"
+      ]
     },
     {
       "id": "pulumi",
@@ -24695,7 +24843,12 @@
       "title": "Pulumi — infrastructure code and encrypted stack state",
       "kind": "tool",
       "category": "hosting",
-      "tags": ["pulumi", "iac", "secrets", "cloud"],
+      "tags": [
+        "pulumi",
+        "iac",
+        "secrets",
+        "cloud"
+      ],
       "status": "active",
       "updated": "2026-12-10",
       "when_to_use": "Declaring cloud resources in Pulumi, where a DIY backend needs its passphrase and a resource id stays plaintext in state",
@@ -24704,18 +24857,32 @@
         "docs": "https://www.pulumi.com/docs/iac/concepts/secrets/",
         "home": "https://www.pulumi.com/docs/install/"
       },
-      "related": ["pulumi-passphrase-and-resource-id", "terraform", "railway", "fly-io", "hashicorp-vault", "google-cloud-run"]
+      "related": [
+        "pulumi-passphrase-and-resource-id",
+        "terraform",
+        "railway",
+        "fly-io",
+        "hashicorp-vault",
+        "google-cloud-run"
+      ]
     },
     {
       "id": "pulumi-passphrase-and-resource-id",
       "path": "failure-modes/pulumi-passphrase-and-resource-id.md",
       "title": "Pulumi could not decrypt stack secrets, or a secret still showed up as a resource id",
-      "tags": ["pulumi", "secrets", "state", "passphrase"],
+      "tags": [
+        "pulumi",
+        "secrets",
+        "state",
+        "passphrase"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-10",
       "when_to_use": "Pulumi could not decrypt stack secrets, or a value marked secret still appeared as a resource id in state",
-      "related": ["pulumi"]
+      "related": [
+        "pulumi"
+      ]
     },
     {
       "id": "zapier",
@@ -24723,7 +24890,12 @@
       "title": "Zapier MCP — hosted actions across connected apps",
       "kind": "service",
       "category": "saas-integrations",
-      "tags": ["zapier", "mcp", "saas", "tasks"],
+      "tags": [
+        "zapier",
+        "mcp",
+        "saas",
+        "tasks"
+      ],
       "status": "active",
       "updated": "2026-12-10",
       "when_to_use": "Letting an agent act in connected apps through Zapier MCP, where a connection token runs that server and task billing starts on 5 January 2027",
@@ -24732,18 +24904,31 @@
         "docs": "https://docs.zapier.com/mcp/overview/usage",
         "home": "https://docs.zapier.com/mcp/get-started/quickstart"
       },
-      "related": ["zapier-mcp-token-and-tasks", "composio", "nango", "pipedream", "mcp-server-trust-failures"]
+      "related": [
+        "zapier-mcp-token-and-tasks",
+        "composio",
+        "nango",
+        "pipedream",
+        "mcp-server-trust-failures"
+      ]
     },
     {
       "id": "zapier-mcp-token-and-tasks",
       "path": "failure-modes/zapier-mcp-token-and-tasks.md",
       "title": "A Zapier MCP call stopped at the task limit, or a connection token was reused",
-      "tags": ["zapier", "mcp", "tasks", "tokens"],
+      "tags": [
+        "zapier",
+        "mcp",
+        "tasks",
+        "tokens"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-10",
       "when_to_use": "A Zapier MCP call failed after the task allowance was spent, or a connection token was reused outside the client that created it",
-      "related": ["zapier"]
+      "related": [
+        "zapier"
+      ]
     },
     {
       "id": "terraform",
@@ -24751,7 +24936,12 @@
       "title": "Terraform — HCL infrastructure, state locks, and sensitive values",
       "kind": "tool",
       "category": "hosting",
-      "tags": ["terraform", "iac", "state", "secrets"],
+      "tags": [
+        "terraform",
+        "iac",
+        "state",
+        "secrets"
+      ],
       "status": "active",
       "updated": "2026-12-10",
       "when_to_use": "Declaring cloud resources in Terraform, where marking a value sensitive still stores it in state and a stuck lock blocks other writers",
@@ -24760,18 +24950,33 @@
         "docs": "https://developer.hashicorp.com/terraform/language/manage-sensitive-data",
         "home": "https://developer.hashicorp.com/terraform"
       },
-      "related": ["terraform-sensitive-state-and-lock", "opentofu", "opentofu-state-rewrite-and-registry", "pulumi", "pulumi-passphrase-and-resource-id", "hashicorp-vault", "google-cloud-run"]
+      "related": [
+        "terraform-sensitive-state-and-lock",
+        "opentofu",
+        "opentofu-state-rewrite-and-registry",
+        "pulumi",
+        "pulumi-passphrase-and-resource-id",
+        "hashicorp-vault",
+        "google-cloud-run"
+      ]
     },
     {
       "id": "terraform-sensitive-state-and-lock",
       "path": "failure-modes/terraform-sensitive-state-and-lock.md",
       "title": "Terraform kept a sensitive value in state, or a force-unlock let two writers in",
-      "tags": ["terraform", "state", "secrets", "lock"],
+      "tags": [
+        "terraform",
+        "state",
+        "secrets",
+        "lock"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-10",
       "when_to_use": "Terraform stored a sensitive value in state, or a state lock blocked an apply until someone force-unlocked the wrong lock",
-      "related": ["terraform"]
+      "related": [
+        "terraform"
+      ]
     },
     {
       "id": "dependabot",
@@ -24780,7 +24985,12 @@
       "kind": "service",
       "category": "secrets-security",
       "product": "GitHub",
-      "tags": ["dependabot", "dependencies", "supply-chain", "github"],
+      "tags": [
+        "dependabot",
+        "dependencies",
+        "supply-chain",
+        "github"
+      ],
       "status": "active",
       "updated": "2026-12-10",
       "when_to_use": "Opening GitHub dependency pull requests with Dependabot, where five open version updates block more and those workflows cannot read Actions secrets",
@@ -24789,18 +24999,32 @@
         "docs": "https://docs.github.com/en/code-security/concepts/supply-chain-security/dependabot-version-updates",
         "home": "https://docs.github.com/en/code-security/getting-started/dependabot-quickstart-guide"
       },
-      "related": ["dependabot-pr-limit-and-secrets", "renovate", "renovate-automerge-one-branch", "agent-package-manager-apm", "socket"]
+      "related": [
+        "dependabot-pr-limit-and-secrets",
+        "renovate",
+        "renovate-automerge-one-branch",
+        "agent-package-manager-apm",
+        "socket"
+      ]
     },
     {
       "id": "dependabot-pr-limit-and-secrets",
       "path": "failure-modes/dependabot-pr-limit-and-secrets.md",
       "title": "Dependabot stopped opening pull requests, or its workflow could not read Actions secrets",
-      "tags": ["dependabot", "pull-requests", "secrets", "github-actions"],
+      "tags": [
+        "dependabot",
+        "pull-requests",
+        "secrets",
+        "github-actions"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-10",
       "when_to_use": "Dependabot stopped opening pull requests at the open-request limit, or a workflow it triggered could not read Actions secrets",
-      "related": ["dependabot", "renovate"]
+      "related": [
+        "dependabot",
+        "renovate"
+      ]
     },
     {
       "id": "tailscale",
@@ -24808,7 +25032,12 @@
       "title": "Tailscale — private tailnet, auth keys, and node expiry",
       "kind": "tool",
       "category": "hosting",
-      "tags": ["tailscale", "vpn", "network", "auth"],
+      "tags": [
+        "tailscale",
+        "vpn",
+        "network",
+        "auth"
+      ],
       "status": "active",
       "updated": "2026-12-10",
       "when_to_use": "Joining machines on a private Tailscale network, where a reusable auth key can add more devices and revoking it leaves those nodes online",
@@ -24817,24 +25046,41 @@
         "docs": "https://tailscale.com/docs/features/access-control/auth-keys",
         "home": "https://tailscale.com/docs/install"
       },
-      "related": ["tailscale-reusable-auth-key", "ngrok", "ngrok-free-interstitial-and-quota"]
+      "related": [
+        "tailscale-reusable-auth-key",
+        "ngrok",
+        "ngrok-free-interstitial-and-quota"
+      ]
     },
     {
       "id": "tailscale-reusable-auth-key",
       "path": "failure-modes/tailscale-reusable-auth-key.md",
       "title": "A Tailscale auth key added another device, or revoking it left nodes online",
-      "tags": ["tailscale", "auth-key", "expiry", "tailnet"],
+      "tags": [
+        "tailscale",
+        "auth-key",
+        "expiry",
+        "tailnet"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-10",
       "when_to_use": "A reusable Tailscale auth key was stolen or reused, or revoking it did not disconnect devices already on the tailnet",
-      "related": ["tailscale", "ngrok"]
+      "related": [
+        "tailscale",
+        "ngrok"
+      ]
     },
     {
       "id": "shopify",
       "path": "practices/shopify.md",
       "title": "Shopify — Admin API versions and protected customer data",
-      "tags": ["shopify", "commerce", "api", "mcp"],
+      "tags": [
+        "shopify",
+        "commerce",
+        "api",
+        "mcp"
+      ],
       "kind": "service",
       "category": "saas-integrations",
       "status": "active",
@@ -24845,24 +25091,41 @@
         "docs": "https://shopify.dev/docs/api/ai-toolkit",
         "home": "https://shopify.dev/docs/api/usage/versioning"
       },
-      "related": ["shopify-version-and-customer-data", "stripe", "sanity"]
+      "related": [
+        "shopify-version-and-customer-data",
+        "stripe",
+        "sanity"
+      ]
     },
     {
       "id": "shopify-version-and-customer-data",
       "path": "failure-modes/shopify-version-and-customer-data.md",
       "title": "A Shopify call fell forward to an old API version, or customer fields came back empty",
-      "tags": ["shopify", "versioning", "customer-data", "api"],
+      "tags": [
+        "shopify",
+        "versioning",
+        "customer-data",
+        "api"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-11",
       "when_to_use": "A Shopify Admin call succeeded on an unexpected API version, or customer and order fields were null despite a granted scope",
-      "related": ["shopify", "stripe"]
+      "related": [
+        "shopify",
+        "stripe"
+      ]
     },
     {
       "id": "github-codespaces",
       "path": "practices/github-codespaces.md",
       "title": "GitHub Codespaces — hosted Linux dev containers with a 12-hour stop",
-      "tags": ["github", "codespaces", "devcontainer", "billing"],
+      "tags": [
+        "github",
+        "codespaces",
+        "devcontainer",
+        "billing"
+      ],
       "kind": "service",
       "category": "sandboxes",
       "product": "GitHub",
@@ -24874,24 +25137,43 @@
         "docs": "https://docs.github.com/en/codespaces/about-codespaces/understanding-the-codespace-lifecycle",
         "home": "https://docs.github.com/en/codespaces/about-codespaces/what-are-codespaces"
       },
-      "related": ["codespaces-idle-and-twelve-hour-stop", "e2b-sandboxes", "daytona-sandboxes", "github-copilot-custom-environments", "github-copilot-dev-containers"]
+      "related": [
+        "codespaces-idle-and-twelve-hour-stop",
+        "e2b-sandboxes",
+        "daytona-sandboxes",
+        "github-copilot-custom-environments",
+        "github-copilot-dev-containers"
+      ]
     },
     {
       "id": "codespaces-idle-and-twelve-hour-stop",
       "path": "failure-modes/codespaces-idle-and-twelve-hour-stop.md",
       "title": "A GitHub Codespace kept billing after the editor closed, or stopped at 12 hours",
-      "tags": ["github", "codespaces", "idle", "billing"],
+      "tags": [
+        "github",
+        "codespaces",
+        "idle",
+        "billing"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-11",
       "when_to_use": "A GitHub Codespace was still billed after the browser closed, a dev server never went idle, or an active codespace stopped at 12 hours",
-      "related": ["github-codespaces", "e2b-sandboxes"]
+      "related": [
+        "github-codespaces",
+        "e2b-sandboxes"
+      ]
     },
     {
       "id": "dbt-platform",
       "path": "practices/dbt-platform.md",
       "title": "dbt platform — hosted model runs, seat plans, and a monthly model cap",
-      "tags": ["dbt", "warehouse", "orchestration", "billing"],
+      "tags": [
+        "dbt",
+        "warehouse",
+        "orchestration",
+        "billing"
+      ],
       "kind": "service",
       "category": "data-warehouses",
       "status": "active",
@@ -24902,24 +25184,45 @@
         "docs": "https://docs.getdbt.com/docs/platform/billing/plans-and-billing",
         "home": "https://www.getdbt.com/pricing"
       },
-      "related": ["dbt-model-cap-and-queued-runs", "dagster-plus", "snowflake", "google-bigquery", "databricks", "duckdb"]
+      "related": [
+        "dbt-model-cap-and-queued-runs",
+        "dagster-plus",
+        "snowflake",
+        "google-bigquery",
+        "databricks",
+        "duckdb"
+      ]
     },
     {
       "id": "dbt-model-cap-and-queued-runs",
       "path": "failure-modes/dbt-model-cap-and-queued-runs.md",
       "title": "A dbt run was canceled after the model cap, or it waited behind another job",
-      "tags": ["dbt", "billing", "scheduler", "models"],
+      "tags": [
+        "dbt",
+        "billing",
+        "scheduler",
+        "models"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-11",
       "when_to_use": "A dbt platform job was canceled after the monthly model allowance, or a deployment run sat in queue while CI kept starting",
-      "related": ["dbt-platform", "dagster-plus", "snowflake"]
+      "related": [
+        "dbt-platform",
+        "dagster-plus",
+        "snowflake"
+      ]
     },
     {
       "id": "cloudflare-tunnel",
       "path": "practices/cloudflare-tunnel.md",
       "title": "Cloudflare Tunnel — quick trycloudflare hostnames and remotely managed tokens",
-      "tags": ["cloudflare", "tunnel", "cloudflared", "ingress"],
+      "tags": [
+        "cloudflare",
+        "tunnel",
+        "cloudflared",
+        "ingress"
+      ],
       "kind": "tool",
       "category": "hosting",
       "status": "active",
@@ -24930,24 +25233,43 @@
         "docs": "https://developers.cloudflare.com/tunnel/get-started/quick-tunnels/",
         "home": "https://developers.cloudflare.com/tunnel/reference/tunnel-tokens/"
       },
-      "related": ["cloudflare-tunnel-quick-url-and-token", "ngrok", "ngrok-free-interstitial-and-quota", "tailscale"]
+      "related": [
+        "cloudflare-tunnel-quick-url-and-token",
+        "ngrok",
+        "ngrok-free-interstitial-and-quota",
+        "tailscale"
+      ]
     },
     {
       "id": "cloudflare-tunnel-quick-url-and-token",
       "path": "failure-modes/cloudflare-tunnel-quick-url-and-token.md",
       "title": "A Cloudflare quick tunnel URL died, or a rotated token left replicas connected",
-      "tags": ["cloudflare", "tunnel", "token", "trycloudflare"],
+      "tags": [
+        "cloudflare",
+        "tunnel",
+        "token",
+        "trycloudflare"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-11",
       "when_to_use": "A trycloudflare.com URL changed or started returning 429, or rotating a Cloudflare Tunnel token did not disconnect replicas already running",
-      "related": ["cloudflare-tunnel", "ngrok", "tailscale"]
+      "related": [
+        "cloudflare-tunnel",
+        "ngrok",
+        "tailscale"
+      ]
     },
     {
       "id": "github-actions",
       "path": "practices/github-actions.md",
       "title": "GitHub Actions — workflows, fork tokens, and pull_request_target",
-      "tags": ["github", "ci", "actions", "security"],
+      "tags": [
+        "github",
+        "ci",
+        "actions",
+        "security"
+      ],
       "kind": "service",
       "category": "ci-cd",
       "product": "GitHub",
@@ -24958,24 +25280,49 @@
         "get": "https://docs.github.com/en/actions/get-started/quickstart",
         "docs": "https://docs.github.com/en/actions/reference/security/securely-using-pull_request_target"
       },
-      "related": ["github-actions-fork-secrets", "github-container-registry", "gitlab-ci", "circleci", "buildkite", "azure-pipelines", "jenkins", "dependabot", "github-codespaces", "docker-hub"]
+      "related": [
+        "github-actions-fork-secrets",
+        "github-container-registry",
+        "gitlab-ci",
+        "circleci",
+        "buildkite",
+        "azure-pipelines",
+        "jenkins",
+        "dependabot",
+        "github-codespaces",
+        "docker-hub"
+      ]
     },
     {
       "id": "github-actions-fork-secrets",
       "path": "failure-modes/github-actions-fork-secrets.md",
       "title": "A fork pull request had no secrets, or pull_request_target ran the fork's code",
-      "tags": ["github", "actions", "secrets", "forks"],
+      "tags": [
+        "github",
+        "actions",
+        "secrets",
+        "forks"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-11",
       "when_to_use": "A fork pull request could not read repository secrets, or a pull_request_target job ran the fork's code with the base repository's token",
-      "related": ["github-actions", "gitlab-ci-protected-variables-and-forks", "dependabot"]
+      "related": [
+        "github-actions",
+        "gitlab-ci-protected-variables-and-forks",
+        "dependabot"
+      ]
     },
     {
       "id": "gitlab-ci",
       "path": "practices/gitlab-ci.md",
       "title": "GitLab CI — compute minutes and protected variables",
-      "tags": ["gitlab", "ci", "variables", "runners"],
+      "tags": [
+        "gitlab",
+        "ci",
+        "variables",
+        "runners"
+      ],
       "kind": "service",
       "category": "ci-cd",
       "status": "active",
@@ -24986,24 +25333,41 @@
         "docs": "https://docs.gitlab.com/ci/variables/",
         "home": "https://docs.gitlab.com/ci/pipelines/compute_minutes/"
       },
-      "related": ["gitlab-ci-protected-variables-and-forks", "github-actions", "circleci"]
+      "related": [
+        "gitlab-ci-protected-variables-and-forks",
+        "github-actions",
+        "circleci"
+      ]
     },
     {
       "id": "gitlab-ci-protected-variables-and-forks",
       "path": "failure-modes/gitlab-ci-protected-variables-and-forks.md",
       "title": "A GitLab CI job missed a protected variable, or a fork pipeline saw all of them",
-      "tags": ["gitlab", "ci", "variables", "forks"],
+      "tags": [
+        "gitlab",
+        "ci",
+        "variables",
+        "forks"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-11",
       "when_to_use": "A GitLab CI job could not see a protected variable, or a merge request pipeline from a fork suddenly could see every parent variable",
-      "related": ["gitlab-ci", "github-actions-fork-secrets"]
+      "related": [
+        "gitlab-ci",
+        "github-actions-fork-secrets"
+      ]
     },
     {
       "id": "circleci",
       "path": "practices/circleci.md",
       "title": "CircleCI — credits that expire, and projects on several forges",
-      "tags": ["circleci", "ci", "credits", "billing"],
+      "tags": [
+        "circleci",
+        "ci",
+        "credits",
+        "billing"
+      ],
       "kind": "service",
       "category": "ci-cd",
       "status": "active",
@@ -25014,24 +25378,44 @@
         "docs": "https://circleci.com/docs/guides/getting-started/first-steps/",
         "home": "https://circleci.com/pricing/"
       },
-      "related": ["circleci-free-credits-expire", "github-actions", "gitlab-ci", "buildkite", "cursor-origin-apps"]
+      "related": [
+        "circleci-free-credits-expire",
+        "github-actions",
+        "gitlab-ci",
+        "buildkite",
+        "cursor-origin-apps"
+      ]
     },
     {
       "id": "circleci-free-credits-expire",
       "path": "failure-modes/circleci-free-credits-expire.md",
       "title": "CircleCI stopped at the end of the month, or Performance bought another credit block",
-      "tags": ["circleci", "credits", "billing", "ci"],
+      "tags": [
+        "circleci",
+        "credits",
+        "billing",
+        "ci"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-11",
       "when_to_use": "A CircleCI build stopped after the free monthly credits expired, or a Performance plan refilled credits and charged for another block",
-      "related": ["circleci", "github-actions", "gitlab-ci"]
+      "related": [
+        "circleci",
+        "github-actions",
+        "gitlab-ci"
+      ]
     },
     {
       "id": "docker-sandboxes",
       "path": "practices/docker-sandboxes.md",
       "title": "Docker Sandboxes — sbx microVMs for coding agents",
-      "tags": ["docker", "sandbox", "agents", "isolation"],
+      "tags": [
+        "docker",
+        "sandbox",
+        "agents",
+        "isolation"
+      ],
       "kind": "tool",
       "category": "sandboxes",
       "status": "active",
@@ -25042,24 +25426,46 @@
         "docs": "https://docs.docker.com/ai/sandboxes/",
         "home": "https://docs.docker.com/get-docker/"
       },
-      "related": ["docker-sandboxes-host-workspace", "podman", "docker-mcp-toolkit", "e2b-sandboxes", "daytona-sandboxes", "modal-sandboxes", "computer-use-containment"]
+      "related": [
+        "docker-sandboxes-host-workspace",
+        "podman",
+        "docker-mcp-toolkit",
+        "e2b-sandboxes",
+        "daytona-sandboxes",
+        "modal-sandboxes",
+        "computer-use-containment"
+      ]
     },
     {
       "id": "docker-sandboxes-host-workspace",
       "path": "failure-modes/docker-sandboxes-host-workspace.md",
       "title": "A Docker Sandbox wrote the host tree, or the next run reused that sandbox",
-      "tags": ["docker", "sandbox", "workspace", "isolation"],
+      "tags": [
+        "docker",
+        "sandbox",
+        "workspace",
+        "isolation"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-11",
       "when_to_use": "A Docker Sandbox agent edited the host working tree, or a later run reconnected to the same sandbox and its installed packages",
-      "related": ["docker-sandboxes", "e2b-sandboxes", "computer-use-containment"]
+      "related": [
+        "docker-sandboxes",
+        "e2b-sandboxes",
+        "computer-use-containment"
+      ]
     },
     {
       "id": "buildkite",
       "path": "practices/buildkite.md",
       "title": "Buildkite Pipelines — hosted or self-hosted agents",
-      "tags": ["buildkite", "ci", "agents", "secrets"],
+      "tags": [
+        "buildkite",
+        "ci",
+        "agents",
+        "secrets"
+      ],
       "kind": "service",
       "category": "ci-cd",
       "status": "active",
@@ -25070,24 +25476,44 @@
         "docs": "https://buildkite.com/docs/platform/security/checklist",
         "home": "https://buildkite.com/pricing"
       },
-      "related": ["buildkite-fork-builds-and-secrets", "github-actions", "gitlab-ci", "circleci", "jenkins"]
+      "related": [
+        "buildkite-fork-builds-and-secrets",
+        "github-actions",
+        "gitlab-ci",
+        "circleci",
+        "jenkins"
+      ]
     },
     {
       "id": "buildkite-fork-builds-and-secrets",
       "path": "failure-modes/buildkite-fork-builds-and-secrets.md",
       "title": "A Buildkite fork build rewrote the pipeline or read a secret",
-      "tags": ["buildkite", "ci", "forks", "secrets"],
+      "tags": [
+        "buildkite",
+        "ci",
+        "forks",
+        "secrets"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-11",
       "when_to_use": "A Buildkite job from a third-party fork rewrote the pipeline or read a secret, or a short secret value appeared in the log",
-      "related": ["buildkite", "github-actions-fork-secrets", "gitlab-ci"]
+      "related": [
+        "buildkite",
+        "github-actions-fork-secrets",
+        "gitlab-ci"
+      ]
     },
     {
       "id": "redis-cloud",
       "path": "practices/redis-cloud.md",
       "title": "Redis Cloud — Essentials, Flex, and Pro databases",
-      "tags": ["redis", "cache", "database", "eviction"],
+      "tags": [
+        "redis",
+        "cache",
+        "database",
+        "eviction"
+      ],
       "kind": "service",
       "category": "databases",
       "status": "active",
@@ -25098,24 +25524,43 @@
         "docs": "https://redis.io/docs/latest/operate/rc/databases/configuration/data-eviction-policies/",
         "home": "https://redis.io/docs/latest/operate/rc/subscriptions/"
       },
-      "related": ["redis-cloud-eviction", "upstash-redis", "neon"]
+      "related": [
+        "redis-cloud-eviction",
+        "upstash-redis",
+        "neon",
+        "valkey"
+      ]
     },
     {
       "id": "redis-cloud-eviction",
       "path": "failure-modes/redis-cloud-eviction.md",
       "title": "Redis Cloud evicted expiring keys or refused a write at the memory limit",
-      "tags": ["redis", "eviction", "memory", "cache"],
+      "tags": [
+        "redis",
+        "eviction",
+        "memory",
+        "cache"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-11",
       "when_to_use": "Redis Cloud dropped keys or refused a write because the database hit its memory limit under the default eviction policy",
-      "related": ["redis-cloud", "upstash-redis", "upstash-redis-token-and-plan"]
+      "related": [
+        "redis-cloud",
+        "upstash-redis",
+        "upstash-redis-token-and-plan"
+      ]
     },
     {
       "id": "azure-pipelines",
       "path": "practices/azure-pipelines.md",
       "title": "Azure Pipelines — Microsoft-hosted and self-hosted jobs",
-      "tags": ["azure","ci","devops","secrets"],
+      "tags": [
+        "azure",
+        "ci",
+        "devops",
+        "secrets"
+      ],
       "kind": "service",
       "category": "ci-cd",
       "status": "active",
@@ -25126,24 +25571,45 @@
         "docs": "https://learn.microsoft.com/en-us/azure/devops/pipelines/repos/github?view=azure-devops",
         "home": "https://learn.microsoft.com/en-us/azure/devops/pipelines/licensing/concurrent-jobs?view=azure-devops"
       },
-      "related": ["azure-pipelines-fork-secrets","github-actions","gitlab-ci","circleci","buildkite","jenkins"]
+      "related": [
+        "azure-pipelines-fork-secrets",
+        "github-actions",
+        "gitlab-ci",
+        "circleci",
+        "buildkite",
+        "jenkins"
+      ]
     },
     {
       "id": "azure-pipelines-fork-secrets",
       "path": "failure-modes/azure-pipelines-fork-secrets.md",
       "title": "An Azure Pipelines fork build saw secrets, or the free hosted job never started",
-      "tags": ["azure","ci","forks","secrets"],
+      "tags": [
+        "azure",
+        "ci",
+        "forks",
+        "secrets"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-12",
       "when_to_use": "An Azure Pipelines job from a GitHub fork received secrets, or a new organization has no Microsoft-hosted job because billing is not linked",
-      "related": ["azure-pipelines","github-actions-fork-secrets","jenkins-untrusted-jenkinsfile"]
+      "related": [
+        "azure-pipelines",
+        "github-actions-fork-secrets",
+        "jenkins-untrusted-jenkinsfile"
+      ]
     },
     {
       "id": "google-cloud-build",
       "path": "practices/google-cloud-build.md",
       "title": "Cloud Build — hosted builds with a 60-minute default",
-      "tags": ["gcp","ci","containers","service-account"],
+      "tags": [
+        "gcp",
+        "ci",
+        "containers",
+        "service-account"
+      ],
       "kind": "service",
       "category": "ci-cd",
       "product": "Google Cloud",
@@ -25155,24 +25621,43 @@
         "docs": "https://docs.cloud.google.com/build/docs/cloud-build-service-account",
         "home": "https://cloud.google.com/build"
       },
-      "related": ["google-cloud-build-default-account","google-cloud-run","github-actions","azure-pipelines"]
+      "related": [
+        "google-cloud-build-default-account",
+        "google-cloud-run",
+        "github-actions",
+        "azure-pipelines"
+      ]
     },
     {
       "id": "google-cloud-build-default-account",
       "path": "failure-modes/google-cloud-build-default-account.md",
       "title": "Cloud Build ran as a broad default account, or a pull request started it",
-      "tags": ["gcp","ci","service-account","pull-request"],
+      "tags": [
+        "gcp",
+        "ci",
+        "service-account",
+        "pull-request"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-12",
       "when_to_use": "A Cloud Build job used the default service account, built a GitHub pull request without comment control, or stopped at the 60-minute timeout",
-      "related": ["google-cloud-build","azure-pipelines-fork-secrets","github-actions-fork-secrets"]
+      "related": [
+        "google-cloud-build",
+        "azure-pipelines-fork-secrets",
+        "github-actions-fork-secrets"
+      ]
     },
     {
       "id": "jenkins",
       "path": "practices/jenkins.md",
       "title": "Jenkins — self-hosted controller, LTS and weekly",
-      "tags": ["jenkins","ci","jenkinsfile","credentials"],
+      "tags": [
+        "jenkins",
+        "ci",
+        "jenkinsfile",
+        "credentials"
+      ],
       "kind": "tool",
       "category": "ci-cd",
       "status": "active",
@@ -25183,24 +25668,44 @@
         "docs": "https://www.jenkins.io/doc/book/security/securing-org-folders-and-multibranch-pipelines/",
         "home": "https://www.jenkins.io/doc/pipeline/steps/params/multibranch/"
       },
-      "related": ["jenkins-untrusted-jenkinsfile","github-actions","azure-pipelines","buildkite","google-cloud-build"]
+      "related": [
+        "jenkins-untrusted-jenkinsfile",
+        "github-actions",
+        "azure-pipelines",
+        "buildkite",
+        "google-cloud-build"
+      ]
     },
     {
       "id": "jenkins-untrusted-jenkinsfile",
       "path": "failure-modes/jenkins-untrusted-jenkinsfile.md",
       "title": "A Jenkins fork build ran the wrong Jenkinsfile or read a bound credential",
-      "tags": ["jenkins","ci","jenkinsfile","credentials"],
+      "tags": [
+        "jenkins",
+        "ci",
+        "jenkinsfile",
+        "credentials"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-12",
       "when_to_use": "A Jenkins fork build used the pull request Jenkinsfile, or an untrusted fork read a credential the trusted Jenkinsfile bound around tests",
-      "related": ["jenkins","azure-pipelines-fork-secrets","buildkite-fork-builds-and-secrets"]
+      "related": [
+        "jenkins",
+        "azure-pipelines-fork-secrets",
+        "buildkite-fork-builds-and-secrets"
+      ]
     },
     {
       "id": "argo-cd",
       "path": "practices/argo-cd.md",
       "title": "Argo CD — GitOps sync for Kubernetes",
-      "tags": ["argo","gitops","kubernetes","secrets"],
+      "tags": [
+        "argo",
+        "gitops",
+        "kubernetes",
+        "secrets"
+      ],
       "kind": "tool",
       "category": "ci-cd",
       "status": "active",
@@ -25210,24 +25715,44 @@
         "get": "https://argo-cd.readthedocs.io/en/stable/getting_started/",
         "docs": "https://argo-cd.readthedocs.io/en/stable/user-guide/auto_sync/"
       },
-      "related": ["argo-cd-admin-secret-and-prune","flux-cd","helm","google-cloud-build","github-actions"]
+      "related": [
+        "argo-cd-admin-secret-and-prune",
+        "flux-cd",
+        "helm",
+        "google-cloud-build",
+        "github-actions"
+      ]
     },
     {
       "id": "argo-cd-admin-secret-and-prune",
       "path": "failure-modes/argo-cd-admin-secret-and-prune.md",
       "title": "Argo CD left the admin password in a Secret, or prune deleted live objects",
-      "tags": ["argo","gitops","secrets","kubernetes"],
+      "tags": [
+        "argo",
+        "gitops",
+        "secrets",
+        "kubernetes"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-12",
       "when_to_use": "Argo CD still has the initial admin password in a Secret, a cluster add created an admin ServiceAccount, or automated prune deleted live resources",
-      "related": ["argo-cd","flux-cd","google-cloud-build"]
+      "related": [
+        "argo-cd",
+        "flux-cd",
+        "google-cloud-build"
+      ]
     },
     {
       "id": "flux-cd",
       "path": "practices/flux-cd.md",
       "title": "Flux — GitOps controllers for Kubernetes",
-      "tags": ["flux", "gitops", "kubernetes", "rbac"],
+      "tags": [
+        "flux",
+        "gitops",
+        "kubernetes",
+        "rbac"
+      ],
       "kind": "tool",
       "category": "ci-cd",
       "status": "active",
@@ -25237,24 +25762,42 @@
         "get": "https://fluxcd.io/flux/installation/",
         "docs": "https://fluxcd.io/flux/installation/configuration/multitenancy/"
       },
-      "related": ["flux-cluster-admin-and-prune", "argo-cd", "helm", "github-actions"]
+      "related": [
+        "flux-cluster-admin-and-prune",
+        "argo-cd",
+        "helm",
+        "github-actions"
+      ]
     },
     {
       "id": "flux-cluster-admin-and-prune",
       "path": "failure-modes/flux-cluster-admin-and-prune.md",
       "title": "Flux applied as cluster-admin, or prune deleted live objects",
-      "tags": ["flux", "gitops", "kubernetes", "rbac"],
+      "tags": [
+        "flux",
+        "gitops",
+        "kubernetes",
+        "rbac"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-12",
       "when_to_use": "A Flux Kustomization applied as cluster-admin, prune deleted live objects, or a tenant could reference another namespace source",
-      "related": ["flux-cd", "argo-cd"]
+      "related": [
+        "flux-cd",
+        "argo-cd"
+      ]
     },
     {
       "id": "dagger",
       "path": "practices/dagger.md",
       "title": "Dagger — checks and generators in the repository",
-      "tags": ["dagger", "ci", "secrets", "cli"],
+      "tags": [
+        "dagger",
+        "ci",
+        "secrets",
+        "cli"
+      ],
       "kind": "tool",
       "category": "ci-cd",
       "status": "active",
@@ -25264,24 +25807,40 @@
         "get": "https://docs.dagger.io/getting-started/install/",
         "docs": "https://docs.dagger.io/config/secrets/"
       },
-      "related": ["dagger-secret-ttl-and-scheme", "github-actions", "flux-cd"]
+      "related": [
+        "dagger-secret-ttl-and-scheme",
+        "github-actions",
+        "flux-cd"
+      ]
     },
     {
       "id": "dagger-secret-ttl-and-scheme",
       "path": "failure-modes/dagger-secret-ttl-and-scheme.md",
       "title": "Dagger kept a rotated secret, or rejected the address",
-      "tags": ["dagger", "secrets", "ci"],
+      "tags": [
+        "dagger",
+        "secrets",
+        "ci"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-12",
       "when_to_use": "A Dagger run kept a rotated Vault or Doppler secret, or a secret address without a full scheme was rejected",
-      "related": ["dagger", "github-actions"]
+      "related": [
+        "dagger",
+        "github-actions"
+      ]
     },
     {
       "id": "tekton",
       "path": "practices/tekton.md",
       "title": "Tekton Pipelines — Tasks on your Kubernetes cluster",
-      "tags": ["tekton", "kubernetes", "ci", "secrets"],
+      "tags": [
+        "tekton",
+        "kubernetes",
+        "ci",
+        "secrets"
+      ],
       "kind": "tool",
       "category": "ci-cd",
       "status": "active",
@@ -25291,24 +25850,41 @@
         "get": "https://tekton.dev/docs/pipelines/install/",
         "docs": "https://tekton.dev/docs/pipelines/auth/"
       },
-      "related": ["tekton-default-account-and-annotations", "flux-cd", "github-actions"]
+      "related": [
+        "tekton-default-account-and-annotations",
+        "flux-cd",
+        "github-actions"
+      ]
     },
     {
       "id": "tekton-default-account-and-annotations",
       "path": "failure-modes/tekton-default-account-and-annotations.md",
       "title": "Tekton ran as the default account, or ignored a Secret",
-      "tags": ["tekton", "kubernetes", "ci", "secrets"],
+      "tags": [
+        "tekton",
+        "kubernetes",
+        "ci",
+        "secrets"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-12",
       "when_to_use": "A Tekton Task ran as the namespace default account, or a Git or image pull failed because the Secret had no tekton.dev annotation",
-      "related": ["tekton", "flux-cd"]
+      "related": [
+        "tekton",
+        "flux-cd"
+      ]
     },
     {
       "id": "helm",
       "path": "practices/helm.md",
       "title": "Helm — package and upgrade Kubernetes releases",
-      "tags": ["helm", "kubernetes", "charts", "hooks"],
+      "tags": [
+        "helm",
+        "kubernetes",
+        "charts",
+        "hooks"
+      ],
       "kind": "tool",
       "category": "ci-cd",
       "status": "active",
@@ -25319,24 +25895,43 @@
         "docs": "https://helm.sh/docs/topics/charts_hooks/",
         "home": "https://helm.sh/docs/helm/helm_upgrade/"
       },
-      "related": ["helm-hook-resources-and-history", "flux-cd", "argo-cd", "tekton"]
+      "related": [
+        "helm-hook-resources-and-history",
+        "flux-cd",
+        "argo-cd",
+        "tekton"
+      ]
     },
     {
       "id": "helm-hook-resources-and-history",
       "path": "failure-modes/helm-hook-resources-and-history.md",
       "title": "Helm left a hook Job behind, or dropped revisions past the history limit",
-      "tags": ["helm", "kubernetes", "hooks", "rollback"],
+      "tags": [
+        "helm",
+        "kubernetes",
+        "hooks",
+        "rollback"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-12",
       "when_to_use": "A Helm uninstall left a hook Job in the cluster, or a rollback could not find a revision older than the ten kept by default",
-      "related": ["helm", "flux-cd", "argo-cd"]
+      "related": [
+        "helm",
+        "flux-cd",
+        "argo-cd"
+      ]
     },
     {
       "id": "docker-hub",
       "path": "practices/docker-hub.md",
       "title": "Docker Hub — image registry with a six-hour pull limit",
-      "tags": ["docker", "registry", "images", "rate-limit"],
+      "tags": [
+        "docker",
+        "registry",
+        "images",
+        "rate-limit"
+      ],
       "kind": "service",
       "category": "hosting",
       "status": "active",
@@ -25347,24 +25942,46 @@
         "docs": "https://docs.docker.com/docker-hub/usage/pulls/",
         "home": "https://docs.docker.com/docker-hub/usage/"
       },
-      "related": ["docker-hub-pull-rate", "github-container-registry", "amazon-ecr", "google-artifact-registry", "github-actions", "gitlab-ci", "trivy"]
+      "related": [
+        "docker-hub-pull-rate",
+        "github-container-registry",
+        "amazon-ecr",
+        "google-artifact-registry",
+        "github-actions",
+        "gitlab-ci",
+        "trivy"
+      ]
     },
     {
       "id": "docker-hub-pull-rate",
       "path": "failure-modes/docker-hub-pull-rate.md",
       "title": "Docker Hub returned 429 on an image pull",
-      "tags": ["docker", "registry", "rate-limit", "ci"],
+      "tags": [
+        "docker",
+        "registry",
+        "rate-limit",
+        "ci"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-12",
       "when_to_use": "An image pull from Docker Hub returned 429, either the six-hour pull allowance or the separate per-address abuse limit",
-      "related": ["docker-hub", "github-actions", "gitlab-ci"]
+      "related": [
+        "docker-hub",
+        "github-actions",
+        "gitlab-ci"
+      ]
     },
     {
       "id": "new-relic",
       "path": "practices/new-relic.md",
       "title": "New Relic — free 100 GB ingest, license key versus user key",
-      "tags": ["new-relic", "observability", "ingest", "api-keys"],
+      "tags": [
+        "new-relic",
+        "observability",
+        "ingest",
+        "api-keys"
+      ],
       "kind": "service",
       "category": "app-observability",
       "status": "active",
@@ -25375,24 +25992,44 @@
         "docs": "https://docs.newrelic.com/docs/apis/intro-apis/new-relic-api-keys/",
         "home": "https://newrelic.com/pricing/free-tier"
       },
-      "related": ["new-relic-license-and-user-key", "datadog", "sentry", "grafana-cloud", "honeycomb"]
+      "related": [
+        "new-relic-license-and-user-key",
+        "datadog",
+        "sentry",
+        "grafana-cloud",
+        "honeycomb"
+      ]
     },
     {
       "id": "new-relic-license-and-user-key",
       "path": "failure-modes/new-relic-license-and-user-key.md",
       "title": "New Relic rejected a user key for ingest, or a license key stopped reporting",
-      "tags": ["new-relic", "api-keys", "ingest", "billing"],
+      "tags": [
+        "new-relic",
+        "api-keys",
+        "ingest",
+        "billing"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-12",
       "when_to_use": "New Relic ingest failed because a user key was sent, or reporting stopped after a license key was deactivated or the original account key was rotated",
-      "related": ["new-relic", "datadog", "sentry"]
+      "related": [
+        "new-relic",
+        "datadog",
+        "sentry"
+      ]
     },
     {
       "id": "github-container-registry",
       "path": "practices/github-container-registry.md",
       "title": "GitHub Container Registry — ghcr.io images and package links",
-      "tags": ["github", "ghcr", "containers", "packages"],
+      "tags": [
+        "github",
+        "ghcr",
+        "containers",
+        "packages"
+      ],
       "kind": "service",
       "category": "hosting",
       "product": "GitHub",
@@ -25404,24 +26041,45 @@
         "docs": "https://docs.github.com/en/packages/learn-github-packages/about-permissions-for-github-packages",
         "home": "https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-container-registry"
       },
-      "related": ["github-container-registry-unlinked-package", "docker-hub", "amazon-ecr", "google-artifact-registry", "github-actions", "trivy"]
+      "related": [
+        "github-container-registry-unlinked-package",
+        "docker-hub",
+        "amazon-ecr",
+        "google-artifact-registry",
+        "github-actions",
+        "trivy"
+      ]
     },
     {
       "id": "github-container-registry-unlinked-package",
       "path": "failure-modes/github-container-registry-unlinked-package.md",
       "title": "A GITHUB_TOKEN push to ghcr.io was denied after a command-line publish",
-      "tags": ["github", "ghcr", "actions", "permissions"],
+      "tags": [
+        "github",
+        "ghcr",
+        "actions",
+        "permissions"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-12",
       "when_to_use": "A GitHub Actions push to ghcr.io was denied because an earlier command-line push left an unlinked package in that namespace",
-      "related": ["github-container-registry", "docker-hub", "github-actions"]
+      "related": [
+        "github-container-registry",
+        "docker-hub",
+        "github-actions"
+      ]
     },
     {
       "id": "amazon-ecr",
       "path": "practices/amazon-ecr.md",
       "title": "Amazon ECR — private image registry with a 12-hour token",
-      "tags": ["aws", "ecr", "containers", "registry"],
+      "tags": [
+        "aws",
+        "ecr",
+        "containers",
+        "registry"
+      ],
       "kind": "service",
       "category": "hosting",
       "product": "AWS",
@@ -25433,24 +26091,45 @@
         "docs": "https://docs.aws.amazon.com/AmazonECR/latest/userguide/registry_auth.html",
         "home": "https://aws.amazon.com/ecr/"
       },
-      "related": ["amazon-ecr-token-region", "docker-hub", "github-container-registry", "google-artifact-registry", "google-cloud-run", "trivy"]
+      "related": [
+        "amazon-ecr-token-region",
+        "docker-hub",
+        "github-container-registry",
+        "google-artifact-registry",
+        "google-cloud-run",
+        "trivy"
+      ]
     },
     {
       "id": "amazon-ecr-token-region",
       "path": "failure-modes/amazon-ecr-token-region.md",
       "title": "An ECR login token was used in the wrong Region, or an immutable tag already existed",
-      "tags": ["aws", "ecr", "auth", "tags"],
+      "tags": [
+        "aws",
+        "ecr",
+        "auth",
+        "tags"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-12",
       "when_to_use": "An Amazon ECR login token worked in one Region and failed in another, or a push reused a tag on an immutable repository",
-      "related": ["amazon-ecr", "docker-hub", "google-cloud-run"]
+      "related": [
+        "amazon-ecr",
+        "docker-hub",
+        "google-cloud-run"
+      ]
     },
     {
       "id": "google-artifact-registry",
       "path": "practices/google-artifact-registry.md",
       "title": "Google Artifact Registry — Docker hosts, 60-minute tokens, cleanup rules",
-      "tags": ["gcp", "artifact-registry", "containers", "cleanup"],
+      "tags": [
+        "gcp",
+        "artifact-registry",
+        "containers",
+        "cleanup"
+      ],
       "kind": "service",
       "category": "hosting",
       "product": "Google Cloud",
@@ -25462,24 +26141,45 @@
         "docs": "https://docs.cloud.google.com/artifact-registry/docs/docker/authentication",
         "home": "https://cloud.google.com/artifact-registry"
       },
-      "related": ["google-artifact-registry-keep-without-delete", "docker-hub", "amazon-ecr", "github-container-registry", "google-cloud-run", "google-cloud-build"]
+      "related": [
+        "google-artifact-registry-keep-without-delete",
+        "docker-hub",
+        "amazon-ecr",
+        "github-container-registry",
+        "google-cloud-run",
+        "google-cloud-build"
+      ]
     },
     {
       "id": "google-artifact-registry-keep-without-delete",
       "path": "failure-modes/google-artifact-registry-keep-without-delete.md",
       "title": "Artifact Registry kept every image because cleanup had no delete rule",
-      "tags": ["gcp", "artifact-registry", "cleanup", "retention"],
+      "tags": [
+        "gcp",
+        "artifact-registry",
+        "cleanup",
+        "retention"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-12",
       "when_to_use": "An Artifact Registry keep rule left old images in place because no delete rule was set, or a cleanup dry run had not finished after a day",
-      "related": ["google-artifact-registry", "amazon-ecr", "docker-hub"]
+      "related": [
+        "google-artifact-registry",
+        "amazon-ecr",
+        "docker-hub"
+      ]
     },
     {
       "id": "opentofu",
       "path": "practices/opentofu.md",
       "title": "OpenTofu — Terraform-compatible CLI with its own registry",
-      "tags": ["opentofu", "iac", "terraform", "state"],
+      "tags": [
+        "opentofu",
+        "iac",
+        "terraform",
+        "state"
+      ],
       "kind": "tool",
       "category": "hosting",
       "status": "active",
@@ -25490,24 +26190,44 @@
         "docs": "https://opentofu.org/docs/intro/migration/migration-guide/",
         "home": "https://opentofu.org/faq/"
       },
-      "related": ["opentofu-state-rewrite-and-registry", "terraform", "terraform-sensitive-state-and-lock", "pulumi", "github-container-registry"]
+      "related": [
+        "opentofu-state-rewrite-and-registry",
+        "terraform",
+        "terraform-sensitive-state-and-lock",
+        "pulumi",
+        "github-container-registry"
+      ]
     },
     {
       "id": "opentofu-state-rewrite-and-registry",
       "path": "failure-modes/opentofu-state-rewrite-and-registry.md",
       "title": "OpenTofu rewrote Terraform state, or init missed a Terraform-registry provider",
-      "tags": ["opentofu", "terraform", "state", "registry"],
+      "tags": [
+        "opentofu",
+        "terraform",
+        "state",
+        "registry"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-12",
       "when_to_use": "OpenTofu showed an unexpected plan, or apply rewrote state created by Terraform 1.5.x or earlier",
-      "related": ["opentofu", "terraform", "terraform-sensitive-state-and-lock"]
+      "related": [
+        "opentofu",
+        "terraform",
+        "terraform-sensitive-state-and-lock"
+      ]
     },
     {
       "id": "json-schema",
       "path": "practices/json-schema.md",
       "title": "JSON Schema 2020-12 — dialects, extra properties, and tuple keywords",
-      "tags": ["json-schema", "validation", "openapi", "dialect"],
+      "tags": [
+        "json-schema",
+        "validation",
+        "openapi",
+        "dialect"
+      ],
       "kind": "protocol",
       "category": "web-standards",
       "status": "active",
@@ -25517,24 +26237,43 @@
         "docs": "https://json-schema.org/specification",
         "home": "https://json-schema.org/understanding-json-schema/basics"
       },
-      "related": ["json-schema-dialect-and-extra-properties", "openapi", "openapi-31-null-and-oauth-flow", "a2a-vs-mcp"]
+      "related": [
+        "json-schema-dialect-and-extra-properties",
+        "openapi",
+        "openapi-31-null-and-oauth-flow",
+        "a2a-vs-mcp"
+      ]
     },
     {
       "id": "json-schema-dialect-and-extra-properties",
       "path": "failure-modes/json-schema-dialect-and-extra-properties.md",
       "title": "A JSON Schema accepted extra fields, or a 2020-12 keyword was ignored",
-      "tags": ["json-schema", "validation", "dialect", "openapi"],
+      "tags": [
+        "json-schema",
+        "validation",
+        "dialect",
+        "openapi"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-13",
       "when_to_use": "A JSON value passed a schema that was meant to reject it, or a 2020-12 keyword was ignored by an older validator",
-      "related": ["json-schema", "openapi", "openapi-31-null-and-oauth-flow"]
+      "related": [
+        "json-schema",
+        "openapi",
+        "openapi-31-null-and-oauth-flow"
+      ]
     },
     {
       "id": "openid-connect",
       "path": "practices/openid-connect.md",
       "title": "OpenID Connect — ID Token audience, nonce, and UserInfo",
-      "tags": ["oidc", "oauth", "identity", "jwt"],
+      "tags": [
+        "oidc",
+        "oauth",
+        "identity",
+        "jwt"
+      ],
       "kind": "protocol",
       "category": "web-standards",
       "status": "active",
@@ -25544,24 +26283,45 @@
         "docs": "https://openid.net/specs/openid-connect-core-1_0.html",
         "home": "https://openid.net/connect/"
       },
-      "related": ["openid-connect-id-token-audience", "oauth-2-1", "oauth-21-pkce-and-query-token", "keycloak", "auth0", "clerk"]
+      "related": [
+        "openid-connect-id-token-audience",
+        "oauth-2-1",
+        "oauth-21-pkce-and-query-token",
+        "keycloak",
+        "auth0",
+        "clerk"
+      ]
     },
     {
       "id": "openid-connect-id-token-audience",
       "path": "failure-modes/openid-connect-id-token-audience.md",
       "title": "An API was called with an ID Token, or nonce and aud were not checked",
-      "tags": ["oidc", "oauth", "jwt", "audience"],
+      "tags": [
+        "oidc",
+        "oauth",
+        "jwt",
+        "audience"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-13",
       "when_to_use": "An API accepted an ID Token, a client skipped nonce, or the aud claim was the wrong client",
-      "related": ["openid-connect", "oauth-2-1", "keycloak"]
+      "related": [
+        "openid-connect",
+        "oauth-2-1",
+        "keycloak"
+      ]
     },
     {
       "id": "podman",
       "path": "practices/podman.md",
       "title": "Podman — rootless containers and a Docker-compatible API",
-      "tags": ["podman", "containers", "rootless", "docker"],
+      "tags": [
+        "podman",
+        "containers",
+        "rootless",
+        "docker"
+      ],
       "kind": "tool",
       "category": "sandboxes",
       "status": "active",
@@ -25572,29 +26332,197 @@
         "docs": "https://docs.podman.io/en/latest/markdown/podman-system-service.1.html",
         "home": "https://podman.io/"
       },
-      "related": ["podman-rootless-ports-and-api-timeout", "docker-sandboxes", "docker-hub", "e2b-sandboxes", "daytona-sandboxes"]
+      "related": [
+        "podman-rootless-ports-and-api-timeout",
+        "docker-sandboxes",
+        "docker-hub",
+        "e2b-sandboxes",
+        "daytona-sandboxes"
+      ]
     },
     {
       "id": "podman-rootless-ports-and-api-timeout",
       "path": "failure-modes/podman-rootless-ports-and-api-timeout.md",
       "title": "A rootless Podman port publish failed, or the API socket closed after idle",
-      "tags": ["podman", "rootless", "docker", "api"],
+      "tags": [
+        "podman",
+        "rootless",
+        "docker",
+        "api"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-13",
       "when_to_use": "A rootless container could not publish a low host port, two containers could not reach each other, or a Podman API socket disappeared after a few seconds",
-      "related": ["podman", "docker-sandboxes", "docker-hub"]
+      "related": [
+        "podman",
+        "docker-sandboxes",
+        "docker-hub"
+      ]
     },
     {
       "id": "ap2-payments-unofficial-pypi",
       "path": "failure-modes/ap2-payments-unofficial-pypi.md",
       "title": "The PyPI package named ap2 is not the Agent Payments Protocol SDK",
-      "tags": ["ap2", "pypi", "payments", "sdk"],
+      "tags": [
+        "ap2",
+        "pypi",
+        "payments",
+        "sdk"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-13",
       "when_to_use": "A Python import named ap2 came from PyPI and does not match the mandate types in the official Agent Payments Protocol repository",
-      "related": ["ap2-payments", "ucp-commerce", "x402-payments"]
+      "related": [
+        "ap2-payments",
+        "ucp-commerce",
+        "x402-payments"
+      ]
+    },
+    {
+      "id": "amazon-textract",
+      "path": "practices/amazon-textract.md",
+      "title": "Amazon Textract — OCR and document analysis on AWS",
+      "tags": [
+        "aws",
+        "textract",
+        "documents",
+        "ocr"
+      ],
+      "kind": "service",
+      "category": "documents",
+      "product": "AWS",
+      "status": "active",
+      "updated": "2026-12-13",
+      "when_to_use": "Extracting text or forms from a document on AWS, where a synchronous PDF call accepts one page and async results expire after seven days",
+      "links": {
+        "get": "https://signup.aws.amazon.com/billing/signup",
+        "docs": "https://docs.aws.amazon.com/textract/latest/dg/limits-document.html",
+        "home": "https://aws.amazon.com/textract/"
+      },
+      "related": [
+        "amazon-textract-sync-page-and-expiry",
+        "azure-document-intelligence",
+        "google-document-ai",
+        "llamaparse",
+        "mistral-ocr",
+        "docling",
+        "amazon-s3"
+      ]
+    },
+    {
+      "id": "amazon-textract-sync-page-and-expiry",
+      "path": "failure-modes/amazon-textract-sync-page-and-expiry.md",
+      "title": "A Textract sync call rejected a multi-page PDF, or the async text expired",
+      "tags": [
+        "aws",
+        "textract",
+        "documents",
+        "quota"
+      ],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-13",
+      "when_to_use": "A Textract synchronous call rejected a multi-page PDF, Get was throttled, or an async job's text was gone after a week",
+      "related": [
+        "amazon-textract",
+        "azure-document-intelligence",
+        "google-document-ai"
+      ]
+    },
+    {
+      "id": "valkey",
+      "path": "practices/valkey.md",
+      "title": "Valkey — Redis-compatible server you run",
+      "tags": [
+        "valkey",
+        "redis",
+        "cache",
+        "database"
+      ],
+      "kind": "tool",
+      "category": "databases",
+      "status": "active",
+      "updated": "2026-12-13",
+      "when_to_use": "Running a Redis-compatible server yourself, where the default user has no password and a crash drops writes since the last snapshot",
+      "links": {
+        "get": "https://valkey.io/download/",
+        "docs": "https://valkey.io/topics/installation/",
+        "home": "https://valkey.io/download/"
+      },
+      "related": [
+        "valkey-default-user-and-snapshot",
+        "redis-cloud",
+        "upstash-redis"
+      ]
+    },
+    {
+      "id": "valkey-default-user-and-snapshot",
+      "path": "failure-modes/valkey-default-user-and-snapshot.md",
+      "title": "Valkey accepted commands with no password, or writes vanished after a crash",
+      "tags": [
+        "valkey",
+        "redis",
+        "acl",
+        "persistence"
+      ],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-13",
+      "when_to_use": "A Valkey port accepted every command with no password, or keys written moments earlier were gone after a crash",
+      "related": [
+        "valkey",
+        "redis-cloud",
+        "upstash-redis"
+      ]
+    },
+    {
+      "id": "opensearch",
+      "path": "practices/opensearch.md",
+      "title": "OpenSearch — Apache-2.0 search engine you run",
+      "tags": [
+        "opensearch",
+        "search",
+        "lucene",
+        "security"
+      ],
+      "kind": "tool",
+      "category": "app-search",
+      "status": "active",
+      "updated": "2026-12-13",
+      "when_to_use": "Running the Apache-2.0 OpenSearch engine yourself instead of Elastic Cloud, where a new cluster will not start until a strong admin password is set",
+      "links": {
+        "get": "https://opensearch.org/downloads/",
+        "docs": "https://docs.opensearch.org/latest/security/configuration/demo-configuration/",
+        "home": "https://opensearch.org/downloads/"
+      },
+      "related": [
+        "opensearch-demo-admin-and-certs",
+        "elastic-cloud",
+        "algolia",
+        "typesense-cloud",
+        "meilisearch-cloud"
+      ]
+    },
+    {
+      "id": "opensearch-demo-admin-and-certs",
+      "path": "failure-modes/opensearch-demo-admin-and-certs.md",
+      "title": "OpenSearch refused to start, or a cluster was left on the demo setup",
+      "tags": [
+        "opensearch",
+        "search",
+        "security",
+        "passwords"
+      ],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-13",
+      "when_to_use": "An OpenSearch node failed to start on the admin password, or a cluster was still using demo certificates and demo users",
+      "related": [
+        "opensearch",
+        "elastic-cloud"
+      ]
     }
   ]
 }

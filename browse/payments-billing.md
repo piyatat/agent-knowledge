@@ -12,7 +12,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 - [stripe](../practices/stripe.md) (service) · Letting an agent create Stripe customers, Checkout sessions, or subscriptions, or look up a payment · get: https://dashboard.stripe.com/register · docs: https://docs.stripe.com/mcp · pitfalls: [stripe-mcp-key-and-confirmation](../failure-modes/stripe-mcp-key-and-confirmation.md) · updated 2026-11-24
 - [ap2-payments](../practices/ap2-payments.md) (protocol) · Authorizing an agent to buy from a merchant with signed checkout and payment mandates · docs: https://github.com/google-agentic-commerce/AP2/blob/main/docs/ap2/specification.md · pitfalls: [ap2-payments-unofficial-pypi](../failure-modes/ap2-payments-unofficial-pypi.md) · updated 2026-12-13
 - [ucp-commerce](../practices/ucp-commerce.md) (protocol) · Letting an agent discover a merchant and check out over UCP instead of scraping a storefront · updated 2026-11-15
-- [x402-payments](../practices/x402-payments.md) (protocol) · Letting an agent pay for an HTTP, MCP, or A2A resource with the x402 payment-required flow · pitfalls: [ap2-payments-unofficial-pypi](../failure-modes/ap2-payments-unofficial-pypi.md) · updated 2026-11-15
+- [x402-payments](../practices/x402-payments.md) (protocol) · Letting an agent pay for an HTTP, MCP, or A2A resource with x402 v2, where a browser cannot read the 402 unless the server exposes the payment headers · docs: https://github.com/x402-foundation/x402/blob/main/specs/x402-specification-v2.md · pitfalls: [ap2-payments-unofficial-pypi](../failure-modes/ap2-payments-unofficial-pypi.md) · updated 2026-12-13
 
 ## Related practices
 

@@ -5150,3 +5150,37 @@ Sources consulted for initial seed (2026-08-06). Notes in this repo are summarie
 | podman-system-service | https://docs.podman.io/en/latest/markdown/podman-system-service.1.html |
 | podman-run | https://docs.podman.io/en/latest/markdown/podman-run.1.html |
 | Rootless Podman shortcomings | https://github.com/containers/podman/blob/main/rootless.md |
+
+## Daily ingest 2026-12-13 later
+
+| Topic | URL |
+| --- | --- |
+| x402 specification v2 | https://github.com/x402-foundation/x402/blob/main/specs/x402-specification-v2.md |
+| x402 HTTP transport v2 | https://github.com/x402-foundation/x402/blob/main/specs/transports-v2/http.md |
+| x402 Foundation repository | https://github.com/x402-foundation/x402/ |
+| x402 docs | https://docs.x402.org/ |
+| x402 v1 to v2 migration | https://docs.x402.org/guides/migration-v1-to-v2 |
+| Mastra installation | https://mastra.ai/docs/getting-started/installation |
+| Mastra license | https://mastra.ai/docs/license |
+| Mastra human-in-the-loop | https://mastra.ai/docs/agents/human-in-the-loop |
+| Mastra MCP client | https://mastra.ai/docs/connections/mcp |
+| Mastra built-in MCP server | https://mastra.ai/docs/server/mcp |
+| Mastra enterprise license | https://github.com/mastra-ai/mastra/blob/HEAD/ee/LICENSE |
+| Modal sandboxes | https://modal.com/docs/guide/sandboxes |
+| Modal sandbox resources | https://modal.com/docs/guide/sandbox-resources |
+| Modal sandbox snapshots | https://modal.com/docs/guide/sandbox-snapshots |
+| Modal sandbox networking | https://modal.com/docs/guide/sandbox-networking |
+| Modal pricing | https://modal.com/pricing |
+| Modal signup | https://modal.com/signup |
+| Amazon Textract | https://aws.amazon.com/textract/ |
+| AWS account signup | https://signup.aws.amazon.com/billing/signup |
+| Amazon Textract pricing | https://aws.amazon.com/textract/pricing/ |
+| Amazon Textract Core quotas | https://docs.aws.amazon.com/textract/latest/dg/limits-document.html |
+| Amazon Textract async API | https://docs.aws.amazon.com/textract/latest/dg/api-async.html |
+| Valkey download | https://valkey.io/download/ |
+| Valkey installation | https://valkey.io/topics/installation/ |
+| Valkey ACL | https://valkey.io/topics/acl/ |
+| Valkey persistence | https://valkey.io/topics/persistence/ |
+| OpenSearch downloads | https://opensearch.org/downloads/ |
+| OpenSearch demo configuration | https://docs.opensearch.org/latest/security/configuration/demo-configuration/ |
+| OpenSearch passwords | https://docs.opensearch.org/latest/security/configuration/passwords/ |
