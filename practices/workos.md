@@ -5,7 +5,7 @@ kind: service
 tags: [workos, auth, mcp, sso]
 status: active
 updated: 2026-11-24
-when_to_use: Adding enterprise SSO and user auth with WorkOS, or letting an agent manage a WorkOS workspace
+when_to_use: Adding customer-brought SSO on WorkOS, where the first million monthly active users are free and each SSO connection is billed, instead of Clerk's retained-user cap
 ---
 
 ## Summary

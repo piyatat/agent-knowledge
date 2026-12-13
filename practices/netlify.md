@@ -5,7 +5,7 @@ kind: service
 tags: [netlify, hosting, mcp, deploy]
 status: active
 updated: 2026-11-24
-when_to_use: Deploying a site or serverless app on Netlify, or letting an agent publish it through Netlify MCP
+when_to_use: Hosting a site on Netlify's shared credit meter, where a zero balance pauses every project on the team, instead of Vercel stopping at included usage or Render spinning a free service down
 ---
 
 ## Summary

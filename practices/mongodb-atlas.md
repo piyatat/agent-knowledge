@@ -5,7 +5,7 @@ kind: service
 tags: [mongodb, atlas, database, mcp]
 status: active
 updated: 2026-12-04
-when_to_use: Hosting MongoDB for an app, or letting an agent query Atlas through the managed MCP server
+when_to_use: Hosting MongoDB on Atlas, with a managed MCP server and a Free cluster that pauses after 30 idle days, instead of Community Server you run
 ---
 
 ## Summary
@@ -18,7 +18,7 @@ when_to_use: Hosting MongoDB for an app, or letting an agent query Atlas through
 - **Free cluster (docs still say “formerly M0”).** One per project. 512 MB of storage, counting uncompressed BSON plus indexes. 100 operations per second. 500 connections. 100 databases and 500 collections. 10 GB in and 10 GB out over a rolling seven days. Sort memory 32 MB. Aggregation pipelines stop at 50 stages, and `allowDiskUse` is ignored. MongoDB 8.0, three-node replica set, no sharding, no private endpoints, no customer-managed keys. Backups are a private preview (daily snapshot, up to four kept). Atlas pauses a Free cluster after 30 days with zero connections and may deactivate idle Free clusters under the terms of service. The pricing page also lists shared M2 at $9/month and M5 at $25/month.
 - **Paid shape.** Flex on the pricing page runs about $8 to $30 per month by operations tier. Dedicated clusters (M10 and up) are billed hourly; the same pricing page shows more than one AWS rate table, so read the current sheet for the cloud and region. Free and Flex are not charged for egress. The MCP overview says Atlas Infinite clusters are outside this feature during public preview.
 - **MCP limits.** The managed server allows 2,000 requests per IP per minute and 500 per user per minute, and MongoDB says those numbers can change without notice. A 429 means the request was not processed. Each MCP-configuration service account holds at most 100 active access tokens, each valid for one hour. Atlas does not record every tool call; audit events name the authorizing user and client, or the configuration’s service account.
-- **Alternatives.** Amazon DynamoDB ([`amazon-dynamodb`](../practices/amazon-dynamodb.md)) for key-value items on AWS. Turso ([`turso`](../practices/turso.md)) for SQLite. Neon or PlanetScale for Postgres. Convex ([`convex`](../practices/convex.md)) for a hosted document API with its own MCP.
+- **Alternatives.** Community Server you run is MongoDB ([`mongodb`](../practices/mongodb.md)). Amazon DynamoDB ([`amazon-dynamodb`](../practices/amazon-dynamodb.md)) for key-value items on AWS. Turso ([`turso`](../practices/turso.md)) for SQLite. Neon or PlanetScale for Postgres. Convex ([`convex`](../practices/convex.md)) for a hosted document API with its own MCP.
 - **Caveats.** A self-built agent cannot use the marketplace OAuth path, and a paused or throttled Free cluster looks like a dead database. Details: [`mongodb-atlas-mcp-and-free-tier`](../failure-modes/mongodb-atlas-mcp-and-free-tier.md).
 
 ## Sources

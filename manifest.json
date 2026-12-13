@@ -12784,7 +12784,7 @@
       "kind": "protocol",
       "category": "payments-billing",
       "status": "active",
-      "updated": "2026-11-15",
+      "updated": "2026-12-13",
       "when_to_use": "Letting an agent discover a merchant and check out over UCP instead of scraping a storefront",
       "related": [
         "ap2-payments",
@@ -12864,7 +12864,7 @@
       "kind": "tool",
       "category": "agent-frameworks",
       "status": "active",
-      "updated": "2026-11-15",
+      "updated": "2026-12-13",
       "when_to_use": "Running a small Python agent that acts by writing code, or sandboxing that code off the host",
       "links": {
         "get": "https://huggingface.co/docs/smolagents/installation",
@@ -13037,8 +13037,8 @@
       "kind": "tool",
       "category": "coding-agents",
       "status": "active",
-      "updated": "2026-11-15",
-      "when_to_use": "Running a terminal coding agent against Jira, Confluence, and Bitbucket on a paid Rovo Dev subscription",
+      "updated": "2026-12-13",
+      "when_to_use": "Running Atlassian's terminal coding agent on a paid Rovo Dev subscription, while the standalone product's end date is still unannounced",
       "related": [
         "cursor-jira",
         "github-copilot-jira",
@@ -16896,7 +16896,7 @@
       "category": "auth-identity",
       "status": "active",
       "updated": "2026-12-05",
-      "when_to_use": "Adding sign-up, sessions, and organizations to an app, or letting an agent manage a Clerk workspace",
+      "when_to_use": "Adding app sign-up on Clerk, where Hobby stops at 50,000 retained users per app, instead of WorkOS billing each customer SSO connection",
       "links": {
         "get": "https://dashboard.clerk.com/sign-up",
         "docs": "https://clerk.com/docs/guides/ai/mcp/clerk-mcp-server",
@@ -17213,7 +17213,7 @@
       "category": "auth-identity",
       "status": "active",
       "updated": "2026-11-24",
-      "when_to_use": "Adding enterprise SSO and user auth with WorkOS, or letting an agent manage a WorkOS workspace",
+      "when_to_use": "Adding customer-brought SSO on WorkOS, where the first million monthly active users are free and each SSO connection is billed, instead of Clerk's retained-user cap",
       "links": {
         "get": "https://workos.com/signup",
         "docs": "https://workos.com/docs/mcp",
@@ -17614,7 +17614,7 @@
       "category": "databases",
       "status": "active",
       "updated": "2026-12-04",
-      "when_to_use": "Hosting MongoDB for an app, or letting an agent query Atlas through the managed MCP server",
+      "when_to_use": "Hosting MongoDB on Atlas, with a managed MCP server and a Free cluster that pauses after 30 idle days, instead of Community Server you run",
       "links": {
         "get": "https://www.mongodb.com/cloud/atlas/register",
         "docs": "https://www.mongodb.com/docs/mcp-server/overview/",
@@ -17622,6 +17622,7 @@
       },
       "related": [
         "mongodb-atlas-mcp-and-free-tier",
+        "mongodb",
         "neon",
         "convex",
         "turso",
@@ -17772,6 +17773,7 @@
       },
       "related": [
         "cloudflare-r2-ia-and-class-a",
+        "minio",
         "cloudflare-agents",
         "cloudflare-workflows",
         "supabase",
@@ -18893,7 +18895,7 @@
       "category": "hosting",
       "status": "active",
       "updated": "2026-11-24",
-      "when_to_use": "Deploying a site or serverless app on Netlify, or letting an agent publish it through Netlify MCP",
+      "when_to_use": "Hosting a site on Netlify's shared credit meter, where a zero balance pauses every project on the team, instead of Vercel stopping at included usage or Render spinning a free service down",
       "links": {
         "get": "https://app.netlify.com/signup",
         "docs": "https://docs.netlify.com/build/build-with-ai/agent-setup-guides/agent-setup-overview/",
@@ -21017,6 +21019,7 @@
       },
       "related": [
         "amazon-s3-list-and-public-block",
+        "minio",
         "azure-blob-storage",
         "cloudflare-r2",
         "google-cloud-storage",
@@ -26544,6 +26547,7 @@
       },
       "related": [
         "rabbitmq-guest-and-ack-timeout",
+        "nats",
         "amazon-sqs",
         "google-cloud-pubsub",
         "confluent-cloud",
@@ -26578,6 +26582,7 @@
       },
       "related": [
         "postgresql-trust-and-localhost",
+        "mysql",
         "neon",
         "supabase",
         "planetscale",
@@ -26627,6 +26632,138 @@
       "updated": "2026-12-13",
       "when_to_use": "A Prometheus port returned every series with no credentials, or a query had no samples older than the default retention",
       "related": ["prometheus", "grafana-cloud"]
+    },
+    {
+      "id": "mongodb",
+      "path": "practices/mongodb.md",
+      "title": "MongoDB Community Server — the database you run",
+      "tags": ["mongodb", "database", "documents"],
+      "kind": "tool",
+      "category": "databases",
+      "status": "active",
+      "updated": "2026-12-13",
+      "when_to_use": "Running MongoDB Community Server yourself, where authorization is off until enabled and the port listens only on localhost",
+      "links": {
+        "get": "https://www.mongodb.com/try/download/community",
+        "docs": "https://www.mongodb.com/docs/manual/reference/configuration-options/",
+        "home": "https://www.mongodb.com/try/download/community"
+      },
+      "related": [
+        "mongodb-authorization-off-and-localhost",
+        "mongodb-atlas",
+        "postgresql",
+        "mysql"
+      ]
+    },
+    {
+      "id": "mongodb-authorization-off-and-localhost",
+      "path": "failure-modes/mongodb-authorization-off-and-localhost.md",
+      "title": "MongoDB accepted every local client, or a shard stayed open after the first user",
+      "tags": ["mongodb", "auth", "network"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-13",
+      "when_to_use": "A self-managed MongoDB accepted any client on localhost with no user, or a shard still allowed a localhost bypass after an admin was created through mongos",
+      "related": ["mongodb", "mongodb-atlas"]
+    },
+    {
+      "id": "mysql",
+      "path": "practices/mysql.md",
+      "title": "MySQL Community Server — the database you run",
+      "tags": ["mysql", "database", "sql"],
+      "kind": "tool",
+      "category": "databases",
+      "status": "active",
+      "updated": "2026-12-13",
+      "when_to_use": "Running MySQL yourself, where the server listens on every interface and an empty local root password is a superuser with no password",
+      "links": {
+        "get": "https://dev.mysql.com/downloads/mysql/",
+        "docs": "https://dev.mysql.com/doc/refman/26.10/en/default-privileges.html",
+        "home": "https://dev.mysql.com/downloads/mysql/"
+      },
+      "related": [
+        "mysql-open-bind-and-root",
+        "postgresql",
+        "planetscale",
+        "mongodb"
+      ]
+    },
+    {
+      "id": "mysql-open-bind-and-root",
+      "path": "failure-modes/mysql-open-bind-and-root.md",
+      "title": "MySQL was reachable on every interface, or local root had no password",
+      "tags": ["mysql", "auth", "network"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-13",
+      "when_to_use": "A MySQL port answered on a non-local address, or a local client connected as root with an empty password and received every privilege",
+      "related": ["mysql", "postgresql", "planetscale"]
+    },
+    {
+      "id": "minio",
+      "path": "practices/minio.md",
+      "title": "MinIO — community object store is frozen; AIStor is the maintained server",
+      "tags": ["minio", "s3", "storage", "objects"],
+      "kind": "tool",
+      "category": "storage-media",
+      "status": "active",
+      "updated": "2026-12-13",
+      "when_to_use": "Storing objects on a MinIO server you run, where the AGPLv3 community edition is frozen and AIStor Free is single-node",
+      "links": {
+        "get": "https://www.min.io/download/aistor-server",
+        "docs": "https://www.min.io/pricing",
+        "home": "https://charts.min.io/"
+      },
+      "related": [
+        "minio-frozen-community-and-default-root",
+        "amazon-s3",
+        "cloudflare-r2",
+        "backblaze-b2"
+      ]
+    },
+    {
+      "id": "minio-frozen-community-and-default-root",
+      "path": "failure-modes/minio-frozen-community-and-default-root.md",
+      "title": "A MinIO community server had no patches, or root was minioadmin",
+      "tags": ["minio", "s3", "storage", "credentials"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-13",
+      "when_to_use": "A MinIO process was a frozen community build, or an S3 client signed in with the published minioadmin root pair",
+      "related": ["minio", "amazon-s3", "cloudflare-r2"]
+    },
+    {
+      "id": "nats",
+      "path": "practices/nats.md",
+      "title": "NATS Server — the messaging server you run",
+      "tags": ["nats", "messaging", "jetstream", "queues"],
+      "kind": "tool",
+      "category": "workflows-queues",
+      "status": "active",
+      "updated": "2026-12-13",
+      "when_to_use": "Running a NATS server yourself, where a default start accepts every client with no credentials and does not persist messages",
+      "links": {
+        "get": "https://docs.nats.io/concepts/getting-started/",
+        "docs": "https://docs.nats.io/concepts/security",
+        "home": "https://docs.nats.io/concepts/getting-started/"
+      },
+      "related": [
+        "nats-open-server-and-demo",
+        "rabbitmq",
+        "confluent-cloud",
+        "cloudflare-queues"
+      ]
+    },
+    {
+      "id": "nats-open-server-and-demo",
+      "path": "failure-modes/nats-open-server-and-demo.md",
+      "title": "A NATS server accepted every client, or a message went to the public demo",
+      "tags": ["nats", "messaging", "auth"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-13",
+      "when_to_use": "A NATS port accepted a client with no credentials, or a publish aimed at the getting-started demo server left the machine",
+      "related": ["nats", "rabbitmq", "confluent-cloud"]
     }
   ]
 }

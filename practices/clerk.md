@@ -5,7 +5,7 @@ kind: service
 tags: [clerk, auth, mcp, users]
 status: active
 updated: 2026-12-05
-when_to_use: Adding sign-up, sessions, and organizations to an app, or letting an agent manage a Clerk workspace
+when_to_use: Adding app sign-up on Clerk, where Hobby stops at 50,000 retained users per app, instead of WorkOS billing each customer SSO connection
 ---
 
 ## Summary

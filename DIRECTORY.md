@@ -4,7 +4,7 @@
 
 Look here **before acting or while planning**: find the tool, service or protocol that already covers the job, then open its note. The `get` column points to the official page to install or sign up; whether and how to proceed is the user's call. For free-text lookup run `npm run lookup -- "<task>"`. Knowledge/practice notes are in `INDEX.md`.
 
-## Tools (144)
+## Tools (148)
 
 Installable agents, CLIs, SDKs, IDE integrations and plugins.
 
@@ -91,7 +91,7 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [letta-code](practices/letta-code.md) | Running Letta's coding CLI with memory kept on disk, or signing in so that agent is reachable from the hosted… | [link](https://docs.letta.com/platform/cli/) | letta, cli, memory, skills | active |
 | [fastmcp](practices/fastmcp.md) | Building a Python MCP server or client that must speak the 2026-07-28 revision and older clients | [link](https://gofastmcp.com/docs/getting-started/installation) | fastmcp, mcp, sdk, python | active |
 | [mcp-inspector](practices/mcp-inspector.md) | Debugging an MCP server from a shell, CI job, or browser, including tool lists and skill checks | [link](https://www.npmjs.com/package/@modelcontextprotocol/inspector) | mcp, inspector, cli, security | active |
-| [rovo-dev-cli](practices/rovo-dev-cli.md) | Running a terminal coding agent against Jira, Confluence, and Bitbucket on a paid Rovo Dev subscription | [link](https://support.atlassian.com/rovo/docs/install-and-run-rovo-dev-cli-on-your-device/) | rovo, atlassian, cli, jira | active |
+| [rovo-dev-cli](practices/rovo-dev-cli.md) | Running Atlassian's terminal coding agent on a paid Rovo Dev subscription, while the standalone product's end… | [link](https://support.atlassian.com/rovo/docs/install-and-run-rovo-dev-cli-on-your-device/) | rovo, atlassian, cli, jira | active |
 | [stagehand](practices/stagehand.md) | Driving a browser from agent code with act, extract, and observe, locally or on Browserbase | [link](https://docs.stagehand.dev/v4/first-steps/installation) | stagehand, browser, sdk, cdp | active |
 | [semgrep-guardian](practices/semgrep-guardian.md) | Scanning code a coding agent just wrote, or triaging Semgrep findings from the editor over MCP | [link](https://docs.semgrep.dev/semgrep-guardian/install-cli) | semgrep, security, mcp, plugins | active |
 | [llamaindex-workflows](practices/llamaindex-workflows.md) | Building a Python agent as typed events and steps instead of a LangGraph or a hand-rolled loop | [link](https://developers.llamaindex.ai/python/llamaagents/workflows/) | llamaindex, sdk, orchestration, python | active |
@@ -154,6 +154,10 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [rabbitmq](practices/rabbitmq.md) | Running an AMQP broker yourself, where the guest user is refused off localhost and a quorum-queue acknowledge… | [link](https://www.rabbitmq.com/docs/download) | rabbitmq, amqp, queues, messaging | active |
 | [postgresql](practices/postgresql.md) | Running a Postgres server yourself, where a fresh cluster trusts local users with no password and accepts TCP… | [link](https://www.postgresql.org/download/) | postgresql, postgres, database, sql | active |
 | [prometheus](practices/prometheus.md) | Scraping metrics on a Prometheus server you run, where anyone who can reach the HTTP port can read every seri… | [link](https://prometheus.io/download/) | prometheus, metrics, observability, monitoring | active |
+| [mongodb](practices/mongodb.md) | Running MongoDB Community Server yourself, where authorization is off until enabled and the port listens only… | [link](https://www.mongodb.com/try/download/community) | mongodb, database, documents | active |
+| [mysql](practices/mysql.md) | Running MySQL yourself, where the server listens on every interface and an empty local root password is a sup… | [link](https://dev.mysql.com/downloads/mysql/) | mysql, database, sql | active |
+| [minio](practices/minio.md) | Storing objects on a MinIO server you run, where the AGPLv3 community edition is frozen and AIStor Free is si… | [link](https://www.min.io/download/aistor-server) | minio, s3, storage, objects | active |
+| [nats](practices/nats.md) | Running a NATS server yourself, where a default start accepts every client with no credentials and does not p… | [link](https://docs.nats.io/concepts/getting-started/) | nats, messaging, jetstream, queues | active |
 
 ## Services (280)
 
@@ -282,13 +286,13 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [notion-mcp](practices/notion-mcp.md) | Giving a coding agent Notion pages and databases through Notion's hosted MCP server | [link](https://www.notion.com/signup) | notion, mcp, docs, auth | active |
 | [figma-mcp](practices/figma-mcp.md) | Letting an agent read a Figma frame or write frames back to the canvas | [link](https://www.figma.com/signup) | figma, mcp, design, auth | active |
 | [mistral-ocr](practices/mistral-ocr.md) | Turning a PDF or scan into markdown with Mistral's hosted OCR instead of a local parser | [link](https://console.mistral.ai/api-keys) | mistral, documents, ocr, parse | active |
-| [clerk](practices/clerk.md) | Adding sign-up, sessions, and organizations to an app, or letting an agent manage a Clerk workspace | [link](https://dashboard.clerk.com/sign-up) | clerk, auth, mcp, users | active |
+| [clerk](practices/clerk.md) | Adding app sign-up on Clerk, where Hobby stops at 50,000 retained users per app, instead of WorkOS billing ea… | [link](https://dashboard.clerk.com/sign-up) | clerk, auth, mcp, users | active |
 | [neon](practices/neon.md) | Giving an app or agent a hosted Postgres that branches and suspends when idle | [link](https://neon.com/signup) | neon, postgres, database, mcp | active |
 | [stripe](practices/stripe.md) | Letting an agent create Stripe customers, Checkout sessions, or subscriptions, or look up a payment | [link](https://dashboard.stripe.com/register) | stripe, payments, mcp, billing | active |
 | [supabase](practices/supabase.md) | Hosting an app’s Postgres with Auth and Storage, or letting an agent query a Supabase project | [link](https://supabase.com/dashboard/sign-up) | supabase, postgres, auth, mcp | active |
 | [resend](practices/resend.md) | Sending app email through Resend, or letting an agent manage domains, templates, and inbound mail | [link](https://resend.com/signup) | resend, email, mcp, messaging | active |
 | [sentry](practices/sentry.md) | Capturing application errors and traces, or letting an agent search Sentry issues and call Seer | [link](https://sentry.io/signup/) | sentry, observability, mcp, errors | active |
-| [workos](practices/workos.md) | Adding enterprise SSO and user auth with WorkOS, or letting an agent manage a WorkOS workspace | [link](https://workos.com/signup) | workos, auth, mcp, sso | active |
+| [workos](practices/workos.md) | Adding customer-brought SSO on WorkOS, where the first million monthly active users are free and each SSO con… | [link](https://workos.com/signup) | workos, auth, mcp, sso | active |
 | [upstash-redis](practices/upstash-redis.md) | Caching or rate-limiting with hosted Redis, or letting an agent run commands and change Upstash databases | [link](https://console.upstash.com/) | upstash, redis, cache, mcp | active |
 | [posthog](practices/posthog.md) | Querying product analytics, feature flags, or errors in PostHog, or letting an agent change them | [link](https://us.posthog.com/signup) | posthog, analytics, flags, mcp | active |
 | [linear-mcp](practices/linear-mcp.md) | Reading or updating Linear issues, projects, and documents from a coding agent | [link](https://linear.app/signup) | linear, mcp, issues, auth | active |
@@ -296,7 +300,7 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [convex](practices/convex.md) | Giving an app a hosted Convex backend, or letting an agent inspect a Convex deployment | [link](https://www.convex.dev/signup) | convex, database, mcp, backend | active |
 | [turso](practices/turso.md) | Giving an app or agent many SQLite databases, embedded sync, or SQL over a hosted MCP server | [link](https://app.turso.tech/signup) | turso, sqlite, database, mcp | active |
 | [planetscale](practices/planetscale.md) | Hosting Vitess or Postgres on PlanetScale, or letting an agent inspect branches, schema, and Insights | [link](https://auth.planetscale.com/sign-up) | planetscale, postgres, mysql, database | active |
-| [mongodb-atlas](practices/mongodb-atlas.md) | Hosting MongoDB for an app, or letting an agent query Atlas through the managed MCP server | [link](https://www.mongodb.com/cloud/atlas/register) | mongodb, atlas, database, mcp | active |
+| [mongodb-atlas](practices/mongodb-atlas.md) | Hosting MongoDB on Atlas, with a managed MCP server and a Free cluster that pauses after 30 idle days, instea… | [link](https://www.mongodb.com/cloud/atlas/register) | mongodb, atlas, database, mcp | active |
 | [railway](practices/railway.md) | Hosting an app that sleeps after idle outbound traffic on Railway Free, or redeploying through Railway MCP, w… | [link](https://railway.com/) | railway, hosting, mcp, deploy | active |
 | [fly-io](practices/fly-io.md) | Running per-second Fly Machines in a chosen region, where Fly MCP can change Machines and read Postgres but c… | [link](https://fly.io/app/sign-up) | fly, hosting, mcp, machines | active |
 | [cloudflare-r2](practices/cloudflare-r2.md) | Storing agent artifacts, uploads, or public files in object storage without an egress fee | [link](https://dash.cloudflare.com/sign-up) | cloudflare, r2, storage, s3 | active |
@@ -319,7 +323,7 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [axiom](practices/axiom.md) | Storing and querying event data in Axiom, or letting an agent investigate datasets and manage monitors | [link](https://app.axiom.co/register) | axiom, observability, logs, mcp | active |
 | [honeycomb](practices/honeycomb.md) | Querying wide traces on Honeycomb under a monthly event cap, where the regional MCP stays off until a team ow… | [link](https://ui.honeycomb.io/signup) | honeycomb, observability, tracing, mcp | active |
 | [meilisearch-cloud](practices/meilisearch-cloud.md) | Hosting typo-tolerant search you can also run yourself, where the cloud MCP is experimental and read-only and… | [link](https://cloud.meilisearch.com/register) | meilisearch, search, catalog, mcp | active |
-| [netlify](practices/netlify.md) | Deploying a site or serverless app on Netlify, or letting an agent publish it through Netlify MCP | [link](https://app.netlify.com/signup) | netlify, hosting, mcp, deploy | active |
+| [netlify](practices/netlify.md) | Hosting a site on Netlify's shared credit meter, where a zero balance pauses every project on the team, inste… | [link](https://app.netlify.com/signup) | netlify, hosting, mcp, deploy | active |
 | [grafana-cloud](practices/grafana-cloud.md) | Querying Prometheus, Loki, Tempo, and profiles in one Grafana Cloud stack, where MCP Query consent can send S… | [link](https://grafana.com/auth/sign-up/create-user) | grafana, observability, mcp, metrics | active |
 | [auth0](practices/auth0.md) | Adding Auth0 sign-in to an app, or letting an agent change that tenant through the Auth0 MCP server | [link](https://auth0.com/signup) | auth0, auth, mcp, users | active |
 | [logfire](practices/logfire.md) | Tracing an agent or service in Pydantic Logfire, or letting an agent query that project over MCP | [link](https://pydantic.dev/signup) | logfire, observability, otel, mcp | active |

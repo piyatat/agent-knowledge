@@ -5219,3 +5219,33 @@ Sources consulted for initial seed (2026-08-06). Notes in this repo are summarie
 | Prometheus getting started | https://prometheus.io/docs/prometheus/latest/getting_started/ |
 | Prometheus security model | https://prometheus.io/docs/operating/security/ |
 | Prometheus storage | https://prometheus.io/docs/prometheus/latest/storage/ |
+
+## Daily ingest 2026-12-13 night
+
+| Topic | URL |
+| --- | --- |
+| UCP specification overview (2026-08-25) | https://ucp.dev/2026-08-25/specification/overview/ |
+| UCP announcements | https://ucp.dev/documentation/announcements/ |
+| UCP release v2026-08-25 | https://github.com/Universal-Commerce-Protocol/ucp/releases/tag/v2026-08-25 |
+| Get started with UCP on Google | https://developers.google.com/merchant/ucp |
+| Create a UCP profile (Google) | https://developers.google.com/merchant/ucp/implementation/2026-04-08/publish-profile |
+| smolagents | https://huggingface.co/docs/smolagents/index |
+| smolagents installation | https://huggingface.co/docs/smolagents/installation |
+| smolagents secure code execution | https://huggingface.co/docs/smolagents/tutorials/secure_code_execution |
+| Use Rovo Dev CLI | https://support.atlassian.com/rovo/docs/use-rovo-dev-cli/ |
+| Install and run Rovo Dev CLI | https://support.atlassian.com/rovo/docs/install-and-run-rovo-dev-cli-on-your-device/ |
+| Use tools in Rovo Dev CLI | https://support.atlassian.com/rovo/docs/use-tools-in-rovo-dev-cli/ |
+| Rovo Dev FAQ | https://www.atlassian.com/licensing/rovo-dev |
+| Download MongoDB Community Server | https://www.mongodb.com/try/download/community |
+| MongoDB configuration file options | https://www.mongodb.com/docs/manual/reference/configuration-options/ |
+| MongoDB server parameters | https://www.mongodb.com/docs/manual/reference/parameters/ |
+| MongoDB localhost exception | https://www.mongodb.com/docs/manual/core/localhost-exception |
+| Download MySQL Community Server | https://dev.mysql.com/downloads/mysql/ |
+| MySQL 26.10 server system variables | https://dev.mysql.com/doc/refman/26.10/en/server-system-variables.html |
+| MySQL 26.10 initial account | https://dev.mysql.com/doc/refman/26.10/en/default-privileges.html |
+| MySQL 26.10 security FAQ | https://dev.mysql.com/doc/refman/26.10/en/faqs-security.html |
+| AIStor pricing | https://www.min.io/pricing |
+| AIStor Server download | https://www.min.io/download/aistor-server |
+| MinIO community quickstart | https://charts.min.io/ |
+| Getting started with NATS | https://docs.nats.io/concepts/getting-started/ |
+| NATS security | https://docs.nats.io/concepts/security |
