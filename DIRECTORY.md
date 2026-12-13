@@ -4,7 +4,7 @@
 
 Look here **before acting or while planning**: find the tool, service or protocol that already covers the job, then open its note. The `get` column points to the official page to install or sign up; whether and how to proceed is the user's call. For free-text lookup run `npm run lookup -- "<task>"`. Knowledge/practice notes are in `INDEX.md`.
 
-## Tools (141)
+## Tools (144)
 
 Installable agents, CLIs, SDKs, IDE integrations and plugins.
 
@@ -151,6 +151,9 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [podman](practices/podman.md) | Running containers with Podman instead of a Docker daemon, where a rootless engine cannot publish host ports… | [link](https://podman.io/docs/installation) | podman, containers, rootless, docker | active |
 | [valkey](practices/valkey.md) | Running a Redis-compatible server yourself, where the default user has no password and a crash drops writes s… | [link](https://valkey.io/download/) | valkey, redis, cache, database | active |
 | [opensearch](practices/opensearch.md) | Running the Apache-2.0 OpenSearch engine yourself instead of Elastic Cloud, where a new cluster will not star… | [link](https://opensearch.org/downloads/) | opensearch, search, lucene, security | active |
+| [rabbitmq](practices/rabbitmq.md) | Running an AMQP broker yourself, where the guest user is refused off localhost and a quorum-queue acknowledge… | [link](https://www.rabbitmq.com/docs/download) | rabbitmq, amqp, queues, messaging | active |
+| [postgresql](practices/postgresql.md) | Running a Postgres server yourself, where a fresh cluster trusts local users with no password and accepts TCP… | [link](https://www.postgresql.org/download/) | postgresql, postgres, database, sql | active |
+| [prometheus](practices/prometheus.md) | Scraping metrics on a Prometheus server you run, where anyone who can reach the HTTP port can read every seri… | [link](https://prometheus.io/download/) | prometheus, metrics, observability, monitoring | active |
 
 ## Services (280)
 
@@ -243,7 +246,7 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [sourcegraph](practices/sourcegraph.md) | Letting a coding agent search and navigate a private multi-repo codebase through Sourcegraph MCP | [link](https://sourcegraph.com/contact) | sourcegraph, mcp, search, code | active |
 | [zep](practices/zep.md) | Storing and retrieving a user’s facts across agent sessions, including a voice agent | [link](https://app.getzep.com/) | zep, memory, mcp, graph | active |
 | [helicone](practices/helicone.md) | Logging every model call's cost and latency on Helicone, with gateway credits or your own provider keys, inst… | [link](https://us.helicone.ai/signup) | helicone, gateway, observability, models | active |
-| [groq-cloud](practices/groq-cloud.md) | Calling a fast OpenAI-compatible inference API, including server-side tool use, from an agent | [link](https://console.groq.com/login) | groq, models, inference, tools | active |
+| [groq-cloud](practices/groq-cloud.md) | Calling Groq for gpt-oss completions, where those models cannot run tool calls in parallel and the free tier… | [link](https://console.groq.com/login) | groq, models, inference, tools | active |
 | [elevenlabs-agents](practices/elevenlabs-agents.md) | Building a hosted voice or phone agent, or managing those agents from another MCP client | [link](https://elevenlabs.io/app/sign-up) | elevenlabs, voice, agents, mcp | active |
 | [trigger-dev](practices/trigger-dev.md) | Running one long-lived TypeScript chat.agent per conversation on Trigger.dev, where waits over five seconds a… | [link](https://cloud.trigger.dev/login) | trigger, durability, orchestration, typescript | active |
 | [temporal](practices/temporal.md) | Running the agent loop as a Temporal Workflow on Cloud or a server you operate, billed per Action rather than… | [link](https://cloud.temporal.io/) | temporal, durability, orchestration, workflows | active |
@@ -258,8 +261,8 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [restate](practices/restate.md) | Journaling each agent step on Restate Cloud or a server you operate, where a call outside ctx.run runs again… | [link](https://cloud.restate.dev/) | restate, durability, orchestration, workflows | active |
 | [vercel-workflows](practices/vercel-workflows.md) | Running a TypeScript or Python workflow on Vercel, where the run stays on the deployment that started it and… | [link](https://vercel.com/signup) | vercel, durability, orchestration, workflows | active |
 | [cloudflare-workflows](practices/cloudflare-workflows.md) | Running a multi-step agent on Workers that must retry a step and wait days for an approval event | [link](https://dash.cloudflare.com/sign-up) | cloudflare, durability, orchestration, workflows | active |
-| [xai-api](practices/xai-api.md) | Calling Grok from an agent with an API key, including web search or a stateful Responses thread | [link](https://console.x.ai) | xai, grok, models, tools | active |
-| [deepseek-api](practices/deepseek-api.md) | Calling DeepSeek from an agent with an OpenAI-compatible key, including tools and web search | [link](https://platform.deepseek.com/sign_up) | deepseek, models, tools, search | active |
+| [xai-api](practices/xai-api.md) | Calling Grok on the xAI Responses API, where a prompt of 200k tokens or more bills the whole request at the l… | [link](https://console.x.ai) | xai, grok, models, tools | active |
+| [deepseek-api](practices/deepseek-api.md) | Calling DeepSeek on an OpenAI-compatible API, where thinking is on by default and weekday peak hours cost twi… | [link](https://platform.deepseek.com/sign_up) | deepseek, models, tools, search | active |
 | [qdrant-cloud](practices/qdrant-cloud.md) | Running Qdrant in the cloud on a cluster you size, or on a free shared node that is deleted after four idle w… | [link](https://cloud.qdrant.io/) | qdrant, vectors, memory, search | active |
 | [brave-search-api](practices/brave-search-api.md) | Giving an agent web search or extracted page context from Brave’s index, with an API key or a per-request pay… | [link](https://api-dashboard.search.brave.com/register) | brave, search, web, x402 | active |
 | [pinecone](practices/pinecone.md) | Searching text Pinecone embeds for you, or vectors you bring, on a free Starter index that stops reads after… | [link](https://app.pinecone.io/) | pinecone, vectors, search, memory | active |

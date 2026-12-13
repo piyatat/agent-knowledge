@@ -5184,3 +5184,38 @@ Sources consulted for initial seed (2026-08-06). Notes in this repo are summarie
 | OpenSearch downloads | https://opensearch.org/downloads/ |
 | OpenSearch demo configuration | https://docs.opensearch.org/latest/security/configuration/demo-configuration/ |
 | OpenSearch passwords | https://docs.opensearch.org/latest/security/configuration/passwords/ |
+
+## Daily ingest 2026-12-13 evening
+
+| Topic | URL |
+| --- | --- |
+| Graphite pricing | https://graphite.com/pricing |
+| Graphite billing and plans | https://graphite.com/docs/billing-plans |
+| Graphite pricing FAQ | https://graphite.com/docs/pricing-faq |
+| Graphite AI reviews | https://graphite.com/docs/ai-reviews |
+| Graphite AI reviews setup | https://graphite.com/docs/ai-reviews-setup |
+| Graphite GitHub App authentication | https://graphite.com/docs/authenticate-with-github-app |
+| Graphite Agents | https://graphite.com/docs/agents |
+| LangSmith deployment | https://docs.langchain.com/langsmith/deployment |
+| LangSmith deploy other frameworks | https://docs.langchain.com/langsmith/deploy-other-frameworks |
+| LangSmith account and API key | https://docs.langchain.com/langsmith/create-account-api-key |
+| Letta Code CLI | https://docs.letta.com/platform/cli/ |
+| Letta permissions | https://docs.letta.com/configuration/permissions/ |
+| Letta pricing | https://docs.letta.com/pricing/ |
+| Letta hosted MCP | https://docs.letta.com/platform/hosted-mcp/ |
+| Continue homepage | https://continue.dev/ |
+| Jules turndown | https://jules.google/docs/changelog/2026-10-29/ |
+| Claude Code in Slack | https://code.claude.com/docs/en/slack |
+| Installing RabbitMQ | https://www.rabbitmq.com/docs/download |
+| RabbitMQ access control | https://www.rabbitmq.com/docs/access-control |
+| RabbitMQ consumers | https://www.rabbitmq.com/docs/consumers |
+| PostgreSQL downloads | https://www.postgresql.org/download/ |
+| PostgreSQL versioning | https://www.postgresql.org/support/versioning/ |
+| PostgreSQL initdb | https://www.postgresql.org/docs/current/app-initdb.html |
+| PostgreSQL pg_hba.conf | https://www.postgresql.org/docs/current/auth-pg-hba-conf.html |
+| PostgreSQL authentication methods | https://www.postgresql.org/docs/current/auth-methods.html |
+| PostgreSQL connections | https://www.postgresql.org/docs/current/runtime-config-connection.html |
+| Prometheus download | https://prometheus.io/download/ |
+| Prometheus getting started | https://prometheus.io/docs/prometheus/latest/getting_started/ |
+| Prometheus security model | https://prometheus.io/docs/operating/security/ |
+| Prometheus storage | https://prometheus.io/docs/prometheus/latest/storage/ |

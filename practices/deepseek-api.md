@@ -5,7 +5,7 @@ kind: service
 tags: [deepseek, models, tools, search]
 status: active
 updated: 2026-11-19
-when_to_use: Calling DeepSeek from an agent with an OpenAI-compatible key, including tools and web search
+when_to_use: Calling DeepSeek on an OpenAI-compatible API, where thinking is on by default and weekday peak hours cost twice the off-peak token price
 ---
 
 ## Summary

@@ -10,7 +10,7 @@ when_to_use: Querying Prometheus, Loki, Tempo, and profiles in one Grafana Cloud
 
 ## Summary
 
-**Grafana Cloud** hosts metrics, logs, traces, and profiles (Prometheus, Loki, Tempo, and Pyroscope) with dashboards and alerts. On the pricing page, Free is limited to 10,000 active series and 50 GB ingested a month each for logs, traces, and profiles, kept 14 days. Pro is a $19 monthly platform fee that includes those amounts, then usage. The hosted MCP server is `https://mcp.grafana.com/mcp` (Streamable HTTP, OAuth). Use Grafana Cloud when the task is one Grafana stack. Use Datadog ([`datadog`](../practices/datadog.md)), Honeycomb ([`honeycomb`](../practices/honeycomb.md)), or Axiom ([`axiom`](../practices/axiom.md)) when that org is already the source of truth.
+**Grafana Cloud** hosts metrics, logs, traces, and profiles (Prometheus, Loki, Tempo, and Pyroscope) with dashboards and alerts. On the pricing page, Free is limited to 10,000 active series and 50 GB ingested a month each for logs, traces, and profiles, kept 14 days. Pro is a $19 monthly platform fee that includes those amounts, then usage. The hosted MCP server is `https://mcp.grafana.com/mcp` (Streamable HTTP, OAuth). Use Grafana Cloud when the task is one Grafana stack. Prometheus ([`prometheus`](../practices/prometheus.md)) is the metrics server you run yourself. Use Datadog ([`datadog`](../practices/datadog.md)), Honeycomb ([`honeycomb`](../practices/honeycomb.md)), or Axiom ([`axiom`](../practices/axiom.md)) when that org is already the source of truth.
 
 ## Notes
 

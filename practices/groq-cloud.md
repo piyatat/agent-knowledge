@@ -5,7 +5,7 @@ kind: service
 tags: [groq, models, inference, tools]
 status: active
 updated: 2026-11-18
-when_to_use: Calling a fast OpenAI-compatible inference API, including server-side tool use, from an agent
+when_to_use: Calling Groq for gpt-oss completions, where those models cannot run tool calls in parallel and the free tier has lower limits than Developer
 ---
 
 ## Summary

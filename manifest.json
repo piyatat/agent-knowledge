@@ -12806,7 +12806,7 @@
       "kind": "service",
       "category": "agent-hosting",
       "status": "active",
-      "updated": "2026-11-15",
+      "updated": "2026-12-13",
       "when_to_use": "Hosting a LangGraph or other framework agent with durable threads, separate from LangSmith tracing",
       "links": {
         "get": "https://smith.langchain.com/",
@@ -12920,7 +12920,7 @@
       "kind": "tool",
       "category": "coding-agents",
       "status": "active",
-      "updated": "2026-11-15",
+      "updated": "2026-12-13",
       "when_to_use": "Running Letta's coding CLI with memory kept on disk, or signing in so that agent is reachable from the hosted app and other MCP clients",
       "links": {
         "get": "https://docs.letta.com/platform/cli/",
@@ -13008,7 +13008,7 @@
       "kind": "service",
       "category": "code-review",
       "status": "active",
-      "updated": "2026-11-15",
+      "updated": "2026-12-13",
       "when_to_use": "Adding a hosted GitHub pull-request reviewer that also stacks PRs, or starting a Cursor Cloud Agent from Graphite",
       "links": {
         "get": "https://app.graphite.com/signup",
@@ -14565,7 +14565,7 @@
       "category": "models-inference",
       "status": "active",
       "updated": "2026-11-18",
-      "when_to_use": "Calling a fast OpenAI-compatible inference API, including server-side tool use, from an agent",
+      "when_to_use": "Calling Groq for gpt-oss completions, where those models cannot run tool calls in parallel and the free tier has lower limits than Developer",
       "links": {
         "get": "https://console.groq.com/login",
         "docs": "https://console.groq.com/docs/overview",
@@ -15499,7 +15499,7 @@
       "category": "models-inference",
       "status": "active",
       "updated": "2026-11-19",
-      "when_to_use": "Calling Grok from an agent with an API key, including web search or a stateful Responses thread",
+      "when_to_use": "Calling Grok on the xAI Responses API, where a prompt of 200k tokens or more bills the whole request at the long-context rate",
       "links": {
         "get": "https://console.x.ai",
         "docs": "https://docs.x.ai/developers/quickstart",
@@ -15592,7 +15592,7 @@
       "category": "models-inference",
       "status": "active",
       "updated": "2026-11-19",
-      "when_to_use": "Calling DeepSeek from an agent with an OpenAI-compatible key, including tools and web search",
+      "when_to_use": "Calling DeepSeek on an OpenAI-compatible API, where thinking is on by default and weekday peak hours cost twice the off-peak token price",
       "links": {
         "get": "https://platform.deepseek.com/sign_up",
         "docs": "https://api-docs.deepseek.com/",
@@ -16966,7 +16966,8 @@
         "turso",
         "mongodb-atlas",
         "cockroachdb-cloud",
-        "gel"
+        "gel",
+        "postgresql"
       ]
     },
     {
@@ -18950,7 +18951,8 @@
         "grafana-cloud-sql-and-assistant",
         "datadog",
         "honeycomb",
-        "axiom"
+        "axiom",
+        "prometheus"
       ]
     },
     {
@@ -21203,7 +21205,8 @@
         "svix",
         "google-cloud-pubsub",
         "confluent-cloud",
-        "aws-lambda"
+        "aws-lambda",
+        "rabbitmq"
       ]
     },
     {
@@ -26523,6 +26526,107 @@
         "opensearch",
         "elastic-cloud"
       ]
+    },
+    {
+      "id": "rabbitmq",
+      "path": "practices/rabbitmq.md",
+      "title": "RabbitMQ — AMQP broker you run",
+      "tags": ["rabbitmq", "amqp", "queues", "messaging"],
+      "kind": "tool",
+      "category": "workflows-queues",
+      "status": "active",
+      "updated": "2026-12-13",
+      "when_to_use": "Running an AMQP broker yourself, where the guest user is refused off localhost and a quorum-queue acknowledgement older than 30 minutes is requeued",
+      "links": {
+        "get": "https://www.rabbitmq.com/docs/download",
+        "docs": "https://www.rabbitmq.com/docs/access-control",
+        "home": "https://www.rabbitmq.com/docs/download"
+      },
+      "related": [
+        "rabbitmq-guest-and-ack-timeout",
+        "amazon-sqs",
+        "google-cloud-pubsub",
+        "confluent-cloud",
+        "cloudflare-queues"
+      ]
+    },
+    {
+      "id": "rabbitmq-guest-and-ack-timeout",
+      "path": "failure-modes/rabbitmq-guest-and-ack-timeout.md",
+      "title": "RabbitMQ refused guest from another host, or a long task lost its message",
+      "tags": ["rabbitmq", "amqp", "auth", "queues"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-13",
+      "when_to_use": "A RabbitMQ client using guest was refused from outside the broker, or a quorum-queue message came back after the handler held it",
+      "related": ["rabbitmq", "amazon-sqs"]
+    },
+    {
+      "id": "postgresql",
+      "path": "practices/postgresql.md",
+      "title": "PostgreSQL — the database server you run",
+      "tags": ["postgresql", "postgres", "database", "sql"],
+      "kind": "tool",
+      "category": "databases",
+      "status": "active",
+      "updated": "2026-12-13",
+      "when_to_use": "Running a Postgres server yourself, where a fresh cluster trusts local users with no password and accepts TCP only on localhost",
+      "links": {
+        "get": "https://www.postgresql.org/download/",
+        "docs": "https://www.postgresql.org/docs/current/app-initdb.html",
+        "home": "https://www.postgresql.org/download/"
+      },
+      "related": [
+        "postgresql-trust-and-localhost",
+        "neon",
+        "supabase",
+        "planetscale",
+        "cloudflare-hyperdrive"
+      ]
+    },
+    {
+      "id": "postgresql-trust-and-localhost",
+      "path": "failure-modes/postgresql-trust-and-localhost.md",
+      "title": "Postgres accepted a local user with no password, or a remote client never arrived",
+      "tags": ["postgresql", "postgres", "auth", "network"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-13",
+      "when_to_use": "A fresh Postgres accepted any local database user with no password, or a client on another machine could not open the port",
+      "related": ["postgresql", "neon", "supabase"]
+    },
+    {
+      "id": "prometheus",
+      "path": "practices/prometheus.md",
+      "title": "Prometheus — metrics server you run",
+      "tags": ["prometheus", "metrics", "observability", "monitoring"],
+      "kind": "tool",
+      "category": "app-observability",
+      "status": "active",
+      "updated": "2026-12-13",
+      "when_to_use": "Scraping metrics on a Prometheus server you run, where anyone who can reach the HTTP port can read every series and samples older than 15 days are dropped",
+      "links": {
+        "get": "https://prometheus.io/download/",
+        "docs": "https://prometheus.io/docs/operating/security/",
+        "home": "https://prometheus.io/download/"
+      },
+      "related": [
+        "prometheus-open-http-and-retention",
+        "grafana-cloud",
+        "datadog",
+        "new-relic"
+      ]
+    },
+    {
+      "id": "prometheus-open-http-and-retention",
+      "path": "failure-modes/prometheus-open-http-and-retention.md",
+      "title": "Prometheus answered with no login, or a graph stopped at 15 days",
+      "tags": ["prometheus", "metrics", "security", "retention"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-13",
+      "when_to_use": "A Prometheus port returned every series with no credentials, or a query had no samples older than the default retention",
+      "related": ["prometheus", "grafana-cloud"]
     }
   ]
 }

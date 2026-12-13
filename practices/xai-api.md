@@ -5,7 +5,7 @@ kind: service
 tags: [xai, grok, models, tools]
 status: active
 updated: 2026-11-19
-when_to_use: Calling Grok from an agent with an API key, including web search or a stateful Responses thread
+when_to_use: Calling Grok on the xAI Responses API, where a prompt of 200k tokens or more bills the whole request at the long-context rate
 ---
 
 ## Summary
