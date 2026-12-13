@@ -5,7 +5,7 @@ kind: tool
 tags: [browser-use, browser, python, cdp]
 status: active
 updated: 2026-12-10
-when_to_use: Driving a browser from Python or a coding agent with browser-use 1.0 instead of Stagehand or Playwright MCP
+when_to_use: Driving Chrome from the browser-use Python agent, where the default model and browser bill one cloud key, instead of Playwright MCP snapshots or Stagehand
 ---
 
 ## Summary

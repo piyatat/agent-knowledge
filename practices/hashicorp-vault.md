@@ -5,7 +5,7 @@ kind: tool
 tags: [vault, secrets, hashicorp, tokens]
 status: active
 updated: 2026-12-06
-when_to_use: Running a self-hosted secrets store for agent credentials, instead of a hosted secrets manager
+when_to_use: Issuing short-lived tokens and leases from a Vault server you run, instead of a hosted store such as AWS Secrets Manager, Infisical, or Doppler
 ---
 
 ## Summary

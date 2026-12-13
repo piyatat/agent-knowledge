@@ -4,7 +4,7 @@
 
 Look here **before acting or while planning**: find the tool, service or protocol that already covers the job, then open its note. The `get` column points to the official page to install or sign up; whether and how to proceed is the user's call. For free-text lookup run `npm run lookup -- "<task>"`. Knowledge/practice notes are in `INDEX.md`.
 
-## Tools (138)
+## Tools (139)
 
 Installable agents, CLIs, SDKs, IDE integrations and plugins.
 
@@ -96,7 +96,7 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [semgrep-guardian](practices/semgrep-guardian.md) | Scanning code a coding agent just wrote, or triaging Semgrep findings from the editor over MCP | [link](https://docs.semgrep.dev/semgrep-guardian/install-cli) | semgrep, security, mcp, plugins | active |
 | [llamaindex-workflows](practices/llamaindex-workflows.md) | Building a Python agent as typed events and steps instead of a LangGraph or a hand-rolled loop | [link](https://developers.llamaindex.ai/python/llamaagents/workflows/) | llamaindex, sdk, orchestration, python | active |
 | [ollama](practices/ollama.md) | Running a local model server for Codex --oss, Copilot BYOK, or an agent SDK, or calling Ollama cloud without… | [link](https://ollama.com/download) | ollama, models, cli, local | active |
-| [browser-use](practices/browser-use.md) | Driving a browser from Python or a coding agent with browser-use 1.0 instead of Stagehand or Playwright MCP | [link](https://docs.browser-use.com/open-source/quickstart) | browser-use, browser, python, cdp | active |
+| [browser-use](practices/browser-use.md) | Driving Chrome from the browser-use Python agent, where the default model and browser bill one cloud key, ins… | [link](https://docs.browser-use.com/open-source/quickstart) | browser-use, browser, python, cdp | active |
 | [vercel-ai-sdk](practices/vercel-ai-sdk.md) | Building a TypeScript tool-calling agent with the Vercel AI SDK instead of Mastra or LangGraph | [link](https://ai-sdk.dev/docs/getting-started/nodejs) | vercel, sdk, typescript, orchestration | active |
 | [playwright-mcp](practices/playwright-mcp.md) | Giving a coding agent a local browser through @playwright/mcp instead of Stagehand or a hosted browser | [link](https://playwright.dev/docs/getting-started-mcp) | playwright, mcp, browser, cli | active |
 | [mcp-official-sdks](practices/mcp-official-sdks.md) | Implementing an MCP server or client with the official TypeScript or Python SDK instead of FastMCP | [link](https://py.sdk.modelcontextprotocol.io/get-started/installation/) | mcp, sdk, typescript, python | active |
@@ -113,7 +113,7 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [deepeval](practices/deepeval.md) | Unit-testing an agent, RAG pipeline, or MCP client in Pytest or Vitest before production traces | [link](https://deepeval.com/docs/getting-started) | deepeval, evals, mcp, python | active |
 | [snyk-agent-scan](practices/snyk-agent-scan.md) | Inventorying local coding-agent MCP servers and skills for prompt injection before trusting them | [link](https://github.com/snyk/agent-scan/releases) | snyk, security, mcp, skills | active |
 | [arize-phoenix](practices/arize-phoenix.md) | Tracing and scoring an agent on a Phoenix instance you run, including an air-gapped host | [link](https://arize.com/docs/phoenix/get-started) | phoenix, observability, otel, evals | active |
-| [vllm](practices/vllm.md) | Serving an open model with an OpenAI-compatible API for agents on a GPU host you control | [link](https://docs.vllm.ai/en/stable/getting_started/installation/) | vllm, models, serving, openai | active |
+| [vllm](practices/vllm.md) | Serving one open model at a time on a GPU host you run, with an OpenAI-compatible API, instead of a desktop a… | [link](https://docs.vllm.ai/en/stable/getting_started/installation/) | vllm, models, serving, openai | active |
 | [mistral-agents-sdk](practices/mistral-agents-sdk.md) | Building a Python agent that runs locally, on your servers, or hosted by Mistral, with sessions that survive… | [link](https://docs.mistral.ai/studio/agents/getting-started/quickstart) | mistral, sdk, python, orchestration | active |
 | [livekit-agents](practices/livekit-agents.md) | Building a Python or Node agent that joins a live audio, video, or phone room | [link](https://docs.livekit.io/agents/start/voice-ai/) | livekit, voice, realtime, sdk | active |
 | [dbos](practices/dbos.md) | Checkpointing steps in Postgres or SQLite you run with DBOS, where a second worker cannot adopt a crashed run… | [link](https://docs.dbos.dev/quickstart) | dbos, durability, orchestration, postgres | active |
@@ -124,7 +124,7 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [better-auth](practices/better-auth.md) | Adding email, social, or organization sign-in inside a TypeScript app instead of a hosted auth vendor | [link](https://better-auth.com/docs/installation) | better-auth, auth, typescript, sessions | active |
 | [openfga](practices/openfga.md) | Running relationship checks on a server you operate instead of Auth0 FGA | [link](https://openfga.dev/docs/getting-started/setup-openfga/docker) | openfga, authorization, rebac, cncf | active |
 | [cerbos](practices/cerbos.md) | Deciding allow or deny from a versioned policy instead of relationship tuples | [link](https://docs.cerbos.dev/cerbos/latest/installation/binary.html) | cerbos, authorization, policy, pdp | active |
-| [hashicorp-vault](practices/hashicorp-vault.md) | Running a self-hosted secrets store for agent credentials, instead of a hosted secrets manager | [link](https://developer.hashicorp.com/vault/install) | vault, secrets, hashicorp, tokens | active |
+| [hashicorp-vault](practices/hashicorp-vault.md) | Issuing short-lived tokens and leases from a Vault server you run, instead of a hosted store such as AWS Secr… | [link](https://developer.hashicorp.com/vault/install) | vault, secrets, hashicorp, tokens | active |
 | [jetbrains-air](practices/jetbrains-air.md) | Running coding agents you already have from one JetBrains IDE workspace, bundled in 2026.3 and a Marketplace… | [link](https://www.jetbrains.com/help/air/air-in-ides-quickstart.html) | jetbrains, acp, ide, agents | active |
 | [graphiti](practices/graphiti.md) | Extracting temporal facts into a graph you run, instead of a hosted memory service that stores them for you | [link](https://help.getzep.com/graphiti/getting-started/quick-start) | graphiti, memory, neo4j, zep | active |
 | [spicedb](practices/spicedb.md) | Checking Zanzibar relationships on a server you run, where the default check can miss a write that just commi… | [link](https://authzed.com/docs/spicedb/getting-started/install/docker) | spicedb, authzed, authorization, zanzibar | active |
@@ -148,6 +148,7 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [tekton](practices/tekton.md) | Running Tekton Tasks on your Kubernetes cluster, where a PipelineRun without a ServiceAccount uses the namesp… | [link](https://tekton.dev/docs/pipelines/install/) | tekton, kubernetes, ci, secrets | active |
 | [helm](practices/helm.md) | Packaging a Kubernetes app as a Helm release, where a hook Job is not part of the release and uninstall does… | [link](https://helm.sh/docs/intro/install/) | helm, kubernetes, charts, hooks | active |
 | [opentofu](practices/opentofu.md) | Planning infrastructure with the OpenTofu CLI instead of Terraform, where init uses the OpenTofu registry and… | [link](https://opentofu.org/docs/intro/install/) | opentofu, iac, terraform, state | active |
+| [podman](practices/podman.md) | Running containers with Podman instead of a Docker daemon, where a rootless engine cannot publish host ports… | [link](https://podman.io/docs/installation) | podman, containers, rootless, docker | active |
 
 ## Services (279)
 
@@ -435,7 +436,7 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [amazon-ecr](practices/amazon-ecr.md) | Pushing images to a private Amazon ECR registry, where a regional login token lasts 12 hours and works only i… | [link](https://signup.aws.amazon.com/billing/signup) | aws, ecr, containers, registry | active |
 | [google-artifact-registry](practices/google-artifact-registry.md) | Storing container images in Google Artifact Registry, where a keep rule retains artifacts and does not delete… | [link](https://console.cloud.google.com/freetrial?redirectPath=/artifacts) | gcp, artifact-registry, containers, cleanup | active |
 
-## Protocols and standards (28)
+## Protocols and standards (30)
 
 Open specs agents and tools use to talk to each other.
 
@@ -469,3 +470,5 @@ Open specs agents and tools use to talk to each other.
 | [cloudevents](practices/cloudevents.md) | Describing an event so a broker, webhook, or another protocol can carry the same envelope | — | cloudevents, events, cncf, http | active |
 | [oauth-2-1](practices/oauth-2-1.md) | Choosing an OAuth grant for an app or MCP client, or checking whether a token request still matches OAuth 2.1 | — | oauth, oidc, auth, pkce | active |
 | [openapi](practices/openapi.md) | Reading or writing an OpenAPI document so a client matches the API’s schemas and security schemes | — | openapi, http, api, schema | active |
+| [json-schema](practices/json-schema.md) | Checking a JSON value against a schema, where the current dialect is 2020-12 and extra properties pass unless… | — | json-schema, validation, openapi, dialect | active |
+| [openid-connect](practices/openid-connect.md) | Confirming who signed in from an OpenID Connect ID Token, instead of sending that token to an API or using OA… | — | oidc, oauth, identity, jwt | active |

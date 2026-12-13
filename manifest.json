@@ -2,7 +2,7 @@
   "name": "agent-knowledge",
   "version": "0.1.0",
   "description": "Directory for AI agents to look up knowledge, tools and services before acting or while planning — curated notes with sources",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "entries": [
     {
       "id": "mcp-progressive-disclosure",
@@ -640,7 +640,7 @@
         "orchestration"
       ],
       "status": "active",
-      "updated": "2026-11-15",
+      "updated": "2026-12-13",
       "when_to_use": "Choosing protocols for tools vs peer agents vs IDE↔agent embedding vs multi-client session hosts, including which ACP is meant",
       "related": [
         "tools-mcp-skills-layers",
@@ -3014,7 +3014,7 @@
         "interoperability"
       ],
       "status": "active",
-      "updated": "2026-11-15",
+      "updated": "2026-12-13",
       "when_to_use": "Connecting a coding agent to an IDE via Agent Client Protocol, or confirming this is not IBM's archived Agent Communication Protocol",
       "related": [
         "a2a-vs-mcp",
@@ -3280,7 +3280,7 @@
     {
       "id": "acp-v2-session-lifecycle",
       "path": "practices/acp-v2-session-lifecycle.md",
-      "title": "ACP v2 session and prompt lifecycle (draft)",
+      "title": "ACP v2 session and prompt lifecycle (preview)",
       "kind": "protocol",
       "category": "agent-protocols",
       "product": "ACP",
@@ -3291,7 +3291,7 @@
         "migration"
       ],
       "status": "draft",
-      "updated": "2026-11-15",
+      "updated": "2026-12-13",
       "when_to_use": "Implementing or migrating an ACP client/agent to protocolVersion 2 session semantics",
       "related": [
         "agent-client-protocol-acp",
@@ -3305,7 +3305,7 @@
     {
       "id": "cursor-acp-extensions",
       "path": "practices/cursor-acp-extensions.md",
-      "title": "Cursor ACP — cursor/* extension methods and v1 session flow",
+      "title": "Grok Build ACP — stdio agent, still protocolVersion 1",
       "kind": "knowledge",
       "tags": [
         "cursor",
@@ -3314,8 +3314,8 @@
         "ux"
       ],
       "status": "active",
-      "updated": "2026-08-30",
-      "when_to_use": "Embedding Cursor via agent acp in a custom IDE/client, or implementing cursor/* RPCs",
+      "updated": "2026-12-13",
+      "when_to_use": "Embedding the Grok Build CLI as an ACP agent over stdio, where the documented initialize is still protocolVersion 1",
       "related": [
         "agent-client-protocol-acp",
         "acp-v2-session-lifecycle",
@@ -12752,9 +12752,14 @@
       "kind": "protocol",
       "category": "payments-billing",
       "status": "active",
-      "updated": "2026-11-15",
+      "updated": "2026-12-13",
       "when_to_use": "Authorizing an agent to buy from a merchant with signed checkout and payment mandates",
+      "links": {
+        "docs": "https://github.com/google-agentic-commerce/AP2/blob/main/docs/ap2/specification.md",
+        "home": "https://ap2-protocol.org/"
+      },
       "related": [
+        "ap2-payments-unofficial-pypi",
         "x402-payments",
         "agent-to-agent-a2a-protocol",
         "google-adk",
@@ -13206,7 +13211,7 @@
       "category": "browser-automation",
       "status": "active",
       "updated": "2026-12-10",
-      "when_to_use": "Driving a browser from Python or a coding agent with browser-use 1.0 instead of Stagehand or Playwright MCP",
+      "when_to_use": "Driving Chrome from the browser-use Python agent, where the default model and browser bill one cloud key, instead of Playwright MCP snapshots or Stagehand",
       "links": {
         "get": "https://docs.browser-use.com/open-source/quickstart",
         "docs": "https://docs.browser-use.com/open-source/introduction",
@@ -14248,7 +14253,7 @@
       "category": "models-inference",
       "status": "active",
       "updated": "2026-11-17",
-      "when_to_use": "Serving an open model with an OpenAI-compatible API for agents on a GPU host you control",
+      "when_to_use": "Serving one open model at a time on a GPU host you run, with an OpenAI-compatible API, instead of a desktop app such as LM Studio or Ollama",
       "links": {
         "get": "https://docs.vllm.ai/en/stable/getting_started/installation/",
         "docs": "https://docs.vllm.ai/en/stable/serving/online_serving/openai_compatible_server/"
@@ -21578,6 +21583,7 @@
       },
       "related": [
         "oauth-21-pkce-and-query-token",
+        "openid-connect",
         "clerk",
         "auth0",
         "workos",
@@ -21756,6 +21762,7 @@
       },
       "related": [
         "openapi-31-null-and-oauth-flow",
+        "json-schema",
         "oauth-2-1",
         "standard-webhooks",
         "cloudevents"
@@ -22492,7 +22499,7 @@
       "category": "secrets-security",
       "status": "active",
       "updated": "2026-12-06",
-      "when_to_use": "Running a self-hosted secrets store for agent credentials, instead of a hosted secrets manager",
+      "when_to_use": "Issuing short-lived tokens and leases from a Vault server you run, instead of a hosted store such as AWS Secrets Manager, Infisical, or Doppler",
       "links": {
         "get": "https://developer.hashicorp.com/vault/install",
         "docs": "https://developer.hashicorp.com/vault/docs/concepts/tokens",
@@ -24534,6 +24541,7 @@
       },
       "related": [
         "keycloak-dev-bind-and-master-realm",
+        "openid-connect",
         "better-auth",
         "clerk",
         "auth0",
@@ -25034,7 +25042,7 @@
         "docs": "https://docs.docker.com/ai/sandboxes/",
         "home": "https://docs.docker.com/get-docker/"
       },
-      "related": ["docker-sandboxes-host-workspace", "docker-mcp-toolkit", "e2b-sandboxes", "daytona-sandboxes", "modal-sandboxes", "computer-use-containment"]
+      "related": ["docker-sandboxes-host-workspace", "podman", "docker-mcp-toolkit", "e2b-sandboxes", "daytona-sandboxes", "modal-sandboxes", "computer-use-containment"]
     },
     {
       "id": "docker-sandboxes-host-workspace",
@@ -25494,6 +25502,99 @@
       "updated": "2026-12-12",
       "when_to_use": "OpenTofu showed an unexpected plan, or apply rewrote state created by Terraform 1.5.x or earlier",
       "related": ["opentofu", "terraform", "terraform-sensitive-state-and-lock"]
+    },
+    {
+      "id": "json-schema",
+      "path": "practices/json-schema.md",
+      "title": "JSON Schema 2020-12 — dialects, extra properties, and tuple keywords",
+      "tags": ["json-schema", "validation", "openapi", "dialect"],
+      "kind": "protocol",
+      "category": "web-standards",
+      "status": "active",
+      "updated": "2026-12-13",
+      "when_to_use": "Checking a JSON value against a schema, where the current dialect is 2020-12 and extra properties pass unless the schema forbids them",
+      "links": {
+        "docs": "https://json-schema.org/specification",
+        "home": "https://json-schema.org/understanding-json-schema/basics"
+      },
+      "related": ["json-schema-dialect-and-extra-properties", "openapi", "openapi-31-null-and-oauth-flow", "a2a-vs-mcp"]
+    },
+    {
+      "id": "json-schema-dialect-and-extra-properties",
+      "path": "failure-modes/json-schema-dialect-and-extra-properties.md",
+      "title": "A JSON Schema accepted extra fields, or a 2020-12 keyword was ignored",
+      "tags": ["json-schema", "validation", "dialect", "openapi"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-13",
+      "when_to_use": "A JSON value passed a schema that was meant to reject it, or a 2020-12 keyword was ignored by an older validator",
+      "related": ["json-schema", "openapi", "openapi-31-null-and-oauth-flow"]
+    },
+    {
+      "id": "openid-connect",
+      "path": "practices/openid-connect.md",
+      "title": "OpenID Connect — ID Token audience, nonce, and UserInfo",
+      "tags": ["oidc", "oauth", "identity", "jwt"],
+      "kind": "protocol",
+      "category": "web-standards",
+      "status": "active",
+      "updated": "2026-12-13",
+      "when_to_use": "Confirming who signed in from an OpenID Connect ID Token, instead of sending that token to an API or using OAuth without an identity layer",
+      "links": {
+        "docs": "https://openid.net/specs/openid-connect-core-1_0.html",
+        "home": "https://openid.net/connect/"
+      },
+      "related": ["openid-connect-id-token-audience", "oauth-2-1", "oauth-21-pkce-and-query-token", "keycloak", "auth0", "clerk"]
+    },
+    {
+      "id": "openid-connect-id-token-audience",
+      "path": "failure-modes/openid-connect-id-token-audience.md",
+      "title": "An API was called with an ID Token, or nonce and aud were not checked",
+      "tags": ["oidc", "oauth", "jwt", "audience"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-13",
+      "when_to_use": "An API accepted an ID Token, a client skipped nonce, or the aud claim was the wrong client",
+      "related": ["openid-connect", "oauth-2-1", "keycloak"]
+    },
+    {
+      "id": "podman",
+      "path": "practices/podman.md",
+      "title": "Podman — rootless containers and a Docker-compatible API",
+      "tags": ["podman", "containers", "rootless", "docker"],
+      "kind": "tool",
+      "category": "sandboxes",
+      "status": "active",
+      "updated": "2026-12-13",
+      "when_to_use": "Running containers with Podman instead of a Docker daemon, where a rootless engine cannot publish host ports below 1024",
+      "links": {
+        "get": "https://podman.io/docs/installation",
+        "docs": "https://docs.podman.io/en/latest/markdown/podman-system-service.1.html",
+        "home": "https://podman.io/"
+      },
+      "related": ["podman-rootless-ports-and-api-timeout", "docker-sandboxes", "docker-hub", "e2b-sandboxes", "daytona-sandboxes"]
+    },
+    {
+      "id": "podman-rootless-ports-and-api-timeout",
+      "path": "failure-modes/podman-rootless-ports-and-api-timeout.md",
+      "title": "A rootless Podman port publish failed, or the API socket closed after idle",
+      "tags": ["podman", "rootless", "docker", "api"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-13",
+      "when_to_use": "A rootless container could not publish a low host port, two containers could not reach each other, or a Podman API socket disappeared after a few seconds",
+      "related": ["podman", "docker-sandboxes", "docker-hub"]
+    },
+    {
+      "id": "ap2-payments-unofficial-pypi",
+      "path": "failure-modes/ap2-payments-unofficial-pypi.md",
+      "title": "The PyPI package named ap2 is not the Agent Payments Protocol SDK",
+      "tags": ["ap2", "pypi", "payments", "sdk"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-13",
+      "when_to_use": "A Python import named ap2 came from PyPI and does not match the mandate types in the official Agent Payments Protocol repository",
+      "related": ["ap2-payments", "ucp-commerce", "x402-payments"]
     }
   ]
 }

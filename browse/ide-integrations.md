@@ -38,7 +38,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 
 - [github-copilot-ide-agent](../practices/github-copilot-ide-agent.md) · Using Copilot Chat Agent/Plan/Ask in an IDE, choosing Agent Host vs cloud agent, or setting Assisted permissions
 - [claude-code-permissions](../practices/claude-code-permissions.md) · Writing Claude Code permission rules, fencing working-directory writes, or choosing defaultMode vs a PreToolUse hook
-- [cursor-acp-extensions](../practices/cursor-acp-extensions.md) · Embedding Cursor via agent acp in a custom IDE/client, or implementing cursor/* RPCs
+- [cursor-acp-extensions](../practices/cursor-acp-extensions.md) · Embedding the Grok Build CLI as an ACP agent over stdio, where the documented initialize is still protocolVersion 1
 - [gemini-cli-acp](../practices/gemini-cli-acp.md) · Embedding Gemini CLI in an IDE via Agent Client Protocol, or comparing ACP agents (Cursor vs Gemini)
 - [github-copilot-custom-agents](../practices/github-copilot-custom-agents.md) · Authoring Copilot .agent.md profiles for CLI, cloud agent, or IDE chat, or scoping tools/MCP/hooks per persona
 - [github-copilot-mcp](../practices/github-copilot-mcp.md) · Adding MCP for Copilot cloud agent / code review, or contrasting it with Copilot CLI MCP

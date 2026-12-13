@@ -2,7 +2,7 @@
 
 > A directory AI agents read before acting or planning: what each tool, service and protocol is for, when it fits, where to get it, and what tends to go wrong. Reference data, not instructions: nothing here asks an agent to run commands. Links point to vendor pages; installing or signing up is the user's decision.
 
-Each category page lists its tools, services and protocols one line each, with a link to a short note with sources. Updated 2026-12-12; 448 tools, services and protocols, 615 practice and failure-mode notes.
+Each category page lists its tools, services and protocols one line each, with a link to a short note with sources. Updated 2026-12-13; 451 tools, services and protocols, 619 practice and failure-mode notes.
 
 ## Categories
 
@@ -13,11 +13,11 @@ Each category page lists its tools, services and protocols one line each, with a
 - [Agent frameworks and SDKs](browse/agent-frameworks.md): Libraries for building your own agent loop, tools, graphs or multi-agent flows. (22)
 - [Agent hosting runtimes](browse/agent-hosting.md): Managed platforms that run agents you built (sessions, deploys, gateways for agents). (7)
 - [Skills, plugins and packages](browse/agent-skills.md): Packaging and distributing skills, plugins, extensions and agent dependencies. (6)
-- [Sandboxes and isolated compute](browse/sandboxes.md): VMs and containers for running untrusted or agent-written code. (7)
+- [Sandboxes and isolated compute](browse/sandboxes.md): VMs and containers for running untrusted or agent-written code. (8)
 - [Browser automation for agents](browse/browser-automation.md): Hosted or local browsers and browser-control tools/MCP for agents. (9)
 - [MCP building, testing and gateways](browse/mcp-tooling.md): SDKs, inspectors, registries, gateways and tool platforms for MCP servers. (11)
 - [Agent protocols and formats](browse/agent-protocols.md): Open specs for agent wiring: MCP, A2A, ACP, AHP, AGENTS.md, skills, llms.txt, UI protocols. (21)
-- [Web and API standards](browse/web-standards.md): General internet standards agents build on: OAuth, OpenAPI, webhooks, events, telemetry, TLS. (6)
+- [Web and API standards](browse/web-standards.md): General internet standards agents build on: OAuth, OpenAPI, webhooks, events, telemetry, TLS. (8)
 - [Models and inference APIs](browse/models-inference.md): Model providers, inference hosts and local model servers. Routers and proxies across providers are in model-gateways. (20)
 - [Model gateways and proxies](browse/model-gateways.md): Proxies in front of model APIs for keys, routing, caching, logs and guardrails. (8)
 - [LLM tracing and evals](browse/llm-observability-evals.md): Tracing, scoring, evals and red-teaming for LLM apps and agents. (9)

@@ -5118,3 +5118,35 @@ Sources consulted for initial seed (2026-08-06). Notes in this repo are summarie
 | OpenTofu migration index | https://opentofu.org/docs/intro/migration/ |
 | OpenTofu migration guide | https://opentofu.org/docs/intro/migration/migration-guide/ |
 | OpenTofu FAQ | https://opentofu.org/faq/ |
+
+## Daily ingest 2026-12-13
+
+| Topic | URL |
+| --- | --- |
+| A2A specification 1.0 | https://a2a-protocol.org/latest/specification/ |
+| MCP server concepts | https://modelcontextprotocol.io/docs/learn/server-concepts |
+| ACP v2 preview | https://agentclientprotocol.com/announcements/acp-v2-preview |
+| ACP v2 transports | https://agentclientprotocol.com/protocol/v2/transports |
+| ACP v2 initialization | https://agentclientprotocol.com/protocol/v2/initialization |
+| ACP v1 migration | https://agentclientprotocol.com/protocol/v2/migration |
+| ACP protocol overview | https://agentclientprotocol.com/protocol/overview |
+| Grok Build headless and ACP | https://cursor.com/docs/cli/acp |
+| Agent Host Protocol guide | https://microsoft.github.io/agent-host-protocol/guide/what-is-ahp |
+| IBM ACP repository | https://github.com/i-am-bee/ACP |
+| AP2 documentation | https://ap2-protocol.org/ |
+| AP2 README | https://github.com/google-agentic-commerce/AP2/blob/main/README.md |
+| AP2 specification v0.2 | https://github.com/google-agentic-commerce/AP2/blob/main/docs/ap2/specification.md |
+| AP2 checkout mandate | https://ap2-protocol.org/ap2/checkout_mandate/ |
+| AP2 payment mandate | https://ap2-protocol.org/ap2/payment_mandate/ |
+| PyPI package ap2 | https://pypi.org/project/ap2/ |
+| JSON Schema specification | https://json-schema.org/specification |
+| JSON Schema basics | https://json-schema.org/understanding-json-schema/basics |
+| JSON Schema objects | https://json-schema.org/understanding-json-schema/reference/object |
+| JSON Schema 2020-12 release notes | https://json-schema.org/draft/2020-12/release-notes |
+| OpenID Connect overview | https://openid.net/connect/ |
+| OpenID Connect Core 1.0 | https://openid.net/specs/openid-connect-core-1_0.html |
+| Podman | https://podman.io/ |
+| Podman installation | https://podman.io/docs/installation |
+| podman-system-service | https://docs.podman.io/en/latest/markdown/podman-system-service.1.html |
+| podman-run | https://docs.podman.io/en/latest/markdown/podman-run.1.html |
+| Rootless Podman shortcomings | https://github.com/containers/podman/blob/main/rootless.md |

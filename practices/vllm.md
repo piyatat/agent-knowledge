@@ -5,7 +5,7 @@ kind: tool
 tags: [vllm, models, serving, openai]
 status: active
 updated: 2026-11-17
-when_to_use: Serving an open model with an OpenAI-compatible API for agents on a GPU host you control
+when_to_use: Serving one open model at a time on a GPU host you run, with an OpenAI-compatible API, instead of a desktop app such as LM Studio or Ollama
 ---
 
 ## Summary
