@@ -10,7 +10,7 @@ when_to_use: Giving an app or agent many SQLite databases, embedded sync, or SQL
 
 ## Summary
 
-**Turso Cloud** hosts two SQLite-compatible engines. The Turso engine is a rewrite with concurrent writes; cloud docs still mark databases on that engine as early preview. **libSQL** is the older fork that has run on the platform for years. A hosted MCP server at `https://mcp.turso.ai/mcp` lets an agent manage organizations, groups, and databases and run SQL, using OAuth 2.1. Free starts at $0 with no card. Use Turso for a fleet of SQLite databases or local sync. Use Neon ([`neon`](../practices/neon.md)) or PlanetScale ([`planetscale`](../practices/planetscale.md)) when the schema is Postgres.
+**Turso Cloud** hosts two SQLite-compatible engines. The Turso engine is a rewrite with concurrent writes; cloud docs still mark databases on that engine as early preview. **libSQL** is the older fork that has run on the platform for years. A hosted MCP server at `https://mcp.turso.ai/mcp` lets an agent manage organizations, groups, and databases and run SQL, using OAuth 2.1. Free starts at $0 with no card. Use Turso for a fleet of SQLite databases or local sync. The file library is SQLite ([`sqlite`](../practices/sqlite.md)). Use Neon ([`neon`](../practices/neon.md)) or PlanetScale ([`planetscale`](../practices/planetscale.md)) when the schema is Postgres.
 
 ## Notes
 

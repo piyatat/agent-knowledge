@@ -5,7 +5,7 @@ kind: service
 tags: [zep, memory, mcp, graph]
 status: active
 updated: 2026-11-26
-when_to_use: Storing and retrieving a user’s facts across agent sessions, including a voice agent
+when_to_use: Recording episodes on hosted Zep and retrieving a context block, where Free is 10,000 credits a month with no rollover
 ---
 
 ## Summary

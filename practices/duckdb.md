@@ -10,7 +10,7 @@ when_to_use: Querying local files with in-process DuckDB, where one process owns
 
 ## Summary
 
-**DuckDB** is an in-process SQL engine for analytical queries over local files and its own database file. The installation page's current long-term release is **2.0.1**. It is not a server you share among writers. Hosted DuckDB is MotherDuck ([`motherduck`](../practices/motherduck.md)). A second process that tries to write the same file, or a new process that inherits the default memory cap, is the usual failure ([`duckdb-writer-and-memory-limit`](../failure-modes/duckdb-writer-and-memory-limit.md)).
+**DuckDB** is an in-process SQL engine for analytical queries over local files and its own database file. The installation page's current long-term release is **2.0.1**. It is not a server you share among writers. Hosted DuckDB is MotherDuck ([`motherduck`](../practices/motherduck.md)). A local OLTP file is SQLite ([`sqlite`](../practices/sqlite.md)). A second process that tries to write the same file, or a new process that inherits the default memory cap, is the usual failure ([`duckdb-writer-and-memory-limit`](../failure-modes/duckdb-writer-and-memory-limit.md)).
 
 ## Notes
 

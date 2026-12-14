@@ -5,7 +5,7 @@ kind: service
 tags: [opik, observability, evals, tracing]
 status: active
 updated: 2026-11-24
-when_to_use: Tracing an agent’s model and tool calls in Opik Cloud or on a server you run
+when_to_use: Tracing model and tool spans in Opik, where Free Cloud stops at 25,000 spans a month and an unflushed process stores nothing
 ---
 
 ## Summary

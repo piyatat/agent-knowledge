@@ -10,7 +10,7 @@ when_to_use: Streaming events on managed Kafka, or letting an agent inspect topi
 
 ## Summary
 
-**Confluent Cloud** is managed Apache Kafka plus connectors, Schema Registry, and Flink, on AWS, Azure, or Google Cloud. Basic clusters list the first eCKU as free, then $0.14 per eCKU-hour, with ingress and egress at $0.05 per GB and storage at $0.08 per GB-month. The product page says new developers get $400 in credits for the first 30 days. The trial docs describe that credit’s expiry and a suspension that hides the data, and they do not print the dollar amount. Sign-up is `links.get`. Use Confluent when many consumers need the same ordered log. Use Amazon SQS ([`amazon-sqs`](../practices/amazon-sqs.md)) or Pub/Sub ([`google-cloud-pubsub`](../practices/google-cloud-pubsub.md)) for a single work queue.
+**Confluent Cloud** is managed Apache Kafka plus connectors, Schema Registry, and Flink, on AWS, Azure, or Google Cloud. Basic clusters list the first eCKU as free, then $0.14 per eCKU-hour, with ingress and egress at $0.05 per GB and storage at $0.08 per GB-month. The product page says new developers get $400 in credits for the first 30 days. The trial docs describe that credit’s expiry and a suspension that hides the data, and they do not print the dollar amount. Sign-up is `links.get`. Use Confluent when many consumers need the same ordered log. The broker you run is Kafka ([`kafka`](../practices/kafka.md)). Use Amazon SQS ([`amazon-sqs`](../practices/amazon-sqs.md)) or Pub/Sub ([`google-cloud-pubsub`](../practices/google-cloud-pubsub.md)) for a single work queue.
 
 ## Notes
 

@@ -5249,3 +5249,38 @@ Sources consulted for initial seed (2026-08-06). Notes in this repo are summarie
 | MinIO community quickstart | https://charts.min.io/ |
 | Getting started with NATS | https://docs.nats.io/concepts/getting-started/ |
 | NATS security | https://docs.nats.io/concepts/security |
+
+## Daily ingest 2026-12-14
+
+| Topic | URL |
+| --- | --- |
+| What is Browserbase? | https://docs.browserbase.com/introduction/what-is-browserbase |
+| Create a browser session | https://docs.browserbase.com/fundamentals/create-browser-session |
+| Browserbase pricing | https://www.browserbase.com/pricing |
+| Get started with Chrome DevTools for agents | https://developer.chrome.com/docs/devtools/agents/get-started |
+| Chrome DevTools MCP configuration | https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/main/docs/configuration.md |
+| Chrome DevTools MCP changelog | https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/main/CHANGELOG.md |
+| Chrome DevTools MCP 1.16.0 | https://github.com/ChromeDevTools/chrome-devtools-mcp/releases/tag/chrome-devtools-mcp-v1.16.0 |
+| Context7 API guide | https://context7.com/docs/api-guide |
+| Context7 plans and pricing | https://context7.com/docs/plans-pricing |
+| Context7 get API usage | https://context7.com/docs/api-reference/usage/get-api-usage |
+| Download Elasticsearch | https://www.elastic.co/downloads/elasticsearch |
+| Install Elasticsearch from archive | https://www.elastic.co/docs/deploy-manage/deploy/self-managed/install-elasticsearch-from-archive-on-linux-macos |
+| Elasticsearch automatic security setup | https://www.elastic.co/docs/deploy-manage/security/self-auto-setup |
+| Elasticsearch built-in users | https://www.elastic.co/docs/deploy-manage/users-roles/cluster-or-deployment-auth/built-in-users |
+| Apache Kafka downloads | https://kafka.apache.org/community/downloads/ |
+| Apache Kafka 4.4 quickstart | https://kafka.apache.org/44/getting-started/quickstart/ |
+| Apache Kafka 4.4 broker configs | https://kafka.apache.org/44/configuration/broker-configs/ |
+| Apache Kafka 4.4 listener configuration | https://kafka.apache.org/44/security/listener-configuration/ |
+| Apache Kafka 4.4 upgrading | https://kafka.apache.org/44/getting-started/upgrade/ |
+| SQLite download | https://sqlite.org/download.html |
+| SQLite foreign key support | https://sqlite.org/foreignkeys.html |
+| SQLite PRAGMA statements | https://sqlite.org/pragma.html |
+| SQLite write-ahead logging | https://sqlite.org/wal.html |
+| SQLite FAQ | https://sqlite.org/faq.html |
+| sqlite3_busy_timeout | https://sqlite.org/c3ref/busy_timeout.html |
+| Install etcd | https://etcd.io/docs/latest/install/ |
+| etcd v3.7.4 release | https://github.com/etcd-io/etcd/releases/tag/v3.7.4 |
+| etcd v3.7 configuration | https://etcd.io/docs/v3.7/op-guide/configuration/ |
+| etcd v3.7 transport security | https://etcd.io/docs/v3.7/op-guide/security/ |
+| etcd v3.7 RBAC | https://etcd.io/docs/v3.7/op-guide/authentication/rbac/ |

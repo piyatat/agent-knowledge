@@ -2,7 +2,7 @@
   "name": "agent-knowledge",
   "version": "0.1.0",
   "description": "Directory for AI agents to look up knowledge, tools and services before acting or while planning — curated notes with sources",
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "entries": [
     {
       "id": "mcp-progressive-disclosure",
@@ -12892,7 +12892,7 @@
       "kind": "service",
       "category": "browser-automation",
       "status": "active",
-      "updated": "2026-11-16",
+      "updated": "2026-12-14",
       "when_to_use": "Giving an agent a hosted browser, or using Search and Fetch before opening a full session",
       "links": {
         "get": "https://www.browserbase.com/sign-up",
@@ -13467,7 +13467,7 @@
       "kind": "service",
       "category": "web-data",
       "status": "active",
-      "updated": "2026-11-16",
+      "updated": "2026-12-14",
       "when_to_use": "Fetching current library documentation into a coding agent instead of relying on training data",
       "links": {
         "get": "https://context7.com/sign-up",
@@ -13523,7 +13523,7 @@
       "kind": "tool",
       "category": "browser-automation",
       "status": "active",
-      "updated": "2026-11-16",
+      "updated": "2026-12-14",
       "when_to_use": "Letting a coding agent inspect a live Chrome page, record a performance trace, or read the console",
       "links": {
         "get": "https://developer.chrome.com/docs/devtools/agents/get-started",
@@ -13552,7 +13552,7 @@
       ],
       "kind": "knowledge",
       "status": "active",
-      "updated": "2026-11-16",
+      "updated": "2026-12-14",
       "when_to_use": "A coding agent can read cookies or act as you because Chrome DevTools MCP reused a profile or attached to your browser",
       "related": [
         "chrome-devtools-mcp",
@@ -14176,7 +14176,7 @@
       "category": "agent-memory",
       "status": "active",
       "updated": "2026-11-17",
-      "when_to_use": "Giving an agent durable facts about a user across sessions without running your own vector store",
+      "when_to_use": "Extracting conversation facts on Mem0 Platform or the open-source library, where sponsored model calls stop after 30 days unless you add your own provider key",
       "links": {
         "get": "https://app.mem0.ai/",
         "docs": "https://docs.mem0.ai/platform/quickstart",
@@ -14417,7 +14417,7 @@
       "category": "agent-memory",
       "status": "active",
       "updated": "2026-11-26",
-      "when_to_use": "Storing and retrieving a user’s facts across agent sessions, including a voice agent",
+      "when_to_use": "Recording episodes on hosted Zep and retrieving a context block, where Free is 10,000 credits a month with no rollover",
       "links": {
         "get": "https://app.getzep.com/",
         "docs": "https://help.getzep.com/install-sdks",
@@ -16593,7 +16593,7 @@
       "category": "llm-observability-evals",
       "status": "active",
       "updated": "2026-11-24",
-      "when_to_use": "Tracing an agent’s model and tool calls in Opik Cloud or on a server you run",
+      "when_to_use": "Tracing model and tool spans in Opik, where Free Cloud stops at 25,000 spans a month and an unflushed process stores nothing",
       "links": {
         "get": "https://www.comet.com/signup?from=opik",
         "docs": "https://www.comet.com/docs/opik/quickstart",
@@ -17526,6 +17526,7 @@
       },
       "related": [
         "turso-quota-block-and-engine",
+        "sqlite",
         "neon",
         "planetscale",
         "convex"
@@ -21305,6 +21306,7 @@
       },
       "related": [
         "elastic-trial-and-mcp-write",
+        "elasticsearch",
         "algolia",
         "typesense-cloud",
         "meilisearch-cloud",
@@ -21552,6 +21554,7 @@
       },
       "related": [
         "confluent-trial-suspend-and-mcp-write",
+        "kafka",
         "amazon-sqs",
         "google-cloud-pubsub",
         "cloudevents"
@@ -22717,6 +22720,7 @@
       },
       "related": [
         "cloudflare-d1-size-and-queue",
+        "sqlite",
         "cloudflare-workers",
         "cloudflare-workers-cpu-and-subrequests",
         "neon",
@@ -24820,6 +24824,7 @@
       },
       "related": [
         "duckdb-writer-and-memory-limit",
+        "sqlite",
         "motherduck",
         "clickhouse-cloud",
         "google-bigquery"
@@ -26505,6 +26510,7 @@
       },
       "related": [
         "opensearch-demo-admin-and-certs",
+        "elasticsearch",
         "elastic-cloud",
         "algolia",
         "typesense-cloud",
@@ -26749,6 +26755,7 @@
       },
       "related": [
         "nats-open-server-and-demo",
+        "kafka",
         "rabbitmq",
         "confluent-cloud",
         "cloudflare-queues"
@@ -26764,6 +26771,139 @@
       "updated": "2026-12-13",
       "when_to_use": "A NATS port accepted a client with no credentials, or a publish aimed at the getting-started demo server left the machine",
       "related": ["nats", "rabbitmq", "confluent-cloud"]
+    },
+    {
+      "id": "elasticsearch",
+      "path": "practices/elasticsearch.md",
+      "title": "Elasticsearch — the search server you run",
+      "tags": ["elasticsearch", "search", "elastic", "security"],
+      "kind": "tool",
+      "category": "app-search",
+      "status": "active",
+      "updated": "2026-12-14",
+      "when_to_use": "Running Elasticsearch yourself, where the first start binds HTTP on every interface, prints the elastic password once, and requires HTTPS on port 9200",
+      "links": {
+        "get": "https://www.elastic.co/downloads/elasticsearch",
+        "docs": "https://www.elastic.co/docs/deploy-manage/security/self-auto-setup",
+        "home": "https://www.elastic.co/downloads/elasticsearch"
+      },
+      "related": [
+        "elasticsearch-open-http-and-password",
+        "elastic-cloud",
+        "opensearch",
+        "algolia"
+      ]
+    },
+    {
+      "id": "elasticsearch-open-http-and-password",
+      "path": "failure-modes/elasticsearch-open-http-and-password.md",
+      "title": "Elasticsearch HTTP was open, or the elastic password was lost",
+      "tags": ["elasticsearch", "auth", "network", "tls"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-14",
+      "when_to_use": "A first Elasticsearch start answered on a non-local address, an HTTP URL failed, or the elastic password never appeared",
+      "related": ["elasticsearch", "opensearch", "elastic-cloud"]
+    },
+    {
+      "id": "kafka",
+      "path": "practices/kafka.md",
+      "title": "Apache Kafka — the event log you run",
+      "tags": ["kafka", "streaming", "kraft", "queues"],
+      "kind": "tool",
+      "category": "workflows-queues",
+      "status": "active",
+      "updated": "2026-12-14",
+      "when_to_use": "Running Apache Kafka yourself, where the default listener is unauthenticated PLAINTEXT and a topic that does not exist yet is created on first use",
+      "links": {
+        "get": "https://kafka.apache.org/community/downloads/",
+        "docs": "https://kafka.apache.org/44/configuration/broker-configs/",
+        "home": "https://kafka.apache.org/44/getting-started/quickstart/"
+      },
+      "related": [
+        "kafka-plaintext-and-autocreate",
+        "confluent-cloud",
+        "nats",
+        "rabbitmq"
+      ]
+    },
+    {
+      "id": "kafka-plaintext-and-autocreate",
+      "path": "failure-modes/kafka-plaintext-and-autocreate.md",
+      "title": "A Kafka listener accepted clients with no credentials, or a typo created a topic",
+      "tags": ["kafka", "auth", "topics", "kraft"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-14",
+      "when_to_use": "A Kafka port accepted a client with no credentials, or a topic appeared that nobody created",
+      "related": ["kafka", "confluent-cloud", "nats"]
+    },
+    {
+      "id": "sqlite",
+      "path": "practices/sqlite.md",
+      "title": "SQLite — the SQL file library",
+      "tags": ["sqlite", "sql", "database", "local"],
+      "kind": "tool",
+      "category": "databases",
+      "status": "active",
+      "updated": "2026-12-14",
+      "when_to_use": "Querying a local SQLite file, where foreign-key checks are off on each new connection and a lock returns busy immediately",
+      "links": {
+        "get": "https://sqlite.org/download.html",
+        "docs": "https://sqlite.org/foreignkeys.html",
+        "home": "https://sqlite.org/download.html"
+      },
+      "related": [
+        "sqlite-foreign-keys-and-busy",
+        "turso",
+        "cloudflare-d1",
+        "duckdb",
+        "postgresql"
+      ]
+    },
+    {
+      "id": "sqlite-foreign-keys-and-busy",
+      "path": "failure-modes/sqlite-foreign-keys-and-busy.md",
+      "title": "SQLite accepted an orphan row, or a second writer got SQLITE_BUSY",
+      "tags": ["sqlite", "foreign-keys", "locking", "wal"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-14",
+      "when_to_use": "A SQLite insert ignored a foreign key, or a second connection failed at once with SQLITE_BUSY",
+      "related": ["sqlite", "turso", "duckdb"]
+    },
+    {
+      "id": "etcd",
+      "path": "practices/etcd.md",
+      "title": "etcd — the key-value store you run",
+      "tags": ["etcd", "key-value", "kubernetes", "auth"],
+      "kind": "tool",
+      "category": "databases",
+      "status": "active",
+      "updated": "2026-12-14",
+      "when_to_use": "Running etcd yourself, where authentication and client TLS are off and the client port listens only on localhost",
+      "links": {
+        "get": "https://etcd.io/docs/latest/install/",
+        "docs": "https://etcd.io/docs/v3.7/op-guide/security/",
+        "home": "https://etcd.io/docs/v3.7/op-guide/configuration/"
+      },
+      "related": [
+        "etcd-no-auth-and-metrics",
+        "valkey",
+        "redis-cloud",
+        "postgresql"
+      ]
+    },
+    {
+      "id": "etcd-no-auth-and-metrics",
+      "path": "failure-modes/etcd-no-auth-and-metrics.md",
+      "title": "etcd accepted every client, or metrics stayed open after auth",
+      "tags": ["etcd", "auth", "metrics", "network"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-14",
+      "when_to_use": "An etcd port accepted a put with no credentials, or /metrics still answered after auth was enabled",
+      "related": ["etcd", "valkey", "prometheus"]
     }
   ]
 }

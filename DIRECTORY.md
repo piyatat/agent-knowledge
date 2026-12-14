@@ -4,7 +4,7 @@
 
 Look here **before acting or while planning**: find the tool, service or protocol that already covers the job, then open its note. The `get` column points to the official page to install or sign up; whether and how to proceed is the user's call. For free-text lookup run `npm run lookup -- "<task>"`. Knowledge/practice notes are in `INDEX.md`.
 
-## Tools (148)
+## Tools (152)
 
 Installable agents, CLIs, SDKs, IDE integrations and plugins.
 
@@ -158,6 +158,10 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [mysql](practices/mysql.md) | Running MySQL yourself, where the server listens on every interface and an empty local root password is a sup… | [link](https://dev.mysql.com/downloads/mysql/) | mysql, database, sql | active |
 | [minio](practices/minio.md) | Storing objects on a MinIO server you run, where the AGPLv3 community edition is frozen and AIStor Free is si… | [link](https://www.min.io/download/aistor-server) | minio, s3, storage, objects | active |
 | [nats](practices/nats.md) | Running a NATS server yourself, where a default start accepts every client with no credentials and does not p… | [link](https://docs.nats.io/concepts/getting-started/) | nats, messaging, jetstream, queues | active |
+| [elasticsearch](practices/elasticsearch.md) | Running Elasticsearch yourself, where the first start binds HTTP on every interface, prints the elastic passw… | [link](https://www.elastic.co/downloads/elasticsearch) | elasticsearch, search, elastic, security | active |
+| [kafka](practices/kafka.md) | Running Apache Kafka yourself, where the default listener is unauthenticated PLAINTEXT and a topic that does… | [link](https://kafka.apache.org/community/downloads/) | kafka, streaming, kraft, queues | active |
+| [sqlite](practices/sqlite.md) | Querying a local SQLite file, where foreign-key checks are off on each new connection and a lock returns busy… | [link](https://sqlite.org/download.html) | sqlite, sql, database, local | active |
+| [etcd](practices/etcd.md) | Running etcd yourself, where authentication and client TLS are off and the client port listens only on localh… | [link](https://etcd.io/docs/latest/install/) | etcd, key-value, kubernetes, auth | active |
 
 ## Services (280)
 
@@ -245,10 +249,10 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [exa](practices/exa.md) | Giving an agent token-efficient web search, page contents, or an async research run | [link](https://dashboard.exa.ai/) | exa, mcp, search, web | active |
 | [tavily](practices/tavily.md) | Giving an agent ranked web search and URL extracts, or a keyed crawl and research run | [link](https://app.tavily.com/home) | tavily, mcp, search, web | active |
 | [inngest](practices/inngest.md) | Checkpointing model and tool steps on Inngest Cloud in TypeScript, Python, or Go, with a free tier capped at… | [link](https://app.inngest.com/sign-up) | inngest, durability, orchestration, workflows | active |
-| [mem0](practices/mem0.md) | Giving an agent durable facts about a user across sessions without running your own vector store | [link](https://app.mem0.ai/) | mem0, memory, mcp, sdk | active |
+| [mem0](practices/mem0.md) | Extracting conversation facts on Mem0 Platform or the open-source library, where sponsored model calls stop a… | [link](https://app.mem0.ai/) | mem0, memory, mcp, sdk | active |
 | [portkey](practices/portkey.md) | Putting model calls and MCP tools behind Portkey after the Palo Alto acquisition, instead of Helicone's reque… | [link](https://app.portkey.ai/) | portkey, gateway, mcp, observability | active |
 | [sourcegraph](practices/sourcegraph.md) | Letting a coding agent search and navigate a private multi-repo codebase through Sourcegraph MCP | [link](https://sourcegraph.com/contact) | sourcegraph, mcp, search, code | active |
-| [zep](practices/zep.md) | Storing and retrieving a user’s facts across agent sessions, including a voice agent | [link](https://app.getzep.com/) | zep, memory, mcp, graph | active |
+| [zep](practices/zep.md) | Recording episodes on hosted Zep and retrieving a context block, where Free is 10,000 credits a month with no… | [link](https://app.getzep.com/) | zep, memory, mcp, graph | active |
 | [helicone](practices/helicone.md) | Logging every model call's cost and latency on Helicone, with gateway credits or your own provider keys, inst… | [link](https://us.helicone.ai/signup) | helicone, gateway, observability, models | active |
 | [groq-cloud](practices/groq-cloud.md) | Calling Groq for gpt-oss completions, where those models cannot run tool calls in parallel and the free tier… | [link](https://console.groq.com/login) | groq, models, inference, tools | active |
 | [elevenlabs-agents](practices/elevenlabs-agents.md) | Building a hosted voice or phone agent, or managing those agents from another MCP client | [link](https://elevenlabs.io/app/sign-up) | elevenlabs, voice, agents, mcp | active |
@@ -282,7 +286,7 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [llamaparse](practices/llamaparse.md) | Parsing PDFs and Office files on hosted LlamaParse, billed in page credits by tier, instead of converting the… | [link](https://cloud.llamaindex.ai) | llamaparse, documents, parse, mcp | active |
 | [reducto](practices/reducto.md) | Parsing a document into grounded blocks, or extracting fields from it, on Reducto | [link](https://studio.reducto.ai/) | reducto, documents, parse, extract | active |
 | [upstash-vector](practices/upstash-vector.md) | Storing agent embeddings in a serverless index that can scale to zero | [link](https://console.upstash.com/) | upstash, vectors, search, serverless | active |
-| [opik](practices/opik.md) | Tracing an agent’s model and tool calls in Opik Cloud or on a server you run | [link](https://www.comet.com/signup?from=opik) | opik, observability, evals, tracing | active |
+| [opik](practices/opik.md) | Tracing model and tool spans in Opik, where Free Cloud stops at 25,000 spans a month and an unflushed process… | [link](https://www.comet.com/signup?from=opik) | opik, observability, evals, tracing | active |
 | [notion-mcp](practices/notion-mcp.md) | Giving a coding agent Notion pages and databases through Notion's hosted MCP server | [link](https://www.notion.com/signup) | notion, mcp, docs, auth | active |
 | [figma-mcp](practices/figma-mcp.md) | Letting an agent read a Figma frame or write frames back to the canvas | [link](https://www.figma.com/signup) | figma, mcp, design, auth | active |
 | [mistral-ocr](practices/mistral-ocr.md) | Turning a PDF or scan into markdown with Mistral's hosted OCR instead of a local parser | [link](https://console.mistral.ai/api-keys) | mistral, documents, ocr, parse | active |

@@ -5,7 +5,7 @@ kind: service
 tags: [mem0, memory, mcp, sdk]
 status: active
 updated: 2026-11-17
-when_to_use: Giving an agent durable facts about a user across sessions without running your own vector store
+when_to_use: Extracting conversation facts on Mem0 Platform or the open-source library, where sponsored model calls stop after 30 days unless you add your own provider key
 ---
 
 ## Summary
