@@ -5,7 +5,7 @@ tags: [mongodb, database, documents]
 kind: tool
 status: active
 updated: 2026-12-13
-when_to_use: Running MongoDB Community Server yourself, where authorization is off until enabled and the port listens only on localhost
+when_to_use: Storing application documents in MongoDB Community Server you run, where authorization is off and the bind is localhost, instead of a consensus store
 ---
 
 ## Summary

@@ -19,7 +19,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 
 ## Other products
 
-- [semgrep-guardian](../practices/semgrep-guardian.md) (tool) · Scanning code a coding agent just wrote, or triaging Semgrep findings from the editor over MCP · get: https://docs.semgrep.dev/semgrep-guardian/install-cli · docs: https://docs.semgrep.dev/semgrep-guardian/overview · updated 2026-11-16
+- [semgrep-guardian](../practices/semgrep-guardian.md) (tool) · Scanning code a coding agent just wrote, or triaging Semgrep findings from the editor over MCP · get: https://docs.semgrep.dev/semgrep-guardian/install-cli · docs: https://docs.semgrep.dev/semgrep-guardian/overview · updated 2026-12-14
 - [snyk-studio](../practices/snyk-studio.md) (tool) · Scanning code and dependencies from Claude, Cursor, Codex, or Copilot with the local Snyk CLI · get: https://app.snyk.io/signup · docs: https://docs.snyk.io/agent-security/agentic-security-with-snyk-studio/getting-started-with-snyk-studio · updated 2026-11-17
 - [claude-code-code-review](../practices/claude-code-code-review.md) (service) · Running a local Claude Code review, a cloud ultrareview, or the GitHub App review, now that local reviews also read REVIEW.md · get: https://claude.com/download · docs: https://code.claude.com/docs/en/code-review · updated 2026-12-09
 - [coderabbit-review](../practices/coderabbit-review.md) (service) · Adding CodeRabbit on GitHub, GitLab, Bitbucket, or Azure DevOps, where the free plan only summarizes and approvals stay off until enabled · get: https://app.coderabbit.ai/signup · docs: https://docs.coderabbit.ai/platforms/overview · updated 2026-12-06

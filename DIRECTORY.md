@@ -4,7 +4,7 @@
 
 Look here **before acting or while planning**: find the tool, service or protocol that already covers the job, then open its note. The `get` column points to the official page to install or sign up; whether and how to proceed is the user's call. For free-text lookup run `npm run lookup -- "<task>"`. Knowledge/practice notes are in `INDEX.md`.
 
-## Tools (160)
+## Tools (163)
 
 Installable agents, CLIs, SDKs, IDE integrations and plugins.
 
@@ -97,11 +97,11 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [llamaindex-workflows](practices/llamaindex-workflows.md) | Building a Python agent as typed events and steps instead of a LangGraph or a hand-rolled loop | [link](https://developers.llamaindex.ai/python/llamaagents/workflows/) | llamaindex, sdk, orchestration, python | active |
 | [ollama](practices/ollama.md) | Running a local model server for Codex --oss, Copilot BYOK, or an agent SDK, or calling Ollama cloud without… | [link](https://ollama.com/download) | ollama, models, cli, local | active |
 | [browser-use](practices/browser-use.md) | Driving Chrome from the browser-use Python agent, where the default model and browser bill one cloud key, ins… | [link](https://docs.browser-use.com/open-source/quickstart) | browser-use, browser, python, cdp | active |
-| [vercel-ai-sdk](practices/vercel-ai-sdk.md) | Building a TypeScript tool-calling agent with the Vercel AI SDK instead of Mastra or LangGraph | [link](https://ai-sdk.dev/docs/getting-started/nodejs) | vercel, sdk, typescript, orchestration | active |
+| [vercel-ai-sdk](practices/vercel-ai-sdk.md) | Building a TypeScript tool-calling agent on AI SDK 7, which requires Node.js 22 or newer, instead of Mastra o… | [link](https://ai-sdk.dev/docs/getting-started/nodejs) | vercel, sdk, typescript, orchestration | active |
 | [playwright-mcp](practices/playwright-mcp.md) | Giving a coding agent a local browser through @playwright/mcp instead of Stagehand or a hosted browser | [link](https://playwright.dev/docs/getting-started-mcp) | playwright, mcp, browser, cli | active |
 | [mcp-official-sdks](practices/mcp-official-sdks.md) | Implementing an MCP server or client with the official TypeScript 2.5 or Python 2.3 SDK, where one Python ser… | [link](https://py.sdk.modelcontextprotocol.io/get-started/installation/) | mcp, sdk, typescript, python | active |
 | [litellm-proxy](practices/litellm-proxy.md) | Running your own OpenAI-compatible model gateway with budgets and virtual keys instead of calling OpenRouter | [link](https://docs.litellm.ai/docs/proxy/quick_start) | litellm, gateway, models, mcp | active |
-| [promptfoo](practices/promptfoo.md) | Regression-testing prompts and agents in CI, or red-teaming an agent endpoint with promptfoo | [link](https://www.promptfoo.dev/docs/installation/) | promptfoo, evals, red-team, ci | active |
+| [promptfoo](practices/promptfoo.md) | Regression-testing prompts from a YAML file in CI, or red-teaming an endpoint whose attack text is produced b… | [link](https://www.promptfoo.dev/docs/installation/) | promptfoo, evals, red-team, ci | active |
 | [chrome-devtools-mcp](practices/chrome-devtools-mcp.md) | Letting a coding agent inspect a live Chrome page, record a performance trace, or read the console | [link](https://developer.chrome.com/docs/devtools/agents/get-started) | chrome, mcp, browser, debugging | active |
 | [inspect-ai](practices/inspect-ai.md) | Writing a Python eval that runs a tool-using agent, or scoring Claude Code or Codex inside a sandbox | [link](https://inspect.aisi.org.uk/) | inspect, evals, sandbox, python | active |
 | [docker-mcp-toolkit](practices/docker-mcp-toolkit.md) | Running catalog MCP servers in containers and sharing one gateway across coding agents | [link](https://docs.docker.com/get-docker/) | docker, mcp, gateway, security | active |
@@ -113,7 +113,7 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [deepeval](practices/deepeval.md) | Unit-testing an agent, RAG pipeline, or MCP client in Pytest or Vitest before production traces | [link](https://deepeval.com/docs/getting-started) | deepeval, evals, mcp, python | active |
 | [snyk-agent-scan](practices/snyk-agent-scan.md) | Inventorying local coding-agent MCP servers and skills for prompt injection before trusting them | [link](https://github.com/snyk/agent-scan/releases) | snyk, security, mcp, skills | active |
 | [arize-phoenix](practices/arize-phoenix.md) | Tracing and scoring an agent on a Phoenix instance you run, including an air-gapped host | [link](https://arize.com/docs/phoenix/get-started) | phoenix, observability, otel, evals | active |
-| [vllm](practices/vllm.md) | Serving one open model at a time on a GPU host you run, with an OpenAI-compatible API, instead of a desktop a… | [link](https://docs.vllm.ai/en/stable/getting_started/installation/) | vllm, models, serving, openai | active |
+| [vllm](practices/vllm.md) | Serving one open model on a Linux GPU host with vLLM, where an API key still leaves other routes on that port… | [link](https://docs.vllm.ai/en/stable/getting_started/installation/) | vllm, models, serving, openai | active |
 | [mistral-agents-sdk](practices/mistral-agents-sdk.md) | Building a Python agent that runs locally, on your servers, or hosted by Mistral, with sessions that survive… | [link](https://docs.mistral.ai/studio/agents/getting-started/quickstart) | mistral, sdk, python, orchestration | active |
 | [livekit-agents](practices/livekit-agents.md) | Building a Python or Node agent that joins a live audio, video, or phone room | [link](https://docs.livekit.io/agents/start/voice-ai/) | livekit, voice, realtime, sdk | active |
 | [dbos](practices/dbos.md) | Checkpointing steps in Postgres or SQLite you run with DBOS, where a second worker cannot adopt a crashed run… | [link](https://docs.dbos.dev/quickstart) | dbos, durability, orchestration, postgres | active |
@@ -128,7 +128,7 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [jetbrains-air](practices/jetbrains-air.md) | Running coding agents you already have from one JetBrains IDE workspace, bundled in 2026.3 and a Marketplace… | [link](https://www.jetbrains.com/help/air/air-in-ides-quickstart.html) | jetbrains, acp, ide, agents | active |
 | [graphiti](practices/graphiti.md) | Extracting temporal facts into a graph you run, instead of a hosted memory service that stores them for you | [link](https://help.getzep.com/graphiti/getting-started/quick-start) | graphiti, memory, neo4j, zep | active |
 | [spicedb](practices/spicedb.md) | Checking Zanzibar relationships on a server you run, where the default check can miss a write that just commi… | [link](https://authzed.com/docs/spicedb/getting-started/install/docker) | spicedb, authzed, authorization, zanzibar | active |
-| [lm-studio](practices/lm-studio.md) | Serving a local open model through an OpenAI-compatible API on your own machine, instead of Ollama's CLI or a… | [link](https://lmstudio.ai/download) | lm-studio, models, local, openai | active |
+| [lm-studio](practices/lm-studio.md) | Trying a local model in the LM Studio desktop app, with an optional server on port 1234 that starts with auth… | [link](https://lmstudio.ai/download) | lm-studio, models, local, openai | active |
 | [ngrok](practices/ngrok.md) | Exposing a local port as a public HTTPS endpoint for webhooks or a dev server, on a free ngrok dev domain rat… | [link](https://ngrok.com/download) | ngrok, tunnel, webhooks, ingress | active |
 | [trufflehog](practices/trufflehog.md) | Scanning git history or files for credentials with TruffleHog, where a verified-only filter hides unverified… | [link](https://github.com/trufflesecurity/trufflehog/releases) | trufflehog, secrets, supply-chain, cli | active |
 | [keycloak](practices/keycloak.md) | Running your own OpenID Connect or SAML server with Keycloak, instead of a hosted auth vendor, and keeping ap… | [link](https://www.keycloak.org/downloads) | keycloak, oidc, saml, realms | active |
@@ -154,7 +154,7 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [rabbitmq](practices/rabbitmq.md) | Running an AMQP broker yourself, where the guest user is refused off localhost and a quorum-queue acknowledge… | [link](https://www.rabbitmq.com/docs/download) | rabbitmq, amqp, queues, messaging | active |
 | [postgresql](practices/postgresql.md) | Running a Postgres server yourself, where a fresh cluster trusts local users with no password and accepts TCP… | [link](https://www.postgresql.org/download/) | postgresql, postgres, database, sql | active |
 | [prometheus](practices/prometheus.md) | Scraping metrics on a Prometheus server you run, where anyone who can reach the HTTP port can read every seri… | [link](https://prometheus.io/download/) | prometheus, metrics, observability, monitoring | active |
-| [mongodb](practices/mongodb.md) | Running MongoDB Community Server yourself, where authorization is off until enabled and the port listens only… | [link](https://www.mongodb.com/try/download/community) | mongodb, database, documents | active |
+| [mongodb](practices/mongodb.md) | Storing application documents in MongoDB Community Server you run, where authorization is off and the bind is… | [link](https://www.mongodb.com/try/download/community) | mongodb, database, documents | active |
 | [mysql](practices/mysql.md) | Running MySQL yourself, where the server listens on every interface and an empty local root password is a sup… | [link](https://dev.mysql.com/downloads/mysql/) | mysql, database, sql | active |
 | [minio](practices/minio.md) | Storing objects on a MinIO server you run, where the AGPLv3 community edition is frozen and AIStor Free is si… | [link](https://www.min.io/download/aistor-server) | minio, s3, storage, objects | active |
 | [nats](practices/nats.md) | Running a NATS server yourself, where a default start accepts every client with no credentials and does not p… | [link](https://docs.nats.io/concepts/getting-started/) | nats, messaging, jetstream, queues | active |
@@ -170,6 +170,9 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [traefik](practices/traefik.md) | Routing containers with Traefik, where the Docker quick start publishes the API on port 8080 with no login an… | [link](https://doc.traefik.io/traefik/getting-started/install-traefik/) | traefik, proxy, docker, kubernetes | active |
 | [memcached](practices/memcached.md) | Caching values in Memcached you run, where a source build listens on every interface with no password, unlike… | [link](https://www.memcached.org/) | memcached, cache, database | active |
 | [opentelemetry-collector](practices/opentelemetry-collector.md) | Receiving traces and metrics with the OpenTelemetry Collector you run, where the documented examples listen o… | [link](https://opentelemetry.io/docs/collector/installation/) | opentelemetry, collector, traces, metrics | active |
+| [kubernetes](practices/kubernetes.md) | Running a cluster you install with kubeadm, where each Pod mounts an API token unless you opt out and a reque… | [link](https://kubernetes.io/releases/download/) | kubernetes, containers, kubeadm, hosting | active |
+| [grafana-loki](practices/grafana-loki.md) | Storing logs on a Loki process you run, where the local config turns tenant checks off and usage reports stay… | [link](https://grafana.com/docs/loki/latest/setup/install/local/) | loki, grafana, logs, observability | active |
+| [haproxy](practices/haproxy.md) | Load-balancing TCP or HTTP with HAProxy, where the stats page defaults to no login, instead of a web server s… | [link](https://www.haproxy.org/download/3.5/src/) | haproxy, proxy, load-balancer, hosting | active |
 
 ## Services (280)
 

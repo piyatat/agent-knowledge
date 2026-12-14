@@ -5348,3 +5348,30 @@ Sources consulted for initial seed (2026-08-06). Notes in this repo are summarie
 | Install the OpenTelemetry Collector | https://opentelemetry.io/docs/collector/installation/ |
 | OpenTelemetry Collector configuration | https://opentelemetry.io/docs/collector/configuration/ |
 | OpenTelemetry Collector v0.167.0 | https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/v0.167.0 |
+
+## Daily ingest 2026-12-14 night
+
+| Topic | URL |
+| --- | --- |
+| Semgrep Guardian | https://docs.semgrep.dev/semgrep-guardian/overview |
+| Semgrep Guardian quickstart | https://docs.semgrep.dev/semgrep-guardian/quickstart |
+| Semgrep MCP authentication | https://docs.semgrep.dev/mcp/authentication |
+| AI SDK Node.js quickstart | https://ai-sdk.dev/docs/getting-started/nodejs |
+| AI SDK building agents | https://ai-sdk.dev/docs/agents/building-agents |
+| ToolLoopAgent reference | https://ai-sdk.dev/docs/reference/ai-sdk-core/tool-loop-agent |
+| Migrate AI SDK 6.x to 7.0 | https://ai-sdk.dev/docs/migration-guides/migration-guide-7-0 |
+| HarnessAgent | https://ai-sdk.dev/docs/ai-sdk-harnesses/harness-agent |
+| Install Promptfoo | https://www.promptfoo.dev/docs/installation/ |
+| Promptfoo red team configuration | https://www.promptfoo.dev/docs/red-team/configuration/ |
+| Download Kubernetes | https://kubernetes.io/releases/download/ |
+| Kubernetes getting started | https://kubernetes.io/docs/setup/ |
+| Configure Service Accounts for Pods | https://kubernetes.io/docs/tasks/configure-pod-container/configure-service-account/ |
+| Kubernetes authentication | https://kubernetes.io/docs/reference/access-authn-authz/authentication/ |
+| Install Grafana Loki locally | https://grafana.com/docs/loki/latest/setup/install/local/ |
+| Loki authentication | https://grafana.com/docs/loki/latest/operations/authentication/ |
+| Loki configuration parameters | https://grafana.com/docs/loki/latest/reference/loki-config-ref/ |
+| Loki releases | https://github.com/grafana/loki/releases |
+| loki-local-config.yaml 3.7.11 | https://github.com/grafana/loki/blob/v3.7.11/cmd/loki/loki-local-config.yaml |
+| HAProxy | https://www.haproxy.org/ |
+| HAProxy 3.5 source directory | https://www.haproxy.org/download/3.5/src/ |
+| HAProxy 3.5 configuration manual | https://docs.haproxy.org/3.5/configuration.html |

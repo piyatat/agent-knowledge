@@ -5,7 +5,7 @@ kind: tool
 tags: [lm-studio, models, local, openai]
 status: active
 updated: 2026-12-08
-when_to_use: Serving a local open model through an OpenAI-compatible API on your own machine, instead of Ollama's CLI or a GPU vLLM host
+when_to_use: Trying a local model in the LM Studio desktop app, with an optional server on port 1234 that starts with authentication off
 ---
 
 ## Summary

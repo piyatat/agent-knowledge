@@ -13126,7 +13126,7 @@
       "kind": "tool",
       "category": "code-review",
       "status": "active",
-      "updated": "2026-11-16",
+      "updated": "2026-12-14",
       "when_to_use": "Scanning code a coding agent just wrote, or triaging Semgrep findings from the editor over MCP",
       "related": [
         "github-code-scanning-ai-scan",
@@ -13244,8 +13244,8 @@
       "category": "agent-frameworks",
       "product": "Vercel",
       "status": "active",
-      "updated": "2026-11-16",
-      "when_to_use": "Building a TypeScript tool-calling agent with the Vercel AI SDK instead of Mastra or LangGraph",
+      "updated": "2026-12-14",
+      "when_to_use": "Building a TypeScript tool-calling agent on AI SDK 7, which requires Node.js 22 or newer, instead of Mastra or LangGraph",
       "links": {
         "get": "https://ai-sdk.dev/docs/getting-started/nodejs",
         "docs": "https://ai-sdk.dev/docs/agents/building-agents",
@@ -13420,8 +13420,8 @@
       "kind": "tool",
       "category": "llm-observability-evals",
       "status": "active",
-      "updated": "2026-11-16",
-      "when_to_use": "Regression-testing prompts and agents in CI, or red-teaming an agent endpoint with promptfoo",
+      "updated": "2026-12-14",
+      "when_to_use": "Regression-testing prompts from a YAML file in CI, or red-teaming an endpoint whose attack text is produced by a remote Promptfoo service by default",
       "related": [
         "langfuse",
         "cursor-agent-sdk-evals",
@@ -14258,7 +14258,7 @@
       "category": "models-inference",
       "status": "active",
       "updated": "2026-11-17",
-      "when_to_use": "Serving one open model at a time on a GPU host you run, with an OpenAI-compatible API, instead of a desktop app such as LM Studio or Ollama",
+      "when_to_use": "Serving one open model on a Linux GPU host with vLLM, where an API key still leaves other routes on that port open",
       "links": {
         "get": "https://docs.vllm.ai/en/stable/getting_started/installation/",
         "docs": "https://docs.vllm.ai/en/stable/serving/online_serving/openai_compatible_server/"
@@ -23707,7 +23707,7 @@
       "category": "models-inference",
       "status": "active",
       "updated": "2026-12-08",
-      "when_to_use": "Serving a local open model through an OpenAI-compatible API on your own machine, instead of Ollama's CLI or a GPU vLLM host",
+      "when_to_use": "Trying a local model in the LM Studio desktop app, with an optional server on port 1234 that starts with authentication off",
       "links": {
         "get": "https://lmstudio.ai/download",
         "docs": "https://lmstudio.ai/docs/developer/core/server",
@@ -25910,6 +25910,7 @@
       },
       "related": [
         "helm-hook-resources-and-history",
+        "kubernetes",
         "flux-cd",
         "argo-cd",
         "tekton"
@@ -26627,6 +26628,7 @@
       "related": [
         "prometheus-open-http-and-retention",
         "grafana-cloud",
+        "grafana-loki",
         "datadog",
         "new-relic",
         "opentelemetry-collector"
@@ -26652,7 +26654,7 @@
       "category": "databases",
       "status": "active",
       "updated": "2026-12-13",
-      "when_to_use": "Running MongoDB Community Server yourself, where authorization is off until enabled and the port listens only on localhost",
+      "when_to_use": "Storing application documents in MongoDB Community Server you run, where authorization is off and the bind is localhost, instead of a consensus store",
       "links": {
         "get": "https://www.mongodb.com/try/download/community",
         "docs": "https://www.mongodb.com/docs/manual/reference/configuration-options/",
@@ -26893,6 +26895,7 @@
       },
       "related": [
         "etcd-no-auth-and-metrics",
+        "kubernetes",
         "valkey",
         "redis-cloud",
         "postgresql"
@@ -26994,6 +26997,7 @@
       "related": [
         "grafana-default-admin",
         "grafana-cloud",
+        "grafana-loki",
         "prometheus",
         "sentry"
       ]
@@ -27030,7 +27034,8 @@
         "cloudflare-tunnel",
         "google-cloud-run",
         "nginx",
-        "traefik"
+        "traefik",
+        "haproxy"
       ]
     },
     {
@@ -27059,7 +27064,7 @@
         "docs": "https://nginx.org/en/docs/http/ngx_http_core_module.html",
         "home": "https://nginx.org/en/download.html"
       },
-      "related": ["nginx-version-header-and-open-port", "caddy", "traefik", "acme"]
+      "related": ["nginx-version-header-and-open-port", "caddy", "traefik", "haproxy", "acme"]
     },
     {
       "id": "nginx-version-header-and-open-port",
@@ -27087,7 +27092,7 @@
         "docs": "https://doc.traefik.io/traefik/reference/install-configuration/api-dashboard/",
         "home": "https://doc.traefik.io/traefik/getting-started/install-traefik/"
       },
-      "related": ["traefik-insecure-api-and-docker-socket", "nginx", "caddy", "helm"]
+      "related": ["traefik-insecure-api-and-docker-socket", "nginx", "caddy", "haproxy", "helm"]
     },
     {
       "id": "traefik-insecure-api-and-docker-socket",
@@ -27166,6 +27171,109 @@
       "updated": "2026-12-14",
       "when_to_use": "A second worker told an older MCP client the session was missing, or a stateless server could not ask that client a question",
       "related": ["mcp-official-sdks", "mcp-sdk-v1-spec-mismatch", "fastmcp"]
+    },
+    {
+      "id": "kubernetes",
+      "path": "practices/kubernetes.md",
+      "title": "Kubernetes — the cluster you run",
+      "tags": ["kubernetes", "containers", "kubeadm", "hosting"],
+      "kind": "tool",
+      "category": "hosting",
+      "status": "active",
+      "updated": "2026-12-14",
+      "when_to_use": "Running a cluster you install with kubeadm, where each Pod mounts an API token unless you opt out and a request with no credentials is still a user",
+      "links": {
+        "get": "https://kubernetes.io/releases/download/",
+        "docs": "https://kubernetes.io/docs/tasks/configure-pod-container/configure-service-account/",
+        "home": "https://kubernetes.io/docs/setup/"
+      },
+      "related": [
+        "kubernetes-default-token-and-anonymous",
+        "helm",
+        "etcd",
+        "traefik",
+        "google-cloud-run",
+        "fly-io"
+      ]
+    },
+    {
+      "id": "kubernetes-default-token-and-anonymous",
+      "path": "failure-modes/kubernetes-default-token-and-anonymous.md",
+      "title": "A Pod called the API with a mounted token, or a request with no credentials was anonymous",
+      "tags": ["kubernetes", "service-account", "auth", "tokens"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-14",
+      "when_to_use": "A Pod could call the Kubernetes API with a mounted token, or a request with no credentials was accepted as an anonymous user",
+      "related": ["kubernetes", "helm", "etcd"]
+    },
+    {
+      "id": "grafana-loki",
+      "path": "practices/grafana-loki.md",
+      "title": "Grafana Loki — the log store you run",
+      "tags": ["loki", "grafana", "logs", "observability"],
+      "kind": "tool",
+      "category": "app-observability",
+      "status": "active",
+      "updated": "2026-12-14",
+      "when_to_use": "Storing logs on a Loki process you run, where the local config turns tenant checks off and usage reports stay on, instead of Grafana Cloud",
+      "links": {
+        "get": "https://grafana.com/docs/loki/latest/setup/install/local/",
+        "docs": "https://grafana.com/docs/loki/latest/operations/authentication/",
+        "home": "https://grafana.com/docs/loki/latest/setup/install/local/"
+      },
+      "related": [
+        "grafana-loki-local-auth-off",
+        "grafana",
+        "grafana-cloud",
+        "prometheus",
+        "haproxy"
+      ]
+    },
+    {
+      "id": "grafana-loki-local-auth-off",
+      "path": "failure-modes/grafana-loki-local-auth-off.md",
+      "title": "Loki from the local config skipped the tenant check, or still sent usage reports",
+      "tags": ["loki", "grafana", "auth", "logs"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-14",
+      "when_to_use": "A Loki process started from the local config answered without a tenant header, or usage reports were still enabled",
+      "related": ["grafana-loki", "grafana", "prometheus"]
+    },
+    {
+      "id": "haproxy",
+      "path": "practices/haproxy.md",
+      "title": "HAProxy — the TCP and HTTP load balancer you run",
+      "tags": ["haproxy", "proxy", "load-balancer", "hosting"],
+      "kind": "tool",
+      "category": "hosting",
+      "status": "active",
+      "updated": "2026-12-14",
+      "when_to_use": "Load-balancing TCP or HTTP with HAProxy, where the stats page defaults to no login, instead of a web server such as nginx or a label-based router",
+      "links": {
+        "get": "https://www.haproxy.org/download/3.5/src/",
+        "docs": "https://docs.haproxy.org/3.5/configuration.html",
+        "home": "https://www.haproxy.org/"
+      },
+      "related": [
+        "haproxy-stats-no-auth",
+        "nginx",
+        "caddy",
+        "traefik",
+        "grafana-loki"
+      ]
+    },
+    {
+      "id": "haproxy-stats-no-auth",
+      "path": "failure-modes/haproxy-stats-no-auth.md",
+      "title": "HAProxy stats answered with no login after stats enable",
+      "tags": ["haproxy", "stats", "auth", "proxy"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-14",
+      "when_to_use": "An HAProxy stats page answered with no login after stats enable, or the page still showed the version",
+      "related": ["haproxy", "nginx", "caddy", "traefik"]
     }
   ]
 }
