@@ -5312,3 +5312,39 @@ Sources consulted for initial seed (2026-08-06). Notes in this repo are summarie
 | Caddy getting started | https://caddyserver.com/docs/getting-started |
 | Caddy API | https://caddyserver.com/docs/api |
 | Caddy v2.11.9 | https://github.com/caddyserver/caddy/releases/tag/v2.11.9 |
+
+## Daily ingest 2026-12-14 evening
+
+| Topic | URL |
+| --- | --- |
+| MCP TypeScript SDK v2 | https://ts.sdk.modelcontextprotocol.io/v2/ |
+| MCP TypeScript SDK v1 | https://ts.sdk.modelcontextprotocol.io/ |
+| TypeScript SDK 2.5.0 | https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.5.0 |
+| MCP Python SDK | https://py.sdk.modelcontextprotocol.io/ |
+| MCP Python SDK installation | https://py.sdk.modelcontextprotocol.io/get-started/installation/ |
+| Serving legacy clients | https://py.sdk.modelcontextprotocol.io/run/legacy-clients/ |
+| Python SDK 2.3.0 | https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.3.0 |
+| Ollama local FAQ | https://docs.ollama.com/faq |
+| Ollama authentication | https://docs.ollama.com/api/authentication |
+| Ollama API introduction | https://docs.ollama.com/api/introduction |
+| Download Ollama | https://ollama.com/download |
+| OpenRouter authentication | https://openrouter.ai/docs/api/reference/authentication |
+| OpenRouter sign-up | https://openrouter.ai/sign-up |
+| OpenRouter provider routing | https://openrouter.ai/docs/guides/routing/provider-selection |
+| OpenRouter model fallbacks | https://openrouter.ai/docs/guides/routing/model-fallbacks |
+| Download nginx | https://nginx.org/en/download.html |
+| nginx beginner's guide | https://nginx.org/en/docs/beginners_guide.html |
+| ngx_http_core_module | https://nginx.org/en/docs/http/ngx_http_core_module.html |
+| nginx.conf 1.31.11 | https://github.com/nginx/nginx/blob/release-1.31.11/conf/nginx.conf |
+| Install Traefik | https://doc.traefik.io/traefik/getting-started/install-traefik/ |
+| Traefik Docker quick start | https://doc.traefik.io/traefik/getting-started/docker/ |
+| Traefik API and dashboard | https://doc.traefik.io/traefik/reference/install-configuration/api-dashboard/ |
+| Traefik v3.8.2 | https://github.com/traefik/traefik/releases/tag/v3.8.2 |
+| Memcached | https://www.memcached.org/ |
+| Memcached 1.6.47 release notes | https://github.com/memcached/memcached/wiki/ReleaseNotes1647 |
+| Memcached UDP DDoS advisory | https://docs.memcached.org/advisories/ddos/ |
+| Memcached binary SASL | https://docs.memcached.org/protocols/binarysasl/ |
+| memcached.c 1.6.47 | https://github.com/memcached/memcached/blob/1.6.47/memcached.c |
+| Install the OpenTelemetry Collector | https://opentelemetry.io/docs/collector/installation/ |
+| OpenTelemetry Collector configuration | https://opentelemetry.io/docs/collector/configuration/ |
+| OpenTelemetry Collector v0.167.0 | https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/v0.167.0 |

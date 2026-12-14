@@ -9,13 +9,13 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 ## MCP
 
 - [mcp-inspector](../practices/mcp-inspector.md) (tool) · Debugging an MCP server from a shell, CI job, or browser, including tool lists and skill checks · get: https://www.npmjs.com/package/@modelcontextprotocol/inspector · docs: https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector · updated 2026-12-11
-- [mcp-official-sdks](../practices/mcp-official-sdks.md) (tool) · Implementing an MCP server or client with the official TypeScript or Python SDK instead of FastMCP · get: https://py.sdk.modelcontextprotocol.io/get-started/installation/ · docs: https://ts.sdk.modelcontextprotocol.io/v2/ · updated 2026-11-16
+- [mcp-official-sdks](../practices/mcp-official-sdks.md) (tool) · Implementing an MCP server or client with the official TypeScript 2.5 or Python 2.3 SDK, where one Python server already serves older clients · get: https://py.sdk.modelcontextprotocol.io/get-started/installation/ · docs: https://ts.sdk.modelcontextprotocol.io/v2/ · pitfalls: [mcp-official-sdks-legacy-sessions](../failure-modes/mcp-official-sdks-legacy-sessions.md) · updated 2026-12-14
 - [mcp-official-registry](../practices/mcp-official-registry.md) (service) · Publishing or discovering a public MCP server's install metadata · get: https://registry.modelcontextprotocol.io/ · docs: https://modelcontextprotocol.io/registry/about · updated 2026-12-12
 
 ## Other products
 
 - [docker-mcp-toolkit](../practices/docker-mcp-toolkit.md) (tool) · Running catalog MCP servers in containers and sharing one gateway across coding agents · get: https://docs.docker.com/get-docker/ · docs: https://docs.docker.com/ai/mcp-catalog-and-toolkit/toolkit/ · pitfalls: [docker-mcp-dynamic-tools](../failure-modes/docker-mcp-dynamic-tools.md) · updated 2026-11-17
-- [fastmcp](../practices/fastmcp.md) (tool) · Building a Python MCP server or client that must speak the 2026-07-28 revision and older clients · get: https://gofastmcp.com/docs/getting-started/installation · docs: https://gofastmcp.com/docs/getting-started/welcome · updated 2026-11-18
+- [fastmcp](../practices/fastmcp.md) (tool) · Building a Python MCP server with FastMCP auth and skills, pinning an exact version, instead of the official SDK reference server · get: https://gofastmcp.com/docs/getting-started/installation · docs: https://gofastmcp.com/docs/getting-started/welcome · updated 2026-12-14
 - [serena](../practices/serena.md) (tool) · Giving a coding agent symbol-level search and edit over MCP instead of only grep and line edits · get: https://oraios.github.io/serena/02-usage/010_installation.html · docs: https://oraios.github.io/serena/01-about/000_intro.html · updated 2026-11-17
 - [agentgateway-aaif](../practices/agentgateway-aaif.md) (service) · Putting a policy/observability proxy in front of MCP servers, A2A agents, or LLM backends instead of exposing them raw · get: https://agentgateway.dev/docs/standalone/latest/setup/install/binary/ · docs: https://agentgateway.dev/docs/standalone/latest/about/introduction/ · updated 2026-12-06
 - [composio](../practices/composio.md) (service) · Giving an agent authenticated GitHub, Gmail, Slack, or other app tools without writing each OAuth flow · get: https://dashboard.composio.dev/login · docs: https://docs.composio.dev/docs · updated 2026-12-08
@@ -27,6 +27,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 
 - [mcp-local-server-security](../practices/mcp-local-server-security.md) · Installing or reviewing a local stdio MCP server, or writing fleet policy for laptop-side MCP
 - [mcp-server-trust-failures](../failure-modes/mcp-server-trust-failures.md) · Threat-modeling remote MCP servers that proxy third-party APIs or can change their tool list after install
+- [mcp-official-sdks-legacy-sessions](../failure-modes/mcp-official-sdks-legacy-sessions.md) · A second worker told an older MCP client the session was missing, or a stateless server could not ask that client a question
 - [mcp-sdk-v1-spec-mismatch](../failure-modes/mcp-sdk-v1-spec-mismatch.md) · An MCP server or client built from the v1 package fails to handshake with a 2026-07-28 peer
 - [mcp-skills-extension](../practices/mcp-skills-extension.md) · Serving or consuming Agent Skills over MCP (skills/list, skill://) — SEP-2640 is Final; VS Code 1.146 Copilot host is Preview
 - [nango-session-cap-and-timeout](../failure-modes/nango-session-cap-and-timeout.md) · A Nango session failed to create, a connection was refused, or a tool timeout may have run the call twice

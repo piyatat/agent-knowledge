@@ -4,8 +4,8 @@ title: Exa — web search and research API for agents
 kind: service
 tags: [exa, mcp, search, web]
 status: active
-updated: 2026-11-17
-when_to_use: Giving an agent token-efficient web search, page contents, or an async research run
+updated: 2026-12-14
+when_to_use: Giving an agent Exa search or page contents on pay-as-you-go credits that reset to ten dollars monthly, instead of Tavily credits or a Firecrawl crawl
 ---
 
 ## Summary

@@ -4,8 +4,8 @@ title: Valkey — Redis-compatible server you run
 tags: [valkey, redis, cache, database]
 kind: tool
 status: active
-updated: 2026-12-13
-when_to_use: Running a Redis-compatible server yourself, where the default user has no password and a crash drops writes since the last snapshot
+updated: 2026-12-14
+when_to_use: Running Valkey yourself, where a fresh server binds every interface with no password, instead of Redis Open Source which ships a loopback bind
 ---
 
 ## Summary

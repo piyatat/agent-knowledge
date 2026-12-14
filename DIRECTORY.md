@@ -4,7 +4,7 @@
 
 Look here **before acting or while planning**: find the tool, service or protocol that already covers the job, then open its note. The `get` column points to the official page to install or sign up; whether and how to proceed is the user's call. For free-text lookup run `npm run lookup -- "<task>"`. Knowledge/practice notes are in `INDEX.md`.
 
-## Tools (156)
+## Tools (160)
 
 Installable agents, CLIs, SDKs, IDE integrations and plugins.
 
@@ -89,7 +89,7 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [crewai](practices/crewai.md) | Building a Python multi-agent crew with Flows, or scaffolding one with the crewai CLI | [link](https://docs.crewai.com/en/installation) | crewai, sdk, orchestration, python | active |
 | [smolagents](practices/smolagents.md) | Running a small Python agent that acts by writing code, or sandboxing that code off the host | [link](https://huggingface.co/docs/smolagents/installation) | smolagents, sdk, sandbox, python | active |
 | [letta-code](practices/letta-code.md) | Running Letta's coding CLI with memory kept on disk, or signing in so that agent is reachable from the hosted… | [link](https://docs.letta.com/platform/cli/) | letta, cli, memory, skills | active |
-| [fastmcp](practices/fastmcp.md) | Building a Python MCP server or client that must speak the 2026-07-28 revision and older clients | [link](https://gofastmcp.com/docs/getting-started/installation) | fastmcp, mcp, sdk, python | active |
+| [fastmcp](practices/fastmcp.md) | Building a Python MCP server with FastMCP auth and skills, pinning an exact version, instead of the official… | [link](https://gofastmcp.com/docs/getting-started/installation) | fastmcp, mcp, sdk, python | active |
 | [mcp-inspector](practices/mcp-inspector.md) | Debugging an MCP server from a shell, CI job, or browser, including tool lists and skill checks | [link](https://www.npmjs.com/package/@modelcontextprotocol/inspector) | mcp, inspector, cli, security | active |
 | [rovo-dev-cli](practices/rovo-dev-cli.md) | Running Atlassian's terminal coding agent on a paid Rovo Dev subscription, while the standalone product's end… | [link](https://support.atlassian.com/rovo/docs/install-and-run-rovo-dev-cli-on-your-device/) | rovo, atlassian, cli, jira | active |
 | [stagehand](practices/stagehand.md) | Driving a browser from agent code with act, extract, and observe, locally or on Browserbase | [link](https://docs.stagehand.dev/v4/first-steps/installation) | stagehand, browser, sdk, cdp | active |
@@ -99,7 +99,7 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [browser-use](practices/browser-use.md) | Driving Chrome from the browser-use Python agent, where the default model and browser bill one cloud key, ins… | [link](https://docs.browser-use.com/open-source/quickstart) | browser-use, browser, python, cdp | active |
 | [vercel-ai-sdk](practices/vercel-ai-sdk.md) | Building a TypeScript tool-calling agent with the Vercel AI SDK instead of Mastra or LangGraph | [link](https://ai-sdk.dev/docs/getting-started/nodejs) | vercel, sdk, typescript, orchestration | active |
 | [playwright-mcp](practices/playwright-mcp.md) | Giving a coding agent a local browser through @playwright/mcp instead of Stagehand or a hosted browser | [link](https://playwright.dev/docs/getting-started-mcp) | playwright, mcp, browser, cli | active |
-| [mcp-official-sdks](practices/mcp-official-sdks.md) | Implementing an MCP server or client with the official TypeScript or Python SDK instead of FastMCP | [link](https://py.sdk.modelcontextprotocol.io/get-started/installation/) | mcp, sdk, typescript, python | active |
+| [mcp-official-sdks](practices/mcp-official-sdks.md) | Implementing an MCP server or client with the official TypeScript 2.5 or Python 2.3 SDK, where one Python ser… | [link](https://py.sdk.modelcontextprotocol.io/get-started/installation/) | mcp, sdk, typescript, python | active |
 | [litellm-proxy](practices/litellm-proxy.md) | Running your own OpenAI-compatible model gateway with budgets and virtual keys instead of calling OpenRouter | [link](https://docs.litellm.ai/docs/proxy/quick_start) | litellm, gateway, models, mcp | active |
 | [promptfoo](practices/promptfoo.md) | Regression-testing prompts and agents in CI, or red-teaming an agent endpoint with promptfoo | [link](https://www.promptfoo.dev/docs/installation/) | promptfoo, evals, red-team, ci | active |
 | [chrome-devtools-mcp](practices/chrome-devtools-mcp.md) | Letting a coding agent inspect a live Chrome page, record a performance trace, or read the console | [link](https://developer.chrome.com/docs/devtools/agents/get-started) | chrome, mcp, browser, debugging | active |
@@ -149,7 +149,7 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [helm](practices/helm.md) | Packaging a Kubernetes app as a Helm release, where a hook Job is not part of the release and uninstall does… | [link](https://helm.sh/docs/intro/install/) | helm, kubernetes, charts, hooks | active |
 | [opentofu](practices/opentofu.md) | Planning infrastructure with the OpenTofu CLI instead of Terraform, where init uses the OpenTofu registry and… | [link](https://opentofu.org/docs/intro/install/) | opentofu, iac, terraform, state | active |
 | [podman](practices/podman.md) | Running containers with Podman instead of a Docker daemon, where a rootless engine cannot publish host ports… | [link](https://podman.io/docs/installation) | podman, containers, rootless, docker | active |
-| [valkey](practices/valkey.md) | Running a Redis-compatible server yourself, where the default user has no password and a crash drops writes s… | [link](https://valkey.io/download/) | valkey, redis, cache, database | active |
+| [valkey](practices/valkey.md) | Running Valkey yourself, where a fresh server binds every interface with no password, instead of Redis Open S… | [link](https://valkey.io/download/) | valkey, redis, cache, database | active |
 | [opensearch](practices/opensearch.md) | Running the Apache-2.0 OpenSearch engine yourself instead of Elastic Cloud, where a new cluster will not star… | [link](https://opensearch.org/downloads/) | opensearch, search, lucene, security | active |
 | [rabbitmq](practices/rabbitmq.md) | Running an AMQP broker yourself, where the guest user is refused off localhost and a quorum-queue acknowledge… | [link](https://www.rabbitmq.com/docs/download) | rabbitmq, amqp, queues, messaging | active |
 | [postgresql](practices/postgresql.md) | Running a Postgres server yourself, where a fresh cluster trusts local users with no password and accepts TCP… | [link](https://www.postgresql.org/download/) | postgresql, postgres, database, sql | active |
@@ -166,6 +166,10 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [clickhouse](practices/clickhouse.md) | Running ClickHouse yourself, where the default user has an empty password and a listen address beyond loopbac… | [link](https://clickhouse.com/docs/install) | clickhouse, analytics, olap, sql | active |
 | [grafana](practices/grafana.md) | Running Grafana yourself, where the first admin password is admin and a later config edit does not change it | [link](https://grafana.com/grafana/download) | grafana, dashboards, metrics, observability | active |
 | [caddy](practices/caddy.md) | Serving sites with Caddy on a machine you run, where the admin API on localhost can load a new config or stop… | [link](https://caddyserver.com/download.html) | caddy, https, proxy, admin-api | active |
+| [nginx](practices/nginx.md) | Serving HTTP with nginx on a machine you run, where the stock config listens on port 80 with no login and err… | [link](https://nginx.org/en/download.html) | nginx, http, proxy, hosting | active |
+| [traefik](practices/traefik.md) | Routing containers with Traefik, where the Docker quick start publishes the API on port 8080 with no login an… | [link](https://doc.traefik.io/traefik/getting-started/install-traefik/) | traefik, proxy, docker, kubernetes | active |
+| [memcached](practices/memcached.md) | Caching values in Memcached you run, where a source build listens on every interface with no password, unlike… | [link](https://www.memcached.org/) | memcached, cache, database | active |
+| [opentelemetry-collector](practices/opentelemetry-collector.md) | Receiving traces and metrics with the OpenTelemetry Collector you run, where the documented examples listen o… | [link](https://opentelemetry.io/docs/collector/installation/) | opentelemetry, collector, traces, metrics | active |
 
 ## Services (280)
 
@@ -243,15 +247,15 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [browserbase](practices/browserbase.md) | Giving an agent a hosted browser, or using Search and Fetch before opening a full session | [link](https://www.browserbase.com/sign-up) | browserbase, browser, sandbox, stagehand | active |
 | [graphite-agent](practices/graphite-agent.md) | Adding a hosted GitHub pull-request reviewer that also stacks PRs, or starting a Cursor Cloud Agent from Grap… | [link](https://app.graphite.com/signup) | graphite, review, github, stacking | active |
 | [gemini-agent-runtime](practices/gemini-agent-runtime.md) | Deploying an ADK, LangGraph, or containerized agent on Google Cloud without running the server yourself | [link](https://console.cloud.google.com/freetrial) | google, hosting, gemini, a2a | active |
-| [openrouter](practices/openrouter.md) | Routing an agent through many model providers with one OpenAI-compatible key, or failing over when a provider… | [link](https://openrouter.ai/sign-up) | openrouter, routing, models, api | active |
+| [openrouter](practices/openrouter.md) | Routing many providers through one OpenRouter key, where an onboarding key stops at 100 dollars and expires i… | [link](https://openrouter.ai/sign-up) | openrouter, routing, models, api | active |
 | [langfuse](practices/langfuse.md) | Tracing and scoring in open-source Langfuse that you can self-host or use as Cloud, with the same SDK and a d… | [link](https://cloud.langfuse.com/auth/sign-up) | langfuse, observability, otel, evals | active |
 | [context7](practices/context7.md) | Fetching current library documentation into a coding agent instead of relying on training data | [link](https://context7.com/sign-up) | context7, mcp, docs, discovery | active |
 | [github-mcp-server](practices/github-mcp-server.md) | Giving a coding agent GitHub issues, pull requests, and repository tools through GitHub's hosted MCP server | [link](https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/customize-copilot/extend-copilot-with-tools-and-context/set-up-the-github-mcp-server) | github, mcp, git, auth | active |
 | [braintrust](practices/braintrust.md) | Scoring experiments and online evals in hosted Braintrust, including Loop, without running the trace store yo… | [link](https://www.braintrust.dev/signup) | braintrust, evals, observability, tracing | active |
 | [composio](practices/composio.md) | Giving an agent authenticated GitHub, Gmail, Slack, or other app tools without writing each OAuth flow | [link](https://dashboard.composio.dev/login) | composio, mcp, auth, tools | active |
 | [firecrawl](practices/firecrawl.md) | Turning a URL or a search into markdown for an agent, or driving a page after the scrape | [link](https://www.firecrawl.dev/signin?view=signup) | firecrawl, mcp, web, scrape | active |
-| [exa](practices/exa.md) | Giving an agent token-efficient web search, page contents, or an async research run | [link](https://dashboard.exa.ai/) | exa, mcp, search, web | active |
-| [tavily](practices/tavily.md) | Giving an agent ranked web search and URL extracts, or a keyed crawl and research run | [link](https://app.tavily.com/home) | tavily, mcp, search, web | active |
+| [exa](practices/exa.md) | Giving an agent Exa search or page contents on pay-as-you-go credits that reset to ten dollars monthly, inste… | [link](https://dashboard.exa.ai/) | exa, mcp, search, web | active |
+| [tavily](practices/tavily.md) | Giving an agent Tavily search and extracts on a no-card monthly credit cap, where crawl and research need a k… | [link](https://app.tavily.com/home) | tavily, mcp, search, web | active |
 | [inngest](practices/inngest.md) | Checkpointing model and tool steps on Inngest Cloud in TypeScript, Python, or Go, with a free tier capped at… | [link](https://app.inngest.com/sign-up) | inngest, durability, orchestration, workflows | active |
 | [mem0](practices/mem0.md) | Extracting conversation facts on Mem0 Platform or the open-source library, where sponsored model calls stop a… | [link](https://app.mem0.ai/) | mem0, memory, mcp, sdk | active |
 | [portkey](practices/portkey.md) | Putting model calls and MCP tools behind Portkey after the Palo Alto acquisition, instead of Helicone's reque… | [link](https://app.portkey.ai/) | portkey, gateway, mcp, observability | active |

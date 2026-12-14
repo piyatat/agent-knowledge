@@ -12950,8 +12950,8 @@
       "kind": "tool",
       "category": "mcp-tooling",
       "status": "active",
-      "updated": "2026-11-18",
-      "when_to_use": "Building a Python MCP server or client that must speak the 2026-07-28 revision and older clients",
+      "updated": "2026-12-14",
+      "when_to_use": "Building a Python MCP server with FastMCP auth and skills, pinning an exact version, instead of the official SDK reference server",
       "links": {
         "get": "https://gofastmcp.com/docs/getting-started/installation",
         "docs": "https://gofastmcp.com/docs/getting-started/welcome",
@@ -13183,7 +13183,7 @@
       "kind": "tool",
       "category": "models-inference",
       "status": "active",
-      "updated": "2026-11-16",
+      "updated": "2026-12-14",
       "when_to_use": "Running a local model server for Codex --oss, Copilot BYOK, or an agent SDK, or calling Ollama cloud without a local install",
       "links": {
         "get": "https://ollama.com/download",
@@ -13274,11 +13274,11 @@
       "kind": "service",
       "category": "model-gateways",
       "status": "active",
-      "updated": "2026-11-16",
-      "when_to_use": "Routing an agent through many model providers with one OpenAI-compatible key, or failing over when a provider errors",
+      "updated": "2026-12-14",
+      "when_to_use": "Routing many providers through one OpenRouter key, where an onboarding key stops at 100 dollars and expires in 180 days, and a free-model fallback can bill a paid model",
       "links": {
         "get": "https://openrouter.ai/sign-up",
-        "docs": "https://openrouter.ai/docs/api_reference/overview",
+        "docs": "https://openrouter.ai/docs/guides/routing/provider-selection",
         "home": "https://openrouter.ai/sign-up"
       },
       "related": [
@@ -13322,7 +13322,7 @@
     {
       "id": "mcp-official-sdks",
       "path": "practices/mcp-official-sdks.md",
-      "title": "Official MCP SDKs — TypeScript v2 and Python v2",
+      "title": "Official MCP SDKs — TypeScript 2.5 and Python 2.3",
       "tags": [
         "mcp",
         "sdk",
@@ -13333,8 +13333,8 @@
       "category": "mcp-tooling",
       "product": "MCP",
       "status": "active",
-      "updated": "2026-11-16",
-      "when_to_use": "Implementing an MCP server or client with the official TypeScript or Python SDK instead of FastMCP",
+      "updated": "2026-12-14",
+      "when_to_use": "Implementing an MCP server or client with the official TypeScript 2.5 or Python 2.3 SDK, where one Python server already serves older clients",
       "links": {
         "get": "https://py.sdk.modelcontextprotocol.io/get-started/installation/",
         "docs": "https://ts.sdk.modelcontextprotocol.io/v2/"
@@ -13345,7 +13345,8 @@
         "mcp-stateless-core",
         "mcp-official-registry",
         "mcp-sdk-v1-spec-mismatch",
-        "pydantic-ai"
+        "pydantic-ai",
+        "mcp-official-sdks-legacy-sessions"
       ]
     },
     {
@@ -13824,8 +13825,8 @@
       "kind": "service",
       "category": "web-data",
       "status": "active",
-      "updated": "2026-11-17",
-      "when_to_use": "Giving an agent token-efficient web search, page contents, or an async research run",
+      "updated": "2026-12-14",
+      "when_to_use": "Giving an agent Exa search or page contents on pay-as-you-go credits that reset to ten dollars monthly, instead of Tavily credits or a Firecrawl crawl",
       "links": {
         "get": "https://dashboard.exa.ai/",
         "docs": "https://exa.ai/docs/index.md",
@@ -13964,8 +13965,8 @@
       "kind": "service",
       "category": "web-data",
       "status": "active",
-      "updated": "2026-11-17",
-      "when_to_use": "Giving an agent ranked web search and URL extracts, or a keyed crawl and research run",
+      "updated": "2026-12-14",
+      "when_to_use": "Giving an agent Tavily search and extracts on a no-card monthly credit cap, where crawl and research need a key and keyless MCP cannot crawl",
       "links": {
         "get": "https://app.tavily.com/home",
         "docs": "https://docs.tavily.com/documentation/mcp",
@@ -26456,8 +26457,8 @@
       "kind": "tool",
       "category": "databases",
       "status": "active",
-      "updated": "2026-12-13",
-      "when_to_use": "Running a Redis-compatible server yourself, where the default user has no password and a crash drops writes since the last snapshot",
+      "updated": "2026-12-14",
+      "when_to_use": "Running Valkey yourself, where a fresh server binds every interface with no password, instead of Redis Open Source which ships a loopback bind",
       "links": {
         "get": "https://valkey.io/download/",
         "docs": "https://valkey.io/topics/installation/",
@@ -26627,7 +26628,8 @@
         "prometheus-open-http-and-retention",
         "grafana-cloud",
         "datadog",
-        "new-relic"
+        "new-relic",
+        "opentelemetry-collector"
       ]
     },
     {
@@ -26926,7 +26928,8 @@
         "redis-noconfig-bind-and-snapshot",
         "valkey",
         "redis-cloud",
-        "upstash-redis"
+        "upstash-redis",
+        "memcached"
       ]
     },
     {
@@ -27025,7 +27028,9 @@
         "caddy-admin-api",
         "acme",
         "cloudflare-tunnel",
-        "google-cloud-run"
+        "google-cloud-run",
+        "nginx",
+        "traefik"
       ]
     },
     {
@@ -27038,6 +27043,129 @@
       "updated": "2026-12-14",
       "when_to_use": "Caddy’s config changed or the process exited after a request to localhost port 2019 with no credential",
       "related": ["caddy", "acme", "cloudflare-tunnel"]
+    },
+    {
+      "id": "nginx",
+      "path": "practices/nginx.md",
+      "title": "nginx — the HTTP server you run",
+      "tags": ["nginx", "http", "proxy", "hosting"],
+      "kind": "tool",
+      "category": "hosting",
+      "status": "active",
+      "updated": "2026-12-14",
+      "when_to_use": "Serving HTTP with nginx on a machine you run, where the stock config listens on port 80 with no login and error pages include the version",
+      "links": {
+        "get": "https://nginx.org/en/download.html",
+        "docs": "https://nginx.org/en/docs/http/ngx_http_core_module.html",
+        "home": "https://nginx.org/en/download.html"
+      },
+      "related": ["nginx-version-header-and-open-port", "caddy", "traefik", "acme"]
+    },
+    {
+      "id": "nginx-version-header-and-open-port",
+      "path": "failure-modes/nginx-version-header-and-open-port.md",
+      "title": "nginx advertised its version, or port 80 served the stock site",
+      "tags": ["nginx", "http", "headers", "hosting"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-14",
+      "when_to_use": "An nginx response included the version, or port 80 served the stock site with no login",
+      "related": ["nginx", "caddy"]
+    },
+    {
+      "id": "traefik",
+      "path": "practices/traefik.md",
+      "title": "Traefik — the router for containers and Kubernetes",
+      "tags": ["traefik", "proxy", "docker", "kubernetes"],
+      "kind": "tool",
+      "category": "hosting",
+      "status": "active",
+      "updated": "2026-12-14",
+      "when_to_use": "Routing containers with Traefik, where the Docker quick start publishes the API on port 8080 with no login and mounts the Docker socket",
+      "links": {
+        "get": "https://doc.traefik.io/traefik/getting-started/install-traefik/",
+        "docs": "https://doc.traefik.io/traefik/reference/install-configuration/api-dashboard/",
+        "home": "https://doc.traefik.io/traefik/getting-started/install-traefik/"
+      },
+      "related": ["traefik-insecure-api-and-docker-socket", "nginx", "caddy", "helm"]
+    },
+    {
+      "id": "traefik-insecure-api-and-docker-socket",
+      "path": "failure-modes/traefik-insecure-api-and-docker-socket.md",
+      "title": "Traefik's dashboard had no login, or the Docker socket was mounted",
+      "tags": ["traefik", "api", "docker", "dashboard"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-14",
+      "when_to_use": "A Traefik dashboard on port 8080 answered with no login, or the process was given the Docker socket",
+      "related": ["traefik", "nginx", "caddy"]
+    },
+    {
+      "id": "memcached",
+      "path": "practices/memcached.md",
+      "title": "Memcached — the cache you run",
+      "tags": ["memcached", "cache", "database"],
+      "kind": "tool",
+      "category": "databases",
+      "status": "active",
+      "updated": "2026-12-14",
+      "when_to_use": "Caching values in Memcached you run, where a source build listens on every interface with no password, unlike a Debian package bound to loopback",
+      "links": {
+        "get": "https://www.memcached.org/",
+        "docs": "https://docs.memcached.org/advisories/ddos/",
+        "home": "https://www.memcached.org/"
+      },
+      "related": ["memcached-any-interface-and-no-auth", "redis", "valkey", "redis-noconfig-bind-and-snapshot"]
+    },
+    {
+      "id": "memcached-any-interface-and-no-auth",
+      "path": "failure-modes/memcached-any-interface-and-no-auth.md",
+      "title": "Memcached answered on every interface with no password",
+      "tags": ["memcached", "cache", "auth", "network"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-14",
+      "when_to_use": "Memcached accepted a client from another machine with no password, or UDP was turned back on",
+      "related": ["memcached", "redis", "valkey"]
+    },
+    {
+      "id": "opentelemetry-collector",
+      "path": "practices/opentelemetry-collector.md",
+      "title": "OpenTelemetry Collector — the telemetry process you run",
+      "tags": ["opentelemetry", "collector", "traces", "metrics"],
+      "kind": "tool",
+      "category": "app-observability",
+      "status": "active",
+      "updated": "2026-12-14",
+      "when_to_use": "Receiving traces and metrics with the OpenTelemetry Collector you run, where the documented examples listen on every interface and set no authenticator",
+      "links": {
+        "get": "https://opentelemetry.io/docs/collector/installation/",
+        "docs": "https://opentelemetry.io/docs/collector/configuration/",
+        "home": "https://opentelemetry.io/docs/collector/installation/"
+      },
+      "related": ["opentelemetry-collector-example-bind", "prometheus", "grafana", "agent-observability-otel"]
+    },
+    {
+      "id": "opentelemetry-collector-example-bind",
+      "path": "failure-modes/opentelemetry-collector-example-bind.md",
+      "title": "The Collector example listened on every interface with no authenticator",
+      "tags": ["opentelemetry", "collector", "network", "auth"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-14",
+      "when_to_use": "An OpenTelemetry Collector port answered off localhost, or the example config left pprof open",
+      "related": ["opentelemetry-collector", "prometheus", "grafana"]
+    },
+    {
+      "id": "mcp-official-sdks-legacy-sessions",
+      "path": "failure-modes/mcp-official-sdks-legacy-sessions.md",
+      "title": "An older MCP client lost its session on the next worker",
+      "tags": ["mcp", "python", "sdk", "sessions"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-14",
+      "when_to_use": "A second worker told an older MCP client the session was missing, or a stateless server could not ask that client a question",
+      "related": ["mcp-official-sdks", "mcp-sdk-v1-spec-mismatch", "fastmcp"]
     }
   ]
 }

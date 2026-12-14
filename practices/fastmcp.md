@@ -4,8 +4,8 @@ title: FastMCP — Python framework for MCP servers
 kind: tool
 tags: [fastmcp, mcp, sdk, python]
 status: active
-updated: 2026-11-18
-when_to_use: Building a Python MCP server or client that must speak the 2026-07-28 revision and older clients
+updated: 2026-12-14
+when_to_use: Building a Python MCP server with FastMCP auth and skills, pinning an exact version, instead of the official SDK reference server
 ---
 
 ## Summary

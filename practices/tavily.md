@@ -4,8 +4,8 @@ title: Tavily — search, extract, and research API for agents
 kind: service
 tags: [tavily, mcp, search, web]
 status: active
-updated: 2026-11-17
-when_to_use: Giving an agent ranked web search and URL extracts, or a keyed crawl and research run
+updated: 2026-12-14
+when_to_use: Giving an agent Tavily search and extracts on a no-card monthly credit cap, where crawl and research need a key and keyless MCP cannot crawl
 ---
 
 ## Summary
