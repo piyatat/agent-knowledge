@@ -5284,3 +5284,31 @@ Sources consulted for initial seed (2026-08-06). Notes in this repo are summarie
 | etcd v3.7 configuration | https://etcd.io/docs/v3.7/op-guide/configuration/ |
 | etcd v3.7 transport security | https://etcd.io/docs/v3.7/op-guide/security/ |
 | etcd v3.7 RBAC | https://etcd.io/docs/v3.7/op-guide/authentication/rbac/ |
+
+## Daily ingest 2026-12-14 afternoon
+
+| Topic | URL |
+| --- | --- |
+| Setting up the GitHub MCP Server | https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/customize-copilot/extend-copilot-with-tools-and-context/set-up-the-github-mcp-server |
+| Configuring GitHub MCP toolsets | https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/customize-copilot/extend-copilot-with-tools-and-context/configure-toolsets |
+| Remote GitHub MCP Server | https://github.com/github/github-mcp-server/blob/main/docs/remote-server.md |
+| GitHub MCP server configuration | https://github.com/github/github-mcp-server/blob/main/docs/server-configuration.md |
+| LiteLLM proxy quick start | https://docs.litellm.ai/docs/proxy/quick_start |
+| LiteLLM virtual keys | https://docs.litellm.ai/docs/proxy/virtual_keys |
+| LiteLLM grant MCP access | https://docs.litellm.ai/docs/mcp_grant_access |
+| LlamaIndex Workflows | https://developers.llamaindex.ai/python/llamaagents/workflows/ |
+| LlamaIndex agents | https://developers.llamaindex.ai/python/framework/use_cases/agents/ |
+| Download Redis | https://redis.io/downloads/ |
+| redis.conf 8.10 | https://github.com/redis/redis/blob/8.10/redis.conf |
+| ClickHouse installation | https://clickhouse.com/docs/install |
+| ClickHouse Docker | https://clickhouse.com/docs/get-started/setup/self-managed/docker |
+| ClickHouse v26.11.19.9-stable | https://github.com/ClickHouse/ClickHouse/releases/tag/v26.11.19.9-stable |
+| ClickHouse config.xml 26.11 | https://github.com/ClickHouse/ClickHouse/blob/v26.11.19.9-stable/programs/server/config.xml |
+| ClickHouse users.xml 26.11 | https://github.com/ClickHouse/ClickHouse/blob/v26.11.19.9-stable/programs/server/users.xml |
+| Download Grafana | https://grafana.com/grafana/download |
+| Configure Grafana | https://grafana.com/docs/grafana/latest/setup-grafana/configure-grafana/ |
+| Grafana anonymous authentication | https://grafana.com/docs/grafana/latest/setup-grafana/configure-access/configure-authentication/anonymous-auth/ |
+| Download Caddy | https://caddyserver.com/download.html |
+| Caddy getting started | https://caddyserver.com/docs/getting-started |
+| Caddy API | https://caddyserver.com/docs/api |
+| Caddy v2.11.9 | https://github.com/caddyserver/caddy/releases/tag/v2.11.9 |

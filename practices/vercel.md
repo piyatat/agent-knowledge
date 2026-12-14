@@ -5,7 +5,7 @@ kind: service
 tags: [vercel, hosting, mcp, deploy]
 status: active
 updated: 2026-12-05
-when_to_use: Deploying a web app on Vercel, or letting an agent inspect logs and publish a deployment
+when_to_use: Deploying a framework app on Vercel, where Hobby stops when included usage is spent and cannot buy more
 ---
 
 ## Summary

@@ -5,7 +5,7 @@ kind: service
 tags: [gcp, cloud-run, serverless, mcp]
 status: active
 updated: 2026-12-05
-when_to_use: Deploying a container or source archive that should scale to zero on Google Cloud
+when_to_use: Deploying a container on Cloud Run, where request-based billing supplies CPU only during a request and the timeout starts at 300 seconds
 ---
 
 ## Summary

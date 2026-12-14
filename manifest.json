@@ -12451,7 +12451,7 @@
       "category": "sandboxes",
       "status": "active",
       "updated": "2026-12-06",
-      "when_to_use": "Running agent-generated code in an isolated Linux VM you can pause and resume",
+      "when_to_use": "Running agent code in an E2B Linux VM, where the default timeout of five minutes kills the sandbox unless pause is set",
       "related": [
         "agent-code-sandboxing",
         "openai-agents-sdk",
@@ -13155,7 +13155,7 @@
       "kind": "tool",
       "category": "agent-frameworks",
       "status": "active",
-      "updated": "2026-11-16",
+      "updated": "2026-12-14",
       "when_to_use": "Building a Python agent as typed events and steps instead of a LangGraph or a hand-rolled loop",
       "links": {
         "get": "https://developers.llamaindex.ai/python/llamaagents/workflows/",
@@ -13391,7 +13391,7 @@
       "kind": "tool",
       "category": "model-gateways",
       "status": "active",
-      "updated": "2026-11-16",
+      "updated": "2026-12-14",
       "when_to_use": "Running your own OpenAI-compatible model gateway with budgets and virtual keys instead of calling OpenRouter",
       "links": {
         "get": "https://docs.litellm.ai/docs/proxy/quick_start",
@@ -13496,7 +13496,7 @@
       "category": "mcp-tooling",
       "product": "GitHub",
       "status": "active",
-      "updated": "2026-11-16",
+      "updated": "2026-12-14",
       "when_to_use": "Giving a coding agent GitHub issues, pull requests, and repository tools through GitHub's hosted MCP server",
       "links": {
         "get": "https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/customize-copilot/extend-copilot-with-tools-and-context/set-up-the-github-mcp-server",
@@ -18225,6 +18225,7 @@
       },
       "related": [
         "clickhouse-idle-and-mcp",
+        "clickhouse",
         "motherduck",
         "neon",
         "supabase",
@@ -20572,7 +20573,7 @@
       "product": "Vercel",
       "status": "active",
       "updated": "2026-12-05",
-      "when_to_use": "Deploying a web app on Vercel, or letting an agent inspect logs and publish a deployment",
+      "when_to_use": "Deploying a framework app on Vercel, where Hobby stops when included usage is spent and cannot buy more",
       "links": {
         "get": "https://vercel.com/signup",
         "docs": "https://vercel.com/docs/agent-resources/vercel-mcp",
@@ -21721,7 +21722,7 @@
       "product": "Google Cloud",
       "status": "active",
       "updated": "2026-12-05",
-      "when_to_use": "Deploying a container or source archive that should scale to zero on Google Cloud",
+      "when_to_use": "Deploying a container on Cloud Run, where request-based billing supplies CPU only during a request and the timeout starts at 300 seconds",
       "links": {
         "get": "https://console.cloud.google.com/freetrial?redirectPath=/run",
         "docs": "https://docs.cloud.google.com/run/docs/use-cloud-run-mcp",
@@ -26464,6 +26465,7 @@
       },
       "related": [
         "valkey-default-user-and-snapshot",
+        "redis",
         "redis-cloud",
         "upstash-redis"
       ]
@@ -26904,6 +26906,138 @@
       "updated": "2026-12-14",
       "when_to_use": "An etcd port accepted a put with no credentials, or /metrics still answered after auth was enabled",
       "related": ["etcd", "valkey", "prometheus"]
+    },
+    {
+      "id": "redis",
+      "path": "practices/redis.md",
+      "title": "Redis Open Source — the cache and data structure server you run",
+      "tags": ["redis", "cache", "database", "persistence"],
+      "kind": "tool",
+      "category": "databases",
+      "status": "active",
+      "updated": "2026-12-14",
+      "when_to_use": "Running Redis Open Source yourself, where the shipped config binds only loopback and a crash drops writes since the last snapshot",
+      "links": {
+        "get": "https://redis.io/downloads/",
+        "docs": "https://github.com/redis/redis/blob/8.10/redis.conf",
+        "home": "https://redis.io/downloads/"
+      },
+      "related": [
+        "redis-noconfig-bind-and-snapshot",
+        "valkey",
+        "redis-cloud",
+        "upstash-redis"
+      ]
+    },
+    {
+      "id": "redis-noconfig-bind-and-snapshot",
+      "path": "failure-modes/redis-noconfig-bind-and-snapshot.md",
+      "title": "Redis listened on every interface, or a crash dropped writes",
+      "tags": ["redis", "auth", "network", "persistence"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-14",
+      "when_to_use": "A Redis port answered off the loopback, or keys written since the last snapshot were gone after a restart",
+      "related": ["redis", "valkey", "redis-cloud"]
+    },
+    {
+      "id": "clickhouse",
+      "path": "practices/clickhouse.md",
+      "title": "ClickHouse — the columnar server you run",
+      "tags": ["clickhouse", "analytics", "olap", "sql"],
+      "kind": "tool",
+      "category": "data-warehouses",
+      "status": "active",
+      "updated": "2026-12-14",
+      "when_to_use": "Running ClickHouse yourself, where the default user has an empty password and a listen address beyond loopback accepts that user from anywhere",
+      "links": {
+        "get": "https://clickhouse.com/docs/install",
+        "docs": "https://clickhouse.com/docs/get-started/setup/self-managed/docker",
+        "home": "https://clickhouse.com/docs/install"
+      },
+      "related": [
+        "clickhouse-default-user-and-listen",
+        "clickhouse-cloud",
+        "duckdb",
+        "google-bigquery"
+      ]
+    },
+    {
+      "id": "clickhouse-default-user-and-listen",
+      "path": "failure-modes/clickhouse-default-user-and-listen.md",
+      "title": "ClickHouse accepted the default user with an empty password from another host",
+      "tags": ["clickhouse", "auth", "network", "sql"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-14",
+      "when_to_use": "A ClickHouse port off the loopback accepted a query with no password, or a Docker password opened every interface",
+      "related": ["clickhouse", "clickhouse-cloud", "duckdb"]
+    },
+    {
+      "id": "grafana",
+      "path": "practices/grafana.md",
+      "title": "Grafana — the dashboard server you run",
+      "tags": ["grafana", "dashboards", "metrics", "observability"],
+      "kind": "tool",
+      "category": "app-observability",
+      "status": "active",
+      "updated": "2026-12-14",
+      "when_to_use": "Running Grafana yourself, where the first admin password is admin and a later config edit does not change it",
+      "links": {
+        "get": "https://grafana.com/grafana/download",
+        "docs": "https://grafana.com/docs/grafana/latest/setup-grafana/configure-grafana/",
+        "home": "https://grafana.com/grafana/download"
+      },
+      "related": [
+        "grafana-default-admin",
+        "grafana-cloud",
+        "prometheus",
+        "sentry"
+      ]
+    },
+    {
+      "id": "grafana-default-admin",
+      "path": "failure-modes/grafana-default-admin.md",
+      "title": "Grafana was still admin with password admin after the first start",
+      "tags": ["grafana", "auth", "dashboards", "sqlite"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-14",
+      "when_to_use": "A Grafana sign-in succeeded as admin with password admin, or a config edit left that password in place",
+      "related": ["grafana", "grafana-cloud", "prometheus"]
+    },
+    {
+      "id": "caddy",
+      "path": "practices/caddy.md",
+      "title": "Caddy — the HTTPS server you run",
+      "tags": ["caddy", "https", "proxy", "admin-api"],
+      "kind": "tool",
+      "category": "hosting",
+      "status": "active",
+      "updated": "2026-12-14",
+      "when_to_use": "Serving sites with Caddy on a machine you run, where the admin API on localhost can load a new config or stop the process",
+      "links": {
+        "get": "https://caddyserver.com/download.html",
+        "docs": "https://caddyserver.com/docs/api",
+        "home": "https://caddyserver.com/download.html"
+      },
+      "related": [
+        "caddy-admin-api",
+        "acme",
+        "cloudflare-tunnel",
+        "google-cloud-run"
+      ]
+    },
+    {
+      "id": "caddy-admin-api",
+      "path": "failure-modes/caddy-admin-api.md",
+      "title": "A local process replaced Caddy’s config or stopped the server",
+      "tags": ["caddy", "admin-api", "https", "localhost"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-14",
+      "when_to_use": "Caddy’s config changed or the process exited after a request to localhost port 2019 with no credential",
+      "related": ["caddy", "acme", "cloudflare-tunnel"]
     }
   ]
 }

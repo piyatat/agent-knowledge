@@ -5,7 +5,7 @@ kind: service
 tags: [e2b, sandbox, isolation, sdk]
 status: active
 updated: 2026-12-06
-when_to_use: Running agent-generated code in an isolated Linux VM you can pause and resume
+when_to_use: Running agent code in an E2B Linux VM, where the default timeout of five minutes kills the sandbox unless pause is set
 ---
 
 ## Summary

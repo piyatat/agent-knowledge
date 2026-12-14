@@ -4,7 +4,7 @@
 
 Look here **before acting or while planning**: find the tool, service or protocol that already covers the job, then open its note. The `get` column points to the official page to install or sign up; whether and how to proceed is the user's call. For free-text lookup run `npm run lookup -- "<task>"`. Knowledge/practice notes are in `INDEX.md`.
 
-## Tools (152)
+## Tools (156)
 
 Installable agents, CLIs, SDKs, IDE integrations and plugins.
 
@@ -162,6 +162,10 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [kafka](practices/kafka.md) | Running Apache Kafka yourself, where the default listener is unauthenticated PLAINTEXT and a topic that does… | [link](https://kafka.apache.org/community/downloads/) | kafka, streaming, kraft, queues | active |
 | [sqlite](practices/sqlite.md) | Querying a local SQLite file, where foreign-key checks are off on each new connection and a lock returns busy… | [link](https://sqlite.org/download.html) | sqlite, sql, database, local | active |
 | [etcd](practices/etcd.md) | Running etcd yourself, where authentication and client TLS are off and the client port listens only on localh… | [link](https://etcd.io/docs/latest/install/) | etcd, key-value, kubernetes, auth | active |
+| [redis](practices/redis.md) | Running Redis Open Source yourself, where the shipped config binds only loopback and a crash drops writes sin… | [link](https://redis.io/downloads/) | redis, cache, database, persistence | active |
+| [clickhouse](practices/clickhouse.md) | Running ClickHouse yourself, where the default user has an empty password and a listen address beyond loopbac… | [link](https://clickhouse.com/docs/install) | clickhouse, analytics, olap, sql | active |
+| [grafana](practices/grafana.md) | Running Grafana yourself, where the first admin password is admin and a later config edit does not change it | [link](https://grafana.com/grafana/download) | grafana, dashboards, metrics, observability | active |
+| [caddy](practices/caddy.md) | Serving sites with Caddy on a machine you run, where the admin API on localhost can load a new config or stop… | [link](https://caddyserver.com/download.html) | caddy, https, proxy, admin-api | active |
 
 ## Services (280)
 
@@ -230,7 +234,7 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [augment-cosmos](practices/augment-cosmos.md) | Waking an Augment agent on a PR, ticket, Slack message, or schedule in a cloud or self-hosted sandbox | [link](https://www.augmentcode.com/contact) | augment, hosting, automations, sandbox | active |
 | [greptile-review](practices/greptile-review.md) | Spending Greptile credits on a GitHub, GitLab, Bitbucket, or Cursor Origin review, or running the CLI on comm… | [link](https://auth.greptile.com/signup) | review, github, gitlab, credits | active |
 | [qodo-platform](practices/qodo-platform.md) | Adding Qodo review on a pull request, where a trial workspace stops at 100 reviews a day until a paid plan re… | [link](https://app.qodo.ai/) | qodo, review, github, skills | active |
-| [e2b-sandboxes](practices/e2b-sandboxes.md) | Running agent-generated code in an isolated Linux VM you can pause and resume | [link](https://console.e2b.dev/sign-up) | e2b, sandbox, isolation, sdk | active |
+| [e2b-sandboxes](practices/e2b-sandboxes.md) | Running agent code in an E2B Linux VM, where the default timeout of five minutes kills the sandbox unless pau… | [link](https://console.e2b.dev/sign-up) | e2b, sandbox, isolation, sdk | active |
 | [cloudflare-agents](practices/cloudflare-agents.md) | Hosting a durable agent with SQLite state and schedules on Cloudflare | [link](https://dash.cloudflare.com/sign-up) | cloudflare, hosting, durable, pi | active |
 | [daytona-sandboxes](practices/daytona-sandboxes.md) | Running agent code in a Daytona sandbox (container, VM, GPU, or macOS) you can stop, pause, or archive | [link](https://app.daytona.io/) | daytona, sandbox, isolation, sdk | active |
 | [vercel-sandbox](practices/vercel-sandbox.md) | Running untrusted or agent-generated code in a Vercel Firecracker microVM with Active CPU billing | [link](https://vercel.com/signup) | vercel, sandbox, isolation, sdk | active |
@@ -359,7 +363,7 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [mixpanel](practices/mixpanel.md) | Querying product events, funnels, or replays in Mixpanel, or letting an agent change a board or flag | [link](https://mixpanel.com/register/) | mixpanel, analytics, mcp, experiments | active |
 | [pagerduty](practices/pagerduty.md) | Reading who is on call or changing a PagerDuty incident from an agent, instead of only receiving a Cursor tri… | [link](https://www.pagerduty.com/sign-up/) | pagerduty, incidents, on-call, mcp | active |
 | [customer-io](practices/customer-io.md) | Sending email, push, SMS, or WhatsApp from one Customer.io audience on a 14-day trial with no lasting free pl… | [link](https://fly.customer.io/signup) | customer-io, messaging, email, mcp | active |
-| [vercel](practices/vercel.md) | Deploying a web app on Vercel, or letting an agent inspect logs and publish a deployment | [link](https://vercel.com/signup) | vercel, hosting, mcp, deploy | active |
+| [vercel](practices/vercel.md) | Deploying a framework app on Vercel, where Hobby stops when included usage is spent and cannot buy more | [link](https://vercel.com/signup) | vercel, hosting, mcp, deploy | active |
 | [airtable](practices/airtable.md) | Reading or updating records in an Airtable base, or letting an agent build tables and automations | [link](https://airtable.com/signup) | airtable, database, mcp, records | active |
 | [apify](practices/apify.md) | Running an Apify Store Actor to collect site data, or letting an agent search and start that run | [link](https://console.apify.com/sign-up) | apify, scrape, mcp, actors | active |
 | [snowflake](practices/snowflake.md) | Querying a warehouse that already holds the data, or exposing Cortex tools to an external agent | [link](https://signup.snowflake.com/) | snowflake, warehouse, mcp, analytics | active |
@@ -378,7 +382,7 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [google-cloud-storage](practices/google-cloud-storage.md) | Storing blobs in Google Cloud, or letting an agent read and write a Cloud Storage bucket | [link](https://console.cloud.google.com/freetrial?redirectPath=/storage) | gcp, storage, objects, mcp | active |
 | [confluent-cloud](practices/confluent-cloud.md) | Streaming events on managed Kafka, or letting an agent inspect topics and change a connector or Flink stateme… | [link](https://confluent.cloud/signup) | confluent, kafka, streaming, mcp | active |
 | [aws-lambda](practices/aws-lambda.md) | Running a short event handler on AWS, or choosing Lambda instead of a container that stays warm | [link](https://signup.aws.amazon.com/billing/signup) | aws, lambda, serverless, compute | active |
-| [google-cloud-run](practices/google-cloud-run.md) | Deploying a container or source archive that should scale to zero on Google Cloud | [link](https://console.cloud.google.com/freetrial?redirectPath=/run) | gcp, cloud-run, serverless, mcp | active |
+| [google-cloud-run](practices/google-cloud-run.md) | Deploying a container on Cloud Run, where request-based billing supplies CPU only during a request and the ti… | [link](https://console.cloud.google.com/freetrial?redirectPath=/run) | gcp, cloud-run, serverless, mcp | active |
 | [cloudflare-workers](practices/cloudflare-workers.md) | Running JavaScript, TypeScript, Python, or Rust on Cloudflare's edge, where CPU time is billed apart from wal… | [link](https://dash.cloudflare.com/sign-up) | cloudflare, workers, serverless, edge | active |
 | [azure-functions](practices/azure-functions.md) | Running an event-driven function on Azure, including Flex Consumption as Linux Consumption approaches retirem… | [link](https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account) | azure, functions, serverless, compute | active |
 | [amazon-ses](practices/amazon-ses.md) | Sending email from an AWS account, where each Region starts in a sandbox and new accounts land on Essentials | [link](https://signup.aws.amazon.com/billing/signup) | aws, ses, email, messaging | active |
