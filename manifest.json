@@ -6445,7 +6445,7 @@
       ],
       "status": "active",
       "updated": "2026-12-10",
-      "when_to_use": "Choosing the Copilot JetBrains plugin on IDE 2025.3 or newer, the AI Assistant ACP agent, the CLI, or JetBrains Air",
+      "when_to_use": "Using a Copilot subscription in a JetBrains IDE through the plugin, ACP, CLI, or Air, where the plugin needs IDE 2025.3 and charges the Copilot plan instead of JetBrains AI credits",
       "related": [
         "cursor-jetbrains-acp",
         "claude-code-jetbrains",
@@ -12134,7 +12134,7 @@
       "product": "JetBrains",
       "status": "active",
       "updated": "2026-12-12",
-      "when_to_use": "Choosing an agent inside a JetBrains IDE, or installing one from the ACP registry versus Junie or the Copilot plugin",
+      "when_to_use": "Hosting Junie, Claude, Codex, or a registry agent in JetBrains AI Assistant, where built-in agents spend JetBrains credits and ACP agents do not",
       "related": [
         "jetbrains-junie",
         "jetbrains-junie-cli",
@@ -14259,7 +14259,7 @@
       "kind": "tool",
       "category": "models-inference",
       "status": "active",
-      "updated": "2026-11-17",
+      "updated": "2026-12-15",
       "when_to_use": "Serving one open model on a Linux GPU host with vLLM, where an API key still leaves other routes on that port open",
       "links": {
         "get": "https://docs.vllm.ai/en/stable/getting_started/installation/",
@@ -14286,7 +14286,7 @@
       ],
       "kind": "knowledge",
       "status": "active",
-      "updated": "2026-11-17",
+      "updated": "2026-12-15",
       "when_to_use": "A vLLM server has an API key set and is still callable without that key",
       "related": [
         "vllm",
@@ -14308,8 +14308,8 @@
       "category": "agent-frameworks",
       "product": "Mistral",
       "status": "active",
-      "updated": "2026-11-17",
-      "when_to_use": "Building a Python agent that runs locally, on your servers, or hosted by Mistral, with sessions that survive a crash",
+      "updated": "2026-12-15",
+      "when_to_use": "Building a Python agent with the Mistral Agents SDK, where an in-process session dies with the process and a Studio deploy keeps it",
       "links": {
         "get": "https://docs.mistral.ai/studio/agents/getting-started/quickstart",
         "docs": "https://docs.mistral.ai/studio/agents/overview",
@@ -14337,8 +14337,8 @@
       "kind": "service",
       "category": "app-search",
       "status": "active",
-      "updated": "2026-11-17",
-      "when_to_use": "Letting a coding agent search and navigate a private multi-repo codebase through Sourcegraph MCP",
+      "updated": "2026-12-15",
+      "when_to_use": "Letting a coding agent search a private multi-repo codebase through Sourcegraph MCP, where the default URL lists Deep Search and a write scope can publish batch changes",
       "links": {
         "get": "https://sourcegraph.com/contact",
         "docs": "https://sourcegraph.com/docs/api/mcp",
@@ -14357,7 +14357,7 @@
     {
       "id": "sourcegraph-mcp-default-tools",
       "path": "failure-modes/sourcegraph-mcp-default-tools.md",
-      "title": "Sourcegraph MCP docs and the default tool list disagree",
+      "title": "Sourcegraph MCP lists Deep Search by default, and a write scope can publish",
       "tags": [
         "sourcegraph",
         "mcp",
@@ -14366,8 +14366,8 @@
       ],
       "kind": "knowledge",
       "status": "active",
-      "updated": "2026-11-17",
-      "when_to_use": "A Sourcegraph MCP client cannot start Deep Search, or it starts one you did not budget for",
+      "updated": "2026-12-15",
+      "when_to_use": "A Sourcegraph MCP client started Deep Search from the default URL, or a write-scoped credential published a batch change",
       "related": [
         "sourcegraph",
         "mcp-oauth-scopes",
@@ -15846,7 +15846,7 @@
       "category": "workflows-queues",
       "status": "active",
       "updated": "2026-11-19",
-      "when_to_use": "Running an open-ended agent or a tool-calling workflow on n8n Cloud or a self-hosted n8n instance",
+      "when_to_use": "Running a visual node workflow or a preview Agent on n8n Cloud or the free Community edition, metered per execution, instead of Windmill scripts or a Temporal workflow",
       "links": {
         "get": "https://app.n8n.cloud/register",
         "docs": "https://docs.n8n.io/build/build-and-manage-agents",
@@ -18862,6 +18862,7 @@
       },
       "related": [
         "meilisearch-mcp-key-and-samples",
+        "meilisearch",
         "algolia",
         "typesense-cloud",
         "opensearch"
@@ -26836,6 +26837,7 @@
       },
       "related": [
         "kafka-plaintext-and-autocreate",
+        "redpanda",
         "confluent-cloud",
         "nats",
         "rabbitmq"
@@ -27568,6 +27570,90 @@
       "updated": "2026-12-15",
       "when_to_use": "A Tempo query port answered with no login, or an install sample left OTLP listening on every interface",
       "related": ["grafana-tempo", "jaeger", "jaeger-query-open", "grafana-cloud"]
+    },
+    {
+      "id": "meilisearch",
+      "path": "practices/meilisearch.md",
+      "title": "Meilisearch — a search server you run, open until a master key is set",
+      "tags": ["meilisearch", "search", "auth", "self-hosted"],
+      "kind": "tool",
+      "category": "app-search",
+      "status": "active",
+      "updated": "2026-12-15",
+      "when_to_use": "Running Meilisearch yourself, where development mode is the default and no master key leaves every route open, instead of Meilisearch Cloud",
+      "links": {
+        "get": "https://www.meilisearch.com/docs/resources/self_hosting/getting_started/quick_start",
+        "docs": "https://www.meilisearch.com/docs/resources/self_hosting/security/protected_unprotected",
+        "home": "https://www.meilisearch.com/docs/resources/self_hosting/getting_started/quick_start"
+      },
+      "related": ["meilisearch-unprotected-default", "meilisearch-cloud", "meilisearch-mcp-key-and-samples", "typesense-cloud", "elasticsearch"]
+    },
+    {
+      "id": "meilisearch-unprotected-default",
+      "path": "failure-modes/meilisearch-unprotected-default.md",
+      "title": "Meilisearch answered with no key, or a dump filled /tmp",
+      "tags": ["meilisearch", "search", "auth", "dumps"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-15",
+      "when_to_use": "A Meilisearch process answered a search or a write with no key, or a dump filled the temporary directory",
+      "related": ["meilisearch", "meilisearch-cloud", "meilisearch-mcp-key-and-samples"]
+    },
+    {
+      "id": "gitea",
+      "path": "practices/gitea.md",
+      "title": "Gitea — a git forge you run, with the installer still reachable",
+      "tags": ["gitea", "git", "forge", "auth"],
+      "kind": "tool",
+      "category": "hosting",
+      "status": "active",
+      "updated": "2026-12-15",
+      "when_to_use": "Hosting git on Gitea you run, where the installer stays open on every interface, instead of a hosted forge",
+      "links": {
+        "get": "https://docs.gitea.com/installation/install-from-binary",
+        "docs": "https://docs.gitea.com/administration/config-cheat-sheet",
+        "home": "https://docs.gitea.com/installation/install-from-binary"
+      },
+      "related": ["gitea-install-open", "github-actions", "gitlab-ci"]
+    },
+    {
+      "id": "gitea-install-open",
+      "path": "failure-modes/gitea-install-open.md",
+      "title": "Gitea’s installer was still reachable on every interface",
+      "tags": ["gitea", "forge", "auth", "registration"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-15",
+      "when_to_use": "A Gitea installer was still reachable, or a new account registered itself on a server that listens on every interface",
+      "related": ["gitea", "github-actions"]
+    },
+    {
+      "id": "redpanda",
+      "path": "practices/redpanda.md",
+      "title": "Redpanda — a Kafka-compatible broker you run",
+      "tags": ["redpanda", "kafka", "streaming", "auth"],
+      "kind": "tool",
+      "category": "workflows-queues",
+      "status": "active",
+      "updated": "2026-12-15",
+      "when_to_use": "Running a Kafka-compatible broker yourself, where the official image turns protected mode off and the quickstart uses a fixed sample password, instead of Apache Kafka",
+      "links": {
+        "get": "https://docs.redpanda.com/current/get-started/quick-start",
+        "docs": "https://docs.redpanda.com/current/manage/security/protected-mode/",
+        "home": "https://docs.redpanda.com/current/get-started/quick-start"
+      },
+      "related": ["redpanda-protected-mode-off", "kafka", "kafka-plaintext-and-autocreate", "confluent-cloud"]
+    },
+    {
+      "id": "redpanda-protected-mode-off",
+      "path": "failure-modes/redpanda-protected-mode-off.md",
+      "title": "Redpanda accepted a remote client, or the sample password was still in use",
+      "tags": ["redpanda", "kafka", "auth", "protected-mode"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-15",
+      "when_to_use": "A Redpanda port accepted a remote client with no login, or a copied quickstart still used the sample superuser password",
+      "related": ["redpanda", "kafka", "confluent-cloud"]
     }
   ]
 }

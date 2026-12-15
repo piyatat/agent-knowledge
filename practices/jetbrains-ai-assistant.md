@@ -5,7 +5,7 @@ kind: tool
 tags: [jetbrains, acp, ux, orchestration]
 status: active
 updated: 2026-12-12
-when_to_use: Choosing an agent inside a JetBrains IDE, or installing one from the ACP registry versus Junie or the Copilot plugin
+when_to_use: Hosting Junie, Claude, Codex, or a registry agent in JetBrains AI Assistant, where built-in agents spend JetBrains credits and ACP agents do not
 ---
 
 ## Summary

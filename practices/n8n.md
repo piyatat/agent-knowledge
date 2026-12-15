@@ -5,7 +5,7 @@ kind: service
 tags: [n8n, workflows, agents, mcp]
 status: active
 updated: 2026-11-19
-when_to_use: Running an open-ended agent or a tool-calling workflow on n8n Cloud or a self-hosted n8n instance
+when_to_use: Running a visual node workflow or a preview Agent on n8n Cloud or the free Community edition, metered per execution, instead of Windmill scripts or a Temporal workflow
 ---
 
 ## Summary

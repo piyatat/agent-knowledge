@@ -1,26 +1,26 @@
 ---
 id: sourcegraph-mcp-default-tools
-title: Sourcegraph MCP docs and the default tool list disagree
+title: Sourcegraph MCP lists Deep Search by default, and a write scope can publish
 kind: knowledge
 tags: [sourcegraph, mcp, search, reliability]
 status: active
-updated: 2026-11-17
-when_to_use: A Sourcegraph MCP client cannot start Deep Search, or it starts one you did not budget for
+updated: 2026-12-15
+when_to_use: A Sourcegraph MCP client started Deep Search from the default URL, or a write-scoped credential published a batch change
 ---
 
 ## Summary
 
-Sourcegraph’s MCP docs and its 16 November 2026 changelog describe different tools on `/.api/mcp`. A client that trusts either page can call a tool the instance does not list, or can start a quota-backed Deep Search from the default URL.
+Sourcegraph’s MCP docs and the default endpoint now agree: `/.api/mcp` lists every tool the user can use, including Deep Search. The older matrix that hid `deepsearch` on that URL is gone. The sharper mistake is the beta Agentic Batch Changes endpoint, whose write scope can publish, and revoking the token does not stop an agent that already started ([`sourcegraph`](../practices/sourcegraph.md)).
 
 ## Notes
 
-- **Two first-party descriptions.** The changelog says the default endpoint now exposes every MCP tool, including `deepsearch`, `compare_revisions`, `go_to_definition`, `find_references`, `list_refs`, `get_contributor_repos`, and `nls_search`. The docs tool matrix, still showing the older split on **2026-11-17**, puts `deepsearch` only on `/.api/mcp/all` and `/.api/mcp/deepsearch`, and lists `nls_search` on the default endpoint only when Code Finder is unavailable. `/.api/mcp/all` remains. An instance that has not taken the release still matches the docs.
-- **What to do.** Call the server’s tool list after connect. Do not hard-code which path has `deepsearch`. If the admin set `mcp.tools.disabled`, the name is omitted and calls are rejected even when the changelog says it is on by default.
-- **Cost and time.** Deep Search uses the instance quota and can take minutes. Code Finder is metered too; a spent entitlement returns an error. Disable `deepsearch` in site config when agents should only read existing conversations (`deepsearch_read`).
-- **Auth lookalikes.** `invalid_scope` means the OAuth client asked for something other than `mcp` (DCR clients cannot request `user:all`). `403` is a missing `mcp` scope or missing `MCP#ACCESS`. `404` means MCP is off, which is a different failure from a missing tool ([`sourcegraph`](../practices/sourcegraph.md)).
+- **Default URL.** `/.api/mcp` includes `deepsearch`, `deepsearch_read`, and `deepsearch_list` when Deep Search is enabled and the user may use it. `/.api/mcp/all` is the same list. `/.api/mcp/deepsearch` is Deep Search only. Call the live tool list after connect. `mcp.tools.disabled` removes a name from every endpoint.
+- **Write scope.** `/.api/mcp/abc` is beta and on by default. It advertises `mcp` and `mcp:write`. Search endpoints advertise only `mcp`. Write tools that start agents, steer them, or approve publication need `mcp:write` or `user:all`, plus the user’s batch-change permission. A credential is not confined to the endpoint that minted it. The page says a `mcp:write` credential can approve publication for that user’s own agents. Asking the person first is guidance to the client, not a check on the server.
+- **What does not stop.** Unattended starts stay off until an admin sets `batchChanges.agenticBatchChanges.unattended.enabled`. Turning that off does not stop agents already running and does not remove standing publication approvals. Revoking the OAuth app or deleting the token also leaves those agents and approvals in place. Stopping the agents does not clear standing approvals.
+- **Read path.** An existing grant with only `mcp` keeps read access. A refresh does not add `mcp:write`. Reconnecting a client that now requests both scopes can fail with `invalid_scope` before consent, and some clients drop the old grant first. Pin `mcp` when the client should stay read-only.
+- **Cost.** Deep Search uses the instance quota and can take minutes. Code Finder is metered too. A file over 500 lines or 128KB returns the first 500 lines, also capped at 128KB.
 
 ## Sources
 
-- [Sourcegraph MCP server](https://sourcegraph.com/docs/api/mcp) — accessed 2026-11-17
-- [Every Sourcegraph MCP tool, on the default endpoint](https://sourcegraph.com/changelog/mcp-every-tool-by-default) — accessed 2026-11-17
-- [MCP authentication](https://sourcegraph.com/docs/api/mcp/authentication) — accessed 2026-11-17
+- [Sourcegraph MCP server](https://sourcegraph.com/docs/api/mcp) — accessed 2026-12-15
+- [MCP authentication](https://sourcegraph.com/docs/api/mcp/authentication) — accessed 2026-12-15

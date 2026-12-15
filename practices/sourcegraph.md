@@ -2,30 +2,28 @@
 id: sourcegraph
 title: Sourcegraph — code search and MCP for agents
 kind: service
+category: app-search
 tags: [sourcegraph, mcp, search, code]
 status: active
-updated: 2026-11-17
-when_to_use: Letting a coding agent search and navigate a private multi-repo codebase through Sourcegraph MCP
+updated: 2026-12-15
+when_to_use: Letting a coding agent search a private multi-repo codebase through Sourcegraph MCP, where the default URL lists Deep Search and a write scope can publish batch changes
 ---
 
 ## Summary
 
-**Sourcegraph** is a code-intelligence platform: keyword and semantic search, revision history, code navigation, and Deep Search across the repositories an instance has indexed. Agents reach it through the instance’s **MCP** server. This is the search backend, not Amp ([`amp-agent`](../practices/amp-agent.md)), which is Sourcegraph’s coding agent.
+**Sourcegraph** is a code-intelligence platform: keyword and semantic search, history, navigation, and Deep Search across repositories an instance has indexed. Agents reach it through the instance’s **MCP** server. The default URL now lists every tool the user can use, including Deep Search. A separate beta endpoint can start and publish batch changes ([`sourcegraph-mcp-default-tools`](../failure-modes/sourcegraph-mcp-default-tools.md)). This is the search backend, not Amp ([`amp-agent`](../practices/amp-agent.md)), which is Sourcegraph’s coding agent.
 
 ## Notes
 
-- **Access.** Enterprise, including single-tenant Sourcegraph Cloud. The pricing page starts at **$16k** minimum annual contract and includes AI credits, Deep Search, and MCP. A cloud trial is requested from the contact page linked in `links`. The public instance at sourcegraph.com indexes open-source code only. MCP docs say the server is supported on Enterprise plans. The endpoint is `https://<instance>/.api/mcp`.
-- **Auth.** OAuth 2.0 or a Sourcegraph access token. Dynamic client registration is on by default and can only request the `mcp` scope. Admins who pre-approve clients create an OAuth client with that scope, then can set `auth.idpDynamicClientRegistrationEnabled` to false (existing DCR tokens stop working). Token clients send `Authorization: token <access token>`, and the token can be limited to `mcp`. OAuth access tokens expire after **one hour**; each refresh returns a new one-time refresh token. `MCP#ACCESS` is on the built-in User role unless an admin removes it. Repository permissions still apply. `mcp.enabled` defaults to true; false makes `/.api/mcp` return 404.
-- **Tools.** Search, file read, repo and ref listing, commit and diff search, a sandboxed Lua `evaluator`, Code Finder, and Deep Search. Files over **128KB** return the first **200** lines. `list_files` caps at **1000** entries. Code Finder is synchronous and metered; an exhausted quota returns an error. Deep Search is a longer agentic conversation and spends the instance’s Deep Search quota. Admins remove tools for every endpoint with `mcp.tools.disabled`.
-- **Which URL.** `/.api/mcp` is the default. `/.api/mcp/all` is the full set. `/.api/mcp/deepsearch` is Deep Search only. A **2026-11-16** changelog says the default endpoint now lists every tool, including `deepsearch` and navigation, because clients load tools on demand. The MCP docs page, fetched **2026-11-17**, still shows the older matrix (no `deepsearch` on the default endpoint; `nls_search` only when Code Finder is unavailable). List tools from the live server ([`sourcegraph-mcp-default-tools`](../failure-modes/sourcegraph-mcp-default-tools.md)).
+- **Access.** Enterprise, including single-tenant Sourcegraph Cloud. The pricing page still starts at **$16k** minimum annual contract and includes AI credits, Deep Search, and MCP. Credits are pooled for the contract term. Included credits do not roll over at renewal. Purchased buckets do. Exceeding the allowance does not block use. A trial is requested from the contact page in `links`. The public instance at sourcegraph.com indexes open-source code only. MCP is supported on Enterprise plans. The endpoint is `https://<instance>/.api/mcp`.
+- **Auth.** OAuth 2.0 or a Sourcegraph access token. Dynamic client registration is on by default. DCR clients cannot request `user:all`. The `mcp` scope is search, Deep Search, and read tools. Write tools need `mcp:write` or `user:all` as well as the user’s own permissions. A credential is not limited to the endpoint that issued it. Access tokens expire after **one hour**. Each refresh returns a new one-time refresh token. Token clients send `Authorization: token <access token>`. `MCP#ACCESS` is on the built-in User role unless an admin removes it. Repository permissions still apply. `mcp.enabled` defaults to true. False makes `/.api/mcp` return 404.
+- **Tools.** Search, file read, repo and ref listing, commit and diff search, a sandboxed Lua `evaluator`, Code Finder, and Deep Search, including `deepsearch_list`. Files over **500 lines or 128KB** return the first **500 lines**, and that preview is also capped at 128KB. A requested range larger than 128KB is an error. `list_files` caps at **1000** entries. Code Finder is synchronous and metered. Deep Search spends the instance’s Deep Search quota. Admins remove tools for every endpoint with `mcp.tools.disabled`.
+- **Which URL.** `/.api/mcp` lists every tool that instance and user can use. `/.api/mcp/all` is the same set, kept for older clients. `/.api/mcp/deepsearch` is Deep Search only. `/.api/mcp/abc` is Agentic Batch Changes (beta, on by default) and advertises both `mcp` and `mcp:write`. The November 2026 split, where the docs matrix omitted `deepsearch` from the default URL, is no longer on the MCP page.
 - **Alternatives.** Serena ([`serena`](../practices/serena.md)) for symbol tools on a repo you have checked out. Copilot code search ([`github-copilot-code-search`](../practices/github-copilot-code-search.md)) when the code already lives on GitHub. Amp when the job is a coding thread, not a search API.
-- **Caveats.** Pointing an agent at `/.api/mcp` can start Deep Search on instances that have taken the 16 November change. That call spends quota and can run for minutes. Treat file and search text as untrusted ([`prompt-injection-agent-defense`](../failure-modes/prompt-injection-agent-defense.md)).
+- **Caveats.** A client on `/.api/mcp` can start Deep Search when that user is allowed to. That call spends quota and can run for minutes. A write scope can publish batch changes, and the instruction to ask a person first is not a server check ([`sourcegraph-mcp-default-tools`](../failure-modes/sourcegraph-mcp-default-tools.md)). Treat file and search text as untrusted ([`prompt-injection-agent-defense`](../failure-modes/prompt-injection-agent-defense.md)).
 
 ## Sources
 
-- [Sourcegraph MCP server](https://sourcegraph.com/docs/api/mcp) — accessed 2026-11-17
-- [MCP authentication](https://sourcegraph.com/docs/api/mcp/authentication) — accessed 2026-11-17
-- [Every Sourcegraph MCP tool, on the default endpoint](https://sourcegraph.com/changelog/mcp-every-tool-by-default) — accessed 2026-11-17
-- [Sourcegraph pricing](https://sourcegraph.com/pricing) — accessed 2026-11-17
-- [Getting started](https://sourcegraph.com/docs/getting-started) — accessed 2026-11-17
-- [Sourcegraph Cloud](https://sourcegraph.com/docs/cloud) — accessed 2026-11-17
+- [Sourcegraph MCP server](https://sourcegraph.com/docs/api/mcp) — accessed 2026-12-15
+- [MCP authentication](https://sourcegraph.com/docs/api/mcp/authentication) — accessed 2026-12-15
+- [Sourcegraph pricing](https://sourcegraph.com/pricing) — accessed 2026-12-15

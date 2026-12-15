@@ -4,7 +4,7 @@ title: Copilot in JetBrains — plugin vs AI Assistant ACP vs CLI
 tags: [github, acp, interoperability, ux]
 status: active
 updated: 2026-12-10
-when_to_use: Choosing the Copilot JetBrains plugin on IDE 2025.3 or newer, the AI Assistant ACP agent, the CLI, or JetBrains Air
+when_to_use: Using a Copilot subscription in a JetBrains IDE through the plugin, ACP, CLI, or Air, where the plugin needs IDE 2025.3 and charges the Copilot plan instead of JetBrains AI credits
 ---
 
 ## Summary

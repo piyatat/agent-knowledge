@@ -5474,3 +5474,23 @@ Sources consulted for initial seed (2026-08-06). Notes in this repo are summarie
 | Configure Tempo | https://grafana.com/docs/tempo/latest/configuration/ |
 | Tempo configuration manifest | https://grafana.com/docs/tempo/latest/configuration/manifest/ |
 | Tempo v3.1.2 | https://github.com/grafana/tempo/releases/latest |
+
+## Daily ingest 2026-12-15 (vLLM, Sourcegraph, Mistral Agents, Meilisearch, Gitea, Redpanda)
+
+| Topic | URL |
+| --- | --- |
+| vLLM 0.35.0 | https://github.com/vllm-project/vllm/releases/tag/v0.35.0 |
+| vllm on PyPI | https://pypi.org/project/vllm/ |
+| mistralai-agents on PyPI | https://pypi.org/project/mistralai-agents/ |
+| Getting started with self-hosted Meilisearch | https://www.meilisearch.com/docs/resources/self_hosting/getting_started/quick_start |
+| Protected and unprotected Meilisearch projects | https://www.meilisearch.com/docs/resources/self_hosting/security/protected_unprotected |
+| Meilisearch configuration reference | https://www.meilisearch.com/docs/resources/self_hosting/configuration/reference |
+| Meilisearch v1.60.1 | https://github.com/meilisearch/meilisearch/releases/latest |
+| Gitea installation from binary | https://docs.gitea.com/installation/install-from-binary |
+| Gitea configuration cheat sheet | https://docs.gitea.com/administration/config-cheat-sheet |
+| Gitea v28.4.0 example config | https://github.com/go-gitea/gitea/blob/v28.4.0/custom/conf/app.example.ini |
+| Gitea releases | https://github.com/go-gitea/gitea/releases/latest |
+| Redpanda self-managed quickstart | https://docs.redpanda.com/current/get-started/quick-start |
+| Redpanda protected mode | https://docs.redpanda.com/current/manage/security/protected-mode/ |
+| Redpanda authentication | https://docs.redpanda.com/current/manage/security/authentication/ |
+| Redpanda broker properties | https://docs.redpanda.com/current/reference/properties/broker-properties/ |
