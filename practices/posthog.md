@@ -5,7 +5,7 @@ kind: service
 tags: [posthog, analytics, flags, mcp]
 status: active
 updated: 2026-11-27
-when_to_use: Querying product analytics, feature flags, or errors in PostHog, or letting an agent change them
+when_to_use: Querying analytics, flags, and errors in one PostHog project, where a free org drops events past the monthly allowance, instead of Mixpanel pausing queries
 ---
 
 ## Summary

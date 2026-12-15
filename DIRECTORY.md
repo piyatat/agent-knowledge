@@ -4,7 +4,7 @@
 
 Look here **before acting or while planning**: find the tool, service or protocol that already covers the job, then open its note. The `get` column points to the official page to install or sign up; whether and how to proceed is the user's call. For free-text lookup run `npm run lookup -- "<task>"`. Knowledge/practice notes are in `INDEX.md`.
 
-## Tools (166)
+## Tools (169)
 
 Installable agents, CLIs, SDKs, IDE integrations and plugins.
 
@@ -110,9 +110,9 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [dspy](practices/dspy.md) | Building a Python LM program as signatures and modules, then compiling it against a metric | [link](https://dspy.ai/current/getting-started/installation/) | dspy, sdk, python, optimization | active |
 | [snyk-studio](practices/snyk-studio.md) | Scanning code and dependencies from Claude, Cursor, Codex, or Copilot with the local Snyk CLI | [link](https://app.snyk.io/signup) | snyk, security, mcp, hooks | active |
 | [a2a-python-sdk](practices/a2a-python-sdk.md) | Embedding an Agent2Agent client or server in Python instead of shelling out to the a2a CLI | [link](https://a2aproject.github.io/a2a-python/) | a2a, sdk, python, orchestration | active |
-| [deepeval](practices/deepeval.md) | Unit-testing an agent, RAG pipeline, or MCP client in Pytest or Vitest before production traces | [link](https://deepeval.com/docs/getting-started) | deepeval, evals, mcp, python | active |
+| [deepeval](practices/deepeval.md) | Unit-testing an agent in Pytest or Vitest with DeepEval, where import loads dotenv files and the default judg… | [link](https://deepeval.com/docs/getting-started) | deepeval, evals, mcp, python | active |
 | [snyk-agent-scan](practices/snyk-agent-scan.md) | Inventorying local coding-agent MCP servers and skills for prompt injection before trusting them | [link](https://github.com/snyk/agent-scan/releases) | snyk, security, mcp, skills | active |
-| [arize-phoenix](practices/arize-phoenix.md) | Tracing and scoring an agent on a Phoenix instance you run, including an air-gapped host | [link](https://arize.com/docs/phoenix/get-started) | phoenix, observability, otel, evals | active |
+| [arize-phoenix](practices/arize-phoenix.md) | Tracing an agent on a Phoenix server you run, where loopback leaves authentication off and the MCP execute to… | [link](https://arize.com/docs/phoenix/get-started) | phoenix, observability, otel, evals | active |
 | [vllm](practices/vllm.md) | Serving one open model on a Linux GPU host with vLLM, where an API key still leaves other routes on that port… | [link](https://docs.vllm.ai/en/stable/getting_started/installation/) | vllm, models, serving, openai | active |
 | [mistral-agents-sdk](practices/mistral-agents-sdk.md) | Building a Python agent that runs locally, on your servers, or hosted by Mistral, with sessions that survive… | [link](https://docs.mistral.ai/studio/agents/getting-started/quickstart) | mistral, sdk, python, orchestration | active |
 | [livekit-agents](practices/livekit-agents.md) | Building a Python or Node agent that joins a live audio, video, or phone room | [link](https://docs.livekit.io/agents/start/voice-ai/) | livekit, voice, realtime, sdk | active |
@@ -176,6 +176,9 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [consul](practices/consul.md) | Running a Consul catalog for service discovery, where ACLs and traffic encryption stay off until configured a… | [link](https://developer.hashicorp.com/consul/install) | consul, hashicorp, service-discovery, hosting | active |
 | [envoy](practices/envoy.md) | Routing HTTP with Envoy, where the admin server stays off until an address is set and then has no login, inst… | [link](https://www.envoyproxy.io/docs/envoy/v1.40.2/start/install) | envoy, proxy, load-balancer, hosting | active |
 | [jaeger](practices/jaeger.md) | Querying traces on Jaeger you run, where the query port has no login and also serves an MCP endpoint, instead… | [link](https://www.jaegertracing.io/download/) | jaeger, tracing, observability, mcp | active |
+| [postgrest](practices/postgrest.md) | Exposing Postgres tables as HTTP with PostgREST, where the server binds every IPv4 address and a request with… | [link](https://github.com/PostgREST/postgrest/releases/latest) | postgrest, postgresql, api, http | active |
+| [alertmanager](practices/alertmanager.md) | Routing Prometheus alerts through Alertmanager you run, where basic auth stays off until configured and clust… | [link](https://prometheus.io/download/) | alertmanager, prometheus, alerts, observability | active |
+| [openbao](practices/openbao.md) | Issuing short-lived secrets from an OpenBao server you run, where dev mode listens on loopback with no TLS an… | [link](https://openbao.org/docs/install/) | openbao, secrets, tokens, vault | active |
 
 ## Services (280)
 
@@ -263,7 +266,7 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [exa](practices/exa.md) | Giving an agent Exa search or page contents on pay-as-you-go credits that reset to ten dollars monthly, inste… | [link](https://dashboard.exa.ai/) | exa, mcp, search, web | active |
 | [tavily](practices/tavily.md) | Giving an agent Tavily search and extracts on a no-card monthly credit cap, where crawl and research need a k… | [link](https://app.tavily.com/home) | tavily, mcp, search, web | active |
 | [inngest](practices/inngest.md) | Checkpointing model and tool steps on Inngest Cloud in TypeScript, Python, or Go, with a free tier capped at… | [link](https://app.inngest.com/sign-up) | inngest, durability, orchestration, workflows | active |
-| [mem0](practices/mem0.md) | Extracting conversation facts on Mem0 Platform or the open-source library, where sponsored model calls stop a… | [link](https://app.mem0.ai/) | mem0, memory, mcp, sdk | active |
+| [mem0](practices/mem0.md) | Extracting conversation facts on Mem0 Platform or the library, where the library stores vectors in local Qdra… | [link](https://app.mem0.ai/) | mem0, memory, mcp, sdk | active |
 | [portkey](practices/portkey.md) | Putting model calls and MCP tools behind Portkey after the Palo Alto acquisition, instead of Helicone's reque… | [link](https://app.portkey.ai/) | portkey, gateway, mcp, observability | active |
 | [sourcegraph](practices/sourcegraph.md) | Letting a coding agent search and navigate a private multi-repo codebase through Sourcegraph MCP | [link](https://sourcegraph.com/contact) | sourcegraph, mcp, search, code | active |
 | [zep](practices/zep.md) | Recording episodes on hosted Zep and retrieving a context block, where Free is 10,000 credits a month with no… | [link](https://app.getzep.com/) | zep, memory, mcp, graph | active |
@@ -312,7 +315,7 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [sentry](practices/sentry.md) | Capturing application errors and traces, or letting an agent search Sentry issues and call Seer | [link](https://sentry.io/signup/) | sentry, observability, mcp, errors | active |
 | [workos](practices/workos.md) | Adding customer-brought SSO on WorkOS, where the first million monthly active users are free and each SSO con… | [link](https://workos.com/signup) | workos, auth, mcp, sso | active |
 | [upstash-redis](practices/upstash-redis.md) | Caching or rate-limiting with hosted Redis, or letting an agent run commands and change Upstash databases | [link](https://console.upstash.com/) | upstash, redis, cache, mcp | active |
-| [posthog](practices/posthog.md) | Querying product analytics, feature flags, or errors in PostHog, or letting an agent change them | [link](https://us.posthog.com/signup) | posthog, analytics, flags, mcp | active |
+| [posthog](practices/posthog.md) | Querying analytics, flags, and errors in one PostHog project, where a free org drops events past the monthly… | [link](https://us.posthog.com/signup) | posthog, analytics, flags, mcp | active |
 | [linear-mcp](practices/linear-mcp.md) | Reading or updating Linear issues, projects, and documents from a coding agent | [link](https://linear.app/signup) | linear, mcp, issues, auth | active |
 | [datadog](practices/datadog.md) | Investigating a Datadog org from an agent, where each site has its own MCP host and write tools stay hidden u… | [link](https://app.datadoghq.com/signup) | datadog, observability, mcp, logs | active |
 | [convex](practices/convex.md) | Giving an app a hosted Convex backend, or letting an agent inspect a Convex deployment | [link](https://www.convex.dev/signup) | convex, database, mcp, backend | active |
@@ -361,7 +364,7 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [stytch](practices/stytch.md) | Adding passwordless or organization login, or letting an agent configure a Stytch workspace | [link](https://stytch.com/dashboard/create-account) | stytch, auth, mcp, b2b | active |
 | [ably](practices/ably.md) | Publishing a live stream or agent output to many subscribed clients | [link](https://ably.com/sign-up) | ably, realtime, pubsub, ai-transport | active |
 | [nango](practices/nango.md) | Giving an agent a user's SaaS tools through a scoped session, without handing it provider credentials | [link](https://app.nango.dev/signup) | nango, mcp, auth, integrations | active |
-| [amplitude](practices/amplitude.md) | Querying product events and editing Amplitude charts from an agent, or choosing Amplitude instead of PostHog | [link](https://amplitude.com/get-started) | amplitude, analytics, mcp, experiments | active |
+| [amplitude](practices/amplitude.md) | Editing Amplitude charts from an agent, where the product MCP does not ingest events and three months over th… | [link](https://amplitude.com/get-started) | amplitude, analytics, mcp, experiments | active |
 | [unleash](practices/unleash.md) | Evaluating feature flags inside the app from a polled Unleash configuration, or letting an agent change those… | [link](https://auth.app.getunleash.io/sign-up) | unleash, flags, experiments, mcp | active |
 | [replicate](practices/replicate.md) | Running a model published on Replicate, including a community model, from an agent or the Replicate MCP server | [link](https://replicate.com/signin) | replicate, models, inference, mcp | active |
 | [mux](practices/mux.md) | Storing and playing video on Mux, where Free caps stored on-demand assets and the hosted execute tool is not… | [link](https://dashboard.mux.com/signup) | mux, video, streaming, mcp | active |
@@ -370,7 +373,7 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [neo4j-aura](practices/neo4j-aura.md) | Storing an app’s graph on Neo4j Aura, or letting an agent query that instance over MCP | [link](https://console.neo4j.io/) | neo4j, graph, database, mcp | active |
 | [incident-io](practices/incident-io.md) | Declaring an incident or paging on-call from an agent, or reading what is already open | [link](https://incident.io/free-trial) | incident-io, incidents, on-call, mcp | active |
 | [appwrite](practices/appwrite.md) | Hosting users, data, and files on Appwrite Cloud, where a Free project pauses after a week without Console ac… | [link](https://appwrite.io/sign-up) | appwrite, backend, auth, mcp | active |
-| [mixpanel](practices/mixpanel.md) | Querying product events, funnels, or replays in Mixpanel, or letting an agent change a board or flag | [link](https://mixpanel.com/register/) | mixpanel, analytics, mcp, experiments | active |
+| [mixpanel](practices/mixpanel.md) | Querying Mixpanel funnels and replays, where Free past one million events still ingests and then pauses queri… | [link](https://mixpanel.com/register/) | mixpanel, analytics, mcp, experiments | active |
 | [pagerduty](practices/pagerduty.md) | Reading who is on call or changing a PagerDuty incident from an agent, instead of only receiving a Cursor tri… | [link](https://www.pagerduty.com/sign-up/) | pagerduty, incidents, on-call, mcp | active |
 | [customer-io](practices/customer-io.md) | Sending email, push, SMS, or WhatsApp from one Customer.io audience on a 14-day trial with no lasting free pl… | [link](https://fly.customer.io/signup) | customer-io, messaging, email, mcp | active |
 | [vercel](practices/vercel.md) | Deploying a framework app on Vercel, where Hobby stops when included usage is spent and cannot buy more | [link](https://vercel.com/signup) | vercel, hosting, mcp, deploy | active |

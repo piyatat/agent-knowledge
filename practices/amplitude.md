@@ -5,7 +5,7 @@ kind: service
 tags: [amplitude, analytics, mcp, experiments]
 status: active
 updated: 2026-11-27
-when_to_use: Querying product events and editing Amplitude charts from an agent, or choosing Amplitude instead of PostHog
+when_to_use: Editing Amplitude charts from an agent, where the product MCP does not ingest events and three months over the free two million events can block the org
 ---
 
 ## Summary

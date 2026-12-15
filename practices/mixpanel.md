@@ -5,7 +5,7 @@ kind: service
 tags: [mixpanel, analytics, mcp, experiments]
 status: active
 updated: 2026-11-27
-when_to_use: Querying product events, funnels, or replays in Mixpanel, or letting an agent change a board or flag
+when_to_use: Querying Mixpanel funnels and replays, where Free past one million events still ingests and then pauses queries, and the Query API is not on Free
 ---
 
 ## Summary

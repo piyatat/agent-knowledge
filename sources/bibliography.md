@@ -5412,3 +5412,36 @@ Sources consulted for initial seed (2026-08-06). Notes in this repo are summarie
 | Envoy bootstrap 1.40.2 | https://www.envoyproxy.io/docs/envoy/v1.40.2/api-v3/config/bootstrap/v3/bootstrap.proto.html |
 | Download Jaeger | https://www.jaegertracing.io/download/ |
 | Securing Jaeger 2.23 | https://www.jaegertracing.io/docs/2.23/deployment/security/ |
+
+## Daily ingest 2026-12-15 (Phoenix, DeepEval, Mem0)
+
+| Topic | URL |
+| --- | --- |
+| Start Phoenix | https://arize.com/docs/phoenix/get-started |
+| Phoenix server configuration | https://arize.com/docs/phoenix/self-hosting/configuration |
+| Phoenix MCP server | https://arize.com/docs/phoenix/integrations/mcp |
+| Phoenix authentication by default | https://arize.com/docs/phoenix/release-notes/11-2026/11-02-2026-authentication-by-default-and-decision-annotations |
+| arize-phoenix 23.0.0 | https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v23.0.0 |
+| arize-phoenix on PyPI | https://pypi.org/project/arize-phoenix/ |
+| DeepEval getting started | https://deepeval.com/docs/getting-started |
+| DeepEval MCP task completion | https://deepeval.com/docs/metrics-mcp-task-completion |
+| deepeval on PyPI | https://pypi.org/project/deepeval/ |
+| deepeval on npm | https://www.npmjs.com/package/deepeval |
+| Mem0 platform overview | https://docs.mem0.ai/platform/overview |
+| Mem0 platform vs open source | https://docs.mem0.ai/platform/platform-vs-oss |
+| Mem0 open source overview | https://docs.mem0.ai/open-source/overview |
+| Mem0 pricing FAQ | https://docs.mem0.ai/platform/pricing |
+| Mem0 agent signup | https://docs.mem0.ai/platform/agent-signup |
+| Mem0 delete memory | https://docs.mem0.ai/core-concepts/memory-operations/delete |
+| PostgREST v16.8 | https://github.com/PostgREST/postgrest/releases/latest |
+| PostgREST installation | https://docs.postgrest.org/en/stable/explanations/install.html |
+| PostgREST configuration | https://docs.postgrest.org/en/stable/references/configuration.html |
+| PostgREST authentication | https://docs.postgrest.org/en/stable/references/auth.html |
+| Download Prometheus and Alertmanager | https://prometheus.io/download/ |
+| Alertmanager overview | https://prometheus.io/docs/alerting/latest/alertmanager/ |
+| Alertmanager HTTPS and authentication | https://prometheus.io/docs/alerting/latest/https/ |
+| Alertmanager high availability | https://prometheus.io/docs/alerting/latest/high_availability/ |
+| Alertmanager configuration | https://prometheus.io/docs/alerting/latest/configuration/ |
+| Installing OpenBao | https://openbao.org/docs/install/ |
+| OpenBao dev server | https://openbao.org/docs/concepts/dev-server/ |
+| OpenBao v2.7.3 | https://github.com/openbao/openbao/releases/latest |

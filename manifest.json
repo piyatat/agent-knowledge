@@ -14068,8 +14068,8 @@
       "kind": "tool",
       "category": "llm-observability-evals",
       "status": "active",
-      "updated": "2026-11-17",
-      "when_to_use": "Unit-testing an agent, RAG pipeline, or MCP client in Pytest or Vitest before production traces",
+      "updated": "2026-12-15",
+      "when_to_use": "Unit-testing an agent in Pytest or Vitest with DeepEval, where import loads dotenv files and the default judge is OpenAI",
       "links": {
         "get": "https://deepeval.com/docs/getting-started",
         "docs": "https://deepeval.com/docs/introduction",
@@ -14081,7 +14081,8 @@
         "braintrust",
         "langfuse",
         "llm-judge-bias",
-        "agent-eval-harness"
+        "agent-eval-harness",
+        "deepeval-dotenv-autoload"
       ]
     },
     {
@@ -14148,8 +14149,8 @@
       "kind": "tool",
       "category": "llm-observability-evals",
       "status": "active",
-      "updated": "2026-11-17",
-      "when_to_use": "Tracing and scoring an agent on a Phoenix instance you run, including an air-gapped host",
+      "updated": "2026-12-15",
+      "when_to_use": "Tracing an agent on a Phoenix server you run, where loopback leaves authentication off and the MCP execute tool is on by default",
       "links": {
         "get": "https://arize.com/docs/phoenix/get-started",
         "docs": "https://arize.com/docs/phoenix",
@@ -14161,7 +14162,8 @@
         "agent-observability-otel",
         "promptfoo",
         "inspect-ai",
-        "llm-judge-bias"
+        "llm-judge-bias",
+        "arize-phoenix-mcp-code-mode"
       ]
     },
     {
@@ -14177,8 +14179,8 @@
       "kind": "service",
       "category": "agent-memory",
       "status": "active",
-      "updated": "2026-11-17",
-      "when_to_use": "Extracting conversation facts on Mem0 Platform or the open-source library, where sponsored model calls stop after 30 days unless you add your own provider key",
+      "updated": "2026-12-15",
+      "when_to_use": "Extracting conversation facts on Mem0 Platform or the library, where the library stores vectors in local Qdrant and sponsored model calls stop after 30 days",
       "links": {
         "get": "https://app.mem0.ai/",
         "docs": "https://docs.mem0.ai/platform/quickstart",
@@ -14208,7 +14210,7 @@
       ],
       "kind": "knowledge",
       "status": "active",
-      "updated": "2026-11-17",
+      "updated": "2026-12-15",
       "when_to_use": "A coding agent offers to create a Mem0 account itself, or memories appear under a user nobody claimed",
       "related": [
         "mem0",
@@ -17316,7 +17318,7 @@
       "category": "product-analytics",
       "status": "active",
       "updated": "2026-11-27",
-      "when_to_use": "Querying product analytics, feature flags, or errors in PostHog, or letting an agent change them",
+      "when_to_use": "Querying analytics, flags, and errors in one PostHog project, where a free org drops events past the monthly allowance, instead of Mixpanel pausing queries",
       "links": {
         "get": "https://us.posthog.com/signup",
         "docs": "https://posthog.com/docs/model-context-protocol",
@@ -19867,7 +19869,7 @@
       "category": "product-analytics",
       "status": "active",
       "updated": "2026-11-27",
-      "when_to_use": "Querying product events and editing Amplitude charts from an agent, or choosing Amplitude instead of PostHog",
+      "when_to_use": "Editing Amplitude charts from an agent, where the product MCP does not ingest events and three months over the free two million events can block the org",
       "links": {
         "get": "https://amplitude.com/get-started",
         "docs": "https://amplitude.com/docs/amplitude-ai/amplitude-mcp",
@@ -20383,7 +20385,7 @@
       "category": "product-analytics",
       "status": "active",
       "updated": "2026-11-27",
-      "when_to_use": "Querying product events, funnels, or replays in Mixpanel, or letting an agent change a board or flag",
+      "when_to_use": "Querying Mixpanel funnels and replays, where Free past one million events still ingests and then pauses queries, and the Query API is not on Free",
       "links": {
         "get": "https://mixpanel.com/register/",
         "docs": "https://docs.mixpanel.com/docs/mcp",
@@ -22528,6 +22530,7 @@
       },
       "related": [
         "hashicorp-vault-dev-and-root-token",
+        "openbao",
         "consul",
         "infisical",
         "doppler",
@@ -26594,6 +26597,7 @@
       },
       "related": [
         "postgresql-trust-and-localhost",
+        "postgrest",
         "mysql",
         "neon",
         "supabase",
@@ -26629,6 +26633,7 @@
       },
       "related": [
         "prometheus-open-http-and-retention",
+        "alertmanager",
         "grafana-cloud",
         "grafana-loki",
         "datadog",
@@ -27372,6 +27377,112 @@
       "updated": "2026-12-15",
       "when_to_use": "An agent reading the Firecrawl Agent docs followed a sentence on that page about obtaining an API key",
       "related": ["firecrawl"]
+    },
+    {
+      "id": "arize-phoenix-mcp-code-mode",
+      "path": "failure-modes/arize-phoenix-mcp-code-mode.md",
+      "title": "Phoenix MCP ran agent-written Python, or loopback left that endpoint with no login",
+      "tags": ["phoenix", "mcp", "auth", "code"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-15",
+      "when_to_use": "A Phoenix MCP client called execute or a GraphQL mutation, or a loopback Phoenix accepted that call with no API key",
+      "related": ["arize-phoenix", "langfuse", "braintrust"]
+    },
+    {
+      "id": "deepeval-dotenv-autoload",
+      "path": "failure-modes/deepeval-dotenv-autoload.md",
+      "title": "DeepEval loaded a dotenv file on import and sent traces once a Confident key was set",
+      "tags": ["deepeval", "evals", "secrets", "dotenv"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-15",
+      "when_to_use": "A DeepEval import picked up an API key from a dotenv file, or a test run started sending traces to Confident AI",
+      "related": ["deepeval", "promptfoo", "inspect-ai", "llm-judge-bias"]
+    },
+    {
+      "id": "postgrest",
+      "path": "practices/postgrest.md",
+      "title": "PostgREST — HTTP over a Postgres schema you already run",
+      "tags": ["postgrest", "postgresql", "api", "http"],
+      "kind": "tool",
+      "category": "databases",
+      "status": "active",
+      "updated": "2026-12-15",
+      "when_to_use": "Exposing Postgres tables as HTTP with PostgREST, where the server binds every IPv4 address and a request with no JWT runs as the anonymous role if one is set",
+      "links": {
+        "get": "https://github.com/PostgREST/postgrest/releases/latest",
+        "docs": "https://docs.postgrest.org/en/stable/references/configuration.html",
+        "home": "https://docs.postgrest.org/en/stable/explanations/install.html"
+      },
+      "related": ["postgrest-anon-role-and-bind", "postgresql", "supabase", "neon"]
+    },
+    {
+      "id": "postgrest-anon-role-and-bind",
+      "path": "failure-modes/postgrest-anon-role-and-bind.md",
+      "title": "PostgREST answered with no JWT, or the listener was on every IPv4 address",
+      "tags": ["postgrest", "postgresql", "auth", "http"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-15",
+      "when_to_use": "A PostgREST port returned rows with no Authorization header, or the process was bound to every IPv4 address on port 3000",
+      "related": ["postgrest", "postgresql", "postgresql-trust-and-localhost"]
+    },
+    {
+      "id": "alertmanager",
+      "path": "practices/alertmanager.md",
+      "title": "Alertmanager — grouping and silencing for alerts you already collect",
+      "tags": ["alertmanager", "prometheus", "alerts", "observability"],
+      "kind": "tool",
+      "category": "app-observability",
+      "status": "active",
+      "updated": "2026-12-15",
+      "when_to_use": "Routing Prometheus alerts through Alertmanager you run, where basic auth stays off until configured and cluster gossip listens on every interface",
+      "links": {
+        "get": "https://prometheus.io/download/",
+        "docs": "https://prometheus.io/docs/alerting/latest/https/",
+        "home": "https://prometheus.io/docs/alerting/latest/alertmanager/"
+      },
+      "related": ["alertmanager-open-http-and-gossip", "prometheus", "grafana-cloud", "pagerduty"]
+    },
+    {
+      "id": "alertmanager-open-http-and-gossip",
+      "path": "failure-modes/alertmanager-open-http-and-gossip.md",
+      "title": "Alertmanager accepted an HTTP call with no login, or gossip was open on every interface",
+      "tags": ["alertmanager", "prometheus", "auth", "alerts"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-15",
+      "when_to_use": "An Alertmanager port returned status or reloaded config with no login, or cluster port 9094 answered without TLS",
+      "related": ["alertmanager", "prometheus", "prometheus-open-http-and-retention"]
+    },
+    {
+      "id": "openbao",
+      "path": "practices/openbao.md",
+      "title": "OpenBao — a secrets server you run, with an insecure dev mode",
+      "tags": ["openbao", "secrets", "tokens", "vault"],
+      "kind": "tool",
+      "category": "secrets-security",
+      "status": "active",
+      "updated": "2026-12-15",
+      "when_to_use": "Issuing short-lived secrets from an OpenBao server you run, where dev mode listens on loopback with no TLS and prints a root token, instead of IBM Vault",
+      "links": {
+        "get": "https://openbao.org/docs/install/",
+        "docs": "https://openbao.org/docs/concepts/dev-server/",
+        "home": "https://openbao.org/docs/install/"
+      },
+      "related": ["openbao-dev-server", "hashicorp-vault", "hashicorp-vault-dev-and-root-token", "infisical", "doppler"]
+    },
+    {
+      "id": "openbao-dev-server",
+      "path": "failure-modes/openbao-dev-server.md",
+      "title": "An agent used an OpenBao dev server and the root token it printed",
+      "tags": ["openbao", "secrets", "tokens", "dev"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-15",
+      "when_to_use": "An agent is pointed at an OpenBao dev server on port 8200, or a config still holds the root token that process printed",
+      "related": ["openbao", "hashicorp-vault", "hashicorp-vault-dev-and-root-token"]
     }
   ]
 }

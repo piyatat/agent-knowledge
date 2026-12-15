@@ -6,8 +6,8 @@
 
 Each line: id (opens the note with sources) · when it fits · get (install or sign-up page) and docs, where known · pitfalls (failure-mode notes about this product) · date last updated. Deprecated entries are listed last, without a get link. Back to [all categories](../llms.txt).
 
-- [arize-phoenix](../practices/arize-phoenix.md) (tool) · Tracing and scoring an agent on a Phoenix instance you run, including an air-gapped host · get: https://arize.com/docs/phoenix/get-started · docs: https://arize.com/docs/phoenix · updated 2026-11-17
-- [deepeval](../practices/deepeval.md) (tool) · Unit-testing an agent, RAG pipeline, or MCP client in Pytest or Vitest before production traces · get: https://deepeval.com/docs/getting-started · docs: https://deepeval.com/docs/introduction · updated 2026-11-17
+- [arize-phoenix](../practices/arize-phoenix.md) (tool) · Tracing an agent on a Phoenix server you run, where loopback leaves authentication off and the MCP execute tool is on by default · get: https://arize.com/docs/phoenix/get-started · docs: https://arize.com/docs/phoenix · pitfalls: [arize-phoenix-mcp-code-mode](../failure-modes/arize-phoenix-mcp-code-mode.md) · updated 2026-12-15
+- [deepeval](../practices/deepeval.md) (tool) · Unit-testing an agent in Pytest or Vitest with DeepEval, where import loads dotenv files and the default judge is OpenAI · get: https://deepeval.com/docs/getting-started · docs: https://deepeval.com/docs/introduction · pitfalls: [deepeval-dotenv-autoload](../failure-modes/deepeval-dotenv-autoload.md) · updated 2026-12-15
 - [inspect-ai](../practices/inspect-ai.md) (tool) · Writing a Python eval that runs a tool-using agent, or scoring Claude Code or Codex inside a sandbox · get: https://inspect.aisi.org.uk/ · docs: https://inspect.aisi.org.uk/agents.html · updated 2026-12-10
 - [promptfoo](../practices/promptfoo.md) (tool) · Regression-testing prompts from a YAML file in CI, or red-teaming an endpoint whose attack text is produced by a remote Promptfoo service by default · get: https://www.promptfoo.dev/docs/installation/ · docs: https://www.promptfoo.dev/docs/getting-started/ · updated 2026-12-14
 - [braintrust](../practices/braintrust.md) (service) · Scoring experiments and online evals in hosted Braintrust, including Loop, without running the trace store yourself · get: https://www.braintrust.dev/signup · docs: https://docs.braintrust.dev/ · updated 2026-11-24
@@ -19,10 +19,10 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 ## Related practices
 
 - [agent-observability-otel](../practices/agent-observability-otel.md) · Instrumenting agent loops for latency, cost, tool failures, or multi-agent debugging
+- [arize-phoenix-mcp-code-mode](../failure-modes/arize-phoenix-mcp-code-mode.md) · A Phoenix MCP client called execute or a GraphQL mutation, or a loopback Phoenix accepted that call with no API key
 - [cursor-agent-sdk-evals](../practices/cursor-agent-sdk-evals.md) · Authoring evals/*.eval.ts, asserting tools/replies/judges, or running agent-sdk eval in CI
+- [deepeval-dotenv-autoload](../failure-modes/deepeval-dotenv-autoload.md) · A DeepEval import picked up an API key from a dotenv file, or a test run started sending traces to Confident AI
 - [opik-unflushed-traces](../failure-modes/opik-unflushed-traces.md) · An Opik trace never shows up after a short script, or cloud and self-hosted settings are mixed
 - [agent-eval-harness](../practices/agent-eval-harness.md) · Designing offline evals, replay suites, or CI gates for tool-using agents
 - [langsmith-trace-tier-and-cap](../failure-modes/langsmith-trace-tier-and-cap.md) · A LangSmith trace disappeared after 14 days, feedback made the bill jump, or ingest returned 429 at 5,000 traces
 - [llm-judge-bias](../practices/llm-judge-bias.md) · Scoring agents with an LLM judge or shipping eval numbers from preference tests
-- [logfire-mcp-budget-and-ingest](../failure-modes/logfire-mcp-budget-and-ingest.md) · Logfire MCP returns no rows or 429, new spans stop arriving on the free plan, or an agent deleted a dashboard
-- [otlp-partial-success-and-profiles-path](../failure-modes/otlp-partial-success-and-profiles-path.md) · An OTLP export returned HTTP 200 while dropping spans, or profiles went to the wrong path
