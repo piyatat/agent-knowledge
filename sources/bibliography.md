@@ -5445,3 +5445,32 @@ Sources consulted for initial seed (2026-08-06). Notes in this repo are summarie
 | Installing OpenBao | https://openbao.org/docs/install/ |
 | OpenBao dev server | https://openbao.org/docs/concepts/dev-server/ |
 | OpenBao v2.7.3 | https://github.com/openbao/openbao/releases/latest |
+
+## Daily ingest 2026-12-15 (Snyk, Portkey, VictoriaMetrics, Qdrant, Tempo)
+
+| Topic | URL |
+| --- | --- |
+| Getting started with Snyk Studio | https://docs.snyk.io/agent-security/agentic-security-with-snyk-studio/getting-started-with-snyk-studio |
+| Snyk CLI v1.1309.1 | https://github.com/snyk/cli/releases/latest |
+| snyk-agent-scan on PyPI | https://pypi.org/project/snyk-agent-scan/ |
+| Agent Scan v0.7.4 | https://github.com/snyk/agent-scan/releases/latest |
+| snyk/agent-scan README | https://github.com/snyk/agent-scan/blob/main/README.md |
+| Portkey | https://portkey.ai/ |
+| Portkey pricing URL | https://portkey.ai/pricing |
+| Portkey sign-up URL | https://app.portkey.ai/signup |
+| License for AI Gateway | https://docs.paloaltonetworks.com/prisma-airs/activation-and-onboarding/license-ai-gateway |
+| Portkey-AI/gateway | https://github.com/Portkey-AI/gateway |
+| VictoriaMetrics quick start | https://docs.victoriametrics.com/victoriametrics/quick-start/ |
+| Single-node VictoriaMetrics | https://docs.victoriametrics.com/victoriametrics/single-server-victoriametrics/ |
+| VictoriaMetrics releases | https://github.com/VictoriaMetrics/VictoriaMetrics/releases |
+| VictoriaMetrics common HTTP flags | https://github.com/VictoriaMetrics/VictoriaMetrics/blob/master/docs/victoriametrics/victoria_metrics_common_flags.md |
+| Qdrant installation | https://qdrant.tech/documentation/installation/ |
+| Qdrant security | https://qdrant.tech/documentation/security/ |
+| Qdrant local quickstart | https://qdrant.tech/documentation/quickstart/ |
+| Qdrant config.yaml | https://github.com/qdrant/qdrant/blob/master/config/config.yaml |
+| Qdrant v1.20.3 | https://github.com/qdrant/qdrant/releases/tag/v1.20.3 |
+| Deploy Tempo on Linux | https://grafana.com/docs/tempo/latest/set-up-for-tracing/setup-tempo/deploy/locally/linux/ |
+| Tempo authentication | https://grafana.com/docs/tempo/latest/operations/authentication/ |
+| Configure Tempo | https://grafana.com/docs/tempo/latest/configuration/ |
+| Tempo configuration manifest | https://grafana.com/docs/tempo/latest/configuration/manifest/ |
+| Tempo v3.1.2 | https://github.com/grafana/tempo/releases/latest |

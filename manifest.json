@@ -7996,7 +7996,7 @@
       ],
       "status": "active",
       "updated": "2026-12-07",
-      "when_to_use": "Configuring Cline (VS Code / Desktop / CLI) rules or skills, or adding MCP via cline mcp",
+      "when_to_use": "Configuring Cline rules that fail open on invalid YAML, or skills where a global name beats the workspace, instead of a host that only reads AGENTS.md",
       "links": {
         "get": "https://docs.cline.bot/getting-started/installing-cline",
         "docs": "https://docs.cline.bot/mcp/mcp-overview",
@@ -8254,7 +8254,7 @@
       ],
       "status": "active",
       "updated": "2026-12-06",
-      "when_to_use": "Configuring Warp Agent (app or CLI) rules, skills, or MCP, or migrating WARP.md / third-party skill dirs",
+      "when_to_use": "Configuring Warp Agent where WARP.md beats AGENTS.md in the same directory and the app keeps a separate MCP config from the CLI",
       "related": [
         "agents-md-open-format",
         "agent-skills-open-standard",
@@ -8502,7 +8502,7 @@
       ],
       "status": "active",
       "updated": "2026-12-06",
-      "when_to_use": "Running Charm Crush in a repo, or configuring crush.json context paths and MCP",
+      "when_to_use": "Running Charm Crush, where every matching context file is combined, instead of one of CLAUDE.md or AGENTS.md winning",
       "related": [
         "agents-md-open-format",
         "warp-agent",
@@ -13907,7 +13907,7 @@
       "category": "code-review",
       "product": "Snyk",
       "status": "active",
-      "updated": "2026-11-17",
+      "updated": "2026-12-15",
       "when_to_use": "Scanning code and dependencies from Claude, Cursor, Codex, or Copilot with the local Snyk CLI",
       "related": [
         "semgrep-guardian",
@@ -14099,7 +14099,7 @@
       "category": "secrets-security",
       "product": "Snyk",
       "status": "active",
-      "updated": "2026-11-17",
+      "updated": "2026-12-15",
       "when_to_use": "Inventorying local coding-agent MCP servers and skills for prompt injection before trusting them",
       "links": {
         "get": "https://github.com/snyk/agent-scan/releases",
@@ -14127,7 +14127,7 @@
       ],
       "kind": "knowledge",
       "status": "active",
-      "updated": "2026-11-17",
+      "updated": "2026-12-15",
       "when_to_use": "Running Agent Scan on an untrusted mcp.json, or a CI scan that never prompts",
       "related": [
         "snyk-agent-scan",
@@ -14221,7 +14221,7 @@
     {
       "id": "portkey",
       "path": "practices/portkey.md",
-      "title": "Portkey — model gateway, guardrails, and MCP proxy",
+      "title": "Portkey — hosted sign-up now opens Prisma AIRS",
       "tags": [
         "portkey",
         "gateway",
@@ -14230,12 +14230,11 @@
       ],
       "kind": "service",
       "category": "model-gateways",
-      "status": "active",
-      "updated": "2026-11-17",
-      "when_to_use": "Putting model calls and MCP tools behind Portkey after the Palo Alto acquisition, instead of Helicone's request log or a Vercel list-price key",
+      "status": "deprecated",
+      "updated": "2026-12-15",
+      "when_to_use": "Seeing that hosted Portkey sign-up and pricing now open Prisma AIRS, which Palo Alto sells by demo, instead of the old self-serve Developer plan",
       "links": {
-        "get": "https://app.portkey.ai/",
-        "docs": "https://portkey.ai/docs/product/ai-gateway",
+        "docs": "https://docs.paloaltonetworks.com/prisma-airs/activation-and-onboarding/license-ai-gateway",
         "home": "https://portkey.ai/"
       },
       "related": [
@@ -15658,6 +15657,7 @@
       },
       "related": [
         "qdrant-cloud-idle-keys",
+        "qdrant",
         "mem0",
         "zep",
         "zilliz-cloud",
@@ -26638,7 +26638,8 @@
         "grafana-loki",
         "datadog",
         "new-relic",
-        "opentelemetry-collector"
+        "opentelemetry-collector",
+        "victoriametrics"
       ]
     },
     {
@@ -27354,7 +27355,7 @@
         "docs": "https://www.jaegertracing.io/docs/2.23/deployment/security/",
         "home": "https://www.jaegertracing.io/download/"
       },
-      "related": ["jaeger-query-open", "opentelemetry-collector", "prometheus", "grafana"]
+      "related": ["jaeger-query-open", "grafana-tempo", "opentelemetry-collector", "prometheus", "grafana"]
     },
     {
       "id": "jaeger-query-open",
@@ -27483,6 +27484,90 @@
       "updated": "2026-12-15",
       "when_to_use": "An agent is pointed at an OpenBao dev server on port 8200, or a config still holds the root token that process printed",
       "related": ["openbao", "hashicorp-vault", "hashicorp-vault-dev-and-root-token"]
+    },
+    {
+      "id": "victoriametrics",
+      "path": "practices/victoriametrics.md",
+      "title": "VictoriaMetrics — a metrics server you run, with no password by default",
+      "tags": ["victoriametrics", "metrics", "prometheus", "observability"],
+      "kind": "tool",
+      "category": "app-observability",
+      "status": "active",
+      "updated": "2026-12-15",
+      "when_to_use": "Storing metrics on single-node VictoriaMetrics, where the process listens on every interface with no password and keeps samples for a month, instead of Prometheus dropping them at 15 days",
+      "links": {
+        "get": "https://docs.victoriametrics.com/victoriametrics/quick-start/",
+        "docs": "https://docs.victoriametrics.com/victoriametrics/single-server-victoriametrics/",
+        "home": "https://docs.victoriametrics.com/victoriametrics/quick-start/"
+      },
+      "related": ["victoriametrics-open-http-and-delete", "prometheus", "prometheus-open-http-and-retention", "grafana", "grafana-cloud"]
+    },
+    {
+      "id": "victoriametrics-open-http-and-delete",
+      "path": "failure-modes/victoriametrics-open-http-and-delete.md",
+      "title": "VictoriaMetrics answered on every interface, and a delete needed no key",
+      "tags": ["victoriametrics", "metrics", "auth", "prometheus"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-15",
+      "when_to_use": "A VictoriaMetrics port on 8428 answered with no password, or a delete call removed series without a delete key",
+      "related": ["victoriametrics", "prometheus", "prometheus-open-http-and-retention"]
+    },
+    {
+      "id": "qdrant",
+      "path": "practices/qdrant.md",
+      "title": "Qdrant — a vector database you run, with no API key by default",
+      "tags": ["qdrant", "vectors", "search", "auth"],
+      "kind": "tool",
+      "category": "vector-retrieval",
+      "status": "active",
+      "updated": "2026-12-15",
+      "when_to_use": "Running Qdrant yourself, where it listens on every interface with no API key and CORS on, instead of Qdrant Cloud which requires a key",
+      "links": {
+        "get": "https://qdrant.tech/documentation/installation/",
+        "docs": "https://qdrant.tech/documentation/security/",
+        "home": "https://qdrant.tech/documentation/quickstart/"
+      },
+      "related": ["qdrant-no-api-key", "qdrant-cloud", "qdrant-cloud-idle-keys", "mem0", "pinecone"]
+    },
+    {
+      "id": "qdrant-no-api-key",
+      "path": "failure-modes/qdrant-no-api-key.md",
+      "title": "Qdrant accepted reads and writes with no API key",
+      "tags": ["qdrant", "vectors", "auth", "cors"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-15",
+      "when_to_use": "A Qdrant HTTP or gRPC port accepted reads and writes with no API key",
+      "related": ["qdrant", "qdrant-cloud", "qdrant-cloud-idle-keys"]
+    },
+    {
+      "id": "grafana-tempo",
+      "path": "practices/grafana-tempo.md",
+      "title": "Grafana Tempo — a trace store you run, with no login",
+      "tags": ["tempo", "grafana", "tracing", "observability"],
+      "kind": "tool",
+      "category": "app-observability",
+      "status": "active",
+      "updated": "2026-12-15",
+      "when_to_use": "Storing traces on Tempo you run, where nothing checks a login and multitenancy stays off until set, instead of Jaeger which also serves an MCP endpoint",
+      "links": {
+        "get": "https://grafana.com/docs/tempo/latest/set-up-for-tracing/setup-tempo/deploy/locally/linux/",
+        "docs": "https://grafana.com/docs/tempo/latest/operations/authentication/",
+        "home": "https://grafana.com/docs/tempo/latest/set-up-for-tracing/setup-tempo/deploy/locally/linux/"
+      },
+      "related": ["grafana-tempo-no-auth", "jaeger", "jaeger-query-open", "grafana", "grafana-cloud", "opentelemetry-collector"]
+    },
+    {
+      "id": "grafana-tempo-no-auth",
+      "path": "failure-modes/grafana-tempo-no-auth.md",
+      "title": "Tempo answered a trace query with no login",
+      "tags": ["tempo", "grafana", "tracing", "auth"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-15",
+      "when_to_use": "A Tempo query port answered with no login, or an install sample left OTLP listening on every interface",
+      "related": ["grafana-tempo", "jaeger", "jaeger-query-open", "grafana-cloud"]
     }
   ]
 }

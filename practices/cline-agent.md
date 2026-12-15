@@ -4,7 +4,7 @@ title: Cline — rules, skills, MCP, and CLI
 tags: [cline, skills, mcp, agents-md]
 status: active
 updated: 2026-12-07
-when_to_use: Configuring Cline (VS Code / Desktop / CLI) rules or skills, or adding MCP via cline mcp
+when_to_use: Configuring Cline rules that fail open on invalid YAML, or skills where a global name beats the workspace, instead of a host that only reads AGENTS.md
 ---
 
 ## Summary

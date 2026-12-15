@@ -4,7 +4,7 @@ title: Crush — Charm terminal agent, context files, MCP
 tags: [crush, cli, mcp, agents-md]
 status: active
 updated: 2026-12-06
-when_to_use: Running Charm Crush in a repo, or configuring crush.json context paths and MCP
+when_to_use: Running Charm Crush, where every matching context file is combined, instead of one of CLAUDE.md or AGENTS.md winning
 ---
 
 ## Summary

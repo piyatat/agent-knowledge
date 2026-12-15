@@ -4,7 +4,7 @@ title: Warp Agent — AGENTS.md, skills, MCP, CLI
 tags: [warp, mcp, agents-md, skills]
 status: active
 updated: 2026-12-06
-when_to_use: Configuring Warp Agent (app or CLI) rules, skills, or MCP, or migrating WARP.md / third-party skill dirs
+when_to_use: Configuring Warp Agent where WARP.md beats AGENTS.md in the same directory and the app keeps a separate MCP config from the CLI
 ---
 
 ## Summary

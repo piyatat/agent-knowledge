@@ -4,7 +4,7 @@
 
 Look here **before acting or while planning**: find the tool, service or protocol that already covers the job, then open its note. The `get` column points to the official page to install or sign up; whether and how to proceed is the user's call. For free-text lookup run `npm run lookup -- "<task>"`. Knowledge/practice notes are in `INDEX.md`.
 
-## Tools (169)
+## Tools (172)
 
 Installable agents, CLIs, SDKs, IDE integrations and plugins.
 
@@ -43,7 +43,7 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [jetbrains-junie-cli](practices/jetbrains-junie-cli.md) | Running Junie in a terminal or CI, where a headless run skips project config until that repo is trusted for t… | [link](https://junie.jetbrains.com/docs/junie-cli.html) | jetbrains, cli, ci, acp | active |
 | [kiro-cli](practices/kiro-cli.md) | Installing kiro-cli, choosing V3 vs --v2, or replacing an Amazon Q Developer IDE plugin before its 2027-04-30… | [link](https://kiro.dev/docs/getting-started/installation/) | kiro, cli, mcp, amazon | active |
 | [windsurf-cascade](practices/windsurf-cascade.md) | Configuring Cascade or Devin Desktop rules/MCP, or distinguishing Cascade from Devin Local, CLI, Spaces, and… | [link](https://devin.ai/download) | windsurf, mcp, agents-md, rules | active |
-| [cline-agent](practices/cline-agent.md) | Configuring Cline (VS Code / Desktop / CLI) rules or skills, or adding MCP via cline mcp | [link](https://docs.cline.bot/getting-started/installing-cline) | cline, skills, mcp, agents-md | active |
+| [cline-agent](practices/cline-agent.md) | Configuring Cline rules that fail open on invalid YAML, or skills where a global name beats the workspace, in… | [link](https://docs.cline.bot/getting-started/installing-cline) | cline, skills, mcp, agents-md | active |
 | [openhands-agent](practices/openhands-agent.md) | Running OpenHands through Agent Canvas or the SDK, or adding MCP, rather than the unmaintained CLI | [link](https://docs.openhands.dev/openhands/usage/agent-canvas/setup) | openhands, mcp, agents-md, orchestration | active |
 | [opencode-agent](practices/opencode-agent.md) | Installing the Anomaly OpenCode desktop or terminal agent, or wiring its MCP, skills, and AGENTS.md | [link](https://opencode.ai/) | opencode, mcp, skills, agents-md | active |
 | [factory-droid](practices/factory-droid.md) | Running Factory’s Droid (CLI, desktop/web App, droid exec), or authoring AGENTS.md / .factory skills, hooks,… | [link](https://docs.factory.com/welcome) | factory, cli, skills, agents-md | active |
@@ -51,14 +51,14 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [zed-external-agents](practices/zed-external-agents.md) | Installing Claude/Codex/OpenCode/Cursor/Copilot in Zed via ACP, or deciding Zed Agent settings vs an External… | [link](https://zed.dev/download) | zed, acp, mcp, orchestration | active |
 | [claude-cowork](practices/claude-cowork.md) | Distinguishing Claude Cowork from Claude Code, or configuring Cowork cloud tasks, browser, or permissions | [link](https://claude.com/download) | claude, orchestration, browser, automations | active |
 | [aider-agent](practices/aider-agent.md) | Running Aider in a git repo, or loading AGENTS.md / conventions instead of a skills/MCP host | [link](https://aider.chat/docs/install.html) | aider, agents-md, cli, git | active |
-| [warp-agent](practices/warp-agent.md) | Configuring Warp Agent (app or CLI) rules, skills, or MCP, or migrating WARP.md / third-party skill dirs | [link](https://www.warp.dev/download) | warp, mcp, agents-md, skills | active |
+| [warp-agent](practices/warp-agent.md) | Configuring Warp Agent where WARP.md beats AGENTS.md in the same directory and the app keeps a separate MCP c… | [link](https://www.warp.dev/download) | warp, mcp, agents-md, skills | active |
 | [devin-cli](practices/devin-cli.md) | Running Cognition Devin in the terminal, handing a session to Devin Cloud, or configuring .devin MCP / plugin… | [link](https://devin.ai/download) | devin, cli, mcp, agents-md | active |
 | [qwen-code](practices/qwen-code.md) | Running Alibaba's Qwen Code CLI, where QWEN.md and AGENTS.md both stay loaded and a subagent can run Claude C… | [link](https://qwenlm.github.io/qwen-code-docs/en/users/overview/) | qwen, cli, mcp, skills | active |
 | [replit-agent](practices/replit-agent.md) | Configuring Replit Agent project context, workspace skills, or MCP servers (not AGENTS.md hosts) | [link](https://replit.com/login) | replit, skills, mcp, memory | active |
 | [trae-agent](practices/trae-agent.md) | Configuring ByteDance Trae IDE or traecli rules/skills/MCP, or distinguishing them from the OSS trae-agent re… | [link](https://www.trae.ai/download) | trae, cli, mcp, skills | active |
 | [kilo-code](practices/kilo-code.md) | Installing Kilo Code (VS Code/CLI/cloud) or migrating archived Roo Code rules, modes, and MCP | [link](https://kilo.ai/docs/getting-started/installing) | kilo, cli, mcp, skills | active |
 | [kimi-code](practices/kimi-code.md) | Running Moonshot's Kimi Code CLI, where an agent file can replace the whole system prompt and IDE clients con… | [link](https://www.kimi.com/code/docs/en/kimi-code-cli/guides/getting-started) | kimi, cli, mcp, skills | active |
-| [crush-agent](practices/crush-agent.md) | Running Charm Crush in a repo, or configuring crush.json context paths and MCP | [link](https://crush.charm.land/) | crush, cli, mcp, agents-md | active |
+| [crush-agent](practices/crush-agent.md) | Running Charm Crush, where every matching context file is combined, instead of one of CLAUDE.md or AGENTS.md… | [link](https://crush.charm.land/) | crush, cli, mcp, agents-md | active |
 | [antigravity-cli](practices/antigravity-cli.md) | Configuring Antigravity (2.0 / CLI / IDE) rules, skills, MCP, or plugins instead of Gemini CLI settings.json | [link](https://antigravity.google/download) | antigravity, gemini, cli, mcp | active |
 | [minimax-code](practices/minimax-code.md) | Running MiniMax Code on the desktop or the mcode CLI, where Plan Mode is separate from Ask, Auto, and Full an… | [link](https://code.minimax.io/docs/code/get-started/download) | minimax, cli, mcp, agents-md | active |
 | [github-copilot-xcode-eclipse](practices/github-copilot-xcode-eclipse.md) | Enabling Copilot agent/chat/MCP in Xcode or Eclipse, or checking which features those IDEs still lack vs VS C… | [link](https://docs.github.com/en/copilot/how-tos/set-up/install-copilot-extension) | github, ux, mcp, interoperability | active |
@@ -179,8 +179,11 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [postgrest](practices/postgrest.md) | Exposing Postgres tables as HTTP with PostgREST, where the server binds every IPv4 address and a request with… | [link](https://github.com/PostgREST/postgrest/releases/latest) | postgrest, postgresql, api, http | active |
 | [alertmanager](practices/alertmanager.md) | Routing Prometheus alerts through Alertmanager you run, where basic auth stays off until configured and clust… | [link](https://prometheus.io/download/) | alertmanager, prometheus, alerts, observability | active |
 | [openbao](practices/openbao.md) | Issuing short-lived secrets from an OpenBao server you run, where dev mode listens on loopback with no TLS an… | [link](https://openbao.org/docs/install/) | openbao, secrets, tokens, vault | active |
+| [victoriametrics](practices/victoriametrics.md) | Storing metrics on single-node VictoriaMetrics, where the process listens on every interface with no password… | [link](https://docs.victoriametrics.com/victoriametrics/quick-start/) | victoriametrics, metrics, prometheus, observability | active |
+| [qdrant](practices/qdrant.md) | Running Qdrant yourself, where it listens on every interface with no API key and CORS on, instead of Qdrant C… | [link](https://qdrant.tech/documentation/installation/) | qdrant, vectors, search, auth | active |
+| [grafana-tempo](practices/grafana-tempo.md) | Storing traces on Tempo you run, where nothing checks a login and multitenancy stays off until set, instead o… | [link](https://grafana.com/docs/tempo/latest/set-up-for-tracing/setup-tempo/deploy/locally/linux/) | tempo, grafana, tracing, observability | active |
 
-## Services (280)
+## Services (279)
 
 Hosted platforms, cloud agents, integrations and managed features.
 
@@ -267,7 +270,6 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [tavily](practices/tavily.md) | Giving an agent Tavily search and extracts on a no-card monthly credit cap, where crawl and research need a k… | [link](https://app.tavily.com/home) | tavily, mcp, search, web | active |
 | [inngest](practices/inngest.md) | Checkpointing model and tool steps on Inngest Cloud in TypeScript, Python, or Go, with a free tier capped at… | [link](https://app.inngest.com/sign-up) | inngest, durability, orchestration, workflows | active |
 | [mem0](practices/mem0.md) | Extracting conversation facts on Mem0 Platform or the library, where the library stores vectors in local Qdra… | [link](https://app.mem0.ai/) | mem0, memory, mcp, sdk | active |
-| [portkey](practices/portkey.md) | Putting model calls and MCP tools behind Portkey after the Palo Alto acquisition, instead of Helicone's reque… | [link](https://app.portkey.ai/) | portkey, gateway, mcp, observability | active |
 | [sourcegraph](practices/sourcegraph.md) | Letting a coding agent search and navigate a private multi-repo codebase through Sourcegraph MCP | [link](https://sourcegraph.com/contact) | sourcegraph, mcp, search, code | active |
 | [zep](practices/zep.md) | Recording episodes on hosted Zep and retrieving a context block, where Free is 10,000 credits a month with no… | [link](https://app.getzep.com/) | zep, memory, mcp, graph | active |
 | [helicone](practices/helicone.md) | Logging every model call's cost and latency on Helicone, with gateway credits or your own provider keys, inst… | [link](https://us.helicone.ai/signup) | helicone, gateway, observability, models | active |
