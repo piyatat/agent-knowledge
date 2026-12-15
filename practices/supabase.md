@@ -5,7 +5,7 @@ kind: service
 tags: [supabase, postgres, auth, mcp]
 status: active
 updated: 2026-11-26
-when_to_use: Hosting an app’s Postgres with Auth and Storage, or letting an agent query a Supabase project
+when_to_use: Hosting Postgres plus Auth and Storage on Supabase, where a free project pauses after a week idle, instead of Firestore or scale-to-zero Postgres
 ---
 
 ## Summary

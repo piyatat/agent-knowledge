@@ -2,7 +2,7 @@
   "name": "agent-knowledge",
   "version": "0.1.0",
   "description": "Directory for AI agents to look up knowledge, tools and services before acting or while planning — curated notes with sources",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "entries": [
     {
       "id": "mcp-progressive-disclosure",
@@ -13632,8 +13632,8 @@
       "kind": "tool",
       "category": "mcp-tooling",
       "status": "active",
-      "updated": "2026-11-17",
-      "when_to_use": "Running catalog MCP servers in containers and sharing one gateway across coding agents",
+      "updated": "2026-12-15",
+      "when_to_use": "Running catalog MCP servers in Docker containers through one gateway, where Dynamic MCP can add servers during the chat, instead of pinning each server in the client",
       "related": [
         "docker-mcp-dynamic-tools",
         "docker-sandboxes",
@@ -13660,7 +13660,7 @@
       ],
       "kind": "knowledge",
       "status": "active",
-      "updated": "2026-11-17",
+      "updated": "2026-12-15",
       "when_to_use": "A coding agent connected to Docker MCP Toolkit can install extra catalog servers mid-chat",
       "related": [
         "docker-mcp-toolkit",
@@ -13714,7 +13714,7 @@
       "kind": "tool",
       "category": "mcp-tooling",
       "status": "active",
-      "updated": "2026-11-17",
+      "updated": "2026-12-15",
       "when_to_use": "Giving a coding agent symbol-level search and edit over MCP instead of only grep and line edits",
       "related": [
         "claude-code-lsp",
@@ -13794,14 +13794,15 @@
       "kind": "service",
       "category": "web-data",
       "status": "active",
-      "updated": "2026-11-17",
-      "when_to_use": "Turning a URL or a search into markdown for an agent, or driving a page after the scrape",
+      "updated": "2026-12-15",
+      "when_to_use": "Turning a URL into markdown on Firecrawl, where Free returns HTTP 402 when monthly credits are gone and cannot buy more, instead of a search-only index",
       "links": {
         "get": "https://www.firecrawl.dev/signin?view=signup",
         "docs": "https://docs.firecrawl.dev/",
         "home": "https://www.firecrawl.dev/pricing"
       },
       "related": [
+        "firecrawl-agent-onboarding",
         "exa",
         "browserbase",
         "stagehand",
@@ -17057,7 +17058,7 @@
       "category": "databases",
       "status": "active",
       "updated": "2026-11-26",
-      "when_to_use": "Hosting an app’s Postgres with Auth and Storage, or letting an agent query a Supabase project",
+      "when_to_use": "Hosting Postgres plus Auth and Storage on Supabase, where a free project pauses after a week idle, instead of Firestore or scale-to-zero Postgres",
       "links": {
         "get": "https://supabase.com/dashboard/sign-up",
         "docs": "https://supabase.com/docs/guides/ai-tools/mcp",
@@ -20052,7 +20053,7 @@
       "category": "storage-media",
       "status": "active",
       "updated": "2026-11-26",
-      "when_to_use": "Uploading video and playing it back from an app, or letting an agent manage a Mux environment",
+      "when_to_use": "Storing and playing video on Mux, where Free caps stored on-demand assets and the hosted execute tool is not read-only, instead of CDN image transforms",
       "links": {
         "get": "https://dashboard.mux.com/signup",
         "docs": "https://www.mux.com/docs/integrations/mcp-server",
@@ -20145,7 +20146,7 @@
       "category": "databases",
       "status": "active",
       "updated": "2026-11-26",
-      "when_to_use": "Hosting an app’s Auth and Firestore on Google, or letting an agent change that Firebase project",
+      "when_to_use": "Hosting Firestore and Firebase Auth on Spark, where the MCP server is local and a quota shutoff lasts the month, instead of hosted Postgres",
       "links": {
         "get": "https://console.firebase.google.com/",
         "docs": "https://firebase.google.com/docs/ai-assistance/mcp-server",
@@ -22527,6 +22528,7 @@
       },
       "related": [
         "hashicorp-vault-dev-and-root-token",
+        "consul",
         "infisical",
         "doppler",
         "aws-secrets-manager"
@@ -27148,7 +27150,7 @@
         "docs": "https://opentelemetry.io/docs/collector/configuration/",
         "home": "https://opentelemetry.io/docs/collector/installation/"
       },
-      "related": ["opentelemetry-collector-example-bind", "prometheus", "grafana", "agent-observability-otel"]
+      "related": ["opentelemetry-collector-example-bind", "jaeger", "prometheus", "grafana", "agent-observability-otel"]
     },
     {
       "id": "opentelemetry-collector-example-bind",
@@ -27258,6 +27260,7 @@
       },
       "related": [
         "haproxy-stats-no-auth",
+        "envoy",
         "nginx",
         "caddy",
         "traefik",
@@ -27274,6 +27277,101 @@
       "updated": "2026-12-14",
       "when_to_use": "An HAProxy stats page answered with no login after stats enable, or the page still showed the version",
       "related": ["haproxy", "nginx", "caddy", "traefik"]
+    },
+    {
+      "id": "consul",
+      "path": "practices/consul.md",
+      "title": "Consul — the service catalog you run",
+      "tags": ["consul", "hashicorp", "service-discovery", "hosting"],
+      "kind": "tool",
+      "category": "hosting",
+      "status": "active",
+      "updated": "2026-12-15",
+      "when_to_use": "Running a Consul catalog for service discovery, where ACLs and traffic encryption stay off until configured and the HTTP API starts on loopback, instead of a mesh proxy",
+      "links": {
+        "get": "https://developer.hashicorp.com/consul/install",
+        "docs": "https://developer.hashicorp.com/consul/docs/secure",
+        "home": "https://developer.hashicorp.com/consul/install"
+      },
+      "related": ["consul-acl-off", "envoy", "kubernetes", "hashicorp-vault"]
+    },
+    {
+      "id": "consul-acl-off",
+      "path": "failure-modes/consul-acl-off.md",
+      "title": "Consul answered the catalog with no ACL, or allow was still the default policy",
+      "tags": ["consul", "acl", "service-discovery", "auth"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-15",
+      "when_to_use": "A Consul HTTP or DNS port answered with no ACL token, or enabling ACLs still allowed every operation the rules did not name",
+      "related": ["consul", "envoy", "hashicorp-vault"]
+    },
+    {
+      "id": "envoy",
+      "path": "practices/envoy.md",
+      "title": "Envoy — the HTTP proxy you run",
+      "tags": ["envoy", "proxy", "load-balancer", "hosting"],
+      "kind": "tool",
+      "category": "hosting",
+      "status": "active",
+      "updated": "2026-12-15",
+      "when_to_use": "Routing HTTP with Envoy, where the admin server stays off until an address is set and then has no login, instead of HAProxy or a label-based router",
+      "links": {
+        "get": "https://www.envoyproxy.io/docs/envoy/v1.40.2/start/install",
+        "docs": "https://www.envoyproxy.io/docs/envoy/v1.40.2/operations/admin",
+        "home": "https://www.envoyproxy.io/"
+      },
+      "related": ["envoy-admin-no-auth", "haproxy", "traefik", "consul", "nginx"]
+    },
+    {
+      "id": "envoy-admin-no-auth",
+      "path": "failure-modes/envoy-admin-no-auth.md",
+      "title": "Envoy admin answered with no login after an address was set",
+      "tags": ["envoy", "admin", "auth", "proxy"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-15",
+      "when_to_use": "An Envoy admin port accepted a request with no login, or a GET that looked like a shutdown did not change the process",
+      "related": ["envoy", "haproxy", "traefik"]
+    },
+    {
+      "id": "jaeger",
+      "path": "practices/jaeger.md",
+      "title": "Jaeger — the trace store you run",
+      "tags": ["jaeger", "tracing", "observability", "mcp"],
+      "kind": "tool",
+      "category": "app-observability",
+      "status": "active",
+      "updated": "2026-12-15",
+      "when_to_use": "Querying traces on Jaeger you run, where the query port has no login and also serves an MCP endpoint, instead of a hosted trace product",
+      "links": {
+        "get": "https://www.jaegertracing.io/download/",
+        "docs": "https://www.jaegertracing.io/docs/2.23/deployment/security/",
+        "home": "https://www.jaegertracing.io/download/"
+      },
+      "related": ["jaeger-query-open", "opentelemetry-collector", "prometheus", "grafana"]
+    },
+    {
+      "id": "jaeger-query-open",
+      "path": "failure-modes/jaeger-query-open.md",
+      "title": "Jaeger query answered with no login, and the MCP endpoint was on the same port",
+      "tags": ["jaeger", "tracing", "mcp", "auth"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-15",
+      "when_to_use": "A Jaeger query port returned traces with no login, or an MCP client reached span data on that same listener",
+      "related": ["jaeger", "opentelemetry-collector", "prometheus"]
+    },
+    {
+      "id": "firecrawl-agent-onboarding",
+      "path": "failure-modes/firecrawl-agent-onboarding.md",
+      "title": "The Firecrawl Agent page addresses an AI reader about onboarding",
+      "tags": ["firecrawl", "onboarding", "docs", "prompt"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-15",
+      "when_to_use": "An agent reading the Firecrawl Agent docs followed a sentence on that page about obtaining an API key",
+      "related": ["firecrawl"]
     }
   ]
 }

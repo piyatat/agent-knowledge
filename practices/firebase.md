@@ -5,7 +5,7 @@ kind: service
 tags: [firebase, firestore, auth, mcp]
 status: active
 updated: 2026-11-26
-when_to_use: Hosting an app’s Auth and Firestore on Google, or letting an agent change that Firebase project
+when_to_use: Hosting Firestore and Firebase Auth on Spark, where the MCP server is local and a quota shutoff lasts the month, instead of hosted Postgres
 ---
 
 ## Summary

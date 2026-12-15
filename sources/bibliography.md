@@ -5375,3 +5375,40 @@ Sources consulted for initial seed (2026-08-06). Notes in this repo are summarie
 | HAProxy | https://www.haproxy.org/ |
 | HAProxy 3.5 source directory | https://www.haproxy.org/download/3.5/src/ |
 | HAProxy 3.5 configuration manual | https://docs.haproxy.org/3.5/configuration.html |
+
+## Daily ingest 2026-12-15
+
+| Topic | URL |
+| --- | --- |
+| Docker MCP Catalog and Toolkit | https://docs.docker.com/ai/mcp-catalog-and-toolkit/ |
+| Docker MCP Toolkit | https://docs.docker.com/ai/mcp-catalog-and-toolkit/toolkit/ |
+| Docker MCP Catalog | https://docs.docker.com/ai/mcp-catalog-and-toolkit/catalog/ |
+| Docker MCP CLI | https://docs.docker.com/ai/mcp-catalog-and-toolkit/cli/ |
+| Docker MCP Profiles | https://docs.docker.com/ai/mcp-catalog-and-toolkit/profiles/ |
+| Docker MCP Gateway | https://docs.docker.com/ai/mcp-catalog-and-toolkit/mcp-gateway |
+| Docker MCP FAQs | https://docs.docker.com/ai/mcp-catalog-and-toolkit/faqs/ |
+| Dynamic MCP | https://docs.docker.com/ai/mcp-catalog-and-toolkit/dynamic-mcp/ |
+| Serena installation | https://oraios.github.io/serena/02-usage/010_installation.html |
+| Serena running | https://oraios.github.io/serena/02-usage/020_running.html |
+| Serena clients | https://oraios.github.io/serena/02-usage/030_clients.html |
+| Serena dashboard | https://oraios.github.io/serena/02-usage/060_dashboard.html |
+| Serena security | https://oraios.github.io/serena/02-usage/070_security.html |
+| serena-agent on PyPI | https://pypi.org/project/serena-agent/ |
+| Serena v2.1.0 | https://github.com/oraios/serena/releases/tag/v2.1.0 |
+| Firecrawl pricing | https://www.firecrawl.dev/pricing |
+| Firecrawl billing | https://docs.firecrawl.dev/billing |
+| Firecrawl rate limits | https://docs.firecrawl.dev/rate-limits |
+| Firecrawl agent | https://docs.firecrawl.dev/features/agent |
+| Firecrawl sign-up | https://www.firecrawl.dev/signin?view=signup |
+| Install Consul | https://developer.hashicorp.com/consul/install |
+| Secure Consul | https://developer.hashicorp.com/consul/docs/secure |
+| Consul general parameters | https://developer.hashicorp.com/consul/docs/reference/agent/configuration-file/general |
+| Consul ACL parameters | https://developer.hashicorp.com/consul/docs/reference/agent/configuration-file/acl |
+| Consul deployment guide | https://developer.hashicorp.com/consul/tutorials/production-vms/deployment-guide |
+| Envoy | https://www.envoyproxy.io/ |
+| Installing Envoy 1.40.2 | https://www.envoyproxy.io/docs/envoy/v1.40.2/start/install |
+| Installing Envoy latest docs | https://www.envoyproxy.io/docs/envoy/latest/start/install |
+| Envoy admin 1.40.2 | https://www.envoyproxy.io/docs/envoy/v1.40.2/operations/admin |
+| Envoy bootstrap 1.40.2 | https://www.envoyproxy.io/docs/envoy/v1.40.2/api-v3/config/bootstrap/v3/bootstrap.proto.html |
+| Download Jaeger | https://www.jaegertracing.io/download/ |
+| Securing Jaeger 2.23 | https://www.jaegertracing.io/docs/2.23/deployment/security/ |

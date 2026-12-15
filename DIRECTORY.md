@@ -4,7 +4,7 @@
 
 Look here **before acting or while planning**: find the tool, service or protocol that already covers the job, then open its note. The `get` column points to the official page to install or sign up; whether and how to proceed is the user's call. For free-text lookup run `npm run lookup -- "<task>"`. Knowledge/practice notes are in `INDEX.md`.
 
-## Tools (163)
+## Tools (166)
 
 Installable agents, CLIs, SDKs, IDE integrations and plugins.
 
@@ -104,7 +104,7 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [promptfoo](practices/promptfoo.md) | Regression-testing prompts from a YAML file in CI, or red-teaming an endpoint whose attack text is produced b… | [link](https://www.promptfoo.dev/docs/installation/) | promptfoo, evals, red-team, ci | active |
 | [chrome-devtools-mcp](practices/chrome-devtools-mcp.md) | Letting a coding agent inspect a live Chrome page, record a performance trace, or read the console | [link](https://developer.chrome.com/docs/devtools/agents/get-started) | chrome, mcp, browser, debugging | active |
 | [inspect-ai](practices/inspect-ai.md) | Writing a Python eval that runs a tool-using agent, or scoring Claude Code or Codex inside a sandbox | [link](https://inspect.aisi.org.uk/) | inspect, evals, sandbox, python | active |
-| [docker-mcp-toolkit](practices/docker-mcp-toolkit.md) | Running catalog MCP servers in containers and sharing one gateway across coding agents | [link](https://docs.docker.com/get-docker/) | docker, mcp, gateway, security | active |
+| [docker-mcp-toolkit](practices/docker-mcp-toolkit.md) | Running catalog MCP servers in Docker containers through one gateway, where Dynamic MCP can add servers durin… | [link](https://docs.docker.com/get-docker/) | docker, mcp, gateway, security | active |
 | [serena](practices/serena.md) | Giving a coding agent symbol-level search and edit over MCP instead of only grep and line edits | [link](https://oraios.github.io/serena/02-usage/010_installation.html) | serena, mcp, lsp, editing | active |
 | [agno](practices/agno.md) | Building a Python agent, team, or workflow and serving it as an API or MCP server you host | [link](https://docs.agno.com/sdk/introduction) | agno, sdk, python, orchestration | active |
 | [dspy](practices/dspy.md) | Building a Python LM program as signatures and modules, then compiling it against a metric | [link](https://dspy.ai/current/getting-started/installation/) | dspy, sdk, python, optimization | active |
@@ -173,6 +173,9 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [kubernetes](practices/kubernetes.md) | Running a cluster you install with kubeadm, where each Pod mounts an API token unless you opt out and a reque… | [link](https://kubernetes.io/releases/download/) | kubernetes, containers, kubeadm, hosting | active |
 | [grafana-loki](practices/grafana-loki.md) | Storing logs on a Loki process you run, where the local config turns tenant checks off and usage reports stay… | [link](https://grafana.com/docs/loki/latest/setup/install/local/) | loki, grafana, logs, observability | active |
 | [haproxy](practices/haproxy.md) | Load-balancing TCP or HTTP with HAProxy, where the stats page defaults to no login, instead of a web server s… | [link](https://www.haproxy.org/download/3.5/src/) | haproxy, proxy, load-balancer, hosting | active |
+| [consul](practices/consul.md) | Running a Consul catalog for service discovery, where ACLs and traffic encryption stay off until configured a… | [link](https://developer.hashicorp.com/consul/install) | consul, hashicorp, service-discovery, hosting | active |
+| [envoy](practices/envoy.md) | Routing HTTP with Envoy, where the admin server stays off until an address is set and then has no login, inst… | [link](https://www.envoyproxy.io/docs/envoy/v1.40.2/start/install) | envoy, proxy, load-balancer, hosting | active |
+| [jaeger](practices/jaeger.md) | Querying traces on Jaeger you run, where the query port has no login and also serves an MCP endpoint, instead… | [link](https://www.jaegertracing.io/download/) | jaeger, tracing, observability, mcp | active |
 
 ## Services (280)
 
@@ -256,7 +259,7 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [github-mcp-server](practices/github-mcp-server.md) | Giving a coding agent GitHub issues, pull requests, and repository tools through GitHub's hosted MCP server | [link](https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/customize-copilot/extend-copilot-with-tools-and-context/set-up-the-github-mcp-server) | github, mcp, git, auth | active |
 | [braintrust](practices/braintrust.md) | Scoring experiments and online evals in hosted Braintrust, including Loop, without running the trace store yo… | [link](https://www.braintrust.dev/signup) | braintrust, evals, observability, tracing | active |
 | [composio](practices/composio.md) | Giving an agent authenticated GitHub, Gmail, Slack, or other app tools without writing each OAuth flow | [link](https://dashboard.composio.dev/login) | composio, mcp, auth, tools | active |
-| [firecrawl](practices/firecrawl.md) | Turning a URL or a search into markdown for an agent, or driving a page after the scrape | [link](https://www.firecrawl.dev/signin?view=signup) | firecrawl, mcp, web, scrape | active |
+| [firecrawl](practices/firecrawl.md) | Turning a URL into markdown on Firecrawl, where Free returns HTTP 402 when monthly credits are gone and canno… | [link](https://www.firecrawl.dev/signin?view=signup) | firecrawl, mcp, web, scrape | active |
 | [exa](practices/exa.md) | Giving an agent Exa search or page contents on pay-as-you-go credits that reset to ten dollars monthly, inste… | [link](https://dashboard.exa.ai/) | exa, mcp, search, web | active |
 | [tavily](practices/tavily.md) | Giving an agent Tavily search and extracts on a no-card monthly credit cap, where crawl and research need a k… | [link](https://app.tavily.com/home) | tavily, mcp, search, web | active |
 | [inngest](practices/inngest.md) | Checkpointing model and tool steps on Inngest Cloud in TypeScript, Python, or Go, with a free tier capped at… | [link](https://app.inngest.com/sign-up) | inngest, durability, orchestration, workflows | active |
@@ -304,7 +307,7 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [clerk](practices/clerk.md) | Adding app sign-up on Clerk, where Hobby stops at 50,000 retained users per app, instead of WorkOS billing ea… | [link](https://dashboard.clerk.com/sign-up) | clerk, auth, mcp, users | active |
 | [neon](practices/neon.md) | Giving an app or agent a hosted Postgres that branches and suspends when idle | [link](https://neon.com/signup) | neon, postgres, database, mcp | active |
 | [stripe](practices/stripe.md) | Letting an agent create Stripe customers, Checkout sessions, or subscriptions, or look up a payment | [link](https://dashboard.stripe.com/register) | stripe, payments, mcp, billing | active |
-| [supabase](practices/supabase.md) | Hosting an app’s Postgres with Auth and Storage, or letting an agent query a Supabase project | [link](https://supabase.com/dashboard/sign-up) | supabase, postgres, auth, mcp | active |
+| [supabase](practices/supabase.md) | Hosting Postgres plus Auth and Storage on Supabase, where a free project pauses after a week idle, instead of… | [link](https://supabase.com/dashboard/sign-up) | supabase, postgres, auth, mcp | active |
 | [resend](practices/resend.md) | Sending app email through Resend, or letting an agent manage domains, templates, and inbound mail | [link](https://resend.com/signup) | resend, email, mcp, messaging | active |
 | [sentry](practices/sentry.md) | Capturing application errors and traces, or letting an agent search Sentry issues and call Seer | [link](https://sentry.io/signup/) | sentry, observability, mcp, errors | active |
 | [workos](practices/workos.md) | Adding customer-brought SSO on WorkOS, where the first million monthly active users are free and each SSO con… | [link](https://workos.com/signup) | workos, auth, mcp, sso | active |
@@ -361,9 +364,9 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [amplitude](practices/amplitude.md) | Querying product events and editing Amplitude charts from an agent, or choosing Amplitude instead of PostHog | [link](https://amplitude.com/get-started) | amplitude, analytics, mcp, experiments | active |
 | [unleash](practices/unleash.md) | Evaluating feature flags inside the app from a polled Unleash configuration, or letting an agent change those… | [link](https://auth.app.getunleash.io/sign-up) | unleash, flags, experiments, mcp | active |
 | [replicate](practices/replicate.md) | Running a model published on Replicate, including a community model, from an agent or the Replicate MCP server | [link](https://replicate.com/signin) | replicate, models, inference, mcp | active |
-| [mux](practices/mux.md) | Uploading video and playing it back from an app, or letting an agent manage a Mux environment | [link](https://dashboard.mux.com/signup) | mux, video, streaming, mcp | active |
+| [mux](practices/mux.md) | Storing and playing video on Mux, where Free caps stored on-demand assets and the hosted execute tool is not… | [link](https://dashboard.mux.com/signup) | mux, video, streaming, mcp | active |
 | [cloudinary](practices/cloudinary.md) | Transforming and delivering images or video from a CDN, or letting an agent manage a Cloudinary product envir… | [link](https://cloudinary.com/users/register_free) | cloudinary, images, video, mcp | active |
-| [firebase](practices/firebase.md) | Hosting an app’s Auth and Firestore on Google, or letting an agent change that Firebase project | [link](https://console.firebase.google.com/) | firebase, firestore, auth, mcp | active |
+| [firebase](practices/firebase.md) | Hosting Firestore and Firebase Auth on Spark, where the MCP server is local and a quota shutoff lasts the mon… | [link](https://console.firebase.google.com/) | firebase, firestore, auth, mcp | active |
 | [neo4j-aura](practices/neo4j-aura.md) | Storing an app’s graph on Neo4j Aura, or letting an agent query that instance over MCP | [link](https://console.neo4j.io/) | neo4j, graph, database, mcp | active |
 | [incident-io](practices/incident-io.md) | Declaring an incident or paging on-call from an agent, or reading what is already open | [link](https://incident.io/free-trial) | incident-io, incidents, on-call, mcp | active |
 | [appwrite](practices/appwrite.md) | Hosting users, data, and files on Appwrite Cloud, where a Free project pauses after a week without Console ac… | [link](https://appwrite.io/sign-up) | appwrite, backend, auth, mcp | active |

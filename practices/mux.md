@@ -5,7 +5,7 @@ kind: service
 tags: [mux, video, streaming, mcp]
 status: active
 updated: 2026-11-26
-when_to_use: Uploading video and playing it back from an app, or letting an agent manage a Mux environment
+when_to_use: Storing and playing video on Mux, where Free caps stored on-demand assets and the hosted execute tool is not read-only, instead of CDN image transforms
 ---
 
 ## Summary
