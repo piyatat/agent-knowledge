@@ -5,7 +5,7 @@ kind: service
 tags: [daytona, sandbox, isolation, sdk]
 status: active
 updated: 2026-12-07
-when_to_use: Running agent code in a Daytona sandbox (container, VM, GPU, or macOS) you can stop, pause, or archive
+when_to_use: Stopping, pausing, or archiving a Daytona sandbox that can be a container, a VM, a GPU, or macOS, instead of an E2B Linux VM that dies after five minutes
 ---
 
 ## Summary

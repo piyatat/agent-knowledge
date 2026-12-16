@@ -4,7 +4,7 @@
 
 Look here **before acting or while planning**: find the tool, service or protocol that already covers the job, then open its note. The `get` column points to the official page to install or sign up; whether and how to proceed is the user's call. For free-text lookup run `npm run lookup -- "<task>"`. Knowledge/practice notes are in `INDEX.md`.
 
-## Tools (186)
+## Tools (189)
 
 Installable agents, CLIs, SDKs, IDE integrations and plugins.
 
@@ -136,7 +136,7 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [trivy](practices/trivy.md) | Scanning images, filesystems, or IaC with Trivy, where the binary ships no vulnerability database and a skipp… | [link](https://github.com/aquasecurity/trivy/releases/latest) | trivy, vulnerabilities, containers, iac | active |
 | [renovate](practices/renovate.md) | Opening dependency update pull requests with Mend Renovate, where automerge waits for checks and merges one b… | [link](https://github.com/apps/renovate) | renovate, dependencies, supply-chain, github | active |
 | [duckdb](practices/duckdb.md) | Querying local files with in-process DuckDB, where one process owns read-write access and the memory limit re… | [link](https://duckdb.org/install/) | duckdb, sql, analytics, local | active |
-| [pulumi](practices/pulumi.md) | Declaring cloud resources in Pulumi, where a DIY backend needs its passphrase and a resource id stays plainte… | [link](https://app.pulumi.com/signup/) | pulumi, iac, secrets, cloud | active |
+| [pulumi](practices/pulumi.md) | Using a Pulumi DIY backend, where the passphrase is required and a resource id stays plaintext in state, inst… | [link](https://app.pulumi.com/signup/) | pulumi, iac, secrets, cloud | active |
 | [terraform](practices/terraform.md) | Declaring cloud resources in Terraform, where marking a value sensitive still stores it in state and a stuck… | [link](https://developer.hashicorp.com/terraform/install) | terraform, iac, state, secrets | active |
 | [tailscale](practices/tailscale.md) | Joining machines on a private Tailscale network, where a reusable auth key can add more devices and revoking… | [link](https://tailscale.com/download) | tailscale, vpn, network, auth | active |
 | [cloudflare-tunnel](practices/cloudflare-tunnel.md) | Exposing a local service through Cloudflare Tunnel, where a quick tunnel hostname changes every start and any… | [link](https://developers.cloudflare.com/tunnel/downloads/) | cloudflare, tunnel, cloudflared, ingress | active |
@@ -196,6 +196,9 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [authentik](practices/authentik.md) | Running your own OIDC or SAML server with authentik, where the first visitor to port 9000 sets the akadmin pa… | [link](https://docs.goauthentik.io/install-config/install/docker-compose/) | authentik, oidc, saml, identity | active |
 | [ntfy](practices/ntfy.md) | Sending phone or webhook alerts from an ntfy server you run, where a fresh process listens on port 80 and any… | [link](https://docs.ntfy.sh/install/) | ntfy, push, notifications, self-hosted | active |
 | [victorialogs](practices/victorialogs.md) | Storing logs on VictoriaLogs you run, where the process listens on every interface with no password and drops… | [link](https://docs.victoriametrics.com/victorialogs/quickstart/) | victorialogs, logs, observability, auth | active |
+| [apisix](practices/apisix.md) | Putting HTTP routes on Apache APISIX you run, where the Docker example publishes Admin port 9180 with a fixed… | [link](https://apisix.apache.org/docs/apisix/installation-guide/) | apisix, gateway, http, auth | active |
+| [questdb](practices/questdb.md) | Storing time series on QuestDB you run, where HTTP port 9000 has no login and Postgres wire uses admin with p… | [link](https://questdb.com/docs/deployment/systemd/) | questdb, time-series, database, auth | active |
+| [surrealdb](practices/surrealdb.md) | Running SurrealDB, where the Homebrew service starts as root with password root and unauthenticated mode trea… | [link](https://surrealdb.com/docs/running/installation) | surrealdb, database, auth, docker | active |
 
 ## Services (279)
 
@@ -266,7 +269,7 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [qodo-platform](practices/qodo-platform.md) | Adding Qodo review on a pull request, where a trial workspace stops at 100 reviews a day until a paid plan re… | [link](https://app.qodo.ai/) | qodo, review, github, skills | active |
 | [e2b-sandboxes](practices/e2b-sandboxes.md) | Running agent code in an E2B Linux VM, where the default timeout of five minutes kills the sandbox unless pau… | [link](https://console.e2b.dev/sign-up) | e2b, sandbox, isolation, sdk | active |
 | [cloudflare-agents](practices/cloudflare-agents.md) | Hosting one named agent per Cloudflare Durable Object, with its own SQLite and no tool-approval step, instead… | [link](https://dash.cloudflare.com/sign-up) | cloudflare, hosting, durable, pi | active |
-| [daytona-sandboxes](practices/daytona-sandboxes.md) | Running agent code in a Daytona sandbox (container, VM, GPU, or macOS) you can stop, pause, or archive | [link](https://app.daytona.io/) | daytona, sandbox, isolation, sdk | active |
+| [daytona-sandboxes](practices/daytona-sandboxes.md) | Stopping, pausing, or archiving a Daytona sandbox that can be a container, a VM, a GPU, or macOS, instead of… | [link](https://app.daytona.io/) | daytona, sandbox, isolation, sdk | active |
 | [vercel-sandbox](practices/vercel-sandbox.md) | Running untrusted or agent-generated code in a Vercel Firecracker microVM with Active CPU billing | [link](https://vercel.com/signup) | vercel, sandbox, isolation, sdk | active |
 | [modal-sandboxes](practices/modal-sandboxes.md) | Running agent code in a Modal sandbox billed at the max of the reserved request and the burst, where a GPU sa… | [link](https://modal.com/signup) | modal, sandbox, isolation, sdk | active |
 | [langsmith-agent-server](practices/langsmith-agent-server.md) | Hosting a LangGraph or other framework agent with durable threads, separate from LangSmith tracing | [link](https://smith.langchain.com/) | langsmith, hosting, orchestration, durability | active |
@@ -324,7 +327,7 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [figma-mcp](practices/figma-mcp.md) | Letting an agent read a Figma frame or write frames back to the canvas | [link](https://www.figma.com/signup) | figma, mcp, design, auth | active |
 | [mistral-ocr](practices/mistral-ocr.md) | Turning a PDF or scan into markdown with Mistral's hosted OCR instead of a local parser | [link](https://console.mistral.ai) | mistral, documents, ocr, parse | active |
 | [clerk](practices/clerk.md) | Adding app sign-up on Clerk, where Hobby stops at 50,000 retained users per app, instead of WorkOS billing ea… | [link](https://dashboard.clerk.com/sign-up) | clerk, auth, mcp, users | active |
-| [neon](practices/neon.md) | Giving an app or agent a hosted Postgres that branches and suspends when idle | [link](https://neon.com/signup) | neon, postgres, database, mcp | active |
+| [neon](practices/neon.md) | Branching a hosted Postgres on Neon that suspends when idle, instead of many embedded SQLite databases on Tur… | [link](https://neon.com/signup) | neon, postgres, database, mcp | active |
 | [stripe](practices/stripe.md) | Letting an agent create Stripe customers, Checkout sessions, or subscriptions, or look up a payment | [link](https://dashboard.stripe.com/register) | stripe, payments, mcp, billing | active |
 | [supabase](practices/supabase.md) | Hosting Postgres plus Auth and Storage on Supabase, where a free project pauses after a week idle, instead of… | [link](https://supabase.com/dashboard/sign-up) | supabase, postgres, auth, mcp | active |
 | [resend](practices/resend.md) | Sending app email through Resend, or letting an agent manage domains, templates, and inbound mail | [link](https://resend.com/signup) | resend, email, mcp, messaging | active |

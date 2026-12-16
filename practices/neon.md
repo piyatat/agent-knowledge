@@ -5,7 +5,7 @@ kind: service
 tags: [neon, postgres, database, mcp]
 status: active
 updated: 2026-11-21
-when_to_use: Giving an app or agent a hosted Postgres that branches and suspends when idle
+when_to_use: Branching a hosted Postgres on Neon that suspends when idle, instead of many embedded SQLite databases on Turso
 ---
 
 ## Summary

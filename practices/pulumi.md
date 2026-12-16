@@ -5,7 +5,7 @@ tags: [pulumi, iac, secrets, cloud]
 kind: tool
 status: active
 updated: 2026-12-10
-when_to_use: Declaring cloud resources in Pulumi, where a DIY backend needs its passphrase and a resource id stays plaintext in state
+when_to_use: Using a Pulumi DIY backend, where the passphrase is required and a resource id stays plaintext in state, instead of Terraform state that still stores sensitive values
 ---
 
 ## Summary

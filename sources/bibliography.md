@@ -5597,3 +5597,34 @@ Sources consulted for initial seed (2026-08-06). Notes in this repo are summarie
 | ntfy v2.38.4 | https://github.com/binwiederhier/ntfy/releases/latest |
 | VictoriaLogs quick start | https://docs.victoriametrics.com/victorialogs/quickstart/ |
 | VictoriaLogs security and load balancing | https://docs.victoriametrics.com/victorialogs/security-and-lb/ |
+
+## Daily ingest 2026-12-16 (Claude Managed Agents, Temporal, Fireworks Nexus, APISIX, QuestDB, SurrealDB)
+
+| Topic | URL |
+| --- | --- |
+| Claude Managed Agents overview | https://platform.claude.com/docs/en/managed-agents/overview |
+| Self-hosted Claude Managed Agents | https://platform.claude.com/docs/en/managed-agents/self-hosted |
+| Temporal Cloud get started | https://docs.temporal.io/cloud/get-started |
+| Temporal Cloud pricing | https://docs.temporal.io/cloud/pricing |
+| Temporal Cloud Actions | https://docs.temporal.io/evaluate/cloud/actions |
+| Temporal Cloud API keys | https://docs.temporal.io/cloud/api-keys |
+| Temporal Cloud namespaces | https://docs.temporal.io/cloud/namespaces |
+| Temporal Cloud system limits | https://docs.temporal.io/evaluate/cloud/limits |
+| Fireworks Nexus quickstart | https://docs.fireworks.ai/nexus/quickstart |
+| Fireworks Nexus Auto | https://docs.fireworks.ai/nexus/auto |
+| Fireworks Nexus plans | https://docs.fireworks.ai/nexus/plans |
+| Fireworks Nexus data security | https://docs.fireworks.ai/nexus/data-security |
+| Fireworks Nexus APIs and SDKs | https://docs.fireworks.ai/nexus/apis-and-sdks |
+| Fireworks Nexus Provider Keys | https://docs.fireworks.ai/nexus/provider-keys |
+| APISIX installation | https://apisix.apache.org/docs/apisix/installation-guide/ |
+| APISIX Admin API | https://apisix.apache.org/docs/apisix/admin-api/ |
+| APISIX Docker example config | https://github.com/apache/apisix-docker/blob/master/example/apisix_conf/config.yaml |
+| APISIX Docker Compose example | https://github.com/apache/apisix-docker/blob/master/example/docker-compose.yml |
+| QuestDB systemd install | https://questdb.com/docs/deployment/systemd/ |
+| QuestDB HTTP server | https://questdb.com/docs/configuration/http-server/ |
+| QuestDB Postgres wire protocol | https://questdb.com/docs/configuration/postgres-wire-protocol/ |
+| QuestDB PGWire overview | https://questdb.com/docs/connect/compatibility/pgwire/overview/ |
+| QuestDB minimal HTTP server | https://questdb.com/docs/configuration/http-min-server/ |
+| Install SurrealDB | https://surrealdb.com/docs/running/installation |
+| SurrealDB Docker | https://surrealdb.com/docs/running/docker |
+| surreal db start | https://surrealdb.com/docs/reference/cli/db/commands/start |

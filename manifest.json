@@ -10322,7 +10322,7 @@
         "orchestration"
       ],
       "status": "active",
-      "updated": "2026-11-18",
+      "updated": "2026-12-16",
       "when_to_use": "Calling Anthropic’s hosted agent REST/SDK instead of the Messages API or Claude Agent SDK, or running /claude-api managed-agents-secure",
       "links": {
         "get": "https://platform.claude.com/",
@@ -12517,7 +12517,7 @@
       "category": "sandboxes",
       "status": "active",
       "updated": "2026-12-07",
-      "when_to_use": "Running agent code in a Daytona sandbox (container, VM, GPU, or macOS) you can stop, pause, or archive",
+      "when_to_use": "Stopping, pausing, or archiving a Daytona sandbox that can be a container, a VM, a GPU, or macOS, instead of an E2B Linux VM that dies after five minutes",
       "links": {
         "get": "https://app.daytona.io/",
         "docs": "https://www.daytona.io/docs/en/sandboxes/",
@@ -14722,7 +14722,7 @@
       "kind": "service",
       "category": "workflows-queues",
       "status": "active",
-      "updated": "2026-11-18",
+      "updated": "2026-12-16",
       "when_to_use": "Running the agent loop as a Temporal Workflow on Cloud or a server you operate, billed per Action rather than a credit pack",
       "links": {
         "get": "https://cloud.temporal.io/",
@@ -14990,7 +14990,7 @@
       "kind": "service",
       "category": "model-gateways",
       "status": "active",
-      "updated": "2026-11-18",
+      "updated": "2026-12-16",
       "when_to_use": "Routing Claude Code, Codex, Cursor, or Copilot through Fireworks Nexus, where closed-model turns bill your own provider key",
       "links": {
         "get": "https://nexus.fireworks.ai/",
@@ -15021,7 +15021,7 @@
       ],
       "kind": "knowledge",
       "status": "active",
-      "updated": "2026-11-18",
+      "updated": "2026-12-16",
       "when_to_use": "A Nexus Auto turn billed the wrong account, firerouter 404s, or a Fireworks platform key cannot connect a harness",
       "related": [
         "fireworks-nexus",
@@ -16938,7 +16938,7 @@
       "category": "databases",
       "status": "active",
       "updated": "2026-11-21",
-      "when_to_use": "Giving an app or agent a hosted Postgres that branches and suspends when idle",
+      "when_to_use": "Branching a hosted Postgres on Neon that suspends when idle, instead of many embedded SQLite databases on Turso",
       "links": {
         "get": "https://neon.com/signup",
         "docs": "https://neon.com/docs/ai/neon-mcp-server",
@@ -24848,7 +24848,7 @@
       ],
       "status": "active",
       "updated": "2026-12-10",
-      "when_to_use": "Declaring cloud resources in Pulumi, where a DIY backend needs its passphrase and a resource id stays plaintext in state",
+      "when_to_use": "Using a Pulumi DIY backend, where the passphrase is required and a resource id stays plaintext in state, instead of Terraform state that still stores sensitive values",
       "links": {
         "get": "https://app.pulumi.com/signup/",
         "docs": "https://www.pulumi.com/docs/iac/concepts/secrets/",
@@ -27311,7 +27311,7 @@
         "docs": "https://www.envoyproxy.io/docs/envoy/v1.40.2/operations/admin",
         "home": "https://www.envoyproxy.io/"
       },
-      "related": ["envoy-admin-no-auth", "haproxy", "traefik", "consul", "nginx"]
+      "related": ["envoy-admin-no-auth", "haproxy", "traefik", "consul", "nginx", "apisix"]
     },
     {
       "id": "envoy-admin-no-auth",
@@ -27764,7 +27764,7 @@
         "docs": "https://docs.influxdata.com/influxdb3/core/get-started/setup/",
         "home": "https://docs.influxdata.com/influxdb3/core/install/"
       },
-      "related": ["influxdb-admin-token-window", "victoriametrics", "prometheus", "clickhouse"]
+      "related": ["influxdb-admin-token-window", "victoriametrics", "prometheus", "clickhouse", "questdb"]
     },
     {
       "id": "influxdb-admin-token-window",
@@ -27820,7 +27820,7 @@
         "docs": "https://pocketbase.io/docs/api-rules-and-filters/",
         "home": "https://pocketbase.io/docs/"
       },
-      "related": ["pocketbase-open-api-rule", "sqlite", "supabase", "firebase", "appwrite"]
+      "related": ["pocketbase-open-api-rule", "sqlite", "supabase", "firebase", "appwrite", "surrealdb"]
     },
     {
       "id": "pocketbase-open-api-rule",
@@ -28023,6 +28023,90 @@
         "grafana-loki",
         "victoriametrics"
       ]
+    },
+    {
+      "id": "apisix",
+      "path": "practices/apisix.md",
+      "title": "Apache APISIX — an HTTP gateway you run, with a published Admin API",
+      "tags": ["apisix", "gateway", "http", "auth"],
+      "kind": "tool",
+      "category": "hosting",
+      "status": "active",
+      "updated": "2026-12-16",
+      "when_to_use": "Putting HTTP routes on Apache APISIX you run, where the Docker example publishes Admin port 9180 with a fixed key and opens etcd with no authentication, instead of Envoy",
+      "links": {
+        "get": "https://apisix.apache.org/docs/apisix/installation-guide/",
+        "docs": "https://apisix.apache.org/docs/apisix/admin-api/",
+        "home": "https://apisix.apache.org/"
+      },
+      "related": ["apisix-default-admin-key", "envoy", "traefik", "nginx", "etcd", "etcd-no-auth-and-metrics"]
+    },
+    {
+      "id": "apisix-default-admin-key",
+      "path": "failure-modes/apisix-default-admin-key.md",
+      "title": "APISIX Admin API answered with the example key, and etcd had no authentication",
+      "tags": ["apisix", "admin", "etcd", "auth"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-16",
+      "when_to_use": "An APISIX Admin API on port 9180 accepted the example key, or etcd on 2379 accepted a client with no authentication",
+      "related": ["apisix", "envoy", "etcd", "etcd-no-auth-and-metrics"]
+    },
+    {
+      "id": "questdb",
+      "path": "practices/questdb.md",
+      "title": "QuestDB — time series you run, HTTP open and a known Postgres password",
+      "tags": ["questdb", "time-series", "database", "auth"],
+      "kind": "tool",
+      "category": "databases",
+      "status": "active",
+      "updated": "2026-12-16",
+      "when_to_use": "Storing time series on QuestDB you run, where HTTP port 9000 has no login and Postgres wire uses admin with password quest, instead of InfluxDB 3 Core",
+      "links": {
+        "get": "https://questdb.com/docs/deployment/systemd/",
+        "docs": "https://questdb.com/docs/configuration/http-server/",
+        "home": "https://questdb.com/"
+      },
+      "related": ["questdb-open-console-and-pg-password", "influxdb", "victoriametrics", "clickhouse", "prometheus"]
+    },
+    {
+      "id": "questdb-open-console-and-pg-password",
+      "path": "failure-modes/questdb-open-console-and-pg-password.md",
+      "title": "QuestDB's console had no login, and Postgres accepted admin with password quest",
+      "tags": ["questdb", "time-series", "auth", "postgres"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-16",
+      "when_to_use": "A QuestDB console or write on port 9000 needed no login, or a Postgres client signed in as admin with password quest",
+      "related": ["questdb", "influxdb", "postgresql"]
+    },
+    {
+      "id": "surrealdb",
+      "path": "practices/surrealdb.md",
+      "title": "SurrealDB — a database you run, with a root user frozen at first start",
+      "tags": ["surrealdb", "database", "auth", "docker"],
+      "kind": "tool",
+      "category": "databases",
+      "status": "active",
+      "updated": "2026-12-16",
+      "when_to_use": "Running SurrealDB, where the Homebrew service starts as root with password root and unauthenticated mode treats every guest as that owner, instead of PocketBase",
+      "links": {
+        "get": "https://surrealdb.com/docs/running/installation",
+        "docs": "https://surrealdb.com/docs/reference/cli/db/commands/start",
+        "home": "https://surrealdb.com/"
+      },
+      "related": ["surrealdb-unauthenticated-and-root-password", "pocketbase", "sqlite", "postgresql"]
+    },
+    {
+      "id": "surrealdb-unauthenticated-and-root-password",
+      "path": "failure-modes/surrealdb-unauthenticated-and-root-password.md",
+      "title": "A SurrealDB guest was a root owner, or the first root password would not change",
+      "tags": ["surrealdb", "auth", "docker", "homebrew"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-16",
+      "when_to_use": "A SurrealDB guest ran as owner, a Homebrew service still used password root, or a new root password did not replace the first one",
+      "related": ["surrealdb", "pocketbase", "sqlite"]
     }
   ]
 }
