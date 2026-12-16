@@ -3362,7 +3362,7 @@
       ],
       "status": "active",
       "updated": "2026-12-05",
-      "when_to_use": "Choosing openai-agents (Python/JS) instead of owning the Responses API loop yourself",
+      "when_to_use": "Running tool loops, handoffs, and approval pauses with the openai-agents package on the Responses API, instead of the Codex CLI SDK or a hosted Agents API session",
       "links": {
         "get": "https://openai.github.io/openai-agents-python/",
         "docs": "https://openai.github.io/openai-agents-python/",
@@ -14668,8 +14668,8 @@
       "kind": "service",
       "category": "workflows-queues",
       "status": "active",
-      "updated": "2026-11-18",
-      "when_to_use": "Running one long-lived TypeScript chat.agent per conversation on Trigger.dev, where waits over five seconds are not billed as compute",
+      "updated": "2026-12-16",
+      "when_to_use": "Running one long-lived TypeScript chat on Trigger.dev, where waits over five seconds are not billed but the project must set a maxDuration, instead of Inngest in Python or Go",
       "links": {
         "get": "https://cloud.trigger.dev/login",
         "docs": "https://trigger.dev/docs/introduction",
@@ -14700,7 +14700,7 @@
       ],
       "kind": "knowledge",
       "status": "active",
-      "updated": "2026-11-18",
+      "updated": "2026-12-16",
       "when_to_use": "A Trigger.dev deploy, retry, or replay does not run the code you just shipped",
       "related": [
         "trigger-dev",
@@ -14782,8 +14782,8 @@
       "category": "model-gateways",
       "product": "Vercel",
       "status": "active",
-      "updated": "2026-11-18",
-      "when_to_use": "Calling many providers at list price with one Vercel AI Gateway key, including from an app that is not deployed on Vercel",
+      "updated": "2026-12-16",
+      "when_to_use": "Calling many providers with one Vercel AI Gateway key from any host, where the free credit is five dollars a month and buying credits ends it, instead of an OpenRouter key",
       "links": {
         "get": "https://vercel.com/signup",
         "docs": "https://vercel.com/docs/ai-gateway",
@@ -14813,7 +14813,7 @@
       ],
       "kind": "knowledge",
       "status": "active",
-      "updated": "2026-11-18",
+      "updated": "2026-12-16",
       "when_to_use": "A Vercel AI Gateway purchase, budget, or BYOK key does not cap spend the way you expect",
       "related": [
         "vercel-ai-gateway",
@@ -15066,8 +15066,8 @@
       "category": "models-inference",
       "product": "Together AI",
       "status": "active",
-      "updated": "2026-11-18",
-      "when_to_use": "Calling Together-hosted open models on a prepaid balance with no free trial, including a US endpoint at 1.25x, instead of a Hugging Face token that fails over across hosts",
+      "updated": "2026-12-16",
+      "when_to_use": "Calling Together-hosted open models after a fifteen-dollar purchase leaves the Limited tier, where a US endpoint is 1.25x and does not fall back, instead of a Hugging Face token that fails over",
       "links": {
         "get": "https://api.together.ai/signin",
         "docs": "https://docs.together.ai/docs/quickstart",
@@ -15097,7 +15097,7 @@
       ],
       "kind": "knowledge",
       "status": "active",
-      "updated": "2026-11-18",
+      "updated": "2026-12-16",
       "when_to_use": "A Together request 404s, bills past zero, or an OpenAI sample fails on the Together base URL",
       "related": [
         "together-ai",
@@ -17104,6 +17104,7 @@
         "home": "https://resend.com/"
       },
       "related": [
+        "ntfy",
         "resend-quota-and-test-domain",
         "composio",
         "stripe",
@@ -20998,13 +20999,14 @@
       "product": "AWS",
       "status": "active",
       "updated": "2026-12-05",
-      "when_to_use": "Storing blobs in Amazon S3, or choosing S3 when the rest of the stack is already on AWS",
+      "when_to_use": "Storing blobs in Amazon S3, where a new bucket blocks public access and ACLs stay off, instead of R2 with no egress fee or a MinIO server you run",
       "links": {
         "get": "https://signup.aws.amazon.com/billing/signup",
         "docs": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html",
         "home": "https://aws.amazon.com/s3/"
       },
       "related": [
+        "garage",
         "amazon-s3-list-and-public-block",
         "minio",
         "azure-blob-storage",
@@ -22498,7 +22500,7 @@
       "category": "secrets-security",
       "status": "active",
       "updated": "2026-12-06",
-      "when_to_use": "Issuing short-lived tokens and leases from a Vault server you run, instead of a hosted store such as AWS Secrets Manager, Infisical, or Doppler",
+      "when_to_use": "Issuing short-lived tokens from IBM Vault Community Edition you run, where the initial root token does not expire, instead of OpenBao or a hosted store",
       "links": {
         "get": "https://developer.hashicorp.com/vault/install",
         "docs": "https://developer.hashicorp.com/vault/docs/concepts/tokens",
@@ -24621,6 +24623,7 @@
         "home": "https://www.keycloak.org/"
       },
       "related": [
+        "authentik",
         "keycloak-dev-bind-and-master-realm",
         "openid-connect",
         "better-auth",
@@ -26711,6 +26714,7 @@
         "home": "https://charts.min.io/"
       },
       "related": [
+        "garage",
         "minio-frozen-community-and-default-root",
         "amazon-s3",
         "cloudflare-r2",
@@ -27210,6 +27214,7 @@
         "home": "https://grafana.com/docs/loki/latest/setup/install/local/"
       },
       "related": [
+        "victorialogs",
         "grafana-loki-local-auth-off",
         "grafana",
         "grafana-cloud",
@@ -27479,7 +27484,7 @@
         "docs": "https://docs.victoriametrics.com/victoriametrics/single-server-victoriametrics/",
         "home": "https://docs.victoriametrics.com/victoriametrics/quick-start/"
       },
-      "related": ["victoriametrics-open-http-and-delete", "prometheus", "prometheus-open-http-and-retention", "grafana", "grafana-cloud", "influxdb"]
+      "related": ["victorialogs", "victoriametrics-open-http-and-delete", "prometheus", "prometheus-open-http-and-retention", "grafana", "grafana-cloud", "influxdb"]
     },
     {
       "id": "victoriametrics-open-http-and-delete",
@@ -27827,6 +27832,197 @@
       "updated": "2026-12-16",
       "when_to_use": "A PocketBase collection answered a guest, or a list call returned 200 with no rows when the caller was not allowed to see them",
       "related": ["pocketbase", "sqlite", "supabase"]
+    },
+    {
+      "id": "garage",
+      "path": "practices/garage.md",
+      "title": "Garage — S3 storage you run, metrics open until a token is set",
+      "tags": [
+        "garage",
+        "s3",
+        "storage",
+        "self-hosted"
+      ],
+      "kind": "tool",
+      "category": "storage-media",
+      "status": "active",
+      "updated": "2026-12-16",
+      "when_to_use": "Storing S3 objects on Garage you run, where metrics stay open until a token is set and a single-node start keeps no second copy, instead of frozen MinIO community",
+      "links": {
+        "get": "https://garagehq.deuxfleurs.fr/download/",
+        "docs": "https://garagehq.deuxfleurs.fr/documentation/reference-manual/configuration/",
+        "home": "https://garagehq.deuxfleurs.fr/"
+      },
+      "related": [
+        "garage-metrics-without-token",
+        "minio",
+        "minio-frozen-community-and-default-root",
+        "amazon-s3",
+        "cloudflare-r2"
+      ]
+    },
+    {
+      "id": "garage-metrics-without-token",
+      "path": "failure-modes/garage-metrics-without-token.md",
+      "title": "Garage served metrics with no token, or a single node had no second copy",
+      "tags": [
+        "garage",
+        "s3",
+        "metrics",
+        "auth"
+      ],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-16",
+      "when_to_use": "A Garage metrics port answered with no token, or a single-node cluster was the only copy of the objects",
+      "related": [
+        "garage",
+        "minio",
+        "amazon-s3"
+      ]
+    },
+    {
+      "id": "authentik",
+      "path": "practices/authentik.md",
+      "title": "authentik — an identity server you run, open until akadmin has a password",
+      "tags": [
+        "authentik",
+        "oidc",
+        "saml",
+        "identity"
+      ],
+      "kind": "tool",
+      "category": "auth-identity",
+      "status": "active",
+      "updated": "2026-12-16",
+      "when_to_use": "Running your own OIDC or SAML server with authentik, where the first visitor to port 9000 sets the akadmin password and the worker mounts the Docker socket, instead of Keycloak",
+      "links": {
+        "get": "https://docs.goauthentik.io/install-config/install/docker-compose/",
+        "docs": "https://docs.goauthentik.io/install-config/automated-install/",
+        "home": "https://goauthentik.io/"
+      },
+      "related": [
+        "authentik-setup-flow-and-docker-socket",
+        "keycloak",
+        "keycloak-dev-bind-and-master-realm",
+        "better-auth",
+        "clerk",
+        "workos"
+      ]
+    },
+    {
+      "id": "authentik-setup-flow-and-docker-socket",
+      "path": "failure-modes/authentik-setup-flow-and-docker-socket.md",
+      "title": "authentik let the first visitor set akadmin, or the worker held the Docker socket",
+      "tags": [
+        "authentik",
+        "oidc",
+        "bootstrap",
+        "docker"
+      ],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-16",
+      "when_to_use": "An authentik port 9000 still showed initial setup, or a worker container had the host Docker socket mounted",
+      "related": [
+        "authentik",
+        "keycloak",
+        "keycloak-dev-bind-and-master-realm"
+      ]
+    },
+    {
+      "id": "ntfy",
+      "path": "practices/ntfy.md",
+      "title": "ntfy — a push server you run, open on port 80 until access is configured",
+      "tags": [
+        "ntfy",
+        "push",
+        "notifications",
+        "self-hosted"
+      ],
+      "kind": "tool",
+      "category": "messaging",
+      "status": "active",
+      "updated": "2026-12-16",
+      "when_to_use": "Sending phone or webhook alerts from an ntfy server you run, where a fresh process listens on port 80 and anyone can read or write every topic, instead of a hosted email API",
+      "links": {
+        "get": "https://docs.ntfy.sh/install/",
+        "docs": "https://docs.ntfy.sh/config/",
+        "home": "https://ntfy.sh/"
+      },
+      "related": [
+        "ntfy-open-topics-and-stale-push",
+        "resend",
+        "pagerduty"
+      ]
+    },
+    {
+      "id": "ntfy-open-topics-and-stale-push",
+      "path": "failure-modes/ntfy-open-topics-and-stale-push.md",
+      "title": "ntfy let anyone publish, or an old web push kept arriving after access was revoked",
+      "tags": [
+        "ntfy",
+        "push",
+        "auth",
+        "topics"
+      ],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-16",
+      "when_to_use": "An ntfy port 80 accepted a publish with no login, or a phone kept getting pushes after the topic ACL was removed",
+      "related": [
+        "ntfy",
+        "resend",
+        "pagerduty"
+      ]
+    },
+    {
+      "id": "victorialogs",
+      "path": "practices/victorialogs.md",
+      "title": "VictoriaLogs — a log store you run, open on port 9428 for seven days",
+      "tags": [
+        "victorialogs",
+        "logs",
+        "observability",
+        "auth"
+      ],
+      "kind": "tool",
+      "category": "app-observability",
+      "status": "active",
+      "updated": "2026-12-16",
+      "when_to_use": "Storing logs on VictoriaLogs you run, where the process listens on every interface with no password and drops lines older than seven days, instead of Loki",
+      "links": {
+        "get": "https://docs.victoriametrics.com/victorialogs/quickstart/",
+        "docs": "https://docs.victoriametrics.com/victorialogs/security-and-lb/",
+        "home": "https://docs.victoriametrics.com/victorialogs/quickstart/"
+      },
+      "related": [
+        "victorialogs-open-listen-and-seven-days",
+        "grafana-loki",
+        "grafana-loki-local-auth-off",
+        "victoriametrics",
+        "grafana-cloud"
+      ]
+    },
+    {
+      "id": "victorialogs-open-listen-and-seven-days",
+      "path": "failure-modes/victorialogs-open-listen-and-seven-days.md",
+      "title": "VictoriaLogs answered on every interface, and lines older than seven days were dropped",
+      "tags": [
+        "victorialogs",
+        "logs",
+        "auth",
+        "retention"
+      ],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-16",
+      "when_to_use": "A VictoriaLogs port 9428 accepted a query with no password, or an insert older than seven days never showed up",
+      "related": [
+        "victorialogs",
+        "grafana-loki",
+        "victoriametrics"
+      ]
     }
   ]
 }

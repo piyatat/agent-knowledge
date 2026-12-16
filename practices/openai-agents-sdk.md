@@ -4,7 +4,7 @@ title: OpenAI Agents SDK — Agent + Runner vs Responses API
 tags: [sdk, orchestration, handoff, tools]
 status: active
 updated: 2026-12-05
-when_to_use: Choosing openai-agents (Python/JS) instead of owning the Responses API loop yourself
+when_to_use: Running tool loops, handoffs, and approval pauses with the openai-agents package on the Responses API, instead of the Codex CLI SDK or a hosted Agents API session
 ---
 
 ## Summary

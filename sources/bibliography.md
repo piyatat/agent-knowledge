@@ -5566,3 +5566,34 @@ Sources consulted for initial seed (2026-08-06). Notes in this repo are summarie
 | PocketBase introduction | https://pocketbase.io/docs/ |
 | PocketBase API rules | https://pocketbase.io/docs/api-rules-and-filters/ |
 | PocketBase going to production | https://pocketbase.io/docs/going-to-production/ |
+
+## Daily ingest 2026-12-16 (Together, Vercel AI Gateway, Trigger.dev, Garage, authentik, ntfy, VictoriaLogs)
+
+| Topic | URL |
+| --- | --- |
+| Together billing | https://docs.together.ai/docs/administration/billing |
+| Together add credits | https://docs.together.ai/docs/administration/credits |
+| Together pricing | https://www.together.ai/pricing |
+| Together geo-specific inference | https://docs.together.ai/docs/serverless/geo-specific-inference |
+| Together OpenAI compatibility | https://docs.together.ai/docs/inference/openai-compatibility |
+| Together deprecations | https://docs.together.ai/docs/deprecations |
+| Vercel AI Gateway pricing | https://vercel.com/docs/ai-gateway/pricing |
+| Vercel AI Gateway FAQ | https://vercel.com/docs/ai-gateway/faq |
+| Trigger.dev pricing | https://trigger.dev/pricing |
+| Trigger.dev deployment | https://trigger.dev/docs/deployment/overview |
+| Trigger.dev max duration | https://trigger.dev/docs/runs/max-duration |
+| Trigger.dev AI agents | https://trigger.dev/docs/ai-chat/overview |
+| Download Garage | https://garagehq.deuxfleurs.fr/download/ |
+| Garage releases | https://garagehq.deuxfleurs.fr/_releases.html |
+| Garage quick start | https://garagehq.deuxfleurs.fr/documentation/quick-start/ |
+| Garage configuration | https://garagehq.deuxfleurs.fr/documentation/reference-manual/configuration/ |
+| authentik | https://goauthentik.io/ |
+| authentik Docker Compose installation | https://docs.goauthentik.io/install-config/install/docker-compose/ |
+| authentik automated install | https://docs.goauthentik.io/install-config/automated-install/ |
+| authentik releases | https://docs.goauthentik.io/releases/ |
+| authentik login troubleshooting | https://docs.goauthentik.io/troubleshooting/login/ |
+| Installing ntfy | https://docs.ntfy.sh/install/ |
+| Configuring the ntfy server | https://docs.ntfy.sh/config/ |
+| ntfy v2.38.4 | https://github.com/binwiederhier/ntfy/releases/latest |
+| VictoriaLogs quick start | https://docs.victoriametrics.com/victorialogs/quickstart/ |
+| VictoriaLogs security and load balancing | https://docs.victoriametrics.com/victorialogs/security-and-lb/ |

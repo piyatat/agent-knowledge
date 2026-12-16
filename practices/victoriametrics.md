@@ -19,7 +19,7 @@ when_to_use: Storing metrics on single-node VictoriaMetrics, where the process l
 - **Auth and deletes.** Basic auth is off while `-httpAuth.username` is empty. The delete-series handler checks `-deleteAuthKey` only when that flag is set, and it accepts POST. Snapshot create and delete, and forced merges, sit on the same port. Details: [`victoriametrics-open-http-and-delete`](../failure-modes/victoriametrics-open-http-and-delete.md).
 - **Retention and the v1.158.0 index.** `-retentionPeriod` defaults to one month (31 days). The minimum is 24h or 1d. v1.158.0 writes one index type: the per-day index, or the global index when `-disablePerDayIndex=true`. The release note says to set that flag once and leave it. Changing it makes some or all data unsearchable. Data written by v1.158.0 is not searchable after a downgrade.
 - **What stays Enterprise.** The single-server security page says automatic TLS certificates and mTLS on the HTTP listener are Enterprise features. The basic-auth flags are on every component.
-- **Alternatives.** Prometheus when the rest of the stack already scrapes it and a 15-day local retention is enough. Grafana Cloud when the metrics should live in a hosted stack. VictoriaMetrics when this process's open port and month-long retention are the ones you are reading.
+- **Alternatives.** Prometheus when the rest of the stack already scrapes it and a 15-day local retention is enough. Grafana Cloud when the metrics should live in a hosted stack. VictoriaLogs ([`victorialogs`](../practices/victorialogs.md)) when the same vendor's process should store logs for seven days rather than metrics for a month. VictoriaMetrics when this process's open port and month-long retention are the ones you are reading.
 
 ## Sources
 

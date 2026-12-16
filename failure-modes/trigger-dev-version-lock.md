@@ -4,7 +4,7 @@ title: A Trigger.dev deploy does not move runs that already started
 tags: [trigger, deployment, durability, versioning]
 kind: knowledge
 status: active
-updated: 2026-11-18
+updated: 2026-12-16
 when_to_use: A Trigger.dev deploy, retry, or replay does not run the code you just shipped
 ---
 
@@ -18,10 +18,10 @@ Trigger.dev locks a run to the version that was current when the run started. A 
 - **Parents and children.** `triggerAndWait` and `batchTriggerAndWait` lock the child to the parent's version. `trigger` and `batchTrigger` do not: the child uses whatever is current, so a deploy between the two calls can mix versions in one workflow.
 - **Replay is not a retry.** Retrying stays on the original version. Replaying from the dashboard creates a new run on the current version by default. In a deployed environment the replay dialog can target a specific version. You can also pin a trigger with the `version` option or `TRIGGER_VERSION`. `--skip-promotion` publishes a version without making it current.
 - **Crashes.** A failed attempt follows the task retry settings, then ends `FAILED`. Some crashes, including out of memory, end `CRASHED` and are not retried. The AI chat overview says recovery from cancel, crash, and OOM is part of the chat agent; a one-shot task does not get that for free.
-- **What the trace hides.** Only Vercel AI SDK `generateText`, `streamText`, and `generateObject` calls become spans. Model calls made with `fetch` or a provider SDK are absent from the run trace, so a missing span is not proof the call was skipped.
+- **What the trace hides.** The AI overview, read 2026-12-16, says every turn is a span in the dashboard. It no longer says that only AI SDK calls are recorded, so a missing span is not a documented proof that a raw provider call was skipped. A separate stop is `maxDuration`: the project config must set one, the minimum is **5** seconds, and `timeout.None` removes it for one task or one run. Crossing it ends that attempt with `MAX_DURATION_EXCEEDED` and does not call `cleanup`, `onSuccess`, or `onFailure`. That stop does not move the run onto a newer deploy. Waits longer than **5** seconds do not count toward the limit.
 
 ## Sources
 
-- [Deployment](https://trigger.dev/docs/deployment/overview) — accessed 2026-11-18
-- [Trigger.dev introduction](https://trigger.dev/docs/introduction) — accessed 2026-11-18
-- [AI agents](https://trigger.dev/docs/ai-chat/overview) — accessed 2026-11-18
+- [Deployment](https://trigger.dev/docs/deployment/overview) — accessed 2026-12-16
+- [Max duration](https://trigger.dev/docs/runs/max-duration) — accessed 2026-12-16
+- [AI agents](https://trigger.dev/docs/ai-chat/overview) — accessed 2026-12-16

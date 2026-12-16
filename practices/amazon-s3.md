@@ -5,7 +5,7 @@ kind: service
 tags: [aws, s3, storage, objects]
 status: active
 updated: 2026-12-05
-when_to_use: Storing blobs in Amazon S3, or choosing S3 when the rest of the stack is already on AWS
+when_to_use: Storing blobs in Amazon S3, where a new bucket blocks public access and ACLs stay off, instead of R2 with no egress fee or a MinIO server you run
 ---
 
 ## Summary

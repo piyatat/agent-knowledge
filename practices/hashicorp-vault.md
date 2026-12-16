@@ -5,7 +5,7 @@ kind: tool
 tags: [vault, secrets, hashicorp, tokens]
 status: active
 updated: 2026-12-06
-when_to_use: Issuing short-lived tokens and leases from a Vault server you run, instead of a hosted store such as AWS Secrets Manager, Infisical, or Doppler
+when_to_use: Issuing short-lived tokens from IBM Vault Community Edition you run, where the initial root token does not expire, instead of OpenBao or a hosted store
 ---
 
 ## Summary
