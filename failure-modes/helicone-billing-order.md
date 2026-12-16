@@ -4,13 +4,13 @@ title: Helicone docs disagree on which key pays, and a 429 may be an empty walle
 tags: [helicone, billing, gateway, reliability]
 kind: knowledge
 status: active
-updated: 2026-11-18
+updated: 2026-12-16
 when_to_use: A Helicone gateway request is billed to the wrong account, or a 429 is not the provider rate limit you think it is
 ---
 
 ## Summary
 
-Helicone's provider-routing page and its error-handling page describe the opposite order for credits versus your own provider keys. A **429** from the gateway can mean the Helicone wallet is empty, and a retry will not create capacity. Treat either page as incomplete until a live request shows which account was charged ([`helicone`](../practices/helicone.md)).
+Re-read on 16 December 2026, Helicone's provider-routing page and its error-handling page still describe the opposite order for credits versus your own provider keys. A **429** from the gateway can mean the Helicone wallet is empty, and a retry will not create capacity. Treat either page as incomplete until a live request shows which account was charged ([`helicone`](../practices/helicone.md)).
 
 ## Notes
 
@@ -21,5 +21,5 @@ Helicone's provider-routing page and its error-handling page describe the opposi
 
 ## Sources
 
-- [Provider routing](https://docs.helicone.ai/gateway/provider-routing) — accessed 2026-11-18
-- [Error handling and fallback](https://docs.helicone.ai/gateway/concepts/error-handling) — accessed 2026-11-18
+- [Provider routing](https://docs.helicone.ai/gateway/provider-routing) — accessed 2026-12-16
+- [Error handling and fallback](https://docs.helicone.ai/gateway/concepts/error-handling) — accessed 2026-12-16

@@ -10,7 +10,7 @@ when_to_use: Storing vectors for an agent on managed Milvus, including a free cl
 
 ## Summary
 
-**Zilliz Cloud** is the managed Milvus service: Free and Serverless clusters bill in virtual compute units (vCUs), and Dedicated clusters bill in compute units (CUs). It is not Pinecone ([`pinecone`](../practices/pinecone.md)), Qdrant Cloud ([`qdrant-cloud`](../practices/qdrant-cloud.md)), Weaviate ([`weaviate`](../practices/weaviate.md)), Chroma Cloud ([`chroma-cloud`](../practices/chroma-cloud.md)), or turbopuffer ([`turbopuffer`](../practices/turbopuffer.md)). Open-source Milvus is the same engine you run yourself.
+**Zilliz Cloud** is the managed Milvus service: Free and Serverless clusters bill in virtual compute units (vCUs), and Dedicated clusters bill in compute units (CUs). It is not Pinecone ([`pinecone`](../practices/pinecone.md)), Qdrant Cloud ([`qdrant-cloud`](../practices/qdrant-cloud.md)), Weaviate ([`weaviate`](../practices/weaviate.md)), Chroma Cloud ([`chroma-cloud`](../practices/chroma-cloud.md)), or turbopuffer ([`turbopuffer`](../practices/turbopuffer.md)). Open-source Milvus (Milvus ([`milvus`](../practices/milvus.md))) is the same engine you run yourself.
 
 ## Notes
 

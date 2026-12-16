@@ -5,7 +5,7 @@ kind: service
 tags: [upstash, vectors, search, serverless]
 status: active
 updated: 2026-11-20
-when_to_use: Storing agent embeddings in a serverless index that can scale to zero
+when_to_use: Storing vectors you already computed on Upstash, where Free scale-to-zero caps queries at 10,000 a day and the dimension is fixed at creation, instead of Pinecone embedding the text
 ---
 
 ## Summary

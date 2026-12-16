@@ -5,7 +5,7 @@ kind: service
 tags: [cloudflare, gateway, routing, models]
 status: active
 updated: 2026-11-18
-when_to_use: Proxying Workers AI or a third-party model through Cloudflare with logs, cache, or one bill
+when_to_use: Proxying a model on a Cloudflare account, where gateway cache and rate limits are free and Unified Billing adds 5 percent, instead of an OpenRouter key
 ---
 
 ## Summary

@@ -5494,3 +5494,43 @@ Sources consulted for initial seed (2026-08-06). Notes in this repo are summarie
 | Redpanda protected mode | https://docs.redpanda.com/current/manage/security/protected-mode/ |
 | Redpanda authentication | https://docs.redpanda.com/current/manage/security/authentication/ |
 | Redpanda broker properties | https://docs.redpanda.com/current/reference/properties/broker-properties/ |
+
+## Daily ingest 2026-12-16 (Auggie, Helicone, Inngest, Typesense, Chroma, Milvus, CockroachDB)
+
+| Topic | URL |
+| --- | --- |
+| Introducing Auggie CLI | https://docs.augmentcode.com/cli/overview |
+| Install Auggie CLI | https://docs.augmentcode.com/cli/setup-auggie/install-auggie-cli |
+| Token-based pricing | https://docs.augmentcode.com/models/token-based-pricing |
+| Auggie CLI 1.2.3 release notes | https://www.augmentcode.com/changelog/auggie-cli-1-2-3-release-notes |
+| Augment Code's next chapter | https://www.augmentcode.com/blog/augment-code-next-chapter |
+| Harness acquires Augment Code | https://www.harness.io/press-and-news/harness-acquires-augment-code |
+| @augmentcode/auggie dist-tags | https://registry.npmjs.org/@augmentcode/auggie |
+| Helicone pricing | https://www.helicone.ai/pricing |
+| Helicone provider routing | https://docs.helicone.ai/gateway/provider-routing |
+| Helicone error handling | https://docs.helicone.ai/gateway/concepts/error-handling |
+| Inngest pricing | https://www.inngest.com/pricing |
+| Inngest durable execution limits | https://www.inngest.com/docs/durable-execution/limits |
+| Create your Cohere account | https://dashboard.cohere.com/welcome/register |
+| Mistral Studio console | https://console.mistral.ai/ |
+| Create your Mistral organization | https://docs.mistral.ai/getting-started/quickstarts/admin/create-organization |
+| lancedb on PyPI | https://pypi.org/project/lancedb/ |
+| LanceDB Embedded quickstart 0.42.1 | https://docs.lancedb.com/oss/v0-42-1/quickstart |
+| Install DuckDB | https://duckdb.org/install/ |
+| Stagehand installation | https://docs.stagehand.dev/first-steps/installation |
+| Install Typesense | https://typesense.org/docs/guide/install-typesense.html |
+| Typesense server configuration | https://typesense.org/docs/latest/api/server-configuration.md |
+| Typesense API keys | https://typesense.org/docs/guide/data-access-control.html |
+| Typesense releases | https://github.com/typesense/typesense/releases |
+| Run a Chroma server | https://docs.trychroma.com/docs/cli/run |
+| Chroma configuration | https://docs.trychroma.com/reference/server-env-vars |
+| Chroma migration | https://docs.trychroma.com/docs/overview/migration |
+| Chroma 1.5.9 | https://github.com/chroma-core/chroma/releases/latest |
+| Run Milvus in Docker | https://milvus.io/docs/install_standalone-docker.md |
+| Authenticate Milvus user access | https://milvus.io/docs/authenticate.md |
+| Milvus troubleshooting | https://milvus.io/docs/troubleshooting.md |
+| Milvus quickstart | https://milvus.io/docs/quickstart.md |
+| Milvus v3.0.8 | https://github.com/milvus-io/milvus/releases/latest |
+| Install CockroachDB on Linux | https://www.cockroachlabs.com/docs/stable/install-cockroachdb-linux |
+| cockroach start-single-node | https://docs.cockroachlabs.com/docs/stable/cockroach-start-single-node |
+| Troubleshoot CockroachDB self-hosted setup | https://docs.cockroachlabs.com/docs/stable/cluster-setup-troubleshooting |

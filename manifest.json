@@ -2,7 +2,7 @@
   "name": "agent-knowledge",
   "version": "0.1.0",
   "description": "Directory for AI agents to look up knowledge, tools and services before acting or while planning — curated notes with sources",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "entries": [
     {
       "id": "mcp-progressive-disclosure",
@@ -12221,8 +12221,8 @@
       "category": "coding-agents",
       "product": "Augment",
       "status": "active",
-      "updated": "2026-11-18",
-      "when_to_use": "Running Augment's coding agent in a terminal, CI job, or ACP editor instead of Cosmos cloud",
+      "updated": "2026-12-16",
+      "when_to_use": "Running the Auggie CLI Harness now owns, in a terminal or ACP client, where non-interactive mode can be off unless the agreement includes it",
       "links": {
         "get": "https://docs.augmentcode.com/cli/setup-auggie/install-auggie-cli",
         "docs": "https://docs.augmentcode.com/cli/overview",
@@ -13064,10 +13064,10 @@
       "kind": "tool",
       "category": "browser-automation",
       "status": "active",
-      "updated": "2026-12-10",
+      "updated": "2026-12-16",
       "when_to_use": "Driving a browser from agent code with act, extract, and observe, locally or on Browserbase",
       "links": {
-        "get": "https://docs.stagehand.dev/v4/first-steps/installation",
+        "get": "https://docs.stagehand.dev/first-steps/installation",
         "docs": "https://docs.stagehand.dev/v4/first-steps/quickstart",
         "home": "https://github.com/browserbase/stagehand"
       },
@@ -14015,8 +14015,8 @@
       "kind": "service",
       "category": "workflows-queues",
       "status": "active",
-      "updated": "2026-11-18",
-      "when_to_use": "Checkpointing model and tool steps on Inngest Cloud in TypeScript, Python, or Go, with a free tier capped at 30-day runs",
+      "updated": "2026-12-16",
+      "when_to_use": "Checkpointing TypeScript, Python, or Go agent steps on Inngest, where the free plan pauses at 50,000 executions instead of billing overage",
       "links": {
         "get": "https://app.inngest.com/sign-up",
         "docs": "https://www.inngest.com/docs/durable-execution/durable-agents",
@@ -14047,7 +14047,7 @@
       ],
       "kind": "knowledge",
       "status": "active",
-      "updated": "2026-11-17",
+      "updated": "2026-12-16",
       "when_to_use": "A resumed Inngest agent takes a new path, double-sends a write, or dies on run state size",
       "related": [
         "inngest",
@@ -14518,8 +14518,8 @@
       "kind": "service",
       "category": "model-gateways",
       "status": "active",
-      "updated": "2026-11-18",
-      "when_to_use": "Logging every model call's cost and latency on Helicone, with gateway credits or your own provider keys, instead of Portkey's MCP proxy",
+      "updated": "2026-12-16",
+      "when_to_use": "Logging model calls on Helicone, where Hobby stops at 10,000 requests a month and the docs disagree which account pays first, instead of an OpenRouter key",
       "links": {
         "get": "https://us.helicone.ai/signup",
         "docs": "https://docs.helicone.ai/getting-started/quick-start",
@@ -14546,7 +14546,7 @@
       ],
       "kind": "knowledge",
       "status": "active",
-      "updated": "2026-11-18",
+      "updated": "2026-12-16",
       "when_to_use": "A Helicone gateway request is billed to the wrong account, or a 429 is not the provider rate limit you think it is",
       "related": [
         "helicone",
@@ -14838,7 +14838,7 @@
       "product": "Cloudflare",
       "status": "active",
       "updated": "2026-11-18",
-      "when_to_use": "Proxying Workers AI or a third-party model through Cloudflare with logs, cache, or one bill",
+      "when_to_use": "Proxying a model on a Cloudflare account, where gateway cache and rate limits are free and Unified Billing adds 5 percent, instead of an OpenRouter key",
       "links": {
         "get": "https://dash.cloudflare.com/sign-up",
         "docs": "https://developers.cloudflare.com/ai-gateway/",
@@ -15801,7 +15801,7 @@
       "updated": "2026-11-19",
       "when_to_use": "Embedding or reranking with Cohere, or calling its Command chat models on the same trial or production key",
       "links": {
-        "get": "https://dashboard.cohere.com/api-keys",
+        "get": "https://dashboard.cohere.com/welcome/register",
         "docs": "https://docs.cohere.com/docs/embeddings",
         "home": "https://cohere.com/"
       },
@@ -16024,15 +16024,7 @@
         "docs": "https://docs.trychroma.com/cloud/getting-started",
         "home": "https://www.trychroma.com/"
       },
-      "related": [
-        "chroma-cloud-query-billing",
-        "pinecone",
-        "qdrant-cloud",
-        "weaviate",
-        "voyage-ai",
-        "zilliz-cloud",
-        "turbopuffer"
-      ]
+      "related": ["chroma-cloud-query-billing", "pinecone", "qdrant-cloud", "weaviate", "voyage-ai", "zilliz-cloud", "turbopuffer", "chroma", "chroma-no-auth-and-bind"]
     },
     {
       "id": "chroma-cloud-query-billing",
@@ -16115,14 +16107,7 @@
         "docs": "https://docs.zilliz.com/docs/free-and-serverless-clusters",
         "home": "https://zilliz.com/cloud"
       },
-      "related": [
-        "zilliz-serverless-vcu-floor",
-        "pinecone",
-        "qdrant-cloud",
-        "weaviate",
-        "chroma-cloud",
-        "turbopuffer"
-      ]
+      "related": ["zilliz-serverless-vcu-floor", "pinecone", "qdrant-cloud", "weaviate", "chroma-cloud", "turbopuffer", "milvus", "milvus-auth-off-and-published-ports"]
     },
     {
       "id": "zilliz-serverless-vcu-floor",
@@ -16351,10 +16336,10 @@
       "kind": "tool",
       "category": "vector-retrieval",
       "status": "active",
-      "updated": "2026-11-20",
+      "updated": "2026-12-16",
       "when_to_use": "Storing vectors and source rows inside an agent process, or connecting that SDK to LanceDB Enterprise",
       "links": {
-        "get": "https://docs.lancedb.com/oss/v0-41-0/quickstart",
+        "get": "https://pypi.org/project/lancedb/",
         "docs": "https://docs.lancedb.com/enterprise/v1-12-0/enterprise",
         "home": "https://www.lancedb.com/"
       },
@@ -16498,7 +16483,7 @@
       "product": "Upstash",
       "status": "active",
       "updated": "2026-11-20",
-      "when_to_use": "Storing agent embeddings in a serverless index that can scale to zero",
+      "when_to_use": "Storing vectors you already computed on Upstash, where Free scale-to-zero caps queries at 10,000 a day and the dimension is fixed at creation, instead of Pinecone embedding the text",
       "links": {
         "get": "https://console.upstash.com/",
         "docs": "https://upstash.com/docs/vector/overall/getstarted",
@@ -16852,7 +16837,7 @@
       "updated": "2026-11-21",
       "when_to_use": "Turning a PDF or scan into markdown with Mistral's hosted OCR instead of a local parser",
       "links": {
-        "get": "https://console.mistral.ai/api-keys",
+        "get": "https://console.mistral.ai",
         "docs": "https://docs.mistral.ai/studio/document-processing/basic_ocr",
         "home": "https://mistral.ai/"
       },
@@ -18699,12 +18684,7 @@
         "docs": "https://typesense.org/docs/guide/typesense-cloud/mcp-server.html",
         "home": "https://cloud.typesense.org/"
       },
-      "related": [
-        "typesense-free-tier-and-mcp",
-        "algolia",
-        "meilisearch-cloud",
-        "opensearch"
-      ]
+      "related": ["typesense-free-tier-and-mcp", "algolia", "meilisearch-cloud", "opensearch", "typesense", "typesense-default-key-and-bind"]
     },
     {
       "id": "typesense-free-tier-and-mcp",
@@ -21068,18 +21048,13 @@
       "category": "databases",
       "status": "active",
       "updated": "2026-12-04",
-      "when_to_use": "Hosting distributed SQL that stays consistent across regions, or letting an agent query CockroachDB Cloud",
+      "when_to_use": "Hosting multi-region SQL on CockroachDB Cloud, where provisioned compute bills while idle and the MCP can insert rows, instead of a single-node server you run",
       "links": {
         "get": "https://cockroachlabs.cloud/signup",
         "docs": "https://docs.cockroachlabs.com/docs/cockroachcloud/connect-to-the-cockroachdb-cloud-mcp-server",
         "home": "https://www.cockroachlabs.com/"
       },
-      "related": [
-        "cockroach-continuum-and-mcp-write",
-        "neon",
-        "planetscale",
-        "mongodb-atlas"
-      ]
+      "related": ["cockroach-continuum-and-mcp-write", "neon", "planetscale", "mongodb-atlas", "cockroachdb", "cockroachdb-insecure-all-interfaces"]
     },
     {
       "id": "cockroach-continuum-and-mcp-write",
@@ -24823,10 +24798,10 @@
         "local"
       ],
       "status": "active",
-      "updated": "2026-12-10",
+      "updated": "2026-12-16",
       "when_to_use": "Querying local files with in-process DuckDB, where one process owns read-write access and the memory limit resets when that process exits",
       "links": {
-        "get": "https://duckdb.org/docs/2.0/installation/",
+        "get": "https://duckdb.org/install/",
         "docs": "https://duckdb.org/docs/2.0/configuration/overview",
         "home": "https://duckdb.org/docs/2.0/connect/concurrency"
       },
@@ -27654,6 +27629,118 @@
       "updated": "2026-12-15",
       "when_to_use": "A Redpanda port accepted a remote client with no login, or a copied quickstart still used the sample superuser password",
       "related": ["redpanda", "kafka", "confluent-cloud"]
+    },
+    {
+      "id": "typesense",
+      "path": "practices/typesense.md",
+      "title": "Typesense — a search server you run, bound to every interface",
+      "tags": ["typesense", "search", "auth", "self-hosted"],
+      "kind": "tool",
+      "category": "app-search",
+      "status": "active",
+      "updated": "2026-12-16",
+      "when_to_use": "Running Typesense yourself, where the API binds every interface and a Mac install's admin key is the sample value xyz, instead of Typesense Cloud",
+      "links": {
+        "get": "https://typesense.org/docs/guide/install-typesense.html",
+        "docs": "https://typesense.org/docs/latest/api/server-configuration.md",
+        "home": "https://typesense.org/"
+      },
+      "related": ["typesense-cloud", "typesense-default-key-and-bind", "typesense-free-tier-and-mcp", "meilisearch", "elasticsearch"]
+    },
+    {
+      "id": "typesense-default-key-and-bind",
+      "path": "failure-modes/typesense-default-key-and-bind.md",
+      "title": "Typesense answered off localhost, or the Mac admin key was still xyz",
+      "tags": ["typesense", "search", "auth", "bind"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-16",
+      "when_to_use": "A Typesense port answered on a non-local address, or a Mac install still used the sample admin key xyz",
+      "related": ["typesense", "typesense-cloud", "meilisearch"]
+    },
+    {
+      "id": "chroma",
+      "path": "practices/chroma.md",
+      "title": "Chroma — a vector server you run, with no built-in login",
+      "tags": ["chroma", "vectors", "auth", "self-hosted"],
+      "kind": "tool",
+      "category": "vector-retrieval",
+      "status": "active",
+      "updated": "2026-12-16",
+      "when_to_use": "Running a Chroma server yourself, where the server config binds every interface and version 1.0 removed built-in login, instead of Chroma Cloud",
+      "links": {
+        "get": "https://docs.trychroma.com/docs/cli/run",
+        "docs": "https://docs.trychroma.com/reference/server-env-vars",
+        "home": "https://www.trychroma.com/"
+      },
+      "related": ["chroma-cloud", "chroma-no-auth-and-bind", "chroma-cloud-query-billing", "qdrant", "milvus"]
+    },
+    {
+      "id": "chroma-no-auth-and-bind",
+      "path": "failure-modes/chroma-no-auth-and-bind.md",
+      "title": "Chroma answered with no login, or the bind was every interface",
+      "tags": ["chroma", "vectors", "auth", "bind"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-16",
+      "when_to_use": "A Chroma server accepted a client with no token, or a container was reachable on port 8000 from another machine",
+      "related": ["chroma", "chroma-cloud", "qdrant"]
+    },
+    {
+      "id": "milvus",
+      "path": "practices/milvus.md",
+      "title": "Milvus — a vector database you run, open until authorization is turned on",
+      "tags": ["milvus", "vectors", "auth", "self-hosted"],
+      "kind": "tool",
+      "category": "vector-retrieval",
+      "status": "active",
+      "updated": "2026-12-16",
+      "when_to_use": "Running Milvus yourself, where authorization is off and the Docker install publishes ports on every address, instead of Zilliz Cloud",
+      "links": {
+        "get": "https://milvus.io/docs/install_standalone-docker.md",
+        "docs": "https://milvus.io/docs/authenticate.md",
+        "home": "https://milvus.io/"
+      },
+      "related": ["zilliz-cloud", "milvus-auth-off-and-published-ports", "zilliz-serverless-vcu-floor", "qdrant", "chroma"]
+    },
+    {
+      "id": "milvus-auth-off-and-published-ports",
+      "path": "failure-modes/milvus-auth-off-and-published-ports.md",
+      "title": "Milvus accepted a client with no login, or etcd was on every interface",
+      "tags": ["milvus", "vectors", "auth", "etcd"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-16",
+      "when_to_use": "A Milvus port answered without a token, or the embedded etcd port was reachable from another machine",
+      "related": ["milvus", "zilliz-cloud", "qdrant"]
+    },
+    {
+      "id": "cockroachdb",
+      "path": "practices/cockroachdb.md",
+      "title": "CockroachDB — SQL you run, open on every interface if started insecure",
+      "tags": ["cockroachdb", "sql", "auth", "self-hosted"],
+      "kind": "tool",
+      "category": "databases",
+      "status": "active",
+      "updated": "2026-12-16",
+      "when_to_use": "Running CockroachDB yourself, where an insecure start has no passwords and listens on every interface, instead of CockroachDB Cloud",
+      "links": {
+        "get": "https://www.cockroachlabs.com/docs/stable/install-cockroachdb-linux",
+        "docs": "https://docs.cockroachlabs.com/docs/stable/cockroach-start-single-node",
+        "home": "https://www.cockroachlabs.com/"
+      },
+      "related": ["cockroachdb-cloud", "cockroachdb-insecure-all-interfaces", "cockroach-continuum-and-mcp-write", "postgresql"]
+    },
+    {
+      "id": "cockroachdb-insecure-all-interfaces",
+      "path": "failure-modes/cockroachdb-insecure-all-interfaces.md",
+      "title": "CockroachDB accepted a client with no password from another machine",
+      "tags": ["cockroachdb", "sql", "auth", "insecure"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-16",
+      "when_to_use": "A CockroachDB port accepted a SQL login with no password, or the DB Console was open on port 8080",
+      "related": ["cockroachdb", "cockroachdb-cloud", "postgresql"]
     }
   ]
 }

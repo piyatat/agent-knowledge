@@ -10,7 +10,7 @@ when_to_use: Searching a serverless Chroma collection billed per GiB written and
 
 ## Summary
 
-**Chroma Cloud** is Chroma’s managed, serverless database. It speaks the same collection API as open-source Chroma and runs a distributed index in one region you choose. It is not a local Chroma process, not Pinecone ([`pinecone`](../practices/pinecone.md)), and not Weaviate Cloud ([`weaviate`](../practices/weaviate.md)). Package Search is a separate hosted MCP for code packages. This note is the database.
+**Chroma Cloud** is Chroma’s managed, serverless database. It speaks the same collection API as open-source Chroma and runs a distributed index in one region you choose. It is not a local Chroma process (Chroma ([`chroma`](../practices/chroma.md))), not Pinecone ([`pinecone`](../practices/pinecone.md)), and not Weaviate Cloud ([`weaviate`](../practices/weaviate.md)). Package Search is a separate hosted MCP for code packages. This note is the database.
 
 ## Notes
 

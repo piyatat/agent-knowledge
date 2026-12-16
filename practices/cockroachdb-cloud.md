@@ -5,12 +5,12 @@ kind: service
 tags: [cockroach, sql, database, mcp]
 status: active
 updated: 2026-12-04
-when_to_use: Hosting distributed SQL that stays consistent across regions, or letting an agent query CockroachDB Cloud
+when_to_use: Hosting multi-region SQL on CockroachDB Cloud, where provisioned compute bills while idle and the MCP can insert rows, instead of a single-node server you run
 ---
 
 ## Summary
 
-**CockroachDB Cloud** is Cockroach Labs’ managed distributed SQL. A new organization since 15 September 2026 is on **Cockroach Continuum**: Standard on shared infrastructure or Mission Critical on dedicated hosts, with a 30-day trial and $400 of credit. The hosted MCP server at `https://cockroachlabs.cloud/mcp` can list schemas and insert rows. Sign-up is `links.get`. Use Neon ([`neon`](../practices/neon.md)) or PlanetScale ([`planetscale`](../practices/planetscale.md)) when you want a single-region Postgres that can idle cheaply. Use Cockroach when the requirement is multi-region SQL.
+**CockroachDB Cloud** is Cockroach Labs’ managed distributed SQL. A new organization since 15 September 2026 is on **Cockroach Continuum**: Standard on shared infrastructure or Mission Critical on dedicated hosts, with a 30-day trial and $400 of credit. The hosted MCP server at `https://cockroachlabs.cloud/mcp` can list schemas and insert rows. Sign-up is `links.get`. A server you run is CockroachDB ([`cockroachdb`](../practices/cockroachdb.md)). Use Neon ([`neon`](../practices/neon.md)) or PlanetScale ([`planetscale`](../practices/planetscale.md)) when you want a single-region Postgres that can idle cheaply. Use Cockroach when the requirement is multi-region SQL.
 
 ## Notes
 

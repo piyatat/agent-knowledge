@@ -3,7 +3,7 @@ id: inngest-agent-replay
 title: Inngest replays agent code outside steps and can repeat a tool
 tags: [inngest, durability, replay, idempotency]
 status: active
-updated: 2026-11-17
+updated: 2026-12-16
 when_to_use: A resumed Inngest agent takes a new path, double-sends a write, or dies on run state size
 ---
 
@@ -22,4 +22,4 @@ Inngest resumes an agent by re-entering the function and returning saved step re
 ## Sources
 
 - [Durable agents](https://www.inngest.com/docs/durable-execution/durable-agents) — accessed 2026-11-17
-- [Durable execution limits](https://www.inngest.com/docs/durable-execution/limits) — accessed 2026-11-17
+- [Durable execution limits](https://www.inngest.com/docs/durable-execution/limits) — accessed 2026-12-16
