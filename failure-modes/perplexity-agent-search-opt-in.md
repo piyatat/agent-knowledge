@@ -4,13 +4,13 @@ title: A Perplexity Agent API model call does not search, and signup credit does
 kind: knowledge
 tags: [perplexity, search, migration, billing]
 status: active
-updated: 2026-11-18
+updated: 2026-12-16
 when_to_use: A Perplexity Agent API answer has no citations, tools set to an empty list did not stop search, or signup credit is rejected
 ---
 
 ## Summary
 
-Sonar chat completions searched by default and returned `choices[0].message.content` plus top-level citations. The Agent API does neither. A model-only request is ungrounded, an empty `tools` array does not turn off an effort level’s tools, and a sign-up credit cannot call the Agent API until you purchase credits ([`perplexity-agent-api`](../practices/perplexity-agent-api.md)).
+Sonar chat completions searched by default and returned `choices[0].message.content` plus top-level citations. The Agent API does neither. A model-only request is ungrounded, an empty `tools` array does not turn off an effort level’s tools, and a sign-up credit cannot call the Agent API until you purchase credits. On **2026-12-16** the quickstart still says a request with only `model` and `input` returns no citations, and the projects page still says the sign-up credit does not unlock the Agent API. The empty-tools claim below is from the migration pages as read in November ([`perplexity-agent-api`](../practices/perplexity-agent-api.md)).
 
 ## Notes
 
@@ -23,8 +23,8 @@ Sonar chat completions searched by default and returned `choices[0].message.cont
 
 ## Sources
 
-- [Agent API quickstart](https://docs.perplexity.ai/docs/agent-api/quickstart) — accessed 2026-11-18
+- [Agent API quickstart](https://docs.perplexity.ai/docs/agent-api/quickstart) — accessed 2026-12-16
 - [How to migrate from Sonar](https://docs.perplexity.ai/docs/agent-api/migrate-from-sonar/how-to) — accessed 2026-11-18
 - [Sonar request mapping (vendor skill)](https://github.com/perplexityai/api-platform-developers/blob/main/skills/migrate-sonar-to-agent-api/references/request-mapping.md) — accessed 2026-11-18
-- [Projects and billing](https://docs.perplexity.ai/docs/getting-started/projects) — accessed 2026-11-18
-- [Rate limits and usage tiers](https://docs.perplexity.ai/docs/admin/rate-limits-usage-tiers) — accessed 2026-11-18
+- [Projects and billing](https://docs.perplexity.ai/docs/getting-started/projects) — accessed 2026-12-16
+- [Rate limits and usage tiers](https://docs.perplexity.ai/docs/admin/rate-limits-usage-tiers) — accessed 2026-12-16

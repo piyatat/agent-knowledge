@@ -5,7 +5,7 @@ kind: service
 tags: [google, hosting, gemini, a2a]
 status: active
 updated: 2026-12-11
-when_to_use: Deploying an ADK, LangGraph, or containerized agent on Google Cloud without running the server yourself
+when_to_use: Deploying an ADK, LangGraph, or any-language container on Gemini Agent Runtime, where idle time between turns is not billed and the minimum starts at one instance, instead of Azure Foundry
 ---
 
 ## Summary

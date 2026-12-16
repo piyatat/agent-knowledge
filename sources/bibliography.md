@@ -5534,3 +5534,35 @@ Sources consulted for initial seed (2026-08-06). Notes in this repo are summarie
 | Install CockroachDB on Linux | https://www.cockroachlabs.com/docs/stable/install-cockroachdb-linux |
 | cockroach start-single-node | https://docs.cockroachlabs.com/docs/stable/cockroach-start-single-node |
 | Troubleshoot CockroachDB self-hosted setup | https://docs.cockroachlabs.com/docs/stable/cluster-setup-troubleshooting |
+| Cerebras model catalog | https://inference-docs.cerebras.ai/models/overview |
+| Cerebras Inkling 2 Small | https://inference-docs.cerebras.ai/models/inkling-2-small |
+| Cerebras rate limits | https://inference-docs.cerebras.ai/support/rate-limits |
+| Cerebras account and billing | https://inference-docs.cerebras.ai/console/account-billing |
+| Cerebras change log | https://inference-docs.cerebras.ai/support/change-log |
+| Cerebras public models | https://inference-docs.cerebras.ai/api-reference/models/public-models |
+| Cerebras public Inkling record | https://api.cerebras.ai/public/v1/models/inkling-2-small?format=huggingface |
+| Cerebras public model list | https://api.cerebras.ai/public/v1/models?format=huggingface |
+| Groq supported models | https://console.groq.com/docs/models |
+| Groq quickstart | https://console.groq.com/docs/quickstart |
+| Groq tool use | https://console.groq.com/docs/tool-use |
+| Groq rate limits | https://console.groq.com/docs/rate-limits |
+| Groq model deprecation | https://console.groq.com/docs/deprecations |
+| Groq billing FAQs | https://console.groq.com/docs/billing-faqs |
+| Perplexity Agent API quickstart | https://docs.perplexity.ai/docs/agent-api/quickstart |
+| Perplexity web search tool | https://docs.perplexity.ai/docs/agent-api/tools/web-search |
+| Perplexity pricing | https://docs.perplexity.ai/docs/getting-started/pricing |
+| Perplexity projects and billing | https://docs.perplexity.ai/docs/getting-started/projects |
+| Perplexity rate limits and usage tiers | https://docs.perplexity.ai/docs/admin/rate-limits-usage-tiers |
+| Install InfluxDB 3 Core | https://docs.influxdata.com/influxdb3/core/install/ |
+| Set up InfluxDB 3 Core | https://docs.influxdata.com/influxdb3/core/get-started/setup/ |
+| InfluxDB 3 Core configuration options | https://docs.influxdata.com/influxdb3/core/reference/config-options/ |
+| InfluxDB 3 Core release notes | https://docs.influxdata.com/influxdb3/core/release-notes/ |
+| Install Nomad | https://developer.hashicorp.com/nomad/install |
+| Nomad agent configuration | https://developer.hashicorp.com/nomad/docs/configuration |
+| Nomad acl block | https://developer.hashicorp.com/nomad/docs/configuration/acl |
+| Nomad tls block | https://developer.hashicorp.com/nomad/docs/configuration/tls |
+| Bootstrap Nomad ACLs | https://developer.hashicorp.com/nomad/docs/secure/acl/bootstrap |
+| Nomad HTTP API | https://developer.hashicorp.com/nomad/api-docs |
+| PocketBase introduction | https://pocketbase.io/docs/ |
+| PocketBase API rules | https://pocketbase.io/docs/api-rules-and-filters/ |
+| PocketBase going to production | https://pocketbase.io/docs/going-to-production/ |

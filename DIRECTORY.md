@@ -4,7 +4,7 @@
 
 Look here **before acting or while planning**: find the tool, service or protocol that already covers the job, then open its note. The `get` column points to the official page to install or sign up; whether and how to proceed is the user's call. For free-text lookup run `npm run lookup -- "<task>"`. Knowledge/practice notes are in `INDEX.md`.
 
-## Tools (179)
+## Tools (182)
 
 Installable agents, CLIs, SDKs, IDE integrations and plugins.
 
@@ -189,6 +189,9 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [chroma](practices/chroma.md) | Running a Chroma server yourself, where the server config binds every interface and version 1.0 removed built… | [link](https://docs.trychroma.com/docs/cli/run) | chroma, vectors, auth, self-hosted | active |
 | [milvus](practices/milvus.md) | Running Milvus yourself, where authorization is off and the Docker install publishes ports on every address,… | [link](https://milvus.io/docs/install_standalone-docker.md) | milvus, vectors, auth, self-hosted | active |
 | [cockroachdb](practices/cockroachdb.md) | Running CockroachDB yourself, where an insecure start has no passwords and listens on every interface, instea… | [link](https://www.cockroachlabs.com/docs/stable/install-cockroachdb-linux) | cockroachdb, sql, auth, self-hosted | active |
+| [influxdb](practices/influxdb.md) | Storing time series on InfluxDB 3 Core you run, where port 8181 stays open on every interface until the first… | [link](https://docs.influxdata.com/influxdb3/core/install/) | influxdb, time-series, database, auth | active |
+| [nomad](practices/nomad.md) | Scheduling jobs on Nomad you run, where ACLs stay off and the default bind is every interface, instead of kub… | [link](https://developer.hashicorp.com/nomad/install) | nomad, hashicorp, scheduler, auth | active |
+| [pocketbase](practices/pocketbase.md) | Serving an app backend from one PocketBase process on SQLite, where an empty API rule lets guests write, inst… | [link](https://pocketbase.io/docs/) | pocketbase, sqlite, backend, auth | active |
 
 ## Services (279)
 
@@ -251,21 +254,21 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [linear-loops-agent](practices/linear-loops-agent.md) | Scheduling or triggering Linear Agent with Automations, formerly Loops, including Slack reactions and inbound… | [link](https://linear.app/signup) | linear, automations, mcp, orchestration | active |
 | [gitlab-duo-agent-platform](practices/gitlab-duo-agent-platform.md) | Choosing a GitLab Duo flow, running duo / glab duo, or starting work from Slack @GitLab | [link](https://gitlab.com/users/sign_up) | gitlab, orchestration, cli, mcp | active |
 | [cursor-cloud-apps](practices/cursor-cloud-apps.md) | Publishing a web app from a Grok Build Cloud Agent, with Postgres and sign-in, where an Editor can republish… | [link](https://docs.grok.com/build/agents-window/cloud-agent/apps) | cursor, hosting, security, ux | active |
-| [foundry-agent-service](practices/foundry-agent-service.md) | Hosting a prompt or containerized agent on Azure without running your own loop | [link](https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account) | microsoft, foundry, hosting, mcp | active |
+| [foundry-agent-service](practices/foundry-agent-service.md) | Hosting a prompt or container agent on Azure Foundry, where a resource key is refused and hosted agents add c… | [link](https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account) | microsoft, foundry, hosting, mcp | active |
 | [coderabbit-review](practices/coderabbit-review.md) | Adding CodeRabbit on GitHub, GitLab, Bitbucket, or Azure DevOps, where the free plan only summarizes and appr… | [link](https://app.coderabbit.ai/signup) | review, github, gitlab, ci | active |
 | [mcp-official-registry](practices/mcp-official-registry.md) | Publishing or discovering a public MCP server's install metadata | [link](https://registry.modelcontextprotocol.io/) | mcp, discovery, supply-chain, registry | active |
 | [augment-cosmos](practices/augment-cosmos.md) | Waking an Augment agent on a PR, ticket, Slack message, or schedule in a cloud or self-hosted sandbox | [link](https://www.augmentcode.com/contact) | augment, hosting, automations, sandbox | active |
 | [greptile-review](practices/greptile-review.md) | Spending Greptile credits on a GitHub, GitLab, Bitbucket, or Cursor Origin review, or running the CLI on comm… | [link](https://auth.greptile.com/signup) | review, github, gitlab, credits | active |
 | [qodo-platform](practices/qodo-platform.md) | Adding Qodo review on a pull request, where a trial workspace stops at 100 reviews a day until a paid plan re… | [link](https://app.qodo.ai/) | qodo, review, github, skills | active |
 | [e2b-sandboxes](practices/e2b-sandboxes.md) | Running agent code in an E2B Linux VM, where the default timeout of five minutes kills the sandbox unless pau… | [link](https://console.e2b.dev/sign-up) | e2b, sandbox, isolation, sdk | active |
-| [cloudflare-agents](practices/cloudflare-agents.md) | Hosting a durable agent with SQLite state and schedules on Cloudflare | [link](https://dash.cloudflare.com/sign-up) | cloudflare, hosting, durable, pi | active |
+| [cloudflare-agents](practices/cloudflare-agents.md) | Hosting one named agent per Cloudflare Durable Object, with its own SQLite and no tool-approval step, instead… | [link](https://dash.cloudflare.com/sign-up) | cloudflare, hosting, durable, pi | active |
 | [daytona-sandboxes](practices/daytona-sandboxes.md) | Running agent code in a Daytona sandbox (container, VM, GPU, or macOS) you can stop, pause, or archive | [link](https://app.daytona.io/) | daytona, sandbox, isolation, sdk | active |
 | [vercel-sandbox](practices/vercel-sandbox.md) | Running untrusted or agent-generated code in a Vercel Firecracker microVM with Active CPU billing | [link](https://vercel.com/signup) | vercel, sandbox, isolation, sdk | active |
 | [modal-sandboxes](practices/modal-sandboxes.md) | Running agent code in a Modal sandbox billed at the max of the reserved request and the burst, where a GPU sa… | [link](https://modal.com/signup) | modal, sandbox, isolation, sdk | active |
 | [langsmith-agent-server](practices/langsmith-agent-server.md) | Hosting a LangGraph or other framework agent with durable threads, separate from LangSmith tracing | [link](https://smith.langchain.com/) | langsmith, hosting, orchestration, durability | active |
 | [browserbase](practices/browserbase.md) | Giving an agent a hosted browser, or using Search and Fetch before opening a full session | [link](https://www.browserbase.com/sign-up) | browserbase, browser, sandbox, stagehand | active |
 | [graphite-agent](practices/graphite-agent.md) | Adding a hosted GitHub pull-request reviewer that also stacks PRs, or starting a Cursor Cloud Agent from Grap… | [link](https://app.graphite.com/signup) | graphite, review, github, stacking | active |
-| [gemini-agent-runtime](practices/gemini-agent-runtime.md) | Deploying an ADK, LangGraph, or containerized agent on Google Cloud without running the server yourself | [link](https://console.cloud.google.com/freetrial) | google, hosting, gemini, a2a | active |
+| [gemini-agent-runtime](practices/gemini-agent-runtime.md) | Deploying an ADK, LangGraph, or any-language container on Gemini Agent Runtime, where idle time between turns… | [link](https://console.cloud.google.com/freetrial) | google, hosting, gemini, a2a | active |
 | [openrouter](practices/openrouter.md) | Routing many providers through one OpenRouter key, where an onboarding key stops at 100 dollars and expires i… | [link](https://openrouter.ai/sign-up) | openrouter, routing, models, api | active |
 | [langfuse](practices/langfuse.md) | Tracing and scoring in open-source Langfuse that you can self-host or use as Cloud, with the same SDK and a d… | [link](https://cloud.langfuse.com/auth/sign-up) | langfuse, observability, otel, evals | active |
 | [context7](practices/context7.md) | Fetching current library documentation into a coding agent instead of relying on training data | [link](https://context7.com/sign-up) | context7, mcp, docs, discovery | active |
@@ -287,7 +290,7 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [vercel-ai-gateway](practices/vercel-ai-gateway.md) | Calling many providers at list price with one Vercel AI Gateway key, including from an app that is not deploy… | [link](https://vercel.com/signup) | vercel, gateway, routing, models | active |
 | [cloudflare-ai-gateway](practices/cloudflare-ai-gateway.md) | Proxying a model on a Cloudflare account, where gateway cache and rate limits are free and Unified Billing ad… | [link](https://dash.cloudflare.com/sign-up) | cloudflare, gateway, routing, models | active |
 | [perplexity-agent-api](practices/perplexity-agent-api.md) | Giving an agent a cited web answer, or calling several model providers through one Perplexity key | [link](https://console.perplexity.ai) | perplexity, search, agents, models | active |
-| [cerebras-inference](practices/cerebras-inference.md) | Calling Cerebras's shared gpt-oss-120b or Qwen catalog after a card unlocks a one-time credit, with no renewi… | [link](https://cloud.cerebras.ai/) | cerebras, models, inference, openai | active |
+| [cerebras-inference](practices/cerebras-inference.md) | Calling Cerebras shared gpt-oss, Qwen, or the Inkling 2 Small preview after a card unlocks a one-time credit,… | [link](https://cloud.cerebras.ai/) | cerebras, models, inference, openai | active |
 | [fireworks-nexus](practices/fireworks-nexus.md) | Routing Claude Code, Codex, Cursor, or Copilot through Fireworks Nexus, where closed-model turns bill your ow… | [link](https://nexus.fireworks.ai/) | fireworks, routing, models, coding | active |
 | [together-ai](practices/together-ai.md) | Calling Together-hosted open models on a prepaid balance with no free trial, including a US endpoint at 1.25x… | [link](https://api.together.ai/signin) | together, models, inference, tools | active |
 | [together-link](practices/together-link.md) | Driving Claude Code, Codex, OpenCode, or Pi through Together-hosted models instead of one provider key | [link](https://docs.together.ai/docs/togetherlink) | together, routing, models, coding | active |

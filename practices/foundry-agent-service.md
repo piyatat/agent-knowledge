@@ -5,7 +5,7 @@ kind: service
 tags: [microsoft, foundry, hosting, mcp]
 status: active
 updated: 2026-12-08
-when_to_use: Hosting a prompt or containerized agent on Azure without running your own loop
+when_to_use: Hosting a prompt or container agent on Azure Foundry, where a resource key is refused and hosted agents add container compute, instead of a Google runtime that does not bill idle time between turns
 ---
 
 ## Summary

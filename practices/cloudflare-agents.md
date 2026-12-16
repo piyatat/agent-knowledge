@@ -5,7 +5,7 @@ kind: service
 tags: [cloudflare, hosting, durable, pi]
 status: active
 updated: 2026-11-22
-when_to_use: Hosting a durable agent with SQLite state and schedules on Cloudflare
+when_to_use: Hosting one named agent per Cloudflare Durable Object, with its own SQLite and no tool-approval step, instead of a vCPU container on Google Cloud or Azure
 ---
 
 ## Summary

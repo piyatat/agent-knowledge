@@ -12012,7 +12012,7 @@
       "category": "agent-hosting",
       "status": "active",
       "updated": "2026-12-08",
-      "when_to_use": "Hosting a prompt or containerized agent on Azure without running your own loop",
+      "when_to_use": "Hosting a prompt or container agent on Azure Foundry, where a resource key is refused and hosted agents add container compute, instead of a Google runtime that does not bill idle time between turns",
       "links": {
         "get": "https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account",
         "docs": "https://learn.microsoft.com/en-us/azure/foundry/agents/overview",
@@ -12484,7 +12484,7 @@
       "product": "Cloudflare",
       "status": "active",
       "updated": "2026-11-22",
-      "when_to_use": "Hosting a durable agent with SQLite state and schedules on Cloudflare",
+      "when_to_use": "Hosting one named agent per Cloudflare Durable Object, with its own SQLite and no tool-approval step, instead of a vCPU container on Google Cloud or Azure",
       "links": {
         "get": "https://dash.cloudflare.com/sign-up",
         "docs": "https://developers.cloudflare.com/agents/",
@@ -13095,7 +13095,7 @@
       "category": "agent-hosting",
       "status": "active",
       "updated": "2026-12-11",
-      "when_to_use": "Deploying an ADK, LangGraph, or containerized agent on Google Cloud without running the server yourself",
+      "when_to_use": "Deploying an ADK, LangGraph, or any-language container on Gemini Agent Runtime, where idle time between turns is not billed and the minimum starts at one instance, instead of Azure Foundry",
       "links": {
         "get": "https://console.cloud.google.com/freetrial",
         "docs": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/build/runtime",
@@ -14567,7 +14567,7 @@
       "kind": "service",
       "category": "models-inference",
       "status": "active",
-      "updated": "2026-11-18",
+      "updated": "2026-12-16",
       "when_to_use": "Calling Groq for gpt-oss completions, where those models cannot run tool calls in parallel and the free tier has lower limits than Developer",
       "links": {
         "get": "https://console.groq.com/login",
@@ -14596,7 +14596,7 @@
       ],
       "kind": "knowledge",
       "status": "active",
-      "updated": "2026-11-18",
+      "updated": "2026-12-16",
       "when_to_use": "A Groq sample or old model id returns an error, or two Groq docs disagree on the developer rate limit",
       "related": [
         "groq-cloud",
@@ -14890,7 +14890,7 @@
       "kind": "service",
       "category": "web-data",
       "status": "active",
-      "updated": "2026-11-18",
+      "updated": "2026-12-16",
       "when_to_use": "Giving an agent a cited web answer, or calling several model providers through one Perplexity key",
       "links": {
         "get": "https://console.perplexity.ai",
@@ -14918,7 +14918,7 @@
       ],
       "kind": "knowledge",
       "status": "active",
-      "updated": "2026-11-18",
+      "updated": "2026-12-16",
       "when_to_use": "A Perplexity Agent API answer has no citations, tools set to an empty list did not stop search, or signup credit is rejected",
       "related": [
         "perplexity-agent-api",
@@ -14940,8 +14940,8 @@
       "kind": "service",
       "category": "models-inference",
       "status": "active",
-      "updated": "2026-11-18",
-      "when_to_use": "Calling Cerebras's shared gpt-oss-120b or Qwen catalog after a card unlocks a one-time credit, with no renewing free tier",
+      "updated": "2026-12-16",
+      "when_to_use": "Calling Cerebras shared gpt-oss, Qwen, or the Inkling 2 Small preview after a card unlocks a one-time credit, with no renewing free tier",
       "links": {
         "get": "https://cloud.cerebras.ai/",
         "docs": "https://inference-docs.cerebras.ai/quickstart",
@@ -14968,8 +14968,8 @@
       ],
       "kind": "knowledge",
       "status": "active",
-      "updated": "2026-11-18",
-      "when_to_use": "A Cerebras model id from an old guide 404s, or reasoning_effort none still returns thinking tokens",
+      "updated": "2026-12-16",
+      "when_to_use": "A Cerebras model id from an old guide 404s, the public endpoint shows a zero Inkling price, or reasoning_effort none still returns thinking tokens",
       "related": [
         "cerebras-inference",
         "groq-retired-model-ids",
@@ -26849,7 +26849,8 @@
         "turso",
         "cloudflare-d1",
         "duckdb",
-        "postgresql"
+        "postgresql",
+        "pocketbase"
       ]
     },
     {
@@ -27178,7 +27179,8 @@
         "etcd",
         "traefik",
         "google-cloud-run",
-        "fly-io"
+        "fly-io",
+        "nomad"
       ]
     },
     {
@@ -27276,7 +27278,7 @@
         "docs": "https://developer.hashicorp.com/consul/docs/secure",
         "home": "https://developer.hashicorp.com/consul/install"
       },
-      "related": ["consul-acl-off", "envoy", "kubernetes", "hashicorp-vault"]
+      "related": ["consul-acl-off", "envoy", "kubernetes", "hashicorp-vault", "nomad"]
     },
     {
       "id": "consul-acl-off",
@@ -27477,7 +27479,7 @@
         "docs": "https://docs.victoriametrics.com/victoriametrics/single-server-victoriametrics/",
         "home": "https://docs.victoriametrics.com/victoriametrics/quick-start/"
       },
-      "related": ["victoriametrics-open-http-and-delete", "prometheus", "prometheus-open-http-and-retention", "grafana", "grafana-cloud"]
+      "related": ["victoriametrics-open-http-and-delete", "prometheus", "prometheus-open-http-and-retention", "grafana", "grafana-cloud", "influxdb"]
     },
     {
       "id": "victoriametrics-open-http-and-delete",
@@ -27741,6 +27743,90 @@
       "updated": "2026-12-16",
       "when_to_use": "A CockroachDB port accepted a SQL login with no password, or the DB Console was open on port 8080",
       "related": ["cockroachdb", "cockroachdb-cloud", "postgresql"]
+    },
+    {
+      "id": "influxdb",
+      "path": "practices/influxdb.md",
+      "title": "InfluxDB 3 Core — time series you run, open until the first token",
+      "tags": ["influxdb", "time-series", "database", "auth"],
+      "kind": "tool",
+      "category": "databases",
+      "status": "active",
+      "updated": "2026-12-16",
+      "when_to_use": "Storing time series on InfluxDB 3 Core you run, where port 8181 stays open on every interface until the first admin token exists, instead of VictoriaMetrics",
+      "links": {
+        "get": "https://docs.influxdata.com/influxdb3/core/install/",
+        "docs": "https://docs.influxdata.com/influxdb3/core/get-started/setup/",
+        "home": "https://docs.influxdata.com/influxdb3/core/install/"
+      },
+      "related": ["influxdb-admin-token-window", "victoriametrics", "prometheus", "clickhouse"]
+    },
+    {
+      "id": "influxdb-admin-token-window",
+      "path": "failure-modes/influxdb-admin-token-window.md",
+      "title": "InfluxDB 3 Core let a stranger claim the operator token",
+      "tags": ["influxdb", "time-series", "auth", "processing-engine"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-16",
+      "when_to_use": "An InfluxDB 3 Core port accepted an admin token with no login, or a plugin ran on the host after that token was claimed",
+      "related": ["influxdb", "victoriametrics", "prometheus"]
+    },
+    {
+      "id": "nomad",
+      "path": "practices/nomad.md",
+      "title": "Nomad — a scheduler you run, with ACLs off and every interface bound",
+      "tags": ["nomad", "hashicorp", "scheduler", "auth"],
+      "kind": "tool",
+      "category": "hosting",
+      "status": "active",
+      "updated": "2026-12-16",
+      "when_to_use": "Scheduling jobs on Nomad you run, where ACLs stay off and the default bind is every interface, instead of kubeadm where a request with no credentials is still a user",
+      "links": {
+        "get": "https://developer.hashicorp.com/nomad/install",
+        "docs": "https://developer.hashicorp.com/nomad/docs/configuration",
+        "home": "https://developer.hashicorp.com/nomad/install"
+      },
+      "related": ["nomad-acl-off-and-bind", "kubernetes", "consul", "hashicorp-vault", "podman"]
+    },
+    {
+      "id": "nomad-acl-off-and-bind",
+      "path": "failure-modes/nomad-acl-off-and-bind.md",
+      "title": "Nomad accepted a request with no token on every interface",
+      "tags": ["nomad", "acl", "scheduler", "auth"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-16",
+      "when_to_use": "A Nomad HTTP port accepted a job or an exec with no token, or dev mode was not the process bound to every interface",
+      "related": ["nomad", "kubernetes", "consul", "consul-acl-off"]
+    },
+    {
+      "id": "pocketbase",
+      "path": "practices/pocketbase.md",
+      "title": "PocketBase — one SQLite backend, locked until a rule is emptied",
+      "tags": ["pocketbase", "sqlite", "backend", "auth"],
+      "kind": "tool",
+      "category": "databases",
+      "status": "active",
+      "updated": "2026-12-16",
+      "when_to_use": "Serving an app backend from one PocketBase process on SQLite, where an empty API rule lets guests write, instead of hosted Postgres that pauses after a week idle",
+      "links": {
+        "get": "https://pocketbase.io/docs/",
+        "docs": "https://pocketbase.io/docs/api-rules-and-filters/",
+        "home": "https://pocketbase.io/docs/"
+      },
+      "related": ["pocketbase-open-api-rule", "sqlite", "supabase", "firebase", "appwrite"]
+    },
+    {
+      "id": "pocketbase-open-api-rule",
+      "path": "failure-modes/pocketbase-open-api-rule.md",
+      "title": "PocketBase returned rows to a guest, or hid them as an empty list",
+      "tags": ["pocketbase", "sqlite", "api-rules", "auth"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-16",
+      "when_to_use": "A PocketBase collection answered a guest, or a list call returned 200 with no rows when the caller was not allowed to see them",
+      "related": ["pocketbase", "sqlite", "supabase"]
     }
   ]
 }
