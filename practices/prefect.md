@@ -5,7 +5,7 @@ tags: [prefect, workflows, python, scheduling]
 kind: service
 status: active
 updated: 2026-12-09
-when_to_use: Scheduling Python workflows on Prefect Cloud, where the free Hobby plan stops at five deployments and 500 serverless minutes a month
+when_to_use: Scheduling Python flows on Prefect Cloud, where Hobby stops at five deployments and prices seats rather than each run, instead of Dagster+ credits
 ---
 
 ## Summary

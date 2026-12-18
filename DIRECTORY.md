@@ -4,7 +4,7 @@
 
 Look here **before acting or while planning**: find the tool, service or protocol that already covers the job, then open its note. The `get` column points to the official page to install or sign up; whether and how to proceed is the user's call. For free-text lookup run `npm run lookup -- "<task>"`. Knowledge/practice notes are in `INDEX.md`.
 
-## Tools (195)
+## Tools (199)
 
 Installable agents, CLIs, SDKs, IDE integrations and plugins.
 
@@ -205,6 +205,10 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [authelia](practices/authelia.md) | Putting Authelia in front of apps behind a reverse proxy, where the portal must be HTTPS and the lite bundle’… | [link](https://www.authelia.com/integration/deployment/docker/) | authelia, oidc, proxy, self-hosted | active |
 | [forgejo](practices/forgejo.md) | Hosting git on Forgejo you run, where the installer stays open on every interface and registration is allowed… | [link](https://forgejo.org/download/) | forgejo, git, forge, self-hosted | active |
 | [pgvector](practices/pgvector.md) | Storing embeddings in a Postgres you already run, where search stays exact until an HNSW or IVFFlat index is… | [link](https://github.com/pgvector/pgvector) | pgvector, postgres, vectors, retrieval | active |
+| [coolify](practices/coolify.md) | Deploying apps on Coolify you run, where the first visitor can claim admin within a 10-minute window and the… | [link](https://coolify.io/docs/get-started/installation) | coolify, hosting, paas, self-hosted | active |
+| [searxng](practices/searxng.md) | Running SearXNG yourself for agent search, where JSON stays off until formats include json and a request for… | [link](https://docs.searxng.org/admin/installation.html) | searxng, search, metasearch, self-hosted | active |
+| [crawl4ai](practices/crawl4ai.md) | Crawling a page to markdown with Crawl4AI you run, where a Docker server with no API token binds loopback and… | [link](https://docs.crawl4ai.com/core/installation/) | crawl4ai, crawl, markdown, self-hosted | active |
+| [signoz](practices/signoz.md) | Storing traces, logs, and metrics on SigNoz you run, where the UI asks the first visitor to create the admin… | [link](https://signoz.io/docs/install/docker/) | signoz, observability, opentelemetry, self-hosted | active |
 
 ## Services (279)
 
@@ -319,7 +323,7 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [cohere](practices/cohere.md) | Embedding or reranking with Cohere, or calling its Command chat models on the same trial or production key | [link](https://dashboard.cohere.com/welcome/register) | cohere, embeddings, rerank, retrieval | active |
 | [n8n](practices/n8n.md) | Running a visual node workflow or a preview Agent on n8n Cloud or the free Community edition, metered per exe… | [link](https://app.n8n.cloud/register) | n8n, workflows, agents, mcp | active |
 | [weaviate](practices/weaviate.md) | Storing hybrid-search objects on Weaviate Cloud, including one free AWS cluster and a Query Agent that turns… | [link](https://console.weaviate.cloud/) | weaviate, vectors, search, mcp | active |
-| [voyage-ai](practices/voyage-ai.md) | Embedding or reranking with Voyage by MongoDB, including the open-weight nano model, when another database st… | [link](https://dash.voyageai.com/) | voyage, embeddings, rerank, retrieval | active |
+| [voyage-ai](practices/voyage-ai.md) | Embedding or reranking with Voyage by MongoDB, where voyage-4-nano is open-weight and the Python client does… | [link](https://dash.voyageai.com/) | voyage, embeddings, rerank, retrieval | active |
 | [chroma-cloud](practices/chroma-cloud.md) | Searching a serverless Chroma collection billed per GiB written and per query, with five dollars of starting… | [link](https://www.trychroma.com/signup) | chroma, vectors, search, retrieval | active |
 | [zilliz-cloud](practices/zilliz-cloud.md) | Storing vectors for an agent on managed Milvus, including a free cluster or pay-per-operation serverless sear… | [link](https://cloud.zilliz.com/signup) | zilliz, milvus, vectors, search | active |
 | [turbopuffer](practices/turbopuffer.md) | Storing agent documents in turbopuffer namespaces billed by logical bytes, where a tiny query still pays a 1.… | [link](https://turbopuffer.com/join) | turbopuffer, vectors, search, retrieval | active |
@@ -466,10 +470,10 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [heroku](practices/heroku.md) | Deploying an app on Heroku dynos, including Eco apps that sleep when idle, instead of Railway, Render, or Fly | [link](https://signup.heroku.com/) | heroku, hosting, dynos, paas | active |
 | [azure-document-intelligence](practices/azure-document-intelligence.md) | Extracting text, layout, or fields from PDFs and Office files with Azure Document Intelligence, where the fre… | [link](https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account) | azure, documents, ocr, layout | active |
 | [baseten](practices/baseten.md) | Hosting a custom or open model on Baseten replicas that scale to zero, instead of a token API such as Togethe… | [link](https://app.baseten.co/signup/) | baseten, inference, gpu, autoscaling | active |
-| [windmill](practices/windmill.md) | Running TypeScript or Python jobs and agent steps on Windmill Cloud or a self-hosted Windmill, instead of an… | [link](https://app.windmill.dev/) | windmill, workflows, scripts, agents | active |
+| [windmill](practices/windmill.md) | Running TypeScript, Python, or Go scripts and flows on Windmill, where each worker runs one job and Cloud Com… | [link](https://app.windmill.dev/) | windmill, workflows, scripts, agents | active |
 | [cloudflare-sandboxes](practices/cloudflare-sandboxes.md) | Running agent or user code in a Cloudflare container, where work inside the instance does not keep it alive a… | [link](https://dash.cloudflare.com/sign-up) | cloudflare, sandbox, containers, isolation | active |
 | [google-document-ai](practices/google-document-ai.md) | Extracting text or fields from a PDF on Google Cloud, where an online request stops at 15 pages unless imagel… | [link](https://console.cloud.google.com/freetrial?redirectPath=/document-ai) | gcp, documents, ocr, layout | active |
-| [prefect](practices/prefect.md) | Scheduling Python workflows on Prefect Cloud, where the free Hobby plan stops at five deployments and 500 ser… | [link](https://app.prefect.cloud/auth/sign-up) | prefect, workflows, python, scheduling | active |
+| [prefect](practices/prefect.md) | Scheduling Python flows on Prefect Cloud, where Hobby stops at five deployments and prices seats rather than… | [link](https://app.prefect.cloud/auth/sign-up) | prefect, workflows, python, scheduling | active |
 | [azure-key-vault](practices/azure-key-vault.md) | Storing keys and secrets in Azure Key Vault, where a deleted vault name stays reserved through soft-delete an… | [link](https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account) | azure, secrets, keys, vault | active |
 | [dagster-plus](practices/dagster-plus.md) | Scheduling Python data assets on Dagster+, where each step and each materialization spends a credit and Serve… | [link](https://dagster.plus/signup) | dagster, workflows, python, credits | active |
 | [mintlify](practices/mintlify.md) | Publishing a docs site on Mintlify, where assistant and Autopilot credits are pooled across projects and an u… | [link](https://app.mintlify.com/signup) | mintlify, docs, credits, autopilot | active |

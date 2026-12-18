@@ -15233,7 +15233,7 @@
       "kind": "service",
       "category": "workflows-queues",
       "status": "active",
-      "updated": "2026-11-19",
+      "updated": "2026-12-18",
       "when_to_use": "Journaling each agent step on Restate Cloud or a server you operate, where a call outside ctx.run runs again and parallel tool calls break the journal",
       "links": {
         "get": "https://cloud.restate.dev/",
@@ -15265,7 +15265,7 @@
       ],
       "kind": "knowledge",
       "status": "active",
-      "updated": "2026-11-19",
+      "updated": "2026-12-18",
       "when_to_use": "A Restate agent double-called a tool, sent a suspension error to the model, or exhausted the monthly action allotment",
       "related": [
         "restate",
@@ -15290,7 +15290,7 @@
       "kind": "tool",
       "category": "workflows-queues",
       "status": "active",
-      "updated": "2026-11-19",
+      "updated": "2026-12-18",
       "when_to_use": "Checkpointing steps in Postgres or SQLite you run with DBOS, where a second worker cannot adopt a crashed run until Conductor is connected",
       "links": {
         "get": "https://docs.dbos.dev/quickstart",
@@ -15321,7 +15321,7 @@
       ],
       "kind": "knowledge",
       "status": "active",
-      "updated": "2026-11-19",
+      "updated": "2026-12-18",
       "when_to_use": "A DBOS agent repeated a tool after a restart, or another worker never picked up the crashed run",
       "related": [
         "dbos",
@@ -15846,7 +15846,7 @@
       "kind": "service",
       "category": "workflows-queues",
       "status": "active",
-      "updated": "2026-11-19",
+      "updated": "2026-12-18",
       "when_to_use": "Running a visual node workflow or a preview Agent on n8n Cloud or the free Community edition, metered per execution, instead of Windmill scripts or a Temporal workflow",
       "links": {
         "get": "https://app.n8n.cloud/register",
@@ -15860,7 +15860,8 @@
         "trigger-dev",
         "vercel-workflows",
         "cloudflare-workflows",
-        "windmill"
+        "windmill",
+        "searxng"
       ]
     },
     {
@@ -15875,7 +15876,7 @@
       ],
       "kind": "knowledge",
       "status": "active",
-      "updated": "2026-11-19",
+      "updated": "2026-12-18",
       "when_to_use": "An n8n agent ignores an edit that Preview already shows, or a channel agent fails on a queue-mode instance",
       "related": [
         "n8n",
@@ -15969,7 +15970,7 @@
       "category": "vector-retrieval",
       "status": "active",
       "updated": "2026-11-20",
-      "when_to_use": "Embedding or reranking with Voyage by MongoDB, including the open-weight nano model, when another database stores the vectors",
+      "when_to_use": "Embedding or reranking with Voyage by MongoDB, where voyage-4-nano is open-weight and the Python client does not retry a 429, instead of Cohere chat models",
       "links": {
         "get": "https://dash.voyageai.com/",
         "docs": "https://docs.voyageai.com/docs/embeddings",
@@ -24288,7 +24289,7 @@
       ],
       "status": "active",
       "updated": "2026-12-09",
-      "when_to_use": "Running TypeScript or Python jobs and agent steps on Windmill Cloud or a self-hosted Windmill, instead of an n8n canvas or a Temporal workflow",
+      "when_to_use": "Running TypeScript, Python, or Go scripts and flows on Windmill, where each worker runs one job and Cloud Community stops at 1,000 executions, instead of an n8n canvas",
       "links": {
         "get": "https://app.windmill.dev/",
         "docs": "https://www.windmill.dev/docs/getting_started/how_to_use_windmill",
@@ -24432,7 +24433,7 @@
       ],
       "status": "active",
       "updated": "2026-12-09",
-      "when_to_use": "Scheduling Python workflows on Prefect Cloud, where the free Hobby plan stops at five deployments and 500 serverless minutes a month",
+      "when_to_use": "Scheduling Python flows on Prefect Cloud, where Hobby stops at five deployments and prices seats rather than each run, instead of Dagster+ credits",
       "links": {
         "get": "https://app.prefect.cloud/auth/sign-up",
         "docs": "https://www.prefect.io/pricing",
@@ -28287,6 +28288,118 @@
       "updated": "2026-12-18",
       "when_to_use": "A Postgres vector query returned fewer neighbors after an HNSW or IVFFlat index, or a distance filter got slower on pgvector 1.0",
       "related": ["pgvector", "postgresql", "chroma", "qdrant"]
+    },
+    {
+      "id": "coolify",
+      "path": "practices/coolify.md",
+      "title": "Coolify — a PaaS you run on servers you own",
+      "tags": ["coolify", "hosting", "paas", "self-hosted"],
+      "kind": "tool",
+      "category": "hosting",
+      "status": "active",
+      "updated": "2026-12-18",
+      "when_to_use": "Deploying apps on Coolify you run, where the first visitor can claim admin within a 10-minute window and the dashboard starts on port 8000, instead of Railway or Render",
+      "links": {
+        "get": "https://coolify.io/docs/get-started/installation",
+        "docs": "https://coolify.io/docs",
+        "home": "https://coolify.io/docs"
+      },
+      "related": ["coolify-admin-window", "railway", "render", "caddy", "traefik"]
+    },
+    {
+      "id": "coolify-admin-window",
+      "path": "failure-modes/coolify-admin-window.md",
+      "title": "A Coolify registration page was still open, or the dashboard stayed on port 8000",
+      "tags": ["coolify", "hosting", "auth", "firewall"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-18",
+      "when_to_use": "A stranger created the first Coolify admin, or the dashboard on port 8000 was still reachable after a domain was set",
+      "related": ["coolify", "railway", "render"]
+    },
+    {
+      "id": "searxng",
+      "path": "practices/searxng.md",
+      "title": "SearXNG — a metasearch engine you run",
+      "tags": ["searxng", "search", "metasearch", "self-hosted"],
+      "kind": "tool",
+      "category": "web-data",
+      "status": "active",
+      "updated": "2026-12-18",
+      "when_to_use": "Running SearXNG yourself for agent search, where JSON stays off until formats include json and a request for a disabled format returns 403, instead of a Brave key",
+      "links": {
+        "get": "https://docs.searxng.org/admin/installation.html",
+        "docs": "https://docs.searxng.org/dev/search_api.html",
+        "home": "https://docs.searxng.org/"
+      },
+      "related": ["searxng-json-format-and-secret", "brave-search-api", "exa", "tavily", "n8n", "firecrawl"]
+    },
+    {
+      "id": "searxng-json-format-and-secret",
+      "path": "failure-modes/searxng-json-format-and-secret.md",
+      "title": "A SearXNG JSON search returned 403, or the instance still used the sample secret",
+      "tags": ["searxng", "search", "json", "secret"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-18",
+      "when_to_use": "A SearXNG format=json request returned 403, or a new instance still had the documented sample secret key",
+      "related": ["searxng", "brave-search-api", "n8n"]
+    },
+    {
+      "id": "crawl4ai",
+      "path": "practices/crawl4ai.md",
+      "title": "Crawl4AI — a crawler you run that returns markdown",
+      "tags": ["crawl4ai", "crawl", "markdown", "self-hosted"],
+      "kind": "tool",
+      "category": "web-data",
+      "status": "active",
+      "updated": "2026-12-18",
+      "when_to_use": "Crawling a page to markdown with Crawl4AI you run, where a Docker server with no API token binds loopback and the published port resets, instead of hosted Firecrawl",
+      "links": {
+        "get": "https://docs.crawl4ai.com/core/installation/",
+        "docs": "https://docs.crawl4ai.com/core/self-hosting/",
+        "home": "https://docs.crawl4ai.com/"
+      },
+      "related": ["crawl4ai-token-loopback", "firecrawl", "jina", "browserbase", "searxng"]
+    },
+    {
+      "id": "crawl4ai-token-loopback",
+      "path": "failure-modes/crawl4ai-token-loopback.md",
+      "title": "A Crawl4AI Docker port reset because the server had no API token",
+      "tags": ["crawl4ai", "docker", "auth", "token"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-18",
+      "when_to_use": "A Crawl4AI container looked healthy but the published port reset the connection, or a crawl request omitted the bearer token",
+      "related": ["crawl4ai", "firecrawl"]
+    },
+    {
+      "id": "signoz",
+      "path": "practices/signoz.md",
+      "title": "SigNoz — traces, logs, and metrics in one stack you run",
+      "tags": ["signoz", "observability", "opentelemetry", "self-hosted"],
+      "kind": "tool",
+      "category": "app-observability",
+      "status": "active",
+      "updated": "2026-12-18",
+      "when_to_use": "Storing traces, logs, and metrics on SigNoz you run, where the UI asks the first visitor to create the admin and OTLP listens on 4317 and 4318, instead of Grafana plus separate backends",
+      "links": {
+        "get": "https://signoz.io/docs/install/docker/",
+        "docs": "https://signoz.io/docs/",
+        "home": "https://signoz.io/docs/"
+      },
+      "related": ["signoz-first-admin-and-otlp", "grafana", "grafana-cloud", "clickhouse", "opentelemetry-collector", "datadog"]
+    },
+    {
+      "id": "signoz-first-admin-and-otlp",
+      "path": "failure-modes/signoz-first-admin-and-otlp.md",
+      "title": "The first visitor created the SigNoz admin, or OTLP accepted telemetry with no key",
+      "tags": ["signoz", "observability", "auth", "otlp"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-18",
+      "when_to_use": "A stranger created the first SigNoz admin, or a self-hosted collector accepted OTLP with no ingestion key",
+      "related": ["signoz", "grafana", "opentelemetry-collector"]
     }
   ]
 }

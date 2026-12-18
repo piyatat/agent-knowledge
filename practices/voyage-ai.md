@@ -5,7 +5,7 @@ kind: service
 tags: [voyage, embeddings, rerank, retrieval]
 status: active
 updated: 2026-11-20
-when_to_use: Embedding or reranking with Voyage by MongoDB, including the open-weight nano model, when another database stores the vectors
+when_to_use: Embedding or reranking with Voyage by MongoDB, where voyage-4-nano is open-weight and the Python client does not retry a 429, instead of Cohere chat models
 ---
 
 ## Summary

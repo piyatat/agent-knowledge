@@ -5718,3 +5718,56 @@ Sources consulted for initial seed (2026-08-06). Notes in this repo are summarie
 | Continue acquired by Cursor | https://continue.dev/ |
 | Portkey now Prisma AIRS | https://portkey.ai/ |
 | Claude Code in Slack retired | https://code.claude.com/docs/en/slack |
+
+## Daily ingest 2026-12-18 night
+
+| Topic | URL |
+| --- | --- |
+| DBOS AI quickstart | https://docs.dbos.dev/ai/ai-quickstart |
+| DBOS architecture | https://docs.dbos.dev/architecture |
+| DBOS quickstart | https://docs.dbos.dev/quickstart |
+| DBOS Vercel AI SDK | https://docs.dbos.dev/integrations/vercel-ai |
+| DBOS Conductor overview | https://docs.dbos.dev/conductor/overview |
+| Self-hosting Conductor | https://docs.dbos.dev/conductor/self-hosting/hosting-conductor |
+| DBOS pricing | https://www.dbos.dev/dbos-pricing |
+| DBOS Console | https://console.dbos.dev/ |
+| n8n agents | https://docs.n8n.io/build/build-and-manage-agents |
+| n8n AI Agent node | https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent |
+| n8n MCP servers | https://docs.n8n.io/build/integrate-ai/mcp-servers |
+| Choose how to use n8n | https://docs.n8n.io/choose-how-to-use-n8n |
+| n8n compare editions | https://docs.n8n.io/deploy/host-n8n/community-edition-features |
+| n8n pricing | https://n8n.io/pricing/ |
+| n8n Cloud register | https://app.n8n.cloud/register |
+| n8n credentials | https://docs.n8n.io/build/understand-workflows/create-and-edit-credentials |
+| Restate durable agents | https://docs.restate.dev/ai/patterns/durable-agents |
+| Restate agent SDK integrations | https://docs.restate.dev/ai/sdk-integrations/integration-guide |
+| Restate Cloud getting started | https://docs.restate.dev/cloud/getting-started |
+| Choose how to run Restate | https://docs.restate.dev/hosting/overview |
+| Restate pricing | https://restate.dev/pricing |
+| Restate Cloud | https://restate.dev/cloud |
+| Restate Cloud console | https://cloud.restate.dev/ |
+| Coolify self-hosted install | https://coolify.io/docs/get-started/installation |
+| Coolify Cloud start | https://coolify.io/docs/get-started/cloud |
+| Coolify firewall | https://coolify.io/docs/core/infrastructure/servers/firewall |
+| Coolify docs | https://coolify.io/docs |
+| Coolify Cloud register | https://app.coolify.io/register |
+| SearXNG installation | https://docs.searxng.org/admin/installation.html |
+| SearXNG container installation | https://docs.searxng.org/admin/installation-docker.html |
+| SearXNG server settings | https://docs.searxng.org/admin/settings/settings_server.html |
+| SearXNG search settings | https://docs.searxng.org/admin/settings/settings_search.html |
+| SearXNG settings.yml | https://docs.searxng.org/admin/settings/settings.html |
+| SearXNG Search API | https://docs.searxng.org/dev/search_api.html |
+| SearXNG docs home | https://docs.searxng.org/ |
+| Crawl4AI docs | https://docs.crawl4ai.com/ |
+| Crawl4AI installation | https://docs.crawl4ai.com/core/installation/ |
+| Crawl4AI self-hosting | https://docs.crawl4ai.com/core/self-hosting/ |
+| SigNoz docs | https://signoz.io/docs/ |
+| SigNoz Docker install | https://signoz.io/docs/install/docker/ |
+| SigNoz root user | https://signoz.io/docs/manage/administrator-guide/configuration/root-user/ |
+| SigNoz Argo CD install | https://signoz.io/docs/install/argocd/ |
+| SigNoz Cloud teams | https://signoz.io/teams/ |
+| SigNoz self-hosted ingestion | https://signoz.io/docs/ingestion/self-hosted/overview/ |
+| Jules turndown | https://jules.google/docs/changelog/2026-10-29/ |
+| Continue acquired by Cursor | https://continue.dev/ |
+| Portkey now Prisma AIRS | https://portkey.ai/ |
+| Claude Code in Slack retired | https://code.claude.com/docs/en/slack |

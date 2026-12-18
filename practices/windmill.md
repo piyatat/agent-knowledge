@@ -5,7 +5,7 @@ tags: [windmill, workflows, scripts, agents]
 kind: service
 status: active
 updated: 2026-12-09
-when_to_use: Running TypeScript or Python jobs and agent steps on Windmill Cloud or a self-hosted Windmill, instead of an n8n canvas or a Temporal workflow
+when_to_use: Running TypeScript, Python, or Go scripts and flows on Windmill, where each worker runs one job and Cloud Community stops at 1,000 executions, instead of an n8n canvas
 ---
 
 ## Summary
