@@ -5,7 +5,7 @@ kind: service
 tags: [aws, sqs, queues, messaging]
 status: active
 updated: 2026-12-05
-when_to_use: Decoupling AWS workers with a pull queue, or choosing SQS instead of an HTTP callback queue
+when_to_use: Pulling AWS worker jobs from SQS, where a Standard receive can arrive twice and an empty poll still bills a request, instead of a QStash callback
 ---
 
 ## Summary

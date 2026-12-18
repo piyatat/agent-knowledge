@@ -4,7 +4,7 @@
 
 Look here **before acting or while planning**: find the tool, service or protocol that already covers the job, then open its note. The `get` column points to the official page to install or sign up; whether and how to proceed is the user's call. For free-text lookup run `npm run lookup -- "<task>"`. Knowledge/practice notes are in `INDEX.md`.
 
-## Tools (189)
+## Tools (192)
 
 Installable agents, CLIs, SDKs, IDE integrations and plugins.
 
@@ -199,6 +199,9 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [apisix](practices/apisix.md) | Putting HTTP routes on Apache APISIX you run, where the Docker example publishes Admin port 9180 with a fixed… | [link](https://apisix.apache.org/docs/apisix/installation-guide/) | apisix, gateway, http, auth | active |
 | [questdb](practices/questdb.md) | Storing time series on QuestDB you run, where HTTP port 9000 has no login and Postgres wire uses admin with p… | [link](https://questdb.com/docs/deployment/systemd/) | questdb, time-series, database, auth | active |
 | [surrealdb](practices/surrealdb.md) | Running SurrealDB, where the Homebrew service starts as root with password root and unauthenticated mode trea… | [link](https://surrealdb.com/docs/running/installation) | surrealdb, database, auth, docker | active |
+| [zitadel](practices/zitadel.md) | Running your own OIDC server with ZITADEL, where the first instance creates zitadel-admin with a published pa… | [link](https://zitadel.com/docs/self-hosting/deploy/compose) | zitadel, oidc, identity, self-hosted | active |
+| [kong-gateway](practices/kong-gateway.md) | Putting HTTP routes on Kong Gateway you run, where the Admin API stays on loopback with no login and the Dock… | [link](https://developer.konghq.com/gateway/install/) | kong, gateway, http, auth | active |
+| [seaweedfs](practices/seaweedfs.md) | Storing objects on SeaweedFS you run, where S3 stays in Allow All mode until the first credential and the Adm… | [link](https://github.com/seaweedfs/seaweedfs/releases) | seaweedfs, s3, storage, self-hosted | active |
 
 ## Services (279)
 
@@ -300,7 +303,7 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [cerebras-inference](practices/cerebras-inference.md) | Calling Cerebras shared gpt-oss, Qwen, or the Inkling 2 Small preview after a card unlocks a one-time credit,… | [link](https://cloud.cerebras.ai/) | cerebras, models, inference, openai | active |
 | [fireworks-nexus](practices/fireworks-nexus.md) | Routing Claude Code, Codex, Cursor, or Copilot through Fireworks Nexus, where closed-model turns bill your ow… | [link](https://nexus.fireworks.ai/) | fireworks, routing, models, coding | active |
 | [together-ai](practices/together-ai.md) | Calling Together-hosted open models after a fifteen-dollar purchase leaves the Limited tier, where a US endpo… | [link](https://api.together.ai/signin) | together, models, inference, tools | active |
-| [together-link](practices/together-link.md) | Driving Claude Code, Codex, OpenCode, or Pi through Together-hosted models instead of one provider key | [link](https://docs.together.ai/docs/togetherlink) | together, routing, models, coding | active |
+| [together-link](practices/together-link.md) | Launching Claude Code, Codex, OpenCode 2, or Pi on Together Link, where a hard Claude turn can bill Anthropic… | [link](https://docs.together.ai/docs/togetherlink) | together, routing, models, coding | active |
 | [hatchet](practices/hatchet.md) | Scheduling Python, TypeScript, Go, or Ruby tasks on workers you run, against Hatchet Cloud or a self-hosted e… | [link](https://cloud.hatchet.run/auth/register) | hatchet, durability, orchestration, workflows | active |
 | [restate](practices/restate.md) | Journaling each agent step on Restate Cloud or a server you operate, where a call outside ctx.run runs again… | [link](https://cloud.restate.dev/) | restate, durability, orchestration, workflows | active |
 | [vercel-workflows](practices/vercel-workflows.md) | Running a TypeScript or Python workflow on Vercel, where the run stays on the deployment that started it and… | [link](https://vercel.com/signup) | vercel, durability, orchestration, workflows | active |
@@ -337,7 +340,7 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [posthog](practices/posthog.md) | Querying analytics, flags, and errors in one PostHog project, where a free org drops events past the monthly… | [link](https://us.posthog.com/signup) | posthog, analytics, flags, mcp | active |
 | [linear-mcp](practices/linear-mcp.md) | Reading or updating Linear issues, projects, and documents from a coding agent | [link](https://linear.app/signup) | linear, mcp, issues, auth | active |
 | [datadog](practices/datadog.md) | Investigating a Datadog org from an agent, where each site has its own MCP host and write tools stay hidden u… | [link](https://app.datadoghq.com/signup) | datadog, observability, mcp, logs | active |
-| [convex](practices/convex.md) | Giving an app a hosted Convex backend, or letting an agent inspect a Convex deployment | [link](https://www.convex.dev/signup) | convex, database, mcp, backend | active |
+| [convex](practices/convex.md) | Hosting app functions and data on Convex, where the local MCP uses the account login and production writes st… | [link](https://www.convex.dev/signup) | convex, database, mcp, backend | active |
 | [turso](practices/turso.md) | Giving an app or agent many SQLite databases, embedded sync, or SQL over a hosted MCP server | [link](https://app.turso.tech/signup) | turso, sqlite, database, mcp | active |
 | [planetscale](practices/planetscale.md) | Hosting Vitess or Postgres on PlanetScale, or letting an agent inspect branches, schema, and Insights | [link](https://auth.planetscale.com/sign-up) | planetscale, postgres, mysql, database | active |
 | [mongodb-atlas](practices/mongodb-atlas.md) | Hosting MongoDB on Atlas, with a managed MCP server and a Free cluster that pauses after 30 idle days, instea… | [link](https://www.mongodb.com/cloud/atlas/register) | mongodb, atlas, database, mcp | active |
@@ -406,11 +409,11 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [airbyte](practices/airbyte.md) | Moving source data into a warehouse on a schedule, or letting an agent start and inspect those syncs | [link](https://cloud.airbyte.com/signup) | airbyte, etl, sync, mcp | active |
 | [amazon-s3](practices/amazon-s3.md) | Storing blobs in Amazon S3, where a new bucket blocks public access and ACLs stay off, instead of R2 with no… | [link](https://signup.aws.amazon.com/billing/signup) | aws, s3, storage, objects | active |
 | [cockroachdb-cloud](practices/cockroachdb-cloud.md) | Hosting multi-region SQL on CockroachDB Cloud, where provisioned compute bills while idle and the MCP can ins… | [link](https://cockroachlabs.cloud/signup) | cockroach, sql, database, mcp | active |
-| [amazon-sqs](practices/amazon-sqs.md) | Decoupling AWS workers with a pull queue, or choosing SQS instead of an HTTP callback queue | [link](https://signup.aws.amazon.com/billing/signup) | aws, sqs, queues, messaging | active |
+| [amazon-sqs](practices/amazon-sqs.md) | Pulling AWS worker jobs from SQS, where a Standard receive can arrive twice and an empty poll still bills a r… | [link](https://signup.aws.amazon.com/billing/signup) | aws, sqs, queues, messaging | active |
 | [google-bigquery](practices/google-bigquery.md) | Querying warehouse tables that already live in Google Cloud, or letting an agent run BigQuery SQL | [link](https://console.cloud.google.com/freetrial?redirectPath=/bigquery) | bigquery, gcp, warehouse, mcp | active |
 | [elastic-cloud](practices/elastic-cloud.md) | Searching or storing data in hosted Elasticsearch, or letting an agent query an Elastic project | [link](https://cloud.elastic.co/registration) | elastic, elasticsearch, search, mcp | active |
 | [amazon-dynamodb](practices/amazon-dynamodb.md) | Storing key-value or document items on AWS, or choosing DynamoDB instead of a hosted document API | [link](https://signup.aws.amazon.com/billing/signup) | aws, dynamodb, database, nosql | active |
-| [google-cloud-pubsub](practices/google-cloud-pubsub.md) | Fanning messages out to Google Cloud workers, or letting an agent publish and manage Pub/Sub topics | [link](https://console.cloud.google.com/freetrial) | gcp, pubsub, messaging, mcp | active |
+| [google-cloud-pubsub](practices/google-cloud-pubsub.md) | Giving every Google Cloud subscription its own copy of a message, where the remote MCP can publish and drop r… | [link](https://console.cloud.google.com/freetrial) | gcp, pubsub, messaging, mcp | active |
 | [google-cloud-storage](practices/google-cloud-storage.md) | Storing blobs in Google Cloud, or letting an agent read and write a Cloud Storage bucket | [link](https://console.cloud.google.com/freetrial?redirectPath=/storage) | gcp, storage, objects, mcp | active |
 | [confluent-cloud](practices/confluent-cloud.md) | Streaming events on managed Kafka, or letting an agent inspect topics and change a connector or Flink stateme… | [link](https://confluent.cloud/signup) | confluent, kafka, streaming, mcp | active |
 | [aws-lambda](practices/aws-lambda.md) | Running a short event handler on AWS, or choosing Lambda instead of a container that stays warm | [link](https://signup.aws.amazon.com/billing/signup) | aws, lambda, serverless, compute | active |

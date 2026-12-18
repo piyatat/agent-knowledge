@@ -5628,3 +5628,43 @@ Sources consulted for initial seed (2026-08-06). Notes in this repo are summarie
 | Install SurrealDB | https://surrealdb.com/docs/running/installation |
 | SurrealDB Docker | https://surrealdb.com/docs/running/docker |
 | surreal db start | https://surrealdb.com/docs/reference/cli/db/commands/start |
+
+## Daily ingest 2026-12-18
+
+| Topic | URL |
+| --- | --- |
+| Cloudflare AI Gateway | https://developers.cloudflare.com/ai-gateway/ |
+| Cloudflare AI Gateway getting started | https://developers.cloudflare.com/ai-gateway/get-started/ |
+| Cloudflare AI Gateway pricing | https://developers.cloudflare.com/ai-gateway/reference/pricing/ |
+| Cloudflare AI Gateway limits | https://developers.cloudflare.com/ai-gateway/reference/limits/ |
+| Cloudflare AI Gateway Unified Billing | https://developers.cloudflare.com/ai-gateway/features/unified-billing/ |
+| Cloudflare AI Gateway caching | https://developers.cloudflare.com/ai-gateway/features/caching/ |
+| Cloudflare MCP servers | https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/ |
+| Hatchet Cloud quickstart | https://docs.hatchet.run/v1/quickstart |
+| Hatchet Cloud vs OSS | https://docs.hatchet.run/v1/cloud-vs-oss |
+| Hatchet API tokens | https://docs.hatchet.run/v1/api-tokens |
+| Hatchet pricing | https://hatchet.run/pricing |
+| Hatchet region availability | https://docs.hatchet.run/v1/region-availability |
+| Hatchet durable tasks | https://docs.hatchet.run/v1/durable-tasks |
+| Hatchet task eviction | https://docs.hatchet.run/v1/task-eviction |
+| Hatchet Cloud register | https://cloud.hatchet.run/auth/register |
+| Together Link | https://docs.together.ai/docs/togetherlink |
+| Together AI deprecations | https://docs.together.ai/docs/deprecations |
+| Together AI quickstart | https://docs.together.ai/docs/quickstart |
+| ZITADEL Compose | https://zitadel.com/docs/self-hosting/deploy/compose |
+| ZITADEL Linux install | https://zitadel.com/docs/self-hosting/deploy/linux |
+| ZITADEL configuration | https://zitadel.com/docs/self-hosting/manage/configure/configure |
+| ZITADEL releases | https://github.com/zitadel/zitadel/releases/latest |
+| ZITADEL home | https://zitadel.com/ |
+| Kong Gateway install | https://developer.konghq.com/gateway/install/ |
+| Kong Gateway Docker Compose | https://developer.konghq.com/gateway/install/docker/ |
+| Kong Admin API security | https://developer.konghq.com/gateway/secure-the-admin-api/ |
+| Kong Gateway ports | https://developer.konghq.com/gateway/network/ |
+| Kong Gateway configuration | https://developer.konghq.com/gateway/configuration/ |
+| Kong OSS releases | https://github.com/Kong/kong/releases/latest |
+| Kong home | https://konghq.com/ |
+| SeaweedFS wiki | https://github.com/seaweedfs/seaweedfs/wiki |
+| SeaweedFS weed mini | https://github.com/seaweedfs/seaweedfs/wiki/Quick-Start-with-weed-mini |
+| SeaweedFS S3 credentials | https://github.com/seaweedfs/seaweedfs/wiki/S3-Credentials |
+| SeaweedFS releases | https://github.com/seaweedfs/seaweedfs/releases |
+| SeaweedFS latest release | https://github.com/seaweedfs/seaweedfs/releases/latest |

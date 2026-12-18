@@ -2,7 +2,7 @@
   "name": "agent-knowledge",
   "version": "0.1.0",
   "description": "Directory for AI agents to look up knowledge, tools and services before acting or while planning — curated notes with sources",
-  "updated": "2026-12-16",
+  "updated": "2026-12-18",
   "entries": [
     {
       "id": "mcp-progressive-disclosure",
@@ -14837,7 +14837,7 @@
       "category": "model-gateways",
       "product": "Cloudflare",
       "status": "active",
-      "updated": "2026-11-18",
+      "updated": "2026-12-18",
       "when_to_use": "Proxying a model on a Cloudflare account, where gateway cache and rate limits are free and Unified Billing adds 5 percent, instead of an OpenRouter key",
       "links": {
         "get": "https://dash.cloudflare.com/sign-up",
@@ -14867,7 +14867,7 @@
       ],
       "kind": "knowledge",
       "status": "active",
-      "updated": "2026-11-18",
+      "updated": "2026-12-18",
       "when_to_use": "An AI Gateway call bills Cloudflare credits, or zero data retention still leaves prompts in logs",
       "related": [
         "cloudflare-ai-gateway",
@@ -15122,8 +15122,8 @@
       "category": "model-gateways",
       "product": "Together AI",
       "status": "active",
-      "updated": "2026-11-18",
-      "when_to_use": "Driving Claude Code, Codex, OpenCode, or Pi through Together-hosted models instead of one provider key",
+      "updated": "2026-12-18",
+      "when_to_use": "Launching Claude Code, Codex, OpenCode 2, or Pi on Together Link, where a hard Claude turn can bill Anthropic and a late model flag is ignored, instead of Fireworks Nexus",
       "links": {
         "get": "https://docs.together.ai/docs/togetherlink",
         "docs": "https://docs.together.ai/docs/togetherlink",
@@ -15153,7 +15153,7 @@
       ],
       "kind": "knowledge",
       "status": "active",
-      "updated": "2026-11-18",
+      "updated": "2026-12-18",
       "when_to_use": "A Together Link session billed Anthropic, ignored a model flag, or hung in a headless Claude Code run",
       "related": [
         "together-link",
@@ -15176,7 +15176,7 @@
       "kind": "service",
       "category": "workflows-queues",
       "status": "active",
-      "updated": "2026-11-18",
+      "updated": "2026-12-18",
       "when_to_use": "Scheduling Python, TypeScript, Go, or Ruby tasks on workers you run, against Hatchet Cloud or a self-hosted engine, where durable-function code runs again after eviction",
       "links": {
         "get": "https://cloud.hatchet.run/auth/register",
@@ -15208,7 +15208,7 @@
       ],
       "kind": "knowledge",
       "status": "active",
-      "updated": "2026-11-18",
+      "updated": "2026-12-18",
       "when_to_use": "A Hatchet durable task sent a duplicate write, or a new run was rejected after the daily or queue cap",
       "related": [
         "hatchet",
@@ -17458,7 +17458,7 @@
       "category": "databases",
       "status": "active",
       "updated": "2026-11-25",
-      "when_to_use": "Giving an app a hosted Convex backend, or letting an agent inspect a Convex deployment",
+      "when_to_use": "Hosting app functions and data on Convex, where the local MCP uses the account login and production writes stay off until a flag, instead of Postgres",
       "links": {
         "get": "https://www.convex.dev/signup",
         "docs": "https://docs.convex.dev/ai/convex-mcp-server",
@@ -21178,7 +21178,7 @@
       "product": "AWS",
       "status": "active",
       "updated": "2026-12-05",
-      "when_to_use": "Decoupling AWS workers with a pull queue, or choosing SQS instead of an HTTP callback queue",
+      "when_to_use": "Pulling AWS worker jobs from SQS, where a Standard receive can arrive twice and an empty poll still bills a request, instead of a QStash callback",
       "links": {
         "get": "https://signup.aws.amazon.com/billing/signup",
         "docs": "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/welcome.html",
@@ -21380,7 +21380,7 @@
       "product": "Google Cloud",
       "status": "active",
       "updated": "2026-12-05",
-      "when_to_use": "Fanning messages out to Google Cloud workers, or letting an agent publish and manage Pub/Sub topics",
+      "when_to_use": "Giving every Google Cloud subscription its own copy of a message, where the remote MCP can publish and drop retained messages, instead of an SQS pull",
       "links": {
         "get": "https://console.cloud.google.com/freetrial",
         "docs": "https://docs.cloud.google.com/pubsub/docs/use-pubsub-mcp",
@@ -28107,6 +28107,90 @@
       "updated": "2026-12-16",
       "when_to_use": "A SurrealDB guest ran as owner, a Homebrew service still used password root, or a new root password did not replace the first one",
       "related": ["surrealdb", "pocketbase", "sqlite"]
+    },
+    {
+      "id": "zitadel",
+      "path": "practices/zitadel.md",
+      "title": "ZITADEL — an identity server you run, with a known first admin password",
+      "tags": ["zitadel", "oidc", "identity", "self-hosted"],
+      "kind": "tool",
+      "category": "auth-identity",
+      "status": "active",
+      "updated": "2026-12-18",
+      "when_to_use": "Running your own OIDC server with ZITADEL, where the first instance creates zitadel-admin with a published password, instead of Keycloak or authentik",
+      "links": {
+        "get": "https://zitadel.com/docs/self-hosting/deploy/compose",
+        "docs": "https://zitadel.com/docs/self-hosting/manage/configure/configure",
+        "home": "https://zitadel.com/"
+      },
+      "related": ["zitadel-default-admin-password", "keycloak", "authentik", "postgresql"]
+    },
+    {
+      "id": "zitadel-default-admin-password",
+      "path": "failure-modes/zitadel-default-admin-password.md",
+      "title": "A new ZITADEL instance accepted the published admin password",
+      "tags": ["zitadel", "auth", "identity", "defaults"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-18",
+      "when_to_use": "A fresh ZITADEL console accepted zitadel-admin with the published password, or the Linux guide was used for ZITADEL 4",
+      "related": ["zitadel", "keycloak", "authentik"]
+    },
+    {
+      "id": "kong-gateway",
+      "path": "practices/kong-gateway.md",
+      "title": "Kong Gateway — an HTTP gateway you run, Admin API on loopback",
+      "tags": ["kong", "gateway", "http", "auth"],
+      "kind": "tool",
+      "category": "hosting",
+      "status": "active",
+      "updated": "2026-12-18",
+      "when_to_use": "Putting HTTP routes on Kong Gateway you run, where the Admin API stays on loopback with no login and the Docker example publishes it on every interface, instead of APISIX",
+      "links": {
+        "get": "https://developer.konghq.com/gateway/install/",
+        "docs": "https://developer.konghq.com/gateway/secure-the-admin-api/",
+        "home": "https://konghq.com/"
+      },
+      "related": ["kong-admin-api-and-manager", "apisix", "envoy", "traefik", "postgresql"]
+    },
+    {
+      "id": "kong-admin-api-and-manager",
+      "path": "failure-modes/kong-admin-api-and-manager.md",
+      "title": "Kong Admin API or Manager was reachable with no login",
+      "tags": ["kong", "admin", "gateway", "auth"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-18",
+      "when_to_use": "A Kong Admin API on port 8001 accepted a request from another host, or Kong Manager on 8002 was open with no login",
+      "related": ["kong-gateway", "apisix", "apisix-default-admin-key", "envoy"]
+    },
+    {
+      "id": "seaweedfs",
+      "path": "practices/seaweedfs.md",
+      "title": "SeaweedFS — S3 storage you run, open until the first credential",
+      "tags": ["seaweedfs", "s3", "storage", "self-hosted"],
+      "kind": "tool",
+      "category": "storage-media",
+      "status": "active",
+      "updated": "2026-12-18",
+      "when_to_use": "Storing objects on SeaweedFS you run, where S3 stays in Allow All mode until the first credential and the Admin UI has no login, instead of Garage or MinIO",
+      "links": {
+        "get": "https://github.com/seaweedfs/seaweedfs/releases",
+        "docs": "https://github.com/seaweedfs/seaweedfs/wiki/Quick-Start-with-weed-mini",
+        "home": "https://github.com/seaweedfs/seaweedfs"
+      },
+      "related": ["seaweedfs-allow-all-s3", "garage", "minio", "amazon-s3"]
+    },
+    {
+      "id": "seaweedfs-allow-all-s3",
+      "path": "failure-modes/seaweedfs-allow-all-s3.md",
+      "title": "SeaweedFS S3 accepted unsigned requests, or the Admin UI had no login",
+      "tags": ["seaweedfs", "s3", "auth", "storage"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-18",
+      "when_to_use": "A SeaweedFS S3 call succeeded with no signature, or the Admin UI on port 12535 opened with no login",
+      "related": ["seaweedfs", "garage", "minio"]
     }
   ]
 }

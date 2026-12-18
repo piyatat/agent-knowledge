@@ -5,7 +5,7 @@ kind: service
 tags: [gcp, pubsub, messaging, mcp]
 status: active
 updated: 2026-12-05
-when_to_use: Fanning messages out to Google Cloud workers, or letting an agent publish and manage Pub/Sub topics
+when_to_use: Giving every Google Cloud subscription its own copy of a message, where the remote MCP can publish and drop retained messages, instead of an SQS pull
 ---
 
 ## Summary

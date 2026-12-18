@@ -5,7 +5,7 @@ kind: service
 tags: [convex, database, mcp, backend]
 status: active
 updated: 2026-11-25
-when_to_use: Giving an app a hosted Convex backend, or letting an agent inspect a Convex deployment
+when_to_use: Hosting app functions and data on Convex, where the local MCP uses the account login and production writes stay off until a flag, instead of Postgres
 ---
 
 ## Summary
