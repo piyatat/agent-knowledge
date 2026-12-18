@@ -9,7 +9,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 ## Cloudflare
 
 - [cloudflare-queues](../practices/cloudflare-queues.md) (service) · Offloading work from a Worker onto a queue that can deliver a message more than once, with a fixed 24-hour hold on the Free plan · get: https://dash.cloudflare.com/sign-up · docs: https://developers.cloudflare.com/queues/ · pitfalls: [cloudflare-queues-redelivery](../failure-modes/cloudflare-queues-redelivery.md) · updated 2026-12-07
-- [cloudflare-workflows](../practices/cloudflare-workflows.md) (service) · Running a multi-step agent on Workers that must retry a step and wait days for an approval event · get: https://dash.cloudflare.com/sign-up · docs: https://developers.cloudflare.com/workflows/ · pitfalls: [cloudflare-workflow-event-timeout](../failure-modes/cloudflare-workflow-event-timeout.md) · updated 2026-11-19
+- [cloudflare-workflows](../practices/cloudflare-workflows.md) (service) · Checkpointing Worker steps on Cloudflare Workflows, where Free CPU is 10 ms per step and a wait timeout fails the instance, instead of Vercel Workflows · get: https://dash.cloudflare.com/sign-up · docs: https://developers.cloudflare.com/workflows/ · pitfalls: [cloudflare-workflow-event-timeout](../failure-modes/cloudflare-workflow-event-timeout.md) · updated 2026-11-19
 
 ## Other products
 

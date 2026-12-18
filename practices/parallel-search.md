@@ -5,7 +5,7 @@ kind: service
 tags: [parallel, search, mcp, web]
 status: active
 updated: 2026-11-20
-when_to_use: Giving an agent web excerpts, a page fetch, or a researched answer from Parallel
+when_to_use: Giving an agent Parallel excerpts or a page fetch, where REST Search defaults to advanced and the free MCP path needs no account, instead of a Brave key
 ---
 
 ## Summary

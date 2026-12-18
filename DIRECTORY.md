@@ -4,14 +4,14 @@
 
 Look here **before acting or while planning**: find the tool, service or protocol that already covers the job, then open its note. The `get` column points to the official page to install or sign up; whether and how to proceed is the user's call. For free-text lookup run `npm run lookup -- "<task>"`. Knowledge/practice notes are in `INDEX.md`.
 
-## Tools (192)
+## Tools (195)
 
 Installable agents, CLIs, SDKs, IDE integrations and plugins.
 
 | id | use when | get | tags | status |
 | --- | --- | --- | --- | --- |
 | [cursor-cli-headless](practices/cursor-cli-headless.md) | Running the Grok Build terminal agent headlessly in a script or CI, instead of the desktop Agents Window | [link](https://docs.grok.com/build/agents-window/help/getting-started/install) | cursor, cli, ci, permissions | active |
-| [claude-agent-sdk](practices/claude-agent-sdk.md) | Embedding Claude Code’s agent loop in Python/TypeScript instead of driving the CLI or calling the Messages AP… | [link](https://code.claude.com/docs/en/agent-sdk/overview) | sdk, orchestration, permissions, mcp | active |
+| [claude-agent-sdk](practices/claude-agent-sdk.md) | Embedding Claude Code’s tool loop in a Python or TypeScript app you run, instead of the CLI, the Messages API… | [link](https://code.claude.com/docs/en/agent-sdk/overview) | sdk, orchestration, permissions, mcp | active |
 | [cursor-sdk](practices/cursor-sdk.md) | Scripting the same Cursor agent from Python (local cwd or Cloud VM) instead of the CLI or editor | [link](https://docs.grok.com/build/agents-window/sdk/python) | cursor, sdk, cli, orchestration | active |
 | [openai-agents-sdk](practices/openai-agents-sdk.md) | Running tool loops, handoffs, and approval pauses with the openai-agents package on the Responses API, instea… | [link](https://openai.github.io/openai-agents-python/) | sdk, orchestration, handoff, tools | active |
 | [openai-codex-sdk](practices/openai-codex-sdk.md) | Driving Codex CLI/app-server from TypeScript or Python instead of openai-agents or a raw Responses loop | [link](https://learn.chatgpt.com/docs/codex-sdk) | sdk, openai, orchestration, sandbox | active |
@@ -202,6 +202,9 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [zitadel](practices/zitadel.md) | Running your own OIDC server with ZITADEL, where the first instance creates zitadel-admin with a published pa… | [link](https://zitadel.com/docs/self-hosting/deploy/compose) | zitadel, oidc, identity, self-hosted | active |
 | [kong-gateway](practices/kong-gateway.md) | Putting HTTP routes on Kong Gateway you run, where the Admin API stays on loopback with no login and the Dock… | [link](https://developer.konghq.com/gateway/install/) | kong, gateway, http, auth | active |
 | [seaweedfs](practices/seaweedfs.md) | Storing objects on SeaweedFS you run, where S3 stays in Allow All mode until the first credential and the Adm… | [link](https://github.com/seaweedfs/seaweedfs/releases) | seaweedfs, s3, storage, self-hosted | active |
+| [authelia](practices/authelia.md) | Putting Authelia in front of apps behind a reverse proxy, where the portal must be HTTPS and the lite bundle’… | [link](https://www.authelia.com/integration/deployment/docker/) | authelia, oidc, proxy, self-hosted | active |
+| [forgejo](practices/forgejo.md) | Hosting git on Forgejo you run, where the installer stays open on every interface and registration is allowed… | [link](https://forgejo.org/download/) | forgejo, git, forge, self-hosted | active |
+| [pgvector](practices/pgvector.md) | Storing embeddings in a Postgres you already run, where search stays exact until an HNSW or IVFFlat index is… | [link](https://github.com/pgvector/pgvector) | pgvector, postgres, vectors, retrieval | active |
 
 ## Services (279)
 
@@ -307,11 +310,11 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [hatchet](practices/hatchet.md) | Scheduling Python, TypeScript, Go, or Ruby tasks on workers you run, against Hatchet Cloud or a self-hosted e… | [link](https://cloud.hatchet.run/auth/register) | hatchet, durability, orchestration, workflows | active |
 | [restate](practices/restate.md) | Journaling each agent step on Restate Cloud or a server you operate, where a call outside ctx.run runs again… | [link](https://cloud.restate.dev/) | restate, durability, orchestration, workflows | active |
 | [vercel-workflows](practices/vercel-workflows.md) | Running a TypeScript or Python workflow on Vercel, where the run stays on the deployment that started it and… | [link](https://vercel.com/signup) | vercel, durability, orchestration, workflows | active |
-| [cloudflare-workflows](practices/cloudflare-workflows.md) | Running a multi-step agent on Workers that must retry a step and wait days for an approval event | [link](https://dash.cloudflare.com/sign-up) | cloudflare, durability, orchestration, workflows | active |
+| [cloudflare-workflows](practices/cloudflare-workflows.md) | Checkpointing Worker steps on Cloudflare Workflows, where Free CPU is 10 ms per step and a wait timeout fails… | [link](https://dash.cloudflare.com/sign-up) | cloudflare, durability, orchestration, workflows | active |
 | [xai-api](practices/xai-api.md) | Calling Grok on the xAI Responses API, where a prompt of 200k tokens or more bills the whole request at the l… | [link](https://console.x.ai) | xai, grok, models, tools | active |
 | [deepseek-api](practices/deepseek-api.md) | Calling DeepSeek on an OpenAI-compatible API, where thinking is on by default and weekday peak hours cost twi… | [link](https://platform.deepseek.com/sign_up) | deepseek, models, tools, search | active |
 | [qdrant-cloud](practices/qdrant-cloud.md) | Running Qdrant in the cloud on a cluster you size, or on a free shared node that is deleted after four idle w… | [link](https://cloud.qdrant.io/) | qdrant, vectors, memory, search | active |
-| [brave-search-api](practices/brave-search-api.md) | Giving an agent web search or extracted page context from Brave’s index, with an API key or a per-request pay… | [link](https://api-dashboard.search.brave.com/register) | brave, search, web, x402 | active |
+| [brave-search-api](practices/brave-search-api.md) | Giving an agent Brave web search or LLM Context from Brave’s own index, where a zero prepaid balance pauses t… | [link](https://api-dashboard.search.brave.com/register) | brave, search, web, x402 | active |
 | [pinecone](practices/pinecone.md) | Searching text Pinecone embeds for you, or vectors you bring, on a free Starter index that stops reads after… | [link](https://app.pinecone.io/) | pinecone, vectors, search, memory | active |
 | [cohere](practices/cohere.md) | Embedding or reranking with Cohere, or calling its Command chat models on the same trial or production key | [link](https://dashboard.cohere.com/welcome/register) | cohere, embeddings, rerank, retrieval | active |
 | [n8n](practices/n8n.md) | Running a visual node workflow or a preview Agent on n8n Cloud or the free Community edition, metered per exe… | [link](https://app.n8n.cloud/register) | n8n, workflows, agents, mcp | active |
@@ -319,8 +322,8 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [voyage-ai](practices/voyage-ai.md) | Embedding or reranking with Voyage by MongoDB, including the open-weight nano model, when another database st… | [link](https://dash.voyageai.com/) | voyage, embeddings, rerank, retrieval | active |
 | [chroma-cloud](practices/chroma-cloud.md) | Searching a serverless Chroma collection billed per GiB written and per query, with five dollars of starting… | [link](https://www.trychroma.com/signup) | chroma, vectors, search, retrieval | active |
 | [zilliz-cloud](practices/zilliz-cloud.md) | Storing vectors for an agent on managed Milvus, including a free cluster or pay-per-operation serverless sear… | [link](https://cloud.zilliz.com/signup) | zilliz, milvus, vectors, search | active |
-| [turbopuffer](practices/turbopuffer.md) | Storing agent documents in namespaces and querying them by vector or attribute without operating a database | [link](https://turbopuffer.com/join) | turbopuffer, vectors, search, retrieval | active |
-| [parallel-search](practices/parallel-search.md) | Giving an agent web excerpts, a page fetch, or a researched answer from Parallel | [link](https://platform.parallel.ai) | parallel, search, mcp, web | active |
+| [turbopuffer](practices/turbopuffer.md) | Storing agent documents in turbopuffer namespaces billed by logical bytes, where a tiny query still pays a 1.… | [link](https://turbopuffer.com/join) | turbopuffer, vectors, search, retrieval | active |
+| [parallel-search](practices/parallel-search.md) | Giving an agent Parallel excerpts or a page fetch, where REST Search defaults to advanced and the free MCP pa… | [link](https://platform.parallel.ai) | parallel, search, mcp, web | active |
 | [huggingface-inference-providers](practices/huggingface-inference-providers.md) | Calling open models from an agent through one Hugging Face token, with failover across hosts | [link](https://huggingface.co/join) | huggingface, routing, models, inference | active |
 | [llamaparse](practices/llamaparse.md) | Parsing PDFs and Office files on hosted LlamaParse, billed in page credits by tier, instead of converting the… | [link](https://cloud.llamaindex.ai) | llamaparse, documents, parse, mcp | active |
 | [reducto](practices/reducto.md) | Parsing a document into grounded blocks, or extracting fields from it, on Reducto | [link](https://studio.reducto.ai/) | reducto, documents, parse, extract | active |

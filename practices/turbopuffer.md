@@ -5,7 +5,7 @@ kind: service
 tags: [turbopuffer, vectors, search, retrieval]
 status: active
 updated: 2026-11-20
-when_to_use: Storing agent documents in namespaces and querying them by vector or attribute without operating a database
+when_to_use: Storing agent documents in turbopuffer namespaces billed by logical bytes, where a tiny query still pays a 1.28 GB floor, instead of a free Pinecone index
 ---
 
 ## Summary

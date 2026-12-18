@@ -5668,3 +5668,53 @@ Sources consulted for initial seed (2026-08-06). Notes in this repo are summarie
 | SeaweedFS S3 credentials | https://github.com/seaweedfs/seaweedfs/wiki/S3-Credentials |
 | SeaweedFS releases | https://github.com/seaweedfs/seaweedfs/releases |
 | SeaweedFS latest release | https://github.com/seaweedfs/seaweedfs/releases/latest |
+
+## Daily ingest 2026-12-18 evening
+
+| Topic | URL |
+| --- | --- |
+| Brave Search API | https://brave.com/search/api/ |
+| Brave Search API register | https://api-dashboard.search.brave.com/register |
+| Brave Search API quickstart | https://api-dashboard.search.brave.com/documentation/quickstart |
+| Brave Search API authentication | https://api-dashboard.search.brave.com/documentation/guides/authentication |
+| Brave Search API rate limiting | https://api-dashboard.search.brave.com/documentation/guides/rate-limiting |
+| Brave Search API help | https://api-dashboard.search.brave.com/documentation/resources/help-feedback |
+| Brave Search API agent payments | https://api-dashboard.search.brave.com/documentation/guides/agent-payments |
+| Brave Search payment proxy | https://search.agent.s.brave.app/llms.txt |
+| DeepSeek first API call | https://api-docs.deepseek.com/ |
+| DeepSeek models and pricing | https://api-docs.deepseek.com/quick_start/pricing |
+| DeepSeek rate limit | https://api-docs.deepseek.com/quick_start/rate_limit |
+| DeepSeek thinking mode | https://api-docs.deepseek.com/guides/thinking_mode |
+| DeepSeek Search and Fetch | https://api-docs.deepseek.com/guides/search |
+| DeepSeek home | https://www.deepseek.com/ |
+| Claude Agent SDK overview | https://code.claude.com/docs/en/agent-sdk/overview |
+| Claude Agent SDK custom tools | https://code.claude.com/docs/en/agent-sdk/custom-tools |
+| Claude Agent SDK permissions | https://code.claude.com/docs/en/agent-sdk/permissions |
+| Claude Agent SDK hooks | https://code.claude.com/docs/en/agent-sdk/hooks |
+| Claude Agent SDK TypeScript releases | https://github.com/anthropics/claude-agent-sdk-typescript/releases |
+| Claude Agent SDK TypeScript v0.3.352 | https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.352 |
+| Claude Agent SDK TypeScript v0.3.349 | https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.349 |
+| Claude Agent SDK TypeScript v0.3.347 | https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.347 |
+| Claude Agent SDK TypeScript v0.3.328 | https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.328 |
+| Claude Agent SDK Python releases | https://github.com/anthropics/claude-agent-sdk-python/releases |
+| Claude Agent SDK Python changelog | https://github.com/anthropics/claude-agent-sdk-python/blob/main/CHANGELOG.md |
+| Authelia get started | https://www.authelia.com/integration/prologue/get-started/ |
+| Authelia Docker | https://www.authelia.com/integration/deployment/docker/ |
+| Authelia server configuration | https://www.authelia.com/configuration/miscellaneous/server/ |
+| Authelia access control | https://www.authelia.com/configuration/security/access-control/ |
+| Authelia file backend | https://www.authelia.com/configuration/first-factor/file/ |
+| Authelia configuration | https://www.authelia.com/configuration/prologue/introduction/ |
+| Authelia home | https://www.authelia.com/ |
+| Authelia releases | https://github.com/authelia/authelia/releases/latest |
+| Forgejo home | https://forgejo.org/ |
+| Forgejo download | https://forgejo.org/download/ |
+| Forgejo installation | https://forgejo.org/docs/latest/admin/installation/ |
+| Forgejo binary install | https://forgejo.org/docs/latest/admin/installation/binary/ |
+| Forgejo config cheat sheet | https://forgejo.org/docs/latest/admin/config-cheat-sheet/ |
+| pgvector repository | https://github.com/pgvector/pgvector |
+| pgvector tags | https://github.com/pgvector/pgvector/tags |
+| pgvector README v1.0.0 | https://github.com/pgvector/pgvector/blob/v1.0.0/README.md |
+| Jules turndown | https://jules.google/docs/changelog/2026-10-29/ |
+| Continue acquired by Cursor | https://continue.dev/ |
+| Portkey now Prisma AIRS | https://portkey.ai/ |
+| Claude Code in Slack retired | https://code.claude.com/docs/en/slack |

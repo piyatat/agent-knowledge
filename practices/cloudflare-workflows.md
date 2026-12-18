@@ -5,7 +5,7 @@ kind: service
 tags: [cloudflare, durability, orchestration, workflows]
 status: active
 updated: 2026-11-19
-when_to_use: Running a multi-step agent on Workers that must retry a step and wait days for an approval event
+when_to_use: Checkpointing Worker steps on Cloudflare Workflows, where Free CPU is 10 ms per step and a wait timeout fails the instance, instead of Vercel Workflows
 ---
 
 ## Summary

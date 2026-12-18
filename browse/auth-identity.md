@@ -13,6 +13,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 
 ## Other products
 
+- [authelia](../practices/authelia.md) (tool) · Putting Authelia in front of apps behind a reverse proxy, where the portal must be HTTPS and the lite bundle’s sample user password is authelia, instead of Keycloak or authentik · get: https://www.authelia.com/integration/deployment/docker/ · docs: https://www.authelia.com/integration/prologue/get-started/ · pitfalls: [authelia-https-and-lite-password](../failure-modes/authelia-https-and-lite-password.md) · updated 2026-12-18
 - [authentik](../practices/authentik.md) (tool) · Running your own OIDC or SAML server with authentik, where the first visitor to port 9000 sets the akadmin password and the worker mounts the Docker socket, instead of Keycloak · get: https://docs.goauthentik.io/install-config/install/docker-compose/ · docs: https://docs.goauthentik.io/install-config/automated-install/ · pitfalls: [authentik-setup-flow-and-docker-socket](../failure-modes/authentik-setup-flow-and-docker-socket.md) · updated 2026-12-16
 - [better-auth](../practices/better-auth.md) (tool) · Adding email, social, or organization sign-in inside a TypeScript app instead of a hosted auth vendor · get: https://better-auth.com/docs/installation · docs: https://better-auth.com/docs/introduction · pitfalls: [better-auth-secret-and-origin](../failure-modes/better-auth-secret-and-origin.md) · updated 2026-11-23
 - [cerbos](../practices/cerbos.md) (tool) · Deciding allow or deny from a versioned policy instead of relationship tuples · get: https://docs.cerbos.dev/cerbos/latest/installation/binary.html · docs: https://docs.cerbos.dev/cerbos/latest/ · pitfalls: [cerbos-default-deny-and-admin](../failure-modes/cerbos-default-deny-and-admin.md) · updated 2026-11-26
@@ -29,6 +30,7 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 
 ## Related practices
 
+- [authelia-https-and-lite-password](../failure-modes/authelia-https-and-lite-password.md) · An Authelia login was reached over plain HTTP, or the lite Compose user still signed in with the sample password
 - [auth0-mcp-beta-and-rate-limit](../failure-modes/auth0-mcp-beta-and-rate-limit.md) · An Auth0 agent changed a live login flow, a private-cloud tenant will not sign in, or Management API calls return 429
 - [better-auth-secret-and-origin](../failure-modes/better-auth-secret-and-origin.md) · Sessions died after a Better Auth secret change, a callback URL was accepted from an untrusted site, or rate limits ignore the real client IP
 - [cerbos-default-deny-and-admin](../failure-modes/cerbos-default-deny-and-admin.md) · A Cerbos check denied an action that should be allowed, or a PDP was reachable without TLS
@@ -36,4 +38,3 @@ Each line: id (opens the note with sources) · when it fits · get (install or s
 - [oauth-21-pkce-and-query-token](../failure-modes/oauth-21-pkce-and-query-token.md) · An authorization-code login failed after a redirect or token request, a bearer token in a URL was ignored, or a refresh token stopped working
 - [stytch-test-host-and-sandbox](../failure-modes/stytch-test-host-and-sandbox.md) · A Stytch login returned billing_not_verified, a magic link never arrived, or SMS OTP in Test returned 429
 - [zitadel-default-admin-password](../failure-modes/zitadel-default-admin-password.md) · A fresh ZITADEL console accepted zitadel-admin with the published password, or the Linux guide was used for ZITADEL 4
-- [auth0-fga-trial-and-list-rate](../failure-modes/auth0-fga-trial-and-list-rate.md) · An Auth0 FGA check or list returned a rate limit, the trial tuple or user cap was hit, or a token was rejected

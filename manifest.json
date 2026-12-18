@@ -3109,8 +3109,8 @@
         "mcp"
       ],
       "status": "active",
-      "updated": "2026-11-19",
-      "when_to_use": "Embedding Claude Code’s agent loop in Python/TypeScript instead of driving the CLI or calling the Messages API yourself",
+      "updated": "2026-12-18",
+      "when_to_use": "Embedding Claude Code’s tool loop in a Python or TypeScript app you run, instead of the CLI, the Messages API, or hosted Managed Agents",
       "links": {
         "get": "https://code.claude.com/docs/en/agent-sdk/overview",
         "docs": "https://code.claude.com/docs/en/agent-sdk/overview",
@@ -3130,7 +3130,8 @@
         "claude-code-mcp",
         "claude-code-managed-mcp",
         "claude-agent-sdk-rejected-options",
-        "claude-agent-sdk-deferred-resume"
+        "claude-agent-sdk-deferred-resume",
+        "claude-agent-sdk-bash-permission"
       ]
     },
     {
@@ -15451,7 +15452,7 @@
       "product": "Cloudflare",
       "status": "active",
       "updated": "2026-11-19",
-      "when_to_use": "Running a multi-step agent on Workers that must retry a step and wait days for an approval event",
+      "when_to_use": "Checkpointing Worker steps on Cloudflare Workflows, where Free CPU is 10 ms per step and a wait timeout fails the instance, instead of Vercel Workflows",
       "links": {
         "get": "https://dash.cloudflare.com/sign-up",
         "docs": "https://developers.cloudflare.com/workflows/",
@@ -15594,7 +15595,7 @@
       "kind": "service",
       "category": "models-inference",
       "status": "active",
-      "updated": "2026-11-19",
+      "updated": "2026-12-18",
       "when_to_use": "Calling DeepSeek on an OpenAI-compatible API, where thinking is on by default and weekday peak hours cost twice the off-peak token price",
       "links": {
         "get": "https://platform.deepseek.com/sign_up",
@@ -15625,7 +15626,7 @@
       ],
       "kind": "knowledge",
       "status": "active",
-      "updated": "2026-11-19",
+      "updated": "2026-12-18",
       "when_to_use": "A DeepSeek tool call returns 400, sampling settings do nothing, or the bill is twice the off-peak rate",
       "related": [
         "deepseek-api",
@@ -15697,8 +15698,8 @@
       "kind": "service",
       "category": "web-data",
       "status": "active",
-      "updated": "2026-11-19",
-      "when_to_use": "Giving an agent web search or extracted page context from Brave’s index, with an API key or a per-request payment",
+      "updated": "2026-12-18",
+      "when_to_use": "Giving an agent Brave web search or LLM Context from Brave’s own index, where a zero prepaid balance pauses the key and x402 sells only some paths",
       "links": {
         "get": "https://api-dashboard.search.brave.com/register",
         "docs": "https://api-dashboard.search.brave.com/documentation/quickstart",
@@ -15726,7 +15727,7 @@
       ],
       "kind": "knowledge",
       "status": "active",
-      "updated": "2026-11-19",
+      "updated": "2026-12-18",
       "when_to_use": "Brave Search starts rejecting calls after the credits run out, or a pay-per-request search returns 404 instead of 402",
       "related": [
         "brave-search-api",
@@ -15895,7 +15896,7 @@
       ],
       "kind": "knowledge",
       "status": "active",
-      "updated": "2026-11-19",
+      "updated": "2026-12-18",
       "when_to_use": "A resumed Claude Agent SDK session runs a tool a hook had deferred, or a rewritten shell command leaves the sandbox",
       "related": [
         "claude-agent-sdk",
@@ -16144,7 +16145,7 @@
       "category": "vector-retrieval",
       "status": "active",
       "updated": "2026-11-20",
-      "when_to_use": "Storing agent documents in namespaces and querying them by vector or attribute without operating a database",
+      "when_to_use": "Storing agent documents in turbopuffer namespaces billed by logical bytes, where a tiny query still pays a 1.28 GB floor, instead of a free Pinecone index",
       "links": {
         "get": "https://turbopuffer.com/join",
         "docs": "https://turbopuffer.com/docs/quickstart",
@@ -16235,7 +16236,7 @@
       "category": "web-data",
       "status": "active",
       "updated": "2026-11-20",
-      "when_to_use": "Giving an agent web excerpts, a page fetch, or a researched answer from Parallel",
+      "when_to_use": "Giving an agent Parallel excerpts or a page fetch, where REST Search defaults to advanced and the free MCP path needs no account, instead of a Brave key",
       "links": {
         "get": "https://platform.parallel.ai",
         "docs": "https://docs.parallel.ai/search/search-quickstart",
@@ -28191,6 +28192,101 @@
       "updated": "2026-12-18",
       "when_to_use": "A SeaweedFS S3 call succeeded with no signature, or the Admin UI on port 12535 opened with no login",
       "related": ["seaweedfs", "garage", "minio"]
+    },
+    {
+      "id": "claude-agent-sdk-bash-permission",
+      "path": "failure-modes/claude-agent-sdk-bash-permission.md",
+      "title": "A Claude Agent SDK Bash command that used to auto-approve now waits on canUseTool",
+      "tags": ["claude", "sdk", "permissions", "bash"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-18",
+      "when_to_use": "A read-only or acceptEdits Bash command started asking for approval, or dontAsk denied a command that used to run",
+      "related": ["claude-agent-sdk", "claude-agent-sdk-deferred-resume", "claude-code-hooks"]
+    },
+    {
+      "id": "authelia",
+      "path": "practices/authelia.md",
+      "title": "Authelia — a login portal you run in front of a reverse proxy",
+      "tags": ["authelia", "oidc", "proxy", "self-hosted"],
+      "kind": "tool",
+      "category": "auth-identity",
+      "status": "active",
+      "updated": "2026-12-18",
+      "when_to_use": "Putting Authelia in front of apps behind a reverse proxy, where the portal must be HTTPS and the lite bundle’s sample user password is authelia, instead of Keycloak or authentik",
+      "links": {
+        "get": "https://www.authelia.com/integration/deployment/docker/",
+        "docs": "https://www.authelia.com/integration/prologue/get-started/",
+        "home": "https://www.authelia.com/"
+      },
+      "related": ["authelia-https-and-lite-password", "keycloak", "authentik", "zitadel", "traefik", "caddy"]
+    },
+    {
+      "id": "authelia-https-and-lite-password",
+      "path": "failure-modes/authelia-https-and-lite-password.md",
+      "title": "An Authelia portal was served without HTTPS, or the lite bundle still used the sample password",
+      "tags": ["authelia", "auth", "https", "defaults"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-18",
+      "when_to_use": "An Authelia login was reached over plain HTTP, or the lite Compose user still signed in with the sample password",
+      "related": ["authelia", "keycloak", "authentik", "zitadel"]
+    },
+    {
+      "id": "forgejo",
+      "path": "practices/forgejo.md",
+      "title": "Forgejo — a git forge you run, with the installer still reachable",
+      "tags": ["forgejo", "git", "forge", "self-hosted"],
+      "kind": "tool",
+      "category": "hosting",
+      "status": "active",
+      "updated": "2026-12-18",
+      "when_to_use": "Hosting git on Forgejo you run, where the installer stays open on every interface and registration is allowed, instead of Gitea or a hosted forge",
+      "links": {
+        "get": "https://forgejo.org/download/",
+        "docs": "https://forgejo.org/docs/latest/admin/installation/",
+        "home": "https://forgejo.org/"
+      },
+      "related": ["forgejo-install-open", "gitea", "gitea-install-open"]
+    },
+    {
+      "id": "forgejo-install-open",
+      "path": "failure-modes/forgejo-install-open.md",
+      "title": "A Forgejo installer was still reachable, or a stranger registered the first admin",
+      "tags": ["forgejo", "forge", "auth", "registration"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-18",
+      "when_to_use": "A Forgejo installer was still reachable on port 3000, or the first visitor registered and became the administrator",
+      "related": ["forgejo", "gitea", "gitea-install-open"]
+    },
+    {
+      "id": "pgvector",
+      "path": "practices/pgvector.md",
+      "title": "pgvector — vector search inside Postgres you already run",
+      "tags": ["pgvector", "postgres", "vectors", "retrieval"],
+      "kind": "tool",
+      "category": "vector-retrieval",
+      "status": "active",
+      "updated": "2026-12-18",
+      "when_to_use": "Storing embeddings in a Postgres you already run, where search stays exact until an HNSW or IVFFlat index is added, instead of a separate vector database",
+      "links": {
+        "get": "https://github.com/pgvector/pgvector",
+        "docs": "https://github.com/pgvector/pgvector/blob/v1.0.0/README.md",
+        "home": "https://github.com/pgvector/pgvector"
+      },
+      "related": ["pgvector-approximate-index-recall", "postgresql", "chroma", "qdrant", "pinecone", "neon"]
+    },
+    {
+      "id": "pgvector-approximate-index-recall",
+      "path": "failure-modes/pgvector-approximate-index-recall.md",
+      "title": "A pgvector query returned fewer or different neighbors after an approximate index",
+      "tags": ["pgvector", "postgres", "vectors", "recall"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-18",
+      "when_to_use": "A Postgres vector query returned fewer neighbors after an HNSW or IVFFlat index, or a distance filter got slower on pgvector 1.0",
+      "related": ["pgvector", "postgresql", "chroma", "qdrant"]
     }
   ]
 }
