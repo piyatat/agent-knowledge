@@ -42,7 +42,7 @@ when_to_use: One line — when an agent should open this page
 
 ## Choosing `category`
 
-Every `tool`, `service` and `protocol` entry needs a `category` (placed right after `kind` in `manifest.json`) using one slug from [`categories.json`](categories.json). `knowledge` entries have no category. Pick the closest existing slug; add a new one to `categories.json` only when at least a few entries would share it.
+Every `tool`, `service` and `protocol` entry needs a `category` (placed right after `kind` in `manifest.json`) using one slug from [`categories.json`](categories.json). `knowledge` entries have no category. Pick the closest existing slug; add a new one to `categories.json` only when at least a few entries would share it. If a generated `browse/<category>.md` page goes over ~16k characters, split that category rather than raising the budget: agents should be able to read one page in one go. Current splits: cloud agents vs their triggers vs hosted app builders; app hosting vs platform infra vs git forges.
 
 Optionally set `product` (right after `category`) to the vendor product an entry is a feature or surface of, e.g. `"Claude Code"` for `claude-code-hooks`, `"Cursor"` for `cursor-slack-cloud-agents`. Category pages group entries that share a product under one heading. Reuse an existing product name exactly; leave it out for standalone products.
 

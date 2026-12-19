@@ -1457,7 +1457,7 @@
       "path": "practices/cursor-automations.md",
       "title": "Cursor Automations — standing rules vs subscriptions",
       "kind": "service",
-      "category": "cloud-coding-agents",
+      "category": "cloud-agent-triggers",
       "product": "Cursor",
       "tags": [
         "cursor",
@@ -2796,7 +2796,7 @@
       "path": "practices/cursor-origin.md",
       "title": "Cursor Origin — git forge for agents (early beta)",
       "kind": "service",
-      "category": "hosting",
+      "category": "git-forges",
       "product": "Cursor",
       "tags": [
         "cursor",
@@ -3713,7 +3713,7 @@
       "path": "practices/cursor-slack-cloud-agents.md",
       "title": "Cursor Slack — @cursor Cloud Agents vs subscriptions",
       "kind": "service",
-      "category": "cloud-coding-agents",
+      "category": "cloud-agent-triggers",
       "product": "Cursor",
       "tags": [
         "cursor",
@@ -3837,7 +3837,7 @@
       "path": "practices/cursor-origin-apps.md",
       "title": "Origin apps — marketplace, publish, and the Origin API",
       "kind": "service",
-      "category": "hosting",
+      "category": "git-forges",
       "product": "Cursor",
       "tags": [
         "cursor",
@@ -3920,7 +3920,7 @@
       "path": "practices/cursor-linear-cloud-agents.md",
       "title": "Cursor Linear — @Build Cloud Agents vs automations",
       "kind": "service",
-      "category": "cloud-coding-agents",
+      "category": "cloud-agent-triggers",
       "product": "Cursor",
       "tags": [
         "cursor",
@@ -3951,7 +3951,7 @@
       "path": "practices/cursor-github-cloud-agents.md",
       "title": "Cursor GitHub — App install vs @cursor mentions",
       "kind": "service",
-      "category": "cloud-coding-agents",
+      "category": "cloud-agent-triggers",
       "product": "Cursor",
       "tags": [
         "cursor",
@@ -4071,7 +4071,7 @@
       "path": "practices/claude-code-github-action.md",
       "title": "Claude Code GitHub Action — @claude in workflows",
       "kind": "tool",
-      "category": "cloud-coding-agents",
+      "category": "cloud-agent-triggers",
       "product": "Claude Code",
       "tags": [
         "claude",
@@ -4300,7 +4300,7 @@
       "path": "practices/openai-codex-github-action.md",
       "title": "Codex GitHub Action — openai/codex-action@v1",
       "kind": "tool",
-      "category": "cloud-coding-agents",
+      "category": "cloud-agent-triggers",
       "product": "OpenAI Codex",
       "tags": [
         "openai",
@@ -5618,7 +5618,7 @@
       "path": "practices/claude-code-routines.md",
       "title": "Claude Code routines — cloud schedule, API, and GitHub triggers",
       "kind": "service",
-      "category": "cloud-coding-agents",
+      "category": "cloud-agent-triggers",
       "product": "Claude Code",
       "tags": [
         "claude",
@@ -5672,7 +5672,7 @@
       "path": "practices/claude-code-slack.md",
       "title": "Claude Code in Slack — retired; Claude Tag is the replacement",
       "kind": "service",
-      "category": "cloud-coding-agents",
+      "category": "cloud-agent-triggers",
       "product": "Claude Code",
       "tags": [
         "claude",
@@ -5824,7 +5824,7 @@
       "path": "practices/openai-codex-slack.md",
       "title": "ChatGPT in Slack and Codex in Linear — cloud tasks from chat and issues",
       "kind": "service",
-      "category": "cloud-coding-agents",
+      "category": "cloud-agent-triggers",
       "product": "OpenAI Codex",
       "tags": [
         "openai",
@@ -6357,7 +6357,7 @@
       "path": "practices/github-copilot-automations.md",
       "title": "Copilot automations — personal vs shared cloud-agent workflows",
       "kind": "service",
-      "category": "cloud-coding-agents",
+      "category": "cloud-agent-triggers",
       "product": "GitHub Copilot",
       "tags": [
         "github",
@@ -6564,7 +6564,7 @@
       "path": "practices/openai-codex-gitlab.md",
       "title": "Codex GitLab — @codex review and cloud MR tasks",
       "kind": "service",
-      "category": "cloud-coding-agents",
+      "category": "cloud-agent-triggers",
       "product": "OpenAI Codex",
       "tags": [
         "openai",
@@ -6709,7 +6709,7 @@
       "path": "practices/cursor-gitlab-cloud-agents.md",
       "title": "Cursor GitLab — Cloud Agents and Bugbot (Premium+)",
       "kind": "service",
-      "category": "cloud-coding-agents",
+      "category": "cloud-agent-triggers",
       "product": "Cursor",
       "tags": [
         "cursor",
@@ -6738,7 +6738,7 @@
       "path": "practices/cursor-microsoft-teams.md",
       "title": "Cursor Microsoft Teams — @Build Cloud Agents",
       "kind": "service",
-      "category": "cloud-coding-agents",
+      "category": "cloud-agent-triggers",
       "product": "Cursor",
       "tags": [
         "cursor",
@@ -6766,7 +6766,7 @@
       "path": "practices/cursor-bitbucket-cloud-agents.md",
       "title": "Cursor Bitbucket — Cloud vs Data Center identities",
       "kind": "service",
-      "category": "cloud-coding-agents",
+      "category": "cloud-agent-triggers",
       "product": "Cursor",
       "tags": [
         "cursor",
@@ -6794,7 +6794,7 @@
       "path": "practices/cursor-azure-devops.md",
       "title": "Cursor Azure DevOps — Cloud Agents and Bugbot (public beta)",
       "kind": "service",
-      "category": "cloud-coding-agents",
+      "category": "cloud-agent-triggers",
       "product": "Cursor",
       "tags": [
         "cursor",
@@ -6822,7 +6822,7 @@
       "path": "practices/github-copilot-jira.md",
       "title": "Copilot cloud agent from Jira — assign, @mention, automation",
       "kind": "service",
-      "category": "cloud-coding-agents",
+      "category": "cloud-agent-triggers",
       "product": "GitHub Copilot",
       "tags": [
         "github",
@@ -6907,7 +6907,7 @@
       "path": "practices/cursor-jira.md",
       "title": "Grok Build on Jira — assign the Cursor app or mention @Cursor",
       "kind": "service",
-      "category": "cloud-coding-agents",
+      "category": "cloud-agent-triggers",
       "product": "Cursor",
       "tags": [
         "cursor",
@@ -6936,7 +6936,7 @@
       "path": "practices/cursor-notion.md",
       "title": "Grok Build in Notion — agents from specs and task boards",
       "kind": "service",
-      "category": "cloud-coding-agents",
+      "category": "cloud-agent-triggers",
       "product": "Cursor",
       "tags": [
         "cursor",
@@ -7194,7 +7194,7 @@
       "path": "practices/cursor-sentry.md",
       "title": "Cursor × Sentry — Seer handoff and Automation issue triggers",
       "kind": "service",
-      "category": "cloud-coding-agents",
+      "category": "cloud-agent-triggers",
       "product": "Cursor",
       "tags": [
         "cursor",
@@ -7225,7 +7225,7 @@
       "path": "practices/github-copilot-sentry.md",
       "title": "Copilot × Sentry — Seer send-to-agent and Copilot-app canvas",
       "kind": "service",
-      "category": "cloud-coding-agents",
+      "category": "cloud-agent-triggers",
       "product": "GitHub Copilot",
       "tags": [
         "github",
@@ -7273,7 +7273,7 @@
       "path": "practices/cursor-pagerduty.md",
       "title": "Cursor Automations — PagerDuty incident triggers",
       "kind": "service",
-      "category": "cloud-coding-agents",
+      "category": "cloud-agent-triggers",
       "product": "Cursor",
       "tags": [
         "cursor",
@@ -8604,7 +8604,7 @@
       "path": "practices/github-copilot-slack-teams.md",
       "title": "Copilot cloud agent in Slack and Microsoft Teams",
       "kind": "service",
-      "category": "cloud-coding-agents",
+      "category": "cloud-agent-triggers",
       "product": "GitHub Copilot",
       "tags": [
         "github",
@@ -9051,7 +9051,7 @@
       "path": "practices/github-agentic-workflows.md",
       "title": "GitHub Agentic Workflows — markdown compiled to Actions",
       "kind": "service",
-      "category": "cloud-coding-agents",
+      "category": "cloud-agent-triggers",
       "product": "GitHub",
       "tags": [
         "github",
@@ -10674,7 +10674,7 @@
       "path": "practices/linear-loops-agent.md",
       "title": "Linear Automations — scheduled and event-triggered Linear Agent (formerly Loops)",
       "kind": "service",
-      "category": "cloud-coding-agents",
+      "category": "cloud-agent-triggers",
       "product": "Linear",
       "tags": [
         "linear",
@@ -16028,7 +16028,17 @@
         "docs": "https://docs.trychroma.com/cloud/getting-started",
         "home": "https://www.trychroma.com/"
       },
-      "related": ["chroma-cloud-query-billing", "pinecone", "qdrant-cloud", "weaviate", "voyage-ai", "zilliz-cloud", "turbopuffer", "chroma", "chroma-no-auth-and-bind"]
+      "related": [
+        "chroma-cloud-query-billing",
+        "pinecone",
+        "qdrant-cloud",
+        "weaviate",
+        "voyage-ai",
+        "zilliz-cloud",
+        "turbopuffer",
+        "chroma",
+        "chroma-no-auth-and-bind"
+      ]
     },
     {
       "id": "chroma-cloud-query-billing",
@@ -16111,7 +16121,16 @@
         "docs": "https://docs.zilliz.com/docs/free-and-serverless-clusters",
         "home": "https://zilliz.com/cloud"
       },
-      "related": ["zilliz-serverless-vcu-floor", "pinecone", "qdrant-cloud", "weaviate", "chroma-cloud", "turbopuffer", "milvus", "milvus-auth-off-and-published-ports"]
+      "related": [
+        "zilliz-serverless-vcu-floor",
+        "pinecone",
+        "qdrant-cloud",
+        "weaviate",
+        "chroma-cloud",
+        "turbopuffer",
+        "milvus",
+        "milvus-auth-off-and-published-ports"
+      ]
     },
     {
       "id": "zilliz-serverless-vcu-floor",
@@ -18689,7 +18708,14 @@
         "docs": "https://typesense.org/docs/guide/typesense-cloud/mcp-server.html",
         "home": "https://cloud.typesense.org/"
       },
-      "related": ["typesense-free-tier-and-mcp", "algolia", "meilisearch-cloud", "opensearch", "typesense", "typesense-default-key-and-bind"]
+      "related": [
+        "typesense-free-tier-and-mcp",
+        "algolia",
+        "meilisearch-cloud",
+        "opensearch",
+        "typesense",
+        "typesense-default-key-and-bind"
+      ]
     },
     {
       "id": "typesense-free-tier-and-mcp",
@@ -21060,7 +21086,14 @@
         "docs": "https://docs.cockroachlabs.com/docs/cockroachcloud/connect-to-the-cockroachdb-cloud-mcp-server",
         "home": "https://www.cockroachlabs.com/"
       },
-      "related": ["cockroach-continuum-and-mcp-write", "neon", "planetscale", "mongodb-atlas", "cockroachdb", "cockroachdb-insecure-all-interfaces"]
+      "related": [
+        "cockroach-continuum-and-mcp-write",
+        "neon",
+        "planetscale",
+        "mongodb-atlas",
+        "cockroachdb",
+        "cockroachdb-insecure-all-interfaces"
+      ]
     },
     {
       "id": "cockroach-continuum-and-mcp-write",
@@ -23872,7 +23905,7 @@
         "hosting"
       ],
       "kind": "service",
-      "category": "cloud-coding-agents",
+      "category": "app-builders",
       "status": "active",
       "updated": "2026-12-09",
       "when_to_use": "Building an app in Lovable where one workspace credit balance also pays Cloud, deployed AI calls, and named connectors, and publishing is free",
@@ -23917,7 +23950,7 @@
         "tokens"
       ],
       "kind": "service",
-      "category": "cloud-coding-agents",
+      "category": "app-builders",
       "status": "active",
       "updated": "2026-12-09",
       "when_to_use": "Building a website or app in the browser with Bolt and StackBlitz WebContainers, when there is no public API to drive it",
@@ -24053,7 +24086,7 @@
         "credits"
       ],
       "kind": "service",
-      "category": "cloud-coding-agents",
+      "category": "app-builders",
       "product": "Vercel",
       "status": "active",
       "updated": "2026-12-09",
@@ -24843,7 +24876,7 @@
       "path": "practices/pulumi.md",
       "title": "Pulumi — infrastructure code and encrypted stack state",
       "kind": "tool",
-      "category": "hosting",
+      "category": "platform-infra",
       "tags": [
         "pulumi",
         "iac",
@@ -24936,7 +24969,7 @@
       "path": "practices/terraform.md",
       "title": "Terraform — HCL infrastructure, state locks, and sensitive values",
       "kind": "tool",
-      "category": "hosting",
+      "category": "platform-infra",
       "tags": [
         "terraform",
         "iac",
@@ -25032,7 +25065,7 @@
       "path": "practices/tailscale.md",
       "title": "Tailscale — private tailnet, auth keys, and node expiry",
       "kind": "tool",
-      "category": "hosting",
+      "category": "platform-infra",
       "tags": [
         "tailscale",
         "vpn",
@@ -25225,7 +25258,7 @@
         "ingress"
       ],
       "kind": "tool",
-      "category": "hosting",
+      "category": "platform-infra",
       "status": "active",
       "updated": "2026-12-11",
       "when_to_use": "Exposing a local service through Cloudflare Tunnel, where a quick tunnel hostname changes every start and anyone with a named tunnel token can run that tunnel",
@@ -25935,7 +25968,7 @@
         "rate-limit"
       ],
       "kind": "service",
-      "category": "hosting",
+      "category": "platform-infra",
       "status": "active",
       "updated": "2026-12-12",
       "when_to_use": "Publishing or pulling images on Docker Hub, where an unauthenticated address gets 100 pulls per six hours and a Personal account gets 200 and one private repository",
@@ -26033,7 +26066,7 @@
         "packages"
       ],
       "kind": "service",
-      "category": "hosting",
+      "category": "platform-infra",
       "product": "GitHub",
       "status": "active",
       "updated": "2026-12-12",
@@ -26083,7 +26116,7 @@
         "registry"
       ],
       "kind": "service",
-      "category": "hosting",
+      "category": "platform-infra",
       "product": "AWS",
       "status": "active",
       "updated": "2026-12-12",
@@ -26133,7 +26166,7 @@
         "cleanup"
       ],
       "kind": "service",
-      "category": "hosting",
+      "category": "platform-infra",
       "product": "Google Cloud",
       "status": "active",
       "updated": "2026-12-12",
@@ -26183,7 +26216,7 @@
         "state"
       ],
       "kind": "tool",
-      "category": "hosting",
+      "category": "platform-infra",
       "status": "active",
       "updated": "2026-12-12",
       "when_to_use": "Planning infrastructure with the OpenTofu CLI instead of Terraform, where init uses the OpenTofu registry and apply can rewrite state",
@@ -26532,7 +26565,12 @@
       "id": "rabbitmq",
       "path": "practices/rabbitmq.md",
       "title": "RabbitMQ — AMQP broker you run",
-      "tags": ["rabbitmq", "amqp", "queues", "messaging"],
+      "tags": [
+        "rabbitmq",
+        "amqp",
+        "queues",
+        "messaging"
+      ],
       "kind": "tool",
       "category": "workflows-queues",
       "status": "active",
@@ -26556,18 +26594,31 @@
       "id": "rabbitmq-guest-and-ack-timeout",
       "path": "failure-modes/rabbitmq-guest-and-ack-timeout.md",
       "title": "RabbitMQ refused guest from another host, or a long task lost its message",
-      "tags": ["rabbitmq", "amqp", "auth", "queues"],
+      "tags": [
+        "rabbitmq",
+        "amqp",
+        "auth",
+        "queues"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-13",
       "when_to_use": "A RabbitMQ client using guest was refused from outside the broker, or a quorum-queue message came back after the handler held it",
-      "related": ["rabbitmq", "amazon-sqs"]
+      "related": [
+        "rabbitmq",
+        "amazon-sqs"
+      ]
     },
     {
       "id": "postgresql",
       "path": "practices/postgresql.md",
       "title": "PostgreSQL — the database server you run",
-      "tags": ["postgresql", "postgres", "database", "sql"],
+      "tags": [
+        "postgresql",
+        "postgres",
+        "database",
+        "sql"
+      ],
       "kind": "tool",
       "category": "databases",
       "status": "active",
@@ -26592,18 +26643,32 @@
       "id": "postgresql-trust-and-localhost",
       "path": "failure-modes/postgresql-trust-and-localhost.md",
       "title": "Postgres accepted a local user with no password, or a remote client never arrived",
-      "tags": ["postgresql", "postgres", "auth", "network"],
+      "tags": [
+        "postgresql",
+        "postgres",
+        "auth",
+        "network"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-13",
       "when_to_use": "A fresh Postgres accepted any local database user with no password, or a client on another machine could not open the port",
-      "related": ["postgresql", "neon", "supabase"]
+      "related": [
+        "postgresql",
+        "neon",
+        "supabase"
+      ]
     },
     {
       "id": "prometheus",
       "path": "practices/prometheus.md",
       "title": "Prometheus — metrics server you run",
-      "tags": ["prometheus", "metrics", "observability", "monitoring"],
+      "tags": [
+        "prometheus",
+        "metrics",
+        "observability",
+        "monitoring"
+      ],
       "kind": "tool",
       "category": "app-observability",
       "status": "active",
@@ -26629,18 +26694,30 @@
       "id": "prometheus-open-http-and-retention",
       "path": "failure-modes/prometheus-open-http-and-retention.md",
       "title": "Prometheus answered with no login, or a graph stopped at 15 days",
-      "tags": ["prometheus", "metrics", "security", "retention"],
+      "tags": [
+        "prometheus",
+        "metrics",
+        "security",
+        "retention"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-13",
       "when_to_use": "A Prometheus port returned every series with no credentials, or a query had no samples older than the default retention",
-      "related": ["prometheus", "grafana-cloud"]
+      "related": [
+        "prometheus",
+        "grafana-cloud"
+      ]
     },
     {
       "id": "mongodb",
       "path": "practices/mongodb.md",
       "title": "MongoDB Community Server — the database you run",
-      "tags": ["mongodb", "database", "documents"],
+      "tags": [
+        "mongodb",
+        "database",
+        "documents"
+      ],
       "kind": "tool",
       "category": "databases",
       "status": "active",
@@ -26662,18 +26739,29 @@
       "id": "mongodb-authorization-off-and-localhost",
       "path": "failure-modes/mongodb-authorization-off-and-localhost.md",
       "title": "MongoDB accepted every local client, or a shard stayed open after the first user",
-      "tags": ["mongodb", "auth", "network"],
+      "tags": [
+        "mongodb",
+        "auth",
+        "network"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-13",
       "when_to_use": "A self-managed MongoDB accepted any client on localhost with no user, or a shard still allowed a localhost bypass after an admin was created through mongos",
-      "related": ["mongodb", "mongodb-atlas"]
+      "related": [
+        "mongodb",
+        "mongodb-atlas"
+      ]
     },
     {
       "id": "mysql",
       "path": "practices/mysql.md",
       "title": "MySQL Community Server — the database you run",
-      "tags": ["mysql", "database", "sql"],
+      "tags": [
+        "mysql",
+        "database",
+        "sql"
+      ],
       "kind": "tool",
       "category": "databases",
       "status": "active",
@@ -26695,18 +26783,31 @@
       "id": "mysql-open-bind-and-root",
       "path": "failure-modes/mysql-open-bind-and-root.md",
       "title": "MySQL was reachable on every interface, or local root had no password",
-      "tags": ["mysql", "auth", "network"],
+      "tags": [
+        "mysql",
+        "auth",
+        "network"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-13",
       "when_to_use": "A MySQL port answered on a non-local address, or a local client connected as root with an empty password and received every privilege",
-      "related": ["mysql", "postgresql", "planetscale"]
+      "related": [
+        "mysql",
+        "postgresql",
+        "planetscale"
+      ]
     },
     {
       "id": "minio",
       "path": "practices/minio.md",
       "title": "MinIO — community object store is frozen; AIStor is the maintained server",
-      "tags": ["minio", "s3", "storage", "objects"],
+      "tags": [
+        "minio",
+        "s3",
+        "storage",
+        "objects"
+      ],
       "kind": "tool",
       "category": "storage-media",
       "status": "active",
@@ -26729,18 +26830,32 @@
       "id": "minio-frozen-community-and-default-root",
       "path": "failure-modes/minio-frozen-community-and-default-root.md",
       "title": "A MinIO community server had no patches, or root was minioadmin",
-      "tags": ["minio", "s3", "storage", "credentials"],
+      "tags": [
+        "minio",
+        "s3",
+        "storage",
+        "credentials"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-13",
       "when_to_use": "A MinIO process was a frozen community build, or an S3 client signed in with the published minioadmin root pair",
-      "related": ["minio", "amazon-s3", "cloudflare-r2"]
+      "related": [
+        "minio",
+        "amazon-s3",
+        "cloudflare-r2"
+      ]
     },
     {
       "id": "nats",
       "path": "practices/nats.md",
       "title": "NATS Server — the messaging server you run",
-      "tags": ["nats", "messaging", "jetstream", "queues"],
+      "tags": [
+        "nats",
+        "messaging",
+        "jetstream",
+        "queues"
+      ],
       "kind": "tool",
       "category": "workflows-queues",
       "status": "active",
@@ -26763,18 +26878,31 @@
       "id": "nats-open-server-and-demo",
       "path": "failure-modes/nats-open-server-and-demo.md",
       "title": "A NATS server accepted every client, or a message went to the public demo",
-      "tags": ["nats", "messaging", "auth"],
+      "tags": [
+        "nats",
+        "messaging",
+        "auth"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-13",
       "when_to_use": "A NATS port accepted a client with no credentials, or a publish aimed at the getting-started demo server left the machine",
-      "related": ["nats", "rabbitmq", "confluent-cloud"]
+      "related": [
+        "nats",
+        "rabbitmq",
+        "confluent-cloud"
+      ]
     },
     {
       "id": "elasticsearch",
       "path": "practices/elasticsearch.md",
       "title": "Elasticsearch — the search server you run",
-      "tags": ["elasticsearch", "search", "elastic", "security"],
+      "tags": [
+        "elasticsearch",
+        "search",
+        "elastic",
+        "security"
+      ],
       "kind": "tool",
       "category": "app-search",
       "status": "active",
@@ -26796,18 +26924,32 @@
       "id": "elasticsearch-open-http-and-password",
       "path": "failure-modes/elasticsearch-open-http-and-password.md",
       "title": "Elasticsearch HTTP was open, or the elastic password was lost",
-      "tags": ["elasticsearch", "auth", "network", "tls"],
+      "tags": [
+        "elasticsearch",
+        "auth",
+        "network",
+        "tls"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-14",
       "when_to_use": "A first Elasticsearch start answered on a non-local address, an HTTP URL failed, or the elastic password never appeared",
-      "related": ["elasticsearch", "opensearch", "elastic-cloud"]
+      "related": [
+        "elasticsearch",
+        "opensearch",
+        "elastic-cloud"
+      ]
     },
     {
       "id": "kafka",
       "path": "practices/kafka.md",
       "title": "Apache Kafka — the event log you run",
-      "tags": ["kafka", "streaming", "kraft", "queues"],
+      "tags": [
+        "kafka",
+        "streaming",
+        "kraft",
+        "queues"
+      ],
       "kind": "tool",
       "category": "workflows-queues",
       "status": "active",
@@ -26830,18 +26972,32 @@
       "id": "kafka-plaintext-and-autocreate",
       "path": "failure-modes/kafka-plaintext-and-autocreate.md",
       "title": "A Kafka listener accepted clients with no credentials, or a typo created a topic",
-      "tags": ["kafka", "auth", "topics", "kraft"],
+      "tags": [
+        "kafka",
+        "auth",
+        "topics",
+        "kraft"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-14",
       "when_to_use": "A Kafka port accepted a client with no credentials, or a topic appeared that nobody created",
-      "related": ["kafka", "confluent-cloud", "nats"]
+      "related": [
+        "kafka",
+        "confluent-cloud",
+        "nats"
+      ]
     },
     {
       "id": "sqlite",
       "path": "practices/sqlite.md",
       "title": "SQLite — the SQL file library",
-      "tags": ["sqlite", "sql", "database", "local"],
+      "tags": [
+        "sqlite",
+        "sql",
+        "database",
+        "local"
+      ],
       "kind": "tool",
       "category": "databases",
       "status": "active",
@@ -26865,18 +27021,32 @@
       "id": "sqlite-foreign-keys-and-busy",
       "path": "failure-modes/sqlite-foreign-keys-and-busy.md",
       "title": "SQLite accepted an orphan row, or a second writer got SQLITE_BUSY",
-      "tags": ["sqlite", "foreign-keys", "locking", "wal"],
+      "tags": [
+        "sqlite",
+        "foreign-keys",
+        "locking",
+        "wal"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-14",
       "when_to_use": "A SQLite insert ignored a foreign key, or a second connection failed at once with SQLITE_BUSY",
-      "related": ["sqlite", "turso", "duckdb"]
+      "related": [
+        "sqlite",
+        "turso",
+        "duckdb"
+      ]
     },
     {
       "id": "etcd",
       "path": "practices/etcd.md",
       "title": "etcd — the key-value store you run",
-      "tags": ["etcd", "key-value", "kubernetes", "auth"],
+      "tags": [
+        "etcd",
+        "key-value",
+        "kubernetes",
+        "auth"
+      ],
       "kind": "tool",
       "category": "databases",
       "status": "active",
@@ -26899,18 +27069,32 @@
       "id": "etcd-no-auth-and-metrics",
       "path": "failure-modes/etcd-no-auth-and-metrics.md",
       "title": "etcd accepted every client, or metrics stayed open after auth",
-      "tags": ["etcd", "auth", "metrics", "network"],
+      "tags": [
+        "etcd",
+        "auth",
+        "metrics",
+        "network"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-14",
       "when_to_use": "An etcd port accepted a put with no credentials, or /metrics still answered after auth was enabled",
-      "related": ["etcd", "valkey", "prometheus"]
+      "related": [
+        "etcd",
+        "valkey",
+        "prometheus"
+      ]
     },
     {
       "id": "redis",
       "path": "practices/redis.md",
       "title": "Redis Open Source — the cache and data structure server you run",
-      "tags": ["redis", "cache", "database", "persistence"],
+      "tags": [
+        "redis",
+        "cache",
+        "database",
+        "persistence"
+      ],
       "kind": "tool",
       "category": "databases",
       "status": "active",
@@ -26933,18 +27117,32 @@
       "id": "redis-noconfig-bind-and-snapshot",
       "path": "failure-modes/redis-noconfig-bind-and-snapshot.md",
       "title": "Redis listened on every interface, or a crash dropped writes",
-      "tags": ["redis", "auth", "network", "persistence"],
+      "tags": [
+        "redis",
+        "auth",
+        "network",
+        "persistence"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-14",
       "when_to_use": "A Redis port answered off the loopback, or keys written since the last snapshot were gone after a restart",
-      "related": ["redis", "valkey", "redis-cloud"]
+      "related": [
+        "redis",
+        "valkey",
+        "redis-cloud"
+      ]
     },
     {
       "id": "clickhouse",
       "path": "practices/clickhouse.md",
       "title": "ClickHouse — the columnar server you run",
-      "tags": ["clickhouse", "analytics", "olap", "sql"],
+      "tags": [
+        "clickhouse",
+        "analytics",
+        "olap",
+        "sql"
+      ],
       "kind": "tool",
       "category": "data-warehouses",
       "status": "active",
@@ -26966,18 +27164,32 @@
       "id": "clickhouse-default-user-and-listen",
       "path": "failure-modes/clickhouse-default-user-and-listen.md",
       "title": "ClickHouse accepted the default user with an empty password from another host",
-      "tags": ["clickhouse", "auth", "network", "sql"],
+      "tags": [
+        "clickhouse",
+        "auth",
+        "network",
+        "sql"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-14",
       "when_to_use": "A ClickHouse port off the loopback accepted a query with no password, or a Docker password opened every interface",
-      "related": ["clickhouse", "clickhouse-cloud", "duckdb"]
+      "related": [
+        "clickhouse",
+        "clickhouse-cloud",
+        "duckdb"
+      ]
     },
     {
       "id": "grafana",
       "path": "practices/grafana.md",
       "title": "Grafana — the dashboard server you run",
-      "tags": ["grafana", "dashboards", "metrics", "observability"],
+      "tags": [
+        "grafana",
+        "dashboards",
+        "metrics",
+        "observability"
+      ],
       "kind": "tool",
       "category": "app-observability",
       "status": "active",
@@ -27000,20 +27212,34 @@
       "id": "grafana-default-admin",
       "path": "failure-modes/grafana-default-admin.md",
       "title": "Grafana was still admin with password admin after the first start",
-      "tags": ["grafana", "auth", "dashboards", "sqlite"],
+      "tags": [
+        "grafana",
+        "auth",
+        "dashboards",
+        "sqlite"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-14",
       "when_to_use": "A Grafana sign-in succeeded as admin with password admin, or a config edit left that password in place",
-      "related": ["grafana", "grafana-cloud", "prometheus"]
+      "related": [
+        "grafana",
+        "grafana-cloud",
+        "prometheus"
+      ]
     },
     {
       "id": "caddy",
       "path": "practices/caddy.md",
       "title": "Caddy — the HTTPS server you run",
-      "tags": ["caddy", "https", "proxy", "admin-api"],
+      "tags": [
+        "caddy",
+        "https",
+        "proxy",
+        "admin-api"
+      ],
       "kind": "tool",
-      "category": "hosting",
+      "category": "platform-infra",
       "status": "active",
       "updated": "2026-12-14",
       "when_to_use": "Serving sites with Caddy on a machine you run, where the admin API on localhost can load a new config or stop the process",
@@ -27036,20 +27262,34 @@
       "id": "caddy-admin-api",
       "path": "failure-modes/caddy-admin-api.md",
       "title": "A local process replaced Caddy’s config or stopped the server",
-      "tags": ["caddy", "admin-api", "https", "localhost"],
+      "tags": [
+        "caddy",
+        "admin-api",
+        "https",
+        "localhost"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-14",
       "when_to_use": "Caddy’s config changed or the process exited after a request to localhost port 2019 with no credential",
-      "related": ["caddy", "acme", "cloudflare-tunnel"]
+      "related": [
+        "caddy",
+        "acme",
+        "cloudflare-tunnel"
+      ]
     },
     {
       "id": "nginx",
       "path": "practices/nginx.md",
       "title": "nginx — the HTTP server you run",
-      "tags": ["nginx", "http", "proxy", "hosting"],
+      "tags": [
+        "nginx",
+        "http",
+        "proxy",
+        "hosting"
+      ],
       "kind": "tool",
-      "category": "hosting",
+      "category": "platform-infra",
       "status": "active",
       "updated": "2026-12-14",
       "when_to_use": "Serving HTTP with nginx on a machine you run, where the stock config listens on port 80 with no login and error pages include the version",
@@ -27058,26 +27298,45 @@
         "docs": "https://nginx.org/en/docs/http/ngx_http_core_module.html",
         "home": "https://nginx.org/en/download.html"
       },
-      "related": ["nginx-version-header-and-open-port", "caddy", "traefik", "haproxy", "acme"]
+      "related": [
+        "nginx-version-header-and-open-port",
+        "caddy",
+        "traefik",
+        "haproxy",
+        "acme"
+      ]
     },
     {
       "id": "nginx-version-header-and-open-port",
       "path": "failure-modes/nginx-version-header-and-open-port.md",
       "title": "nginx advertised its version, or port 80 served the stock site",
-      "tags": ["nginx", "http", "headers", "hosting"],
+      "tags": [
+        "nginx",
+        "http",
+        "headers",
+        "hosting"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-14",
       "when_to_use": "An nginx response included the version, or port 80 served the stock site with no login",
-      "related": ["nginx", "caddy"]
+      "related": [
+        "nginx",
+        "caddy"
+      ]
     },
     {
       "id": "traefik",
       "path": "practices/traefik.md",
       "title": "Traefik — the router for containers and Kubernetes",
-      "tags": ["traefik", "proxy", "docker", "kubernetes"],
+      "tags": [
+        "traefik",
+        "proxy",
+        "docker",
+        "kubernetes"
+      ],
       "kind": "tool",
-      "category": "hosting",
+      "category": "platform-infra",
       "status": "active",
       "updated": "2026-12-14",
       "when_to_use": "Routing containers with Traefik, where the Docker quick start publishes the API on port 8080 with no login and mounts the Docker socket",
@@ -27086,24 +27345,43 @@
         "docs": "https://doc.traefik.io/traefik/reference/install-configuration/api-dashboard/",
         "home": "https://doc.traefik.io/traefik/getting-started/install-traefik/"
       },
-      "related": ["traefik-insecure-api-and-docker-socket", "nginx", "caddy", "haproxy", "helm"]
+      "related": [
+        "traefik-insecure-api-and-docker-socket",
+        "nginx",
+        "caddy",
+        "haproxy",
+        "helm"
+      ]
     },
     {
       "id": "traefik-insecure-api-and-docker-socket",
       "path": "failure-modes/traefik-insecure-api-and-docker-socket.md",
       "title": "Traefik's dashboard had no login, or the Docker socket was mounted",
-      "tags": ["traefik", "api", "docker", "dashboard"],
+      "tags": [
+        "traefik",
+        "api",
+        "docker",
+        "dashboard"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-14",
       "when_to_use": "A Traefik dashboard on port 8080 answered with no login, or the process was given the Docker socket",
-      "related": ["traefik", "nginx", "caddy"]
+      "related": [
+        "traefik",
+        "nginx",
+        "caddy"
+      ]
     },
     {
       "id": "memcached",
       "path": "practices/memcached.md",
       "title": "Memcached — the cache you run",
-      "tags": ["memcached", "cache", "database"],
+      "tags": [
+        "memcached",
+        "cache",
+        "database"
+      ],
       "kind": "tool",
       "category": "databases",
       "status": "active",
@@ -27114,24 +27392,43 @@
         "docs": "https://docs.memcached.org/advisories/ddos/",
         "home": "https://www.memcached.org/"
       },
-      "related": ["memcached-any-interface-and-no-auth", "redis", "valkey", "redis-noconfig-bind-and-snapshot"]
+      "related": [
+        "memcached-any-interface-and-no-auth",
+        "redis",
+        "valkey",
+        "redis-noconfig-bind-and-snapshot"
+      ]
     },
     {
       "id": "memcached-any-interface-and-no-auth",
       "path": "failure-modes/memcached-any-interface-and-no-auth.md",
       "title": "Memcached answered on every interface with no password",
-      "tags": ["memcached", "cache", "auth", "network"],
+      "tags": [
+        "memcached",
+        "cache",
+        "auth",
+        "network"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-14",
       "when_to_use": "Memcached accepted a client from another machine with no password, or UDP was turned back on",
-      "related": ["memcached", "redis", "valkey"]
+      "related": [
+        "memcached",
+        "redis",
+        "valkey"
+      ]
     },
     {
       "id": "opentelemetry-collector",
       "path": "practices/opentelemetry-collector.md",
       "title": "OpenTelemetry Collector — the telemetry process you run",
-      "tags": ["opentelemetry", "collector", "traces", "metrics"],
+      "tags": [
+        "opentelemetry",
+        "collector",
+        "traces",
+        "metrics"
+      ],
       "kind": "tool",
       "category": "app-observability",
       "status": "active",
@@ -27142,37 +27439,66 @@
         "docs": "https://opentelemetry.io/docs/collector/configuration/",
         "home": "https://opentelemetry.io/docs/collector/installation/"
       },
-      "related": ["opentelemetry-collector-example-bind", "jaeger", "prometheus", "grafana", "agent-observability-otel"]
+      "related": [
+        "opentelemetry-collector-example-bind",
+        "jaeger",
+        "prometheus",
+        "grafana",
+        "agent-observability-otel"
+      ]
     },
     {
       "id": "opentelemetry-collector-example-bind",
       "path": "failure-modes/opentelemetry-collector-example-bind.md",
       "title": "The Collector example listened on every interface with no authenticator",
-      "tags": ["opentelemetry", "collector", "network", "auth"],
+      "tags": [
+        "opentelemetry",
+        "collector",
+        "network",
+        "auth"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-14",
       "when_to_use": "An OpenTelemetry Collector port answered off localhost, or the example config left pprof open",
-      "related": ["opentelemetry-collector", "prometheus", "grafana"]
+      "related": [
+        "opentelemetry-collector",
+        "prometheus",
+        "grafana"
+      ]
     },
     {
       "id": "mcp-official-sdks-legacy-sessions",
       "path": "failure-modes/mcp-official-sdks-legacy-sessions.md",
       "title": "An older MCP client lost its session on the next worker",
-      "tags": ["mcp", "python", "sdk", "sessions"],
+      "tags": [
+        "mcp",
+        "python",
+        "sdk",
+        "sessions"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-14",
       "when_to_use": "A second worker told an older MCP client the session was missing, or a stateless server could not ask that client a question",
-      "related": ["mcp-official-sdks", "mcp-sdk-v1-spec-mismatch", "fastmcp"]
+      "related": [
+        "mcp-official-sdks",
+        "mcp-sdk-v1-spec-mismatch",
+        "fastmcp"
+      ]
     },
     {
       "id": "kubernetes",
       "path": "practices/kubernetes.md",
       "title": "Kubernetes — the cluster you run",
-      "tags": ["kubernetes", "containers", "kubeadm", "hosting"],
+      "tags": [
+        "kubernetes",
+        "containers",
+        "kubeadm",
+        "hosting"
+      ],
       "kind": "tool",
-      "category": "hosting",
+      "category": "platform-infra",
       "status": "active",
       "updated": "2026-12-14",
       "when_to_use": "Running a cluster you install with kubeadm, where each Pod mounts an API token unless you opt out and a request with no credentials is still a user",
@@ -27195,18 +27521,32 @@
       "id": "kubernetes-default-token-and-anonymous",
       "path": "failure-modes/kubernetes-default-token-and-anonymous.md",
       "title": "A Pod called the API with a mounted token, or a request with no credentials was anonymous",
-      "tags": ["kubernetes", "service-account", "auth", "tokens"],
+      "tags": [
+        "kubernetes",
+        "service-account",
+        "auth",
+        "tokens"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-14",
       "when_to_use": "A Pod could call the Kubernetes API with a mounted token, or a request with no credentials was accepted as an anonymous user",
-      "related": ["kubernetes", "helm", "etcd"]
+      "related": [
+        "kubernetes",
+        "helm",
+        "etcd"
+      ]
     },
     {
       "id": "grafana-loki",
       "path": "practices/grafana-loki.md",
       "title": "Grafana Loki — the log store you run",
-      "tags": ["loki", "grafana", "logs", "observability"],
+      "tags": [
+        "loki",
+        "grafana",
+        "logs",
+        "observability"
+      ],
       "kind": "tool",
       "category": "app-observability",
       "status": "active",
@@ -27230,20 +27570,34 @@
       "id": "grafana-loki-local-auth-off",
       "path": "failure-modes/grafana-loki-local-auth-off.md",
       "title": "Loki from the local config skipped the tenant check, or still sent usage reports",
-      "tags": ["loki", "grafana", "auth", "logs"],
+      "tags": [
+        "loki",
+        "grafana",
+        "auth",
+        "logs"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-14",
       "when_to_use": "A Loki process started from the local config answered without a tenant header, or usage reports were still enabled",
-      "related": ["grafana-loki", "grafana", "prometheus"]
+      "related": [
+        "grafana-loki",
+        "grafana",
+        "prometheus"
+      ]
     },
     {
       "id": "haproxy",
       "path": "practices/haproxy.md",
       "title": "HAProxy — the TCP and HTTP load balancer you run",
-      "tags": ["haproxy", "proxy", "load-balancer", "hosting"],
+      "tags": [
+        "haproxy",
+        "proxy",
+        "load-balancer",
+        "hosting"
+      ],
       "kind": "tool",
-      "category": "hosting",
+      "category": "platform-infra",
       "status": "active",
       "updated": "2026-12-14",
       "when_to_use": "Load-balancing TCP or HTTP with HAProxy, where the stats page defaults to no login, instead of a web server such as nginx or a label-based router",
@@ -27265,20 +27619,35 @@
       "id": "haproxy-stats-no-auth",
       "path": "failure-modes/haproxy-stats-no-auth.md",
       "title": "HAProxy stats answered with no login after stats enable",
-      "tags": ["haproxy", "stats", "auth", "proxy"],
+      "tags": [
+        "haproxy",
+        "stats",
+        "auth",
+        "proxy"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-14",
       "when_to_use": "An HAProxy stats page answered with no login after stats enable, or the page still showed the version",
-      "related": ["haproxy", "nginx", "caddy", "traefik"]
+      "related": [
+        "haproxy",
+        "nginx",
+        "caddy",
+        "traefik"
+      ]
     },
     {
       "id": "consul",
       "path": "practices/consul.md",
       "title": "Consul — the service catalog you run",
-      "tags": ["consul", "hashicorp", "service-discovery", "hosting"],
+      "tags": [
+        "consul",
+        "hashicorp",
+        "service-discovery",
+        "hosting"
+      ],
       "kind": "tool",
-      "category": "hosting",
+      "category": "platform-infra",
       "status": "active",
       "updated": "2026-12-15",
       "when_to_use": "Running a Consul catalog for service discovery, where ACLs and traffic encryption stay off until configured and the HTTP API starts on loopback, instead of a mesh proxy",
@@ -27287,26 +27656,46 @@
         "docs": "https://developer.hashicorp.com/consul/docs/secure",
         "home": "https://developer.hashicorp.com/consul/install"
       },
-      "related": ["consul-acl-off", "envoy", "kubernetes", "hashicorp-vault", "nomad"]
+      "related": [
+        "consul-acl-off",
+        "envoy",
+        "kubernetes",
+        "hashicorp-vault",
+        "nomad"
+      ]
     },
     {
       "id": "consul-acl-off",
       "path": "failure-modes/consul-acl-off.md",
       "title": "Consul answered the catalog with no ACL, or allow was still the default policy",
-      "tags": ["consul", "acl", "service-discovery", "auth"],
+      "tags": [
+        "consul",
+        "acl",
+        "service-discovery",
+        "auth"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-15",
       "when_to_use": "A Consul HTTP or DNS port answered with no ACL token, or enabling ACLs still allowed every operation the rules did not name",
-      "related": ["consul", "envoy", "hashicorp-vault"]
+      "related": [
+        "consul",
+        "envoy",
+        "hashicorp-vault"
+      ]
     },
     {
       "id": "envoy",
       "path": "practices/envoy.md",
       "title": "Envoy — the HTTP proxy you run",
-      "tags": ["envoy", "proxy", "load-balancer", "hosting"],
+      "tags": [
+        "envoy",
+        "proxy",
+        "load-balancer",
+        "hosting"
+      ],
       "kind": "tool",
-      "category": "hosting",
+      "category": "platform-infra",
       "status": "active",
       "updated": "2026-12-15",
       "when_to_use": "Routing HTTP with Envoy, where the admin server stays off until an address is set and then has no login, instead of HAProxy or a label-based router",
@@ -27315,24 +27704,45 @@
         "docs": "https://www.envoyproxy.io/docs/envoy/v1.40.2/operations/admin",
         "home": "https://www.envoyproxy.io/"
       },
-      "related": ["envoy-admin-no-auth", "haproxy", "traefik", "consul", "nginx", "apisix"]
+      "related": [
+        "envoy-admin-no-auth",
+        "haproxy",
+        "traefik",
+        "consul",
+        "nginx",
+        "apisix"
+      ]
     },
     {
       "id": "envoy-admin-no-auth",
       "path": "failure-modes/envoy-admin-no-auth.md",
       "title": "Envoy admin answered with no login after an address was set",
-      "tags": ["envoy", "admin", "auth", "proxy"],
+      "tags": [
+        "envoy",
+        "admin",
+        "auth",
+        "proxy"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-15",
       "when_to_use": "An Envoy admin port accepted a request with no login, or a GET that looked like a shutdown did not change the process",
-      "related": ["envoy", "haproxy", "traefik"]
+      "related": [
+        "envoy",
+        "haproxy",
+        "traefik"
+      ]
     },
     {
       "id": "jaeger",
       "path": "practices/jaeger.md",
       "title": "Jaeger — the trace store you run",
-      "tags": ["jaeger", "tracing", "observability", "mcp"],
+      "tags": [
+        "jaeger",
+        "tracing",
+        "observability",
+        "mcp"
+      ],
       "kind": "tool",
       "category": "app-observability",
       "status": "active",
@@ -27343,57 +27753,103 @@
         "docs": "https://www.jaegertracing.io/docs/2.23/deployment/security/",
         "home": "https://www.jaegertracing.io/download/"
       },
-      "related": ["jaeger-query-open", "grafana-tempo", "opentelemetry-collector", "prometheus", "grafana"]
+      "related": [
+        "jaeger-query-open",
+        "grafana-tempo",
+        "opentelemetry-collector",
+        "prometheus",
+        "grafana"
+      ]
     },
     {
       "id": "jaeger-query-open",
       "path": "failure-modes/jaeger-query-open.md",
       "title": "Jaeger query answered with no login, and the MCP endpoint was on the same port",
-      "tags": ["jaeger", "tracing", "mcp", "auth"],
+      "tags": [
+        "jaeger",
+        "tracing",
+        "mcp",
+        "auth"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-15",
       "when_to_use": "A Jaeger query port returned traces with no login, or an MCP client reached span data on that same listener",
-      "related": ["jaeger", "opentelemetry-collector", "prometheus"]
+      "related": [
+        "jaeger",
+        "opentelemetry-collector",
+        "prometheus"
+      ]
     },
     {
       "id": "firecrawl-agent-onboarding",
       "path": "failure-modes/firecrawl-agent-onboarding.md",
       "title": "The Firecrawl Agent page addresses an AI reader about onboarding",
-      "tags": ["firecrawl", "onboarding", "docs", "prompt"],
+      "tags": [
+        "firecrawl",
+        "onboarding",
+        "docs",
+        "prompt"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-15",
       "when_to_use": "An agent reading the Firecrawl Agent docs followed a sentence on that page about obtaining an API key",
-      "related": ["firecrawl"]
+      "related": [
+        "firecrawl"
+      ]
     },
     {
       "id": "arize-phoenix-mcp-code-mode",
       "path": "failure-modes/arize-phoenix-mcp-code-mode.md",
       "title": "Phoenix MCP ran agent-written Python, or loopback left that endpoint with no login",
-      "tags": ["phoenix", "mcp", "auth", "code"],
+      "tags": [
+        "phoenix",
+        "mcp",
+        "auth",
+        "code"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-15",
       "when_to_use": "A Phoenix MCP client called execute or a GraphQL mutation, or a loopback Phoenix accepted that call with no API key",
-      "related": ["arize-phoenix", "langfuse", "braintrust"]
+      "related": [
+        "arize-phoenix",
+        "langfuse",
+        "braintrust"
+      ]
     },
     {
       "id": "deepeval-dotenv-autoload",
       "path": "failure-modes/deepeval-dotenv-autoload.md",
       "title": "DeepEval loaded a dotenv file on import and sent traces once a Confident key was set",
-      "tags": ["deepeval", "evals", "secrets", "dotenv"],
+      "tags": [
+        "deepeval",
+        "evals",
+        "secrets",
+        "dotenv"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-15",
       "when_to_use": "A DeepEval import picked up an API key from a dotenv file, or a test run started sending traces to Confident AI",
-      "related": ["deepeval", "promptfoo", "inspect-ai", "llm-judge-bias"]
+      "related": [
+        "deepeval",
+        "promptfoo",
+        "inspect-ai",
+        "llm-judge-bias"
+      ]
     },
     {
       "id": "postgrest",
       "path": "practices/postgrest.md",
       "title": "PostgREST — HTTP over a Postgres schema you already run",
-      "tags": ["postgrest", "postgresql", "api", "http"],
+      "tags": [
+        "postgrest",
+        "postgresql",
+        "api",
+        "http"
+      ],
       "kind": "tool",
       "category": "databases",
       "status": "active",
@@ -27404,24 +27860,43 @@
         "docs": "https://docs.postgrest.org/en/stable/references/configuration.html",
         "home": "https://docs.postgrest.org/en/stable/explanations/install.html"
       },
-      "related": ["postgrest-anon-role-and-bind", "postgresql", "supabase", "neon"]
+      "related": [
+        "postgrest-anon-role-and-bind",
+        "postgresql",
+        "supabase",
+        "neon"
+      ]
     },
     {
       "id": "postgrest-anon-role-and-bind",
       "path": "failure-modes/postgrest-anon-role-and-bind.md",
       "title": "PostgREST answered with no JWT, or the listener was on every IPv4 address",
-      "tags": ["postgrest", "postgresql", "auth", "http"],
+      "tags": [
+        "postgrest",
+        "postgresql",
+        "auth",
+        "http"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-15",
       "when_to_use": "A PostgREST port returned rows with no Authorization header, or the process was bound to every IPv4 address on port 3000",
-      "related": ["postgrest", "postgresql", "postgresql-trust-and-localhost"]
+      "related": [
+        "postgrest",
+        "postgresql",
+        "postgresql-trust-and-localhost"
+      ]
     },
     {
       "id": "alertmanager",
       "path": "practices/alertmanager.md",
       "title": "Alertmanager — grouping and silencing for alerts you already collect",
-      "tags": ["alertmanager", "prometheus", "alerts", "observability"],
+      "tags": [
+        "alertmanager",
+        "prometheus",
+        "alerts",
+        "observability"
+      ],
       "kind": "tool",
       "category": "app-observability",
       "status": "active",
@@ -27432,24 +27907,43 @@
         "docs": "https://prometheus.io/docs/alerting/latest/https/",
         "home": "https://prometheus.io/docs/alerting/latest/alertmanager/"
       },
-      "related": ["alertmanager-open-http-and-gossip", "prometheus", "grafana-cloud", "pagerduty"]
+      "related": [
+        "alertmanager-open-http-and-gossip",
+        "prometheus",
+        "grafana-cloud",
+        "pagerduty"
+      ]
     },
     {
       "id": "alertmanager-open-http-and-gossip",
       "path": "failure-modes/alertmanager-open-http-and-gossip.md",
       "title": "Alertmanager accepted an HTTP call with no login, or gossip was open on every interface",
-      "tags": ["alertmanager", "prometheus", "auth", "alerts"],
+      "tags": [
+        "alertmanager",
+        "prometheus",
+        "auth",
+        "alerts"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-15",
       "when_to_use": "An Alertmanager port returned status or reloaded config with no login, or cluster port 9094 answered without TLS",
-      "related": ["alertmanager", "prometheus", "prometheus-open-http-and-retention"]
+      "related": [
+        "alertmanager",
+        "prometheus",
+        "prometheus-open-http-and-retention"
+      ]
     },
     {
       "id": "openbao",
       "path": "practices/openbao.md",
       "title": "OpenBao — a secrets server you run, with an insecure dev mode",
-      "tags": ["openbao", "secrets", "tokens", "vault"],
+      "tags": [
+        "openbao",
+        "secrets",
+        "tokens",
+        "vault"
+      ],
       "kind": "tool",
       "category": "secrets-security",
       "status": "active",
@@ -27460,24 +27954,44 @@
         "docs": "https://openbao.org/docs/concepts/dev-server/",
         "home": "https://openbao.org/docs/install/"
       },
-      "related": ["openbao-dev-server", "hashicorp-vault", "hashicorp-vault-dev-and-root-token", "infisical", "doppler"]
+      "related": [
+        "openbao-dev-server",
+        "hashicorp-vault",
+        "hashicorp-vault-dev-and-root-token",
+        "infisical",
+        "doppler"
+      ]
     },
     {
       "id": "openbao-dev-server",
       "path": "failure-modes/openbao-dev-server.md",
       "title": "An agent used an OpenBao dev server and the root token it printed",
-      "tags": ["openbao", "secrets", "tokens", "dev"],
+      "tags": [
+        "openbao",
+        "secrets",
+        "tokens",
+        "dev"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-15",
       "when_to_use": "An agent is pointed at an OpenBao dev server on port 8200, or a config still holds the root token that process printed",
-      "related": ["openbao", "hashicorp-vault", "hashicorp-vault-dev-and-root-token"]
+      "related": [
+        "openbao",
+        "hashicorp-vault",
+        "hashicorp-vault-dev-and-root-token"
+      ]
     },
     {
       "id": "victoriametrics",
       "path": "practices/victoriametrics.md",
       "title": "VictoriaMetrics — a metrics server you run, with no password by default",
-      "tags": ["victoriametrics", "metrics", "prometheus", "observability"],
+      "tags": [
+        "victoriametrics",
+        "metrics",
+        "prometheus",
+        "observability"
+      ],
       "kind": "tool",
       "category": "app-observability",
       "status": "active",
@@ -27488,24 +28002,46 @@
         "docs": "https://docs.victoriametrics.com/victoriametrics/single-server-victoriametrics/",
         "home": "https://docs.victoriametrics.com/victoriametrics/quick-start/"
       },
-      "related": ["victorialogs", "victoriametrics-open-http-and-delete", "prometheus", "prometheus-open-http-and-retention", "grafana", "grafana-cloud", "influxdb"]
+      "related": [
+        "victorialogs",
+        "victoriametrics-open-http-and-delete",
+        "prometheus",
+        "prometheus-open-http-and-retention",
+        "grafana",
+        "grafana-cloud",
+        "influxdb"
+      ]
     },
     {
       "id": "victoriametrics-open-http-and-delete",
       "path": "failure-modes/victoriametrics-open-http-and-delete.md",
       "title": "VictoriaMetrics answered on every interface, and a delete needed no key",
-      "tags": ["victoriametrics", "metrics", "auth", "prometheus"],
+      "tags": [
+        "victoriametrics",
+        "metrics",
+        "auth",
+        "prometheus"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-15",
       "when_to_use": "A VictoriaMetrics port on 8428 answered with no password, or a delete call removed series without a delete key",
-      "related": ["victoriametrics", "prometheus", "prometheus-open-http-and-retention"]
+      "related": [
+        "victoriametrics",
+        "prometheus",
+        "prometheus-open-http-and-retention"
+      ]
     },
     {
       "id": "qdrant",
       "path": "practices/qdrant.md",
       "title": "Qdrant — a vector database you run, with no API key by default",
-      "tags": ["qdrant", "vectors", "search", "auth"],
+      "tags": [
+        "qdrant",
+        "vectors",
+        "search",
+        "auth"
+      ],
       "kind": "tool",
       "category": "vector-retrieval",
       "status": "active",
@@ -27516,24 +28052,44 @@
         "docs": "https://qdrant.tech/documentation/security/",
         "home": "https://qdrant.tech/documentation/quickstart/"
       },
-      "related": ["qdrant-no-api-key", "qdrant-cloud", "qdrant-cloud-idle-keys", "mem0", "pinecone"]
+      "related": [
+        "qdrant-no-api-key",
+        "qdrant-cloud",
+        "qdrant-cloud-idle-keys",
+        "mem0",
+        "pinecone"
+      ]
     },
     {
       "id": "qdrant-no-api-key",
       "path": "failure-modes/qdrant-no-api-key.md",
       "title": "Qdrant accepted reads and writes with no API key",
-      "tags": ["qdrant", "vectors", "auth", "cors"],
+      "tags": [
+        "qdrant",
+        "vectors",
+        "auth",
+        "cors"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-15",
       "when_to_use": "A Qdrant HTTP or gRPC port accepted reads and writes with no API key",
-      "related": ["qdrant", "qdrant-cloud", "qdrant-cloud-idle-keys"]
+      "related": [
+        "qdrant",
+        "qdrant-cloud",
+        "qdrant-cloud-idle-keys"
+      ]
     },
     {
       "id": "grafana-tempo",
       "path": "practices/grafana-tempo.md",
       "title": "Grafana Tempo — a trace store you run, with no login",
-      "tags": ["tempo", "grafana", "tracing", "observability"],
+      "tags": [
+        "tempo",
+        "grafana",
+        "tracing",
+        "observability"
+      ],
       "kind": "tool",
       "category": "app-observability",
       "status": "active",
@@ -27544,24 +28100,46 @@
         "docs": "https://grafana.com/docs/tempo/latest/operations/authentication/",
         "home": "https://grafana.com/docs/tempo/latest/set-up-for-tracing/setup-tempo/deploy/locally/linux/"
       },
-      "related": ["grafana-tempo-no-auth", "jaeger", "jaeger-query-open", "grafana", "grafana-cloud", "opentelemetry-collector"]
+      "related": [
+        "grafana-tempo-no-auth",
+        "jaeger",
+        "jaeger-query-open",
+        "grafana",
+        "grafana-cloud",
+        "opentelemetry-collector"
+      ]
     },
     {
       "id": "grafana-tempo-no-auth",
       "path": "failure-modes/grafana-tempo-no-auth.md",
       "title": "Tempo answered a trace query with no login",
-      "tags": ["tempo", "grafana", "tracing", "auth"],
+      "tags": [
+        "tempo",
+        "grafana",
+        "tracing",
+        "auth"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-15",
       "when_to_use": "A Tempo query port answered with no login, or an install sample left OTLP listening on every interface",
-      "related": ["grafana-tempo", "jaeger", "jaeger-query-open", "grafana-cloud"]
+      "related": [
+        "grafana-tempo",
+        "jaeger",
+        "jaeger-query-open",
+        "grafana-cloud"
+      ]
     },
     {
       "id": "meilisearch",
       "path": "practices/meilisearch.md",
       "title": "Meilisearch — a search server you run, open until a master key is set",
-      "tags": ["meilisearch", "search", "auth", "self-hosted"],
+      "tags": [
+        "meilisearch",
+        "search",
+        "auth",
+        "self-hosted"
+      ],
       "kind": "tool",
       "category": "app-search",
       "status": "active",
@@ -27572,26 +28150,46 @@
         "docs": "https://www.meilisearch.com/docs/resources/self_hosting/security/protected_unprotected",
         "home": "https://www.meilisearch.com/docs/resources/self_hosting/getting_started/quick_start"
       },
-      "related": ["meilisearch-unprotected-default", "meilisearch-cloud", "meilisearch-mcp-key-and-samples", "typesense-cloud", "elasticsearch"]
+      "related": [
+        "meilisearch-unprotected-default",
+        "meilisearch-cloud",
+        "meilisearch-mcp-key-and-samples",
+        "typesense-cloud",
+        "elasticsearch"
+      ]
     },
     {
       "id": "meilisearch-unprotected-default",
       "path": "failure-modes/meilisearch-unprotected-default.md",
       "title": "Meilisearch answered with no key, or a dump filled /tmp",
-      "tags": ["meilisearch", "search", "auth", "dumps"],
+      "tags": [
+        "meilisearch",
+        "search",
+        "auth",
+        "dumps"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-15",
       "when_to_use": "A Meilisearch process answered a search or a write with no key, or a dump filled the temporary directory",
-      "related": ["meilisearch", "meilisearch-cloud", "meilisearch-mcp-key-and-samples"]
+      "related": [
+        "meilisearch",
+        "meilisearch-cloud",
+        "meilisearch-mcp-key-and-samples"
+      ]
     },
     {
       "id": "gitea",
       "path": "practices/gitea.md",
       "title": "Gitea — a git forge you run, with the installer still reachable",
-      "tags": ["gitea", "git", "forge", "auth"],
+      "tags": [
+        "gitea",
+        "git",
+        "forge",
+        "auth"
+      ],
       "kind": "tool",
-      "category": "hosting",
+      "category": "git-forges",
       "status": "active",
       "updated": "2026-12-15",
       "when_to_use": "Hosting git on Gitea you run, where HTTP binds 0.0.0.0:3000 and INSTALL_LOCK stays false, instead of Forgejo or a hosted forge",
@@ -27600,24 +28198,41 @@
         "docs": "https://docs.gitea.com/administration/config-cheat-sheet",
         "home": "https://docs.gitea.com/installation/install-from-binary"
       },
-      "related": ["gitea-install-open", "github-actions", "gitlab-ci"]
+      "related": [
+        "gitea-install-open",
+        "github-actions",
+        "gitlab-ci"
+      ]
     },
     {
       "id": "gitea-install-open",
       "path": "failure-modes/gitea-install-open.md",
       "title": "Gitea’s installer was still reachable on every interface",
-      "tags": ["gitea", "forge", "auth", "registration"],
+      "tags": [
+        "gitea",
+        "forge",
+        "auth",
+        "registration"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-15",
       "when_to_use": "A Gitea installer was still reachable, or a new account registered itself on a server that listens on every interface",
-      "related": ["gitea", "github-actions"]
+      "related": [
+        "gitea",
+        "github-actions"
+      ]
     },
     {
       "id": "redpanda",
       "path": "practices/redpanda.md",
       "title": "Redpanda — a Kafka-compatible broker you run",
-      "tags": ["redpanda", "kafka", "streaming", "auth"],
+      "tags": [
+        "redpanda",
+        "kafka",
+        "streaming",
+        "auth"
+      ],
       "kind": "tool",
       "category": "workflows-queues",
       "status": "active",
@@ -27628,24 +28243,43 @@
         "docs": "https://docs.redpanda.com/current/manage/security/protected-mode/",
         "home": "https://docs.redpanda.com/current/get-started/quick-start"
       },
-      "related": ["redpanda-protected-mode-off", "kafka", "kafka-plaintext-and-autocreate", "confluent-cloud"]
+      "related": [
+        "redpanda-protected-mode-off",
+        "kafka",
+        "kafka-plaintext-and-autocreate",
+        "confluent-cloud"
+      ]
     },
     {
       "id": "redpanda-protected-mode-off",
       "path": "failure-modes/redpanda-protected-mode-off.md",
       "title": "Redpanda accepted a remote client, or the sample password was still in use",
-      "tags": ["redpanda", "kafka", "auth", "protected-mode"],
+      "tags": [
+        "redpanda",
+        "kafka",
+        "auth",
+        "protected-mode"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-15",
       "when_to_use": "A Redpanda port accepted a remote client with no login, or a copied quickstart still used the sample superuser password",
-      "related": ["redpanda", "kafka", "confluent-cloud"]
+      "related": [
+        "redpanda",
+        "kafka",
+        "confluent-cloud"
+      ]
     },
     {
       "id": "typesense",
       "path": "practices/typesense.md",
       "title": "Typesense — a search server you run, bound to every interface",
-      "tags": ["typesense", "search", "auth", "self-hosted"],
+      "tags": [
+        "typesense",
+        "search",
+        "auth",
+        "self-hosted"
+      ],
       "kind": "tool",
       "category": "app-search",
       "status": "active",
@@ -27656,24 +28290,44 @@
         "docs": "https://typesense.org/docs/latest/api/server-configuration.md",
         "home": "https://typesense.org/"
       },
-      "related": ["typesense-cloud", "typesense-default-key-and-bind", "typesense-free-tier-and-mcp", "meilisearch", "elasticsearch"]
+      "related": [
+        "typesense-cloud",
+        "typesense-default-key-and-bind",
+        "typesense-free-tier-and-mcp",
+        "meilisearch",
+        "elasticsearch"
+      ]
     },
     {
       "id": "typesense-default-key-and-bind",
       "path": "failure-modes/typesense-default-key-and-bind.md",
       "title": "Typesense answered off localhost, or the Mac admin key was still xyz",
-      "tags": ["typesense", "search", "auth", "bind"],
+      "tags": [
+        "typesense",
+        "search",
+        "auth",
+        "bind"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-16",
       "when_to_use": "A Typesense port answered on a non-local address, or a Mac install still used the sample admin key xyz",
-      "related": ["typesense", "typesense-cloud", "meilisearch"]
+      "related": [
+        "typesense",
+        "typesense-cloud",
+        "meilisearch"
+      ]
     },
     {
       "id": "chroma",
       "path": "practices/chroma.md",
       "title": "Chroma — a vector server you run, with no built-in login",
-      "tags": ["chroma", "vectors", "auth", "self-hosted"],
+      "tags": [
+        "chroma",
+        "vectors",
+        "auth",
+        "self-hosted"
+      ],
       "kind": "tool",
       "category": "vector-retrieval",
       "status": "active",
@@ -27684,24 +28338,44 @@
         "docs": "https://docs.trychroma.com/reference/server-env-vars",
         "home": "https://www.trychroma.com/"
       },
-      "related": ["chroma-cloud", "chroma-no-auth-and-bind", "chroma-cloud-query-billing", "qdrant", "milvus"]
+      "related": [
+        "chroma-cloud",
+        "chroma-no-auth-and-bind",
+        "chroma-cloud-query-billing",
+        "qdrant",
+        "milvus"
+      ]
     },
     {
       "id": "chroma-no-auth-and-bind",
       "path": "failure-modes/chroma-no-auth-and-bind.md",
       "title": "Chroma answered with no login, or the bind was every interface",
-      "tags": ["chroma", "vectors", "auth", "bind"],
+      "tags": [
+        "chroma",
+        "vectors",
+        "auth",
+        "bind"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-16",
       "when_to_use": "A Chroma server accepted a client with no token, or a container was reachable on port 8000 from another machine",
-      "related": ["chroma", "chroma-cloud", "qdrant"]
+      "related": [
+        "chroma",
+        "chroma-cloud",
+        "qdrant"
+      ]
     },
     {
       "id": "milvus",
       "path": "practices/milvus.md",
       "title": "Milvus — a vector database you run, open until authorization is turned on",
-      "tags": ["milvus", "vectors", "auth", "self-hosted"],
+      "tags": [
+        "milvus",
+        "vectors",
+        "auth",
+        "self-hosted"
+      ],
       "kind": "tool",
       "category": "vector-retrieval",
       "status": "active",
@@ -27712,24 +28386,44 @@
         "docs": "https://milvus.io/docs/authenticate.md",
         "home": "https://milvus.io/"
       },
-      "related": ["zilliz-cloud", "milvus-auth-off-and-published-ports", "zilliz-serverless-vcu-floor", "qdrant", "chroma"]
+      "related": [
+        "zilliz-cloud",
+        "milvus-auth-off-and-published-ports",
+        "zilliz-serverless-vcu-floor",
+        "qdrant",
+        "chroma"
+      ]
     },
     {
       "id": "milvus-auth-off-and-published-ports",
       "path": "failure-modes/milvus-auth-off-and-published-ports.md",
       "title": "Milvus accepted a client with no login, or etcd was on every interface",
-      "tags": ["milvus", "vectors", "auth", "etcd"],
+      "tags": [
+        "milvus",
+        "vectors",
+        "auth",
+        "etcd"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-16",
       "when_to_use": "A Milvus port answered without a token, or the embedded etcd port was reachable from another machine",
-      "related": ["milvus", "zilliz-cloud", "qdrant"]
+      "related": [
+        "milvus",
+        "zilliz-cloud",
+        "qdrant"
+      ]
     },
     {
       "id": "cockroachdb",
       "path": "practices/cockroachdb.md",
       "title": "CockroachDB — SQL you run, open on every interface if started insecure",
-      "tags": ["cockroachdb", "sql", "auth", "self-hosted"],
+      "tags": [
+        "cockroachdb",
+        "sql",
+        "auth",
+        "self-hosted"
+      ],
       "kind": "tool",
       "category": "databases",
       "status": "active",
@@ -27740,24 +28434,43 @@
         "docs": "https://docs.cockroachlabs.com/docs/stable/cockroach-start-single-node",
         "home": "https://www.cockroachlabs.com/"
       },
-      "related": ["cockroachdb-cloud", "cockroachdb-insecure-all-interfaces", "cockroach-continuum-and-mcp-write", "postgresql"]
+      "related": [
+        "cockroachdb-cloud",
+        "cockroachdb-insecure-all-interfaces",
+        "cockroach-continuum-and-mcp-write",
+        "postgresql"
+      ]
     },
     {
       "id": "cockroachdb-insecure-all-interfaces",
       "path": "failure-modes/cockroachdb-insecure-all-interfaces.md",
       "title": "CockroachDB accepted a client with no password from another machine",
-      "tags": ["cockroachdb", "sql", "auth", "insecure"],
+      "tags": [
+        "cockroachdb",
+        "sql",
+        "auth",
+        "insecure"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-16",
       "when_to_use": "A CockroachDB port accepted a SQL login with no password, or the DB Console was open on port 8080",
-      "related": ["cockroachdb", "cockroachdb-cloud", "postgresql"]
+      "related": [
+        "cockroachdb",
+        "cockroachdb-cloud",
+        "postgresql"
+      ]
     },
     {
       "id": "influxdb",
       "path": "practices/influxdb.md",
       "title": "InfluxDB 3 Core — time series you run, open until the first token",
-      "tags": ["influxdb", "time-series", "database", "auth"],
+      "tags": [
+        "influxdb",
+        "time-series",
+        "database",
+        "auth"
+      ],
       "kind": "tool",
       "category": "databases",
       "status": "active",
@@ -27768,26 +28481,46 @@
         "docs": "https://docs.influxdata.com/influxdb3/core/get-started/setup/",
         "home": "https://docs.influxdata.com/influxdb3/core/install/"
       },
-      "related": ["influxdb-admin-token-window", "victoriametrics", "prometheus", "clickhouse", "questdb"]
+      "related": [
+        "influxdb-admin-token-window",
+        "victoriametrics",
+        "prometheus",
+        "clickhouse",
+        "questdb"
+      ]
     },
     {
       "id": "influxdb-admin-token-window",
       "path": "failure-modes/influxdb-admin-token-window.md",
       "title": "InfluxDB 3 Core let a stranger claim the operator token",
-      "tags": ["influxdb", "time-series", "auth", "processing-engine"],
+      "tags": [
+        "influxdb",
+        "time-series",
+        "auth",
+        "processing-engine"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-16",
       "when_to_use": "An InfluxDB 3 Core port accepted an admin token with no login, or a plugin ran on the host after that token was claimed",
-      "related": ["influxdb", "victoriametrics", "prometheus"]
+      "related": [
+        "influxdb",
+        "victoriametrics",
+        "prometheus"
+      ]
     },
     {
       "id": "nomad",
       "path": "practices/nomad.md",
       "title": "Nomad — a scheduler you run, with ACLs off and every interface bound",
-      "tags": ["nomad", "hashicorp", "scheduler", "auth"],
+      "tags": [
+        "nomad",
+        "hashicorp",
+        "scheduler",
+        "auth"
+      ],
       "kind": "tool",
-      "category": "hosting",
+      "category": "platform-infra",
       "status": "active",
       "updated": "2026-12-16",
       "when_to_use": "Scheduling jobs on Nomad you run, where ACLs stay off and the default bind is every interface, instead of kubeadm where a request with no credentials is still a user",
@@ -27796,24 +28529,45 @@
         "docs": "https://developer.hashicorp.com/nomad/docs/configuration",
         "home": "https://developer.hashicorp.com/nomad/install"
       },
-      "related": ["nomad-acl-off-and-bind", "kubernetes", "consul", "hashicorp-vault", "podman"]
+      "related": [
+        "nomad-acl-off-and-bind",
+        "kubernetes",
+        "consul",
+        "hashicorp-vault",
+        "podman"
+      ]
     },
     {
       "id": "nomad-acl-off-and-bind",
       "path": "failure-modes/nomad-acl-off-and-bind.md",
       "title": "Nomad accepted a request with no token on every interface",
-      "tags": ["nomad", "acl", "scheduler", "auth"],
+      "tags": [
+        "nomad",
+        "acl",
+        "scheduler",
+        "auth"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-16",
       "when_to_use": "A Nomad HTTP port accepted a job or an exec with no token, or dev mode was not the process bound to every interface",
-      "related": ["nomad", "kubernetes", "consul", "consul-acl-off"]
+      "related": [
+        "nomad",
+        "kubernetes",
+        "consul",
+        "consul-acl-off"
+      ]
     },
     {
       "id": "pocketbase",
       "path": "practices/pocketbase.md",
       "title": "PocketBase — one SQLite backend, locked until a rule is emptied",
-      "tags": ["pocketbase", "sqlite", "backend", "auth"],
+      "tags": [
+        "pocketbase",
+        "sqlite",
+        "backend",
+        "auth"
+      ],
       "kind": "tool",
       "category": "databases",
       "status": "active",
@@ -27824,18 +28578,34 @@
         "docs": "https://pocketbase.io/docs/api-rules-and-filters/",
         "home": "https://pocketbase.io/docs/"
       },
-      "related": ["pocketbase-open-api-rule", "sqlite", "supabase", "firebase", "appwrite", "surrealdb"]
+      "related": [
+        "pocketbase-open-api-rule",
+        "sqlite",
+        "supabase",
+        "firebase",
+        "appwrite",
+        "surrealdb"
+      ]
     },
     {
       "id": "pocketbase-open-api-rule",
       "path": "failure-modes/pocketbase-open-api-rule.md",
       "title": "PocketBase returned rows to a guest, or hid them as an empty list",
-      "tags": ["pocketbase", "sqlite", "api-rules", "auth"],
+      "tags": [
+        "pocketbase",
+        "sqlite",
+        "api-rules",
+        "auth"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-16",
       "when_to_use": "A PocketBase collection answered a guest, or a list call returned 200 with no rows when the caller was not allowed to see them",
-      "related": ["pocketbase", "sqlite", "supabase"]
+      "related": [
+        "pocketbase",
+        "sqlite",
+        "supabase"
+      ]
     },
     {
       "id": "garage",
@@ -28032,9 +28802,14 @@
       "id": "apisix",
       "path": "practices/apisix.md",
       "title": "Apache APISIX — an HTTP gateway you run, with a published Admin API",
-      "tags": ["apisix", "gateway", "http", "auth"],
+      "tags": [
+        "apisix",
+        "gateway",
+        "http",
+        "auth"
+      ],
       "kind": "tool",
-      "category": "hosting",
+      "category": "platform-infra",
       "status": "active",
       "updated": "2026-12-16",
       "when_to_use": "Putting HTTP routes on Apache APISIX you run, where the Docker example publishes Admin port 9180 with a fixed key and opens etcd with no authentication, instead of Envoy",
@@ -28043,24 +28818,46 @@
         "docs": "https://apisix.apache.org/docs/apisix/admin-api/",
         "home": "https://apisix.apache.org/"
       },
-      "related": ["apisix-default-admin-key", "envoy", "traefik", "nginx", "etcd", "etcd-no-auth-and-metrics"]
+      "related": [
+        "apisix-default-admin-key",
+        "envoy",
+        "traefik",
+        "nginx",
+        "etcd",
+        "etcd-no-auth-and-metrics"
+      ]
     },
     {
       "id": "apisix-default-admin-key",
       "path": "failure-modes/apisix-default-admin-key.md",
       "title": "APISIX Admin API answered with the example key, and etcd had no authentication",
-      "tags": ["apisix", "admin", "etcd", "auth"],
+      "tags": [
+        "apisix",
+        "admin",
+        "etcd",
+        "auth"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-16",
       "when_to_use": "An APISIX Admin API on port 9180 accepted the example key, or etcd on 2379 accepted a client with no authentication",
-      "related": ["apisix", "envoy", "etcd", "etcd-no-auth-and-metrics"]
+      "related": [
+        "apisix",
+        "envoy",
+        "etcd",
+        "etcd-no-auth-and-metrics"
+      ]
     },
     {
       "id": "questdb",
       "path": "practices/questdb.md",
       "title": "QuestDB — time series you run, HTTP open and a known Postgres password",
-      "tags": ["questdb", "time-series", "database", "auth"],
+      "tags": [
+        "questdb",
+        "time-series",
+        "database",
+        "auth"
+      ],
       "kind": "tool",
       "category": "databases",
       "status": "active",
@@ -28071,24 +28868,44 @@
         "docs": "https://questdb.com/docs/configuration/http-server/",
         "home": "https://questdb.com/"
       },
-      "related": ["questdb-open-console-and-pg-password", "influxdb", "victoriametrics", "clickhouse", "prometheus"]
+      "related": [
+        "questdb-open-console-and-pg-password",
+        "influxdb",
+        "victoriametrics",
+        "clickhouse",
+        "prometheus"
+      ]
     },
     {
       "id": "questdb-open-console-and-pg-password",
       "path": "failure-modes/questdb-open-console-and-pg-password.md",
       "title": "QuestDB's console had no login, and Postgres accepted admin with password quest",
-      "tags": ["questdb", "time-series", "auth", "postgres"],
+      "tags": [
+        "questdb",
+        "time-series",
+        "auth",
+        "postgres"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-16",
       "when_to_use": "A QuestDB console or write on port 9000 needed no login, or a Postgres client signed in as admin with password quest",
-      "related": ["questdb", "influxdb", "postgresql"]
+      "related": [
+        "questdb",
+        "influxdb",
+        "postgresql"
+      ]
     },
     {
       "id": "surrealdb",
       "path": "practices/surrealdb.md",
       "title": "SurrealDB — a database you run, with a root user frozen at first start",
-      "tags": ["surrealdb", "database", "auth", "docker"],
+      "tags": [
+        "surrealdb",
+        "database",
+        "auth",
+        "docker"
+      ],
       "kind": "tool",
       "category": "databases",
       "status": "active",
@@ -28099,24 +28916,43 @@
         "docs": "https://surrealdb.com/docs/reference/cli/db/commands/start",
         "home": "https://surrealdb.com/"
       },
-      "related": ["surrealdb-unauthenticated-and-root-password", "pocketbase", "sqlite", "postgresql"]
+      "related": [
+        "surrealdb-unauthenticated-and-root-password",
+        "pocketbase",
+        "sqlite",
+        "postgresql"
+      ]
     },
     {
       "id": "surrealdb-unauthenticated-and-root-password",
       "path": "failure-modes/surrealdb-unauthenticated-and-root-password.md",
       "title": "A SurrealDB guest was a root owner, or the first root password would not change",
-      "tags": ["surrealdb", "auth", "docker", "homebrew"],
+      "tags": [
+        "surrealdb",
+        "auth",
+        "docker",
+        "homebrew"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-16",
       "when_to_use": "A SurrealDB guest ran as owner, a Homebrew service still used password root, or a new root password did not replace the first one",
-      "related": ["surrealdb", "pocketbase", "sqlite"]
+      "related": [
+        "surrealdb",
+        "pocketbase",
+        "sqlite"
+      ]
     },
     {
       "id": "zitadel",
       "path": "practices/zitadel.md",
       "title": "ZITADEL — an identity server you run, with a known first admin password",
-      "tags": ["zitadel", "oidc", "identity", "self-hosted"],
+      "tags": [
+        "zitadel",
+        "oidc",
+        "identity",
+        "self-hosted"
+      ],
       "kind": "tool",
       "category": "auth-identity",
       "status": "active",
@@ -28127,26 +28963,45 @@
         "docs": "https://zitadel.com/docs/self-hosting/manage/configure/configure",
         "home": "https://zitadel.com/"
       },
-      "related": ["zitadel-default-admin-password", "keycloak", "authentik", "postgresql"]
+      "related": [
+        "zitadel-default-admin-password",
+        "keycloak",
+        "authentik",
+        "postgresql"
+      ]
     },
     {
       "id": "zitadel-default-admin-password",
       "path": "failure-modes/zitadel-default-admin-password.md",
       "title": "A new ZITADEL instance accepted the published admin password",
-      "tags": ["zitadel", "auth", "identity", "defaults"],
+      "tags": [
+        "zitadel",
+        "auth",
+        "identity",
+        "defaults"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-18",
       "when_to_use": "A fresh ZITADEL console accepted zitadel-admin with the published password, or the Linux guide was used for ZITADEL 4",
-      "related": ["zitadel", "keycloak", "authentik"]
+      "related": [
+        "zitadel",
+        "keycloak",
+        "authentik"
+      ]
     },
     {
       "id": "kong-gateway",
       "path": "practices/kong-gateway.md",
       "title": "Kong Gateway — an HTTP gateway you run, Admin API on loopback",
-      "tags": ["kong", "gateway", "http", "auth"],
+      "tags": [
+        "kong",
+        "gateway",
+        "http",
+        "auth"
+      ],
       "kind": "tool",
-      "category": "hosting",
+      "category": "platform-infra",
       "status": "active",
       "updated": "2026-12-18",
       "when_to_use": "Putting HTTP routes on Kong Gateway you run, where the Admin API stays on loopback with no login and the Docker example publishes it on every interface, instead of APISIX",
@@ -28155,24 +29010,45 @@
         "docs": "https://developer.konghq.com/gateway/secure-the-admin-api/",
         "home": "https://konghq.com/"
       },
-      "related": ["kong-admin-api-and-manager", "apisix", "envoy", "traefik", "postgresql"]
+      "related": [
+        "kong-admin-api-and-manager",
+        "apisix",
+        "envoy",
+        "traefik",
+        "postgresql"
+      ]
     },
     {
       "id": "kong-admin-api-and-manager",
       "path": "failure-modes/kong-admin-api-and-manager.md",
       "title": "Kong Admin API or Manager was reachable with no login",
-      "tags": ["kong", "admin", "gateway", "auth"],
+      "tags": [
+        "kong",
+        "admin",
+        "gateway",
+        "auth"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-18",
       "when_to_use": "A Kong Admin API on port 8001 accepted a request from another host, or Kong Manager on 8002 was open with no login",
-      "related": ["kong-gateway", "apisix", "apisix-default-admin-key", "envoy"]
+      "related": [
+        "kong-gateway",
+        "apisix",
+        "apisix-default-admin-key",
+        "envoy"
+      ]
     },
     {
       "id": "seaweedfs",
       "path": "practices/seaweedfs.md",
       "title": "SeaweedFS — S3 storage you run, open until the first credential",
-      "tags": ["seaweedfs", "s3", "storage", "self-hosted"],
+      "tags": [
+        "seaweedfs",
+        "s3",
+        "storage",
+        "self-hosted"
+      ],
       "kind": "tool",
       "category": "storage-media",
       "status": "active",
@@ -28183,35 +29059,63 @@
         "docs": "https://github.com/seaweedfs/seaweedfs/wiki/Quick-Start-with-weed-mini",
         "home": "https://github.com/seaweedfs/seaweedfs"
       },
-      "related": ["seaweedfs-allow-all-s3", "garage", "minio", "amazon-s3"]
+      "related": [
+        "seaweedfs-allow-all-s3",
+        "garage",
+        "minio",
+        "amazon-s3"
+      ]
     },
     {
       "id": "seaweedfs-allow-all-s3",
       "path": "failure-modes/seaweedfs-allow-all-s3.md",
       "title": "SeaweedFS S3 accepted unsigned requests, or the Admin UI had no login",
-      "tags": ["seaweedfs", "s3", "auth", "storage"],
+      "tags": [
+        "seaweedfs",
+        "s3",
+        "auth",
+        "storage"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-18",
       "when_to_use": "A SeaweedFS S3 call succeeded with no signature, or the Admin UI on port 12535 opened with no login",
-      "related": ["seaweedfs", "garage", "minio"]
+      "related": [
+        "seaweedfs",
+        "garage",
+        "minio"
+      ]
     },
     {
       "id": "claude-agent-sdk-bash-permission",
       "path": "failure-modes/claude-agent-sdk-bash-permission.md",
       "title": "A Claude Agent SDK Bash command that used to auto-approve now waits on canUseTool",
-      "tags": ["claude", "sdk", "permissions", "bash"],
+      "tags": [
+        "claude",
+        "sdk",
+        "permissions",
+        "bash"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-18",
       "when_to_use": "A read-only or acceptEdits Bash command started asking for approval, or dontAsk denied a command that used to run",
-      "related": ["claude-agent-sdk", "claude-agent-sdk-deferred-resume", "claude-code-hooks"]
+      "related": [
+        "claude-agent-sdk",
+        "claude-agent-sdk-deferred-resume",
+        "claude-code-hooks"
+      ]
     },
     {
       "id": "authelia",
       "path": "practices/authelia.md",
       "title": "Authelia — a login portal you run in front of a reverse proxy",
-      "tags": ["authelia", "oidc", "proxy", "self-hosted"],
+      "tags": [
+        "authelia",
+        "oidc",
+        "proxy",
+        "self-hosted"
+      ],
       "kind": "tool",
       "category": "auth-identity",
       "status": "active",
@@ -28222,26 +29126,48 @@
         "docs": "https://www.authelia.com/integration/prologue/get-started/",
         "home": "https://www.authelia.com/"
       },
-      "related": ["authelia-https-and-lite-password", "keycloak", "authentik", "zitadel", "traefik", "caddy"]
+      "related": [
+        "authelia-https-and-lite-password",
+        "keycloak",
+        "authentik",
+        "zitadel",
+        "traefik",
+        "caddy"
+      ]
     },
     {
       "id": "authelia-https-and-lite-password",
       "path": "failure-modes/authelia-https-and-lite-password.md",
       "title": "An Authelia portal was served without HTTPS, or the lite bundle still used the sample password",
-      "tags": ["authelia", "auth", "https", "defaults"],
+      "tags": [
+        "authelia",
+        "auth",
+        "https",
+        "defaults"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-18",
       "when_to_use": "An Authelia login was reached over plain HTTP, or the lite Compose user still signed in with the sample password",
-      "related": ["authelia", "keycloak", "authentik", "zitadel"]
+      "related": [
+        "authelia",
+        "keycloak",
+        "authentik",
+        "zitadel"
+      ]
     },
     {
       "id": "forgejo",
       "path": "practices/forgejo.md",
       "title": "Forgejo — a git forge you run, with the installer still reachable",
-      "tags": ["forgejo", "git", "forge", "self-hosted"],
+      "tags": [
+        "forgejo",
+        "git",
+        "forge",
+        "self-hosted"
+      ],
       "kind": "tool",
-      "category": "hosting",
+      "category": "git-forges",
       "status": "active",
       "updated": "2026-12-18",
       "when_to_use": "Hosting git on Forgejo you run, where the installer stays open on every interface and registration is allowed, instead of Gitea or a hosted forge",
@@ -28250,24 +29176,42 @@
         "docs": "https://forgejo.org/docs/latest/admin/installation/",
         "home": "https://forgejo.org/"
       },
-      "related": ["forgejo-install-open", "gitea", "gitea-install-open"]
+      "related": [
+        "forgejo-install-open",
+        "gitea",
+        "gitea-install-open"
+      ]
     },
     {
       "id": "forgejo-install-open",
       "path": "failure-modes/forgejo-install-open.md",
       "title": "A Forgejo installer was still reachable, or a stranger registered the first admin",
-      "tags": ["forgejo", "forge", "auth", "registration"],
+      "tags": [
+        "forgejo",
+        "forge",
+        "auth",
+        "registration"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-18",
       "when_to_use": "A Forgejo installer was still reachable on port 3000, or the first visitor registered and became the administrator",
-      "related": ["forgejo", "gitea", "gitea-install-open"]
+      "related": [
+        "forgejo",
+        "gitea",
+        "gitea-install-open"
+      ]
     },
     {
       "id": "pgvector",
       "path": "practices/pgvector.md",
       "title": "pgvector — vector search inside Postgres you already run",
-      "tags": ["pgvector", "postgres", "vectors", "retrieval"],
+      "tags": [
+        "pgvector",
+        "postgres",
+        "vectors",
+        "retrieval"
+      ],
       "kind": "tool",
       "category": "vector-retrieval",
       "status": "active",
@@ -28278,26 +29222,48 @@
         "docs": "https://github.com/pgvector/pgvector/blob/v1.0.0/README.md",
         "home": "https://github.com/pgvector/pgvector"
       },
-      "related": ["pgvector-approximate-index-recall", "postgresql", "chroma", "qdrant", "pinecone", "neon"]
+      "related": [
+        "pgvector-approximate-index-recall",
+        "postgresql",
+        "chroma",
+        "qdrant",
+        "pinecone",
+        "neon"
+      ]
     },
     {
       "id": "pgvector-approximate-index-recall",
       "path": "failure-modes/pgvector-approximate-index-recall.md",
       "title": "A pgvector query returned fewer or different neighbors after an approximate index",
-      "tags": ["pgvector", "postgres", "vectors", "recall"],
+      "tags": [
+        "pgvector",
+        "postgres",
+        "vectors",
+        "recall"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-18",
       "when_to_use": "A Postgres vector query returned fewer neighbors after an HNSW or IVFFlat index, or a distance filter got slower on pgvector 1.0",
-      "related": ["pgvector", "postgresql", "chroma", "qdrant"]
+      "related": [
+        "pgvector",
+        "postgresql",
+        "chroma",
+        "qdrant"
+      ]
     },
     {
       "id": "coolify",
       "path": "practices/coolify.md",
       "title": "Coolify — a PaaS you run on servers you own",
-      "tags": ["coolify", "hosting", "paas", "self-hosted"],
+      "tags": [
+        "coolify",
+        "hosting",
+        "paas",
+        "self-hosted"
+      ],
       "kind": "tool",
-      "category": "hosting",
+      "category": "platform-infra",
       "status": "active",
       "updated": "2026-12-18",
       "when_to_use": "Deploying apps on Coolify you run, where the first visitor can claim admin within a 10-minute window and the dashboard starts on port 8000, instead of Railway or Render",
@@ -28306,24 +29272,44 @@
         "docs": "https://coolify.io/docs",
         "home": "https://coolify.io/docs"
       },
-      "related": ["coolify-admin-window", "railway", "render", "caddy", "traefik"]
+      "related": [
+        "coolify-admin-window",
+        "railway",
+        "render",
+        "caddy",
+        "traefik"
+      ]
     },
     {
       "id": "coolify-admin-window",
       "path": "failure-modes/coolify-admin-window.md",
       "title": "A Coolify registration page was still open, or the dashboard stayed on port 8000",
-      "tags": ["coolify", "hosting", "auth", "firewall"],
+      "tags": [
+        "coolify",
+        "hosting",
+        "auth",
+        "firewall"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-18",
       "when_to_use": "A stranger created the first Coolify admin, or the dashboard on port 8000 was still reachable after a domain was set",
-      "related": ["coolify", "railway", "render"]
+      "related": [
+        "coolify",
+        "railway",
+        "render"
+      ]
     },
     {
       "id": "searxng",
       "path": "practices/searxng.md",
       "title": "SearXNG — a metasearch engine you run",
-      "tags": ["searxng", "search", "metasearch", "self-hosted"],
+      "tags": [
+        "searxng",
+        "search",
+        "metasearch",
+        "self-hosted"
+      ],
       "kind": "tool",
       "category": "web-data",
       "status": "active",
@@ -28334,24 +29320,45 @@
         "docs": "https://docs.searxng.org/dev/search_api.html",
         "home": "https://docs.searxng.org/"
       },
-      "related": ["searxng-json-format-and-secret", "brave-search-api", "exa", "tavily", "n8n", "firecrawl"]
+      "related": [
+        "searxng-json-format-and-secret",
+        "brave-search-api",
+        "exa",
+        "tavily",
+        "n8n",
+        "firecrawl"
+      ]
     },
     {
       "id": "searxng-json-format-and-secret",
       "path": "failure-modes/searxng-json-format-and-secret.md",
       "title": "A SearXNG JSON search returned 403, or the instance still used the sample secret",
-      "tags": ["searxng", "search", "json", "secret"],
+      "tags": [
+        "searxng",
+        "search",
+        "json",
+        "secret"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-18",
       "when_to_use": "A SearXNG format=json request returned 403, or a new instance still had the documented sample secret key",
-      "related": ["searxng", "brave-search-api", "n8n"]
+      "related": [
+        "searxng",
+        "brave-search-api",
+        "n8n"
+      ]
     },
     {
       "id": "crawl4ai",
       "path": "practices/crawl4ai.md",
       "title": "Crawl4AI — a crawler you run that returns markdown",
-      "tags": ["crawl4ai", "crawl", "markdown", "self-hosted"],
+      "tags": [
+        "crawl4ai",
+        "crawl",
+        "markdown",
+        "self-hosted"
+      ],
       "kind": "tool",
       "category": "web-data",
       "status": "active",
@@ -28362,24 +29369,43 @@
         "docs": "https://docs.crawl4ai.com/core/self-hosting/",
         "home": "https://docs.crawl4ai.com/"
       },
-      "related": ["crawl4ai-token-loopback", "firecrawl", "jina", "browserbase", "searxng"]
+      "related": [
+        "crawl4ai-token-loopback",
+        "firecrawl",
+        "jina",
+        "browserbase",
+        "searxng"
+      ]
     },
     {
       "id": "crawl4ai-token-loopback",
       "path": "failure-modes/crawl4ai-token-loopback.md",
       "title": "A Crawl4AI Docker port reset because the server had no API token",
-      "tags": ["crawl4ai", "docker", "auth", "token"],
+      "tags": [
+        "crawl4ai",
+        "docker",
+        "auth",
+        "token"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-18",
       "when_to_use": "A Crawl4AI container looked healthy but the published port reset the connection, or a crawl request omitted the bearer token",
-      "related": ["crawl4ai", "firecrawl"]
+      "related": [
+        "crawl4ai",
+        "firecrawl"
+      ]
     },
     {
       "id": "signoz",
       "path": "practices/signoz.md",
       "title": "SigNoz — traces, logs, and metrics in one stack you run",
-      "tags": ["signoz", "observability", "opentelemetry", "self-hosted"],
+      "tags": [
+        "signoz",
+        "observability",
+        "opentelemetry",
+        "self-hosted"
+      ],
       "kind": "tool",
       "category": "app-observability",
       "status": "active",
@@ -28390,24 +29416,45 @@
         "docs": "https://signoz.io/docs/",
         "home": "https://signoz.io/docs/"
       },
-      "related": ["signoz-first-admin-and-otlp", "grafana", "grafana-cloud", "clickhouse", "opentelemetry-collector", "datadog"]
+      "related": [
+        "signoz-first-admin-and-otlp",
+        "grafana",
+        "grafana-cloud",
+        "clickhouse",
+        "opentelemetry-collector",
+        "datadog"
+      ]
     },
     {
       "id": "signoz-first-admin-and-otlp",
       "path": "failure-modes/signoz-first-admin-and-otlp.md",
       "title": "The first visitor created the SigNoz admin, or OTLP accepted telemetry with no key",
-      "tags": ["signoz", "observability", "auth", "otlp"],
+      "tags": [
+        "signoz",
+        "observability",
+        "auth",
+        "otlp"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-18",
       "when_to_use": "A stranger created the first SigNoz admin, or a self-hosted collector accepted OTLP with no ingestion key",
-      "related": ["signoz", "grafana", "opentelemetry-collector"]
+      "related": [
+        "signoz",
+        "grafana",
+        "opentelemetry-collector"
+      ]
     },
     {
       "id": "llama-cpp",
       "path": "practices/llama-cpp.md",
       "title": "llama.cpp — local GGUF inference with an OpenAI-compatible server",
-      "tags": ["llama-cpp", "models", "local", "gguf"],
+      "tags": [
+        "llama-cpp",
+        "models",
+        "local",
+        "gguf"
+      ],
       "kind": "tool",
       "category": "models-inference",
       "status": "active",
@@ -28418,24 +29465,44 @@
         "docs": "https://llama.app/docs/serve",
         "home": "https://llama.app/"
       },
-      "related": ["llama-cpp-no-key-and-cors", "ollama", "vllm", "lm-studio", "cohere"]
+      "related": [
+        "llama-cpp-no-key-and-cors",
+        "ollama",
+        "vllm",
+        "lm-studio",
+        "cohere"
+      ]
     },
     {
       "id": "llama-cpp-no-key-and-cors",
       "path": "failure-modes/llama-cpp-no-key-and-cors.md",
       "title": "A llama.cpp server answered with no API key, or CORS allowed every origin",
-      "tags": ["llama-cpp", "models", "auth", "cors"],
+      "tags": [
+        "llama-cpp",
+        "models",
+        "auth",
+        "cors"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-19",
       "when_to_use": "A local llama.cpp port accepted a chat request with no key, or a browser origin reached the model after the bind moved off localhost",
-      "related": ["llama-cpp", "ollama", "vllm"]
+      "related": [
+        "llama-cpp",
+        "ollama",
+        "vllm"
+      ]
     },
     {
       "id": "mailpit",
       "path": "practices/mailpit.md",
       "title": "Mailpit — a mail catcher you run for app email tests",
-      "tags": ["mailpit", "email", "smtp", "testing"],
+      "tags": [
+        "mailpit",
+        "email",
+        "smtp",
+        "testing"
+      ],
       "kind": "tool",
       "category": "messaging",
       "status": "active",
@@ -28446,24 +29513,44 @@
         "docs": "https://mailpit.axllent.org/docs/configuration/",
         "home": "https://mailpit.axllent.org/"
       },
-      "related": ["mailpit-open-bind-and-no-auth", "resend", "postmark", "mailgun", "amazon-ses"]
+      "related": [
+        "mailpit-open-bind-and-no-auth",
+        "resend",
+        "postmark",
+        "mailgun",
+        "amazon-ses"
+      ]
     },
     {
       "id": "mailpit-open-bind-and-no-auth",
       "path": "failure-modes/mailpit-open-bind-and-no-auth.md",
       "title": "Mailpit accepted mail and showed the inbox with no login",
-      "tags": ["mailpit", "email", "auth", "bind"],
+      "tags": [
+        "mailpit",
+        "email",
+        "auth",
+        "bind"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-19",
       "when_to_use": "A Mailpit inbox or SMTP port was reachable off the machine, or captured mail included secrets from a test send",
-      "related": ["mailpit", "resend", "postmark"]
+      "related": [
+        "mailpit",
+        "resend",
+        "postmark"
+      ]
     },
     {
       "id": "apache-airflow",
       "path": "practices/apache-airflow.md",
       "title": "Apache Airflow — DAG scheduler you run",
-      "tags": ["airflow", "workflows", "python", "scheduling"],
+      "tags": [
+        "airflow",
+        "workflows",
+        "python",
+        "scheduling"
+      ],
       "kind": "tool",
       "category": "workflows-queues",
       "status": "active",
@@ -28474,18 +29561,33 @@
         "docs": "https://airflow.apache.org/docs/apache-airflow/stable/start.html",
         "home": "https://airflow.apache.org/"
       },
-      "related": ["airflow-standalone-open-api", "prefect", "dagster-plus", "windmill", "cloudflare-workflows"]
+      "related": [
+        "airflow-standalone-open-api",
+        "prefect",
+        "dagster-plus",
+        "windmill",
+        "cloudflare-workflows"
+      ]
     },
     {
       "id": "airflow-standalone-open-api",
       "path": "failure-modes/airflow-standalone-open-api.md",
       "title": "Airflow standalone listened on every interface and left the admin password in a file",
-      "tags": ["airflow", "auth", "bind", "workflows"],
+      "tags": [
+        "airflow",
+        "auth",
+        "bind",
+        "workflows"
+      ],
       "kind": "knowledge",
       "status": "active",
       "updated": "2026-12-19",
       "when_to_use": "An Airflow UI on port 8080 was reachable off localhost, or the generated admin password was sitting in AIRFLOW_HOME",
-      "related": ["apache-airflow", "prefect", "dagster-plus"]
+      "related": [
+        "apache-airflow",
+        "prefect",
+        "dagster-plus"
+      ]
     }
   ]
 }

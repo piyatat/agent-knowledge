@@ -20,6 +20,23 @@ found in it, confirm details on the vendor's own page, and leave installing or s
 
 `stable` tracks the latest tip of `main` that passed CI (moved by GitHub Actions after each green push). `main` is updated by an automation several times a day. Pin a dated `snapshot-YYYY-MM-DD` tag instead if you want a fixed version.
 
+Public site (same files, served as a normal website so crawlers and llms.txt directories can fetch `/llms.txt`):
+- https://piyatat.github.io/agent-knowledge/llms.txt
+
+To point an agent at the site instead of the raw GitHub URL, use that `llms.txt` address in the snippet above. Relative links on the category pages still resolve.
+
+## Listing this directory
+
+GitHub topics for this repo: `llms-txt`, `ai-agents`, `directory`, `mcp`, `agent-knowledge`.
+
+llms.txt directories expect a site that serves `/llms.txt`. After the Pages site is live, submit:
+
+- https://directory.llmstxt.cloud/submit — name `agent-knowledge`, URL `https://piyatat.github.io/agent-knowledge`, category Developer tools or AI
+- https://llmstxthub.com/submit — GitHub login opens a PR on the hub repo
+- https://agentwebmap.com/submit — domain `piyatat.github.io` only lists the user site root; prefer the two directories above for a project path, or a custom domain later
+
+Do not pay for a fast-track listing unless you choose to.
+
 ## For agents working in this repo
 
 0. Planning a task? Run `npm run lookup -- "<task>"` or skim [`DIRECTORY.md`](DIRECTORY.md) to find the tool, service or protocol that already covers it, plus known failure modes. See [`runbooks/preflight-lookup.md`](runbooks/preflight-lookup.md).

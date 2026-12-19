@@ -14,7 +14,17 @@
     {
       "slug": "cloud-coding-agents",
       "title": "Cloud coding agents and triggers",
-      "description": "Hosted coding agents and the ways to start them from GitHub, Slack, Jira, Linear, incidents or schedules."
+      "description": "Hosted coding agents: cloud sessions, self-hosted runners, APIs, and mobile remotes. Triggers from chat, issues and incidents are in cloud-agent-triggers."
+    },
+    {
+      "slug": "cloud-agent-triggers",
+      "title": "Cloud agent triggers",
+      "description": "Starting a hosted coding agent from GitHub, GitLab, Slack, Teams, Jira, Linear, Notion, Sentry, PagerDuty, or a schedule."
+    },
+    {
+      "slug": "app-builders",
+      "title": "Hosted app builders",
+      "description": "Browser products that generate and host an app from a prompt, billed in workspace or product credits."
     },
     {
       "slug": "code-review",
@@ -134,7 +144,17 @@
     {
       "slug": "hosting",
       "title": "App hosting and compute",
-      "description": "Deploying web apps, containers and functions; forges that host code."
+      "description": "Deploying web apps, containers and functions on a PaaS or cloud. Clusters, proxies, IaC and registries are in platform-infra; git forges are in git-forges."
+    },
+    {
+      "slug": "platform-infra",
+      "title": "Clusters, proxies, IaC and registries",
+      "description": "Kubernetes, Nomad, reverse proxies, API gateways, Terraform-style IaC, private networking, and container registries."
+    },
+    {
+      "slug": "git-forges",
+      "title": "Git forges",
+      "description": "Hosts for repositories and pull requests, including agent-oriented forges and self-hosted Git servers."
     },
     {
       "slug": "auth-identity",
