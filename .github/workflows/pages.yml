@@ -40,8 +40,6 @@ jobs:
           <p>Directory for AI agents. Start at <a href="llms.txt">llms.txt</a>.</p>
           HTML
       - uses: actions/configure-pages@v5
-        with:
-          enablement: true
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
