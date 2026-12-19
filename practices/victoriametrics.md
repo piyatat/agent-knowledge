@@ -6,7 +6,7 @@ kind: tool
 category: app-observability
 status: active
 updated: 2026-12-15
-when_to_use: Storing metrics on single-node VictoriaMetrics, where the process listens on every interface with no password and keeps samples for a month, instead of Prometheus dropping them at 15 days
+when_to_use: Storing Prometheus-style metrics on VictoriaMetrics you run, where port 8428 has no password and retention defaults to 31 days, instead of VictoriaLogs
 ---
 
 ## Summary

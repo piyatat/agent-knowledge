@@ -6,7 +6,7 @@ kind: tool
 category: hosting
 status: active
 updated: 2026-12-15
-when_to_use: Hosting git on Gitea you run, where the installer stays open on every interface, instead of a hosted forge
+when_to_use: Hosting git on Gitea you run, where HTTP binds 0.0.0.0:3000 and INSTALL_LOCK stays false, instead of Forgejo or a hosted forge
 ---
 
 ## Summary

@@ -5771,3 +5771,48 @@ Sources consulted for initial seed (2026-08-06). Notes in this repo are summarie
 | Continue acquired by Cursor | https://continue.dev/ |
 | Portkey now Prisma AIRS | https://portkey.ai/ |
 | Claude Code in Slack retired | https://code.claude.com/docs/en/slack |
+
+## Daily ingest 2026-12-19
+
+| Topic | URL |
+| --- | --- |
+| Cloudflare Workflows | https://developers.cloudflare.com/workflows/ |
+| Cloudflare Workflows getting started | https://developers.cloudflare.com/workflows/get-started/guide/ |
+| Cloudflare Workflows Workers API | https://developers.cloudflare.com/workflows/build/workers-api/ |
+| Cloudflare Workflows events | https://developers.cloudflare.com/workflows/build/events-and-parameters/ |
+| Cloudflare Workflows limits | https://developers.cloudflare.com/workflows/reference/limits/ |
+| Cloudflare Workflows pricing | https://developers.cloudflare.com/workflows/reference/pricing/ |
+| Cloudflare Workflows concurrency | https://developers.cloudflare.com/workflows/build/concurrency-limits/ |
+| Cloudflare sign up | https://dash.cloudflare.com/sign-up |
+| Cohere rate limits | https://docs.cohere.com/docs/rate-limits |
+| Cohere pricing model | https://docs.cohere.com/docs/how-does-cohere-pricing-work |
+| Cohere pricing | https://cohere.com/pricing |
+| Cohere embeddings | https://docs.cohere.com/docs/embeddings |
+| Cohere embed API | https://docs.cohere.com/reference/embed |
+| Cohere rerank API | https://docs.cohere.com/reference/rerank |
+| Cohere register | https://dashboard.cohere.com/welcome/register |
+| microsoft/copilot-sdk | https://github.com/microsoft/copilot-sdk |
+| Copilot SDK getting started | https://github.com/microsoft/copilot-sdk/blob/main/docs/getting-started.md |
+| @microsoft/copilot-sdk | https://www.npmjs.com/package/@microsoft/copilot-sdk |
+| Copilot SDK multi-tenancy | https://docs.github.com/en/copilot/how-tos/copilot-sdk/setup/multi-tenancy |
+| Copilot SDK quickstart | https://docs.github.com/en/copilot/get-started/sdk-quickstart |
+| Copilot SDK authentication | https://docs.github.com/en/copilot/how-tos/copilot-sdk/auth/authenticate |
+| Copilot SDK BYOK | https://docs.github.com/en/copilot/how-tos/copilot-sdk/auth/byok |
+| Copilot SDK Azure managed identity | https://docs.github.com/en/copilot/how-tos/copilot-sdk/setup/azure-managed-identity |
+| llama.app | https://llama.app/ |
+| llama.cpp server docs | https://llama.app/docs/serve |
+| llama.cpp server README | https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md |
+| llama.cpp releases | https://github.com/ggml-org/llama.cpp/releases |
+| ggml-org/llama.cpp | https://github.com/ggml-org/llama.cpp |
+| Mailpit install | https://mailpit.axllent.org/docs/install/ |
+| Mailpit configuration | https://mailpit.axllent.org/docs/configuration/ |
+| Mailpit runtime options | https://mailpit.axllent.org/docs/configuration/runtime-options/ |
+| Mailpit web UI | https://mailpit.axllent.org/docs/configuration/http/ |
+| Mailpit SMTP | https://mailpit.axllent.org/docs/configuration/smtp/ |
+| axllent/mailpit | https://github.com/axllent/mailpit |
+| Mailpit home | https://mailpit.axllent.org/ |
+| Airflow installation | https://airflow.apache.org/docs/apache-airflow/stable/installation/index.html |
+| Airflow quick start | https://airflow.apache.org/docs/apache-airflow/stable/start.html |
+| Airflow simple auth manager | https://airflow.apache.org/docs/apache-airflow/stable/core-concepts/auth-manager/simple/index.html |
+| Apache Airflow home | https://airflow.apache.org/ |
+

@@ -5,7 +5,7 @@ kind: service
 tags: [1password, secrets, ci, service-account]
 status: active
 updated: 2026-12-07
-when_to_use: Letting a script or CI job read 1Password vault items with a service-account token, instead of a person's sign-in or a self-hosted Connect server
+when_to_use: Reading 1Password vaults from CI with a service-account token whose vault list is fixed at creation, instead of Bitwarden Secrets Manager
 ---
 
 ## Summary

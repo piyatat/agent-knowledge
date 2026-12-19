@@ -4,7 +4,7 @@
 
 Look here **before acting or while planning**: find the tool, service or protocol that already covers the job, then open its note. The `get` column points to the official page to install or sign up; whether and how to proceed is the user's call. For free-text lookup run `npm run lookup -- "<task>"`. Knowledge/practice notes are in `INDEX.md`.
 
-## Tools (199)
+## Tools (202)
 
 Installable agents, CLIs, SDKs, IDE integrations and plugins.
 
@@ -179,11 +179,11 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [postgrest](practices/postgrest.md) | Exposing Postgres tables as HTTP with PostgREST, where the server binds every IPv4 address and a request with… | [link](https://github.com/PostgREST/postgrest/releases/latest) | postgrest, postgresql, api, http | active |
 | [alertmanager](practices/alertmanager.md) | Routing Prometheus alerts through Alertmanager you run, where basic auth stays off until configured and clust… | [link](https://prometheus.io/download/) | alertmanager, prometheus, alerts, observability | active |
 | [openbao](practices/openbao.md) | Issuing short-lived secrets from an OpenBao server you run, where dev mode listens on loopback with no TLS an… | [link](https://openbao.org/docs/install/) | openbao, secrets, tokens, vault | active |
-| [victoriametrics](practices/victoriametrics.md) | Storing metrics on single-node VictoriaMetrics, where the process listens on every interface with no password… | [link](https://docs.victoriametrics.com/victoriametrics/quick-start/) | victoriametrics, metrics, prometheus, observability | active |
+| [victoriametrics](practices/victoriametrics.md) | Storing Prometheus-style metrics on VictoriaMetrics you run, where port 8428 has no password and retention de… | [link](https://docs.victoriametrics.com/victoriametrics/quick-start/) | victoriametrics, metrics, prometheus, observability | active |
 | [qdrant](practices/qdrant.md) | Running Qdrant yourself, where it listens on every interface with no API key and CORS on, instead of Qdrant C… | [link](https://qdrant.tech/documentation/installation/) | qdrant, vectors, search, auth | active |
 | [grafana-tempo](practices/grafana-tempo.md) | Storing traces on Tempo you run, where nothing checks a login and multitenancy stays off until set, instead o… | [link](https://grafana.com/docs/tempo/latest/set-up-for-tracing/setup-tempo/deploy/locally/linux/) | tempo, grafana, tracing, observability | active |
 | [meilisearch](practices/meilisearch.md) | Running Meilisearch yourself, where development mode is the default and no master key leaves every route open… | [link](https://www.meilisearch.com/docs/resources/self_hosting/getting_started/quick_start) | meilisearch, search, auth, self-hosted | active |
-| [gitea](practices/gitea.md) | Hosting git on Gitea you run, where the installer stays open on every interface, instead of a hosted forge | [link](https://docs.gitea.com/installation/install-from-binary) | gitea, git, forge, auth | active |
+| [gitea](practices/gitea.md) | Hosting git on Gitea you run, where HTTP binds 0.0.0.0:3000 and INSTALL_LOCK stays false, instead of Forgejo… | [link](https://docs.gitea.com/installation/install-from-binary) | gitea, git, forge, auth | active |
 | [redpanda](practices/redpanda.md) | Running a Kafka-compatible broker yourself, where the official image turns protected mode off and the quickst… | [link](https://docs.redpanda.com/current/get-started/quick-start) | redpanda, kafka, streaming, auth | active |
 | [typesense](practices/typesense.md) | Running Typesense yourself, where the API binds every interface and a Mac install's admin key is the sample v… | [link](https://typesense.org/docs/guide/install-typesense.html) | typesense, search, auth, self-hosted | active |
 | [chroma](practices/chroma.md) | Running a Chroma server yourself, where the server config binds every interface and version 1.0 removed built… | [link](https://docs.trychroma.com/docs/cli/run) | chroma, vectors, auth, self-hosted | active |
@@ -209,6 +209,9 @@ Installable agents, CLIs, SDKs, IDE integrations and plugins.
 | [searxng](practices/searxng.md) | Running SearXNG yourself for agent search, where JSON stays off until formats include json and a request for… | [link](https://docs.searxng.org/admin/installation.html) | searxng, search, metasearch, self-hosted | active |
 | [crawl4ai](practices/crawl4ai.md) | Crawling a page to markdown with Crawl4AI you run, where a Docker server with no API token binds loopback and… | [link](https://docs.crawl4ai.com/core/installation/) | crawl4ai, crawl, markdown, self-hosted | active |
 | [signoz](practices/signoz.md) | Storing traces, logs, and metrics on SigNoz you run, where the UI asks the first visitor to create the admin… | [link](https://signoz.io/docs/install/docker/) | signoz, observability, opentelemetry, self-hosted | active |
+| [llama-cpp](practices/llama-cpp.md) | Serving a local GGUF model with llama.cpp, where the default server stays on 127.0.0.1:9931 with no API key a… | [link](https://llama.app/) | llama-cpp, models, local, gguf | active |
+| [mailpit](practices/mailpit.md) | Catching app email on Mailpit you run, where SMTP on 1025 and the UI on 8025 bind every interface with no log… | [link](https://mailpit.axllent.org/docs/install/) | mailpit, email, smtp, testing | active |
+| [apache-airflow](practices/apache-airflow.md) | Scheduling Python DAGs on Apache Airflow you run, where standalone binds the API on every interface and store… | [link](https://airflow.apache.org/docs/apache-airflow/stable/installation/index.html) | airflow, workflows, python, scheduling | active |
 
 ## Services (279)
 
@@ -444,7 +447,7 @@ Hosted platforms, cloud agents, integrations and managed features.
 | [aws-secrets-manager](practices/aws-secrets-manager.md) | Storing and rotating credentials in AWS Secrets Manager, instead of a self-hosted Vault or a hosted config pr… | [link](https://signup.aws.amazon.com/billing/signup) | aws, secrets, rotation, iam | active |
 | [cloudflare-d1](practices/cloudflare-d1.md) | Giving a Worker or Pages app many small SQLite databases on Cloudflare, billed by rows read and written rathe… | [link](https://dash.cloudflare.com/sign-up) | cloudflare, d1, sqlite, database | active |
 | [azure-openai](practices/azure-openai.md) | Calling a model on an Azure OpenAI endpoint, where the request names your deployment and Azure content filter… | [link](https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account) | azure, openai, foundry, inference | active |
-| [onepassword](practices/onepassword.md) | Letting a script or CI job read 1Password vault items with a service-account token, instead of a person's sig… | [link](https://1password.com/sign-up/) | 1password, secrets, ci, service-account | active |
+| [onepassword](practices/onepassword.md) | Reading 1Password vaults from CI with a service-account token whose vault list is fixed at creation, instead… | [link](https://1password.com/sign-up/) | 1password, secrets, ci, service-account | active |
 | [cloudflare-kv](practices/cloudflare-kv.md) | Caching config, preferences, or allow-lists on Cloudflare's edge, where a read can stay stale for about a min… | [link](https://dash.cloudflare.com/sign-up) | cloudflare, kv, cache, consistency | active |
 | [cloudflare-queues](practices/cloudflare-queues.md) | Offloading work from a Worker onto a queue that can deliver a message more than once, with a fixed 24-hour ho… | [link](https://dash.cloudflare.com/sign-up) | cloudflare, queues, workers, delivery | active |
 | [cloudflare-durable-objects](practices/cloudflare-durable-objects.md) | Keeping strongly consistent state for one user or room on Cloudflare, where that object runs one thread and k… | [link](https://dash.cloudflare.com/sign-up) | cloudflare, durable-objects, state, coordination | active |

@@ -2,7 +2,7 @@
   "name": "agent-knowledge",
   "version": "0.1.0",
   "description": "Directory for AI agents to look up knowledge, tools and services before acting or while planning — curated notes with sources",
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "entries": [
     {
       "id": "mcp-progressive-disclosure",
@@ -12041,7 +12041,7 @@
       "category": "agent-frameworks",
       "product": "GitHub Copilot",
       "status": "active",
-      "updated": "2026-11-19",
+      "updated": "2026-12-19",
       "when_to_use": "Embedding the Copilot harness in an app, including one runtime for many sessions, instead of spawning the CLI",
       "links": {
         "get": "https://github.com/microsoft/copilot-sdk",
@@ -15451,7 +15451,7 @@
       "category": "workflows-queues",
       "product": "Cloudflare",
       "status": "active",
-      "updated": "2026-11-19",
+      "updated": "2026-12-19",
       "when_to_use": "Checkpointing Worker steps on Cloudflare Workflows, where Free CPU is 10 ms per step and a wait timeout fails the instance, instead of Vercel Workflows",
       "links": {
         "get": "https://dash.cloudflare.com/sign-up",
@@ -15465,7 +15465,8 @@
         "cloudflare-ai-gateway",
         "vercel-workflows",
         "durable-agent-workflows",
-        "human-in-the-loop-approvals"
+        "human-in-the-loop-approvals",
+        "apache-airflow"
       ]
     },
     {
@@ -15480,7 +15481,7 @@
       ],
       "kind": "knowledge",
       "status": "active",
-      "updated": "2026-11-19",
+      "updated": "2026-12-19",
       "when_to_use": "A Cloudflare Workflow died waiting for approval, or a woken instance stayed queued instead of continuing",
       "related": [
         "cloudflare-workflows",
@@ -15552,7 +15553,7 @@
       ],
       "kind": "knowledge",
       "status": "active",
-      "updated": "2026-11-19",
+      "updated": "2026-12-19",
       "when_to_use": "A multi-tenant Copilot SDK server reused another user's tools, filesystem, or remembered approvals",
       "related": [
         "github-copilot-sdk",
@@ -15799,7 +15800,7 @@
       "kind": "service",
       "category": "vector-retrieval",
       "status": "active",
-      "updated": "2026-11-19",
+      "updated": "2026-12-19",
       "when_to_use": "Embedding or reranking with Cohere, or calling its Command chat models on the same trial or production key",
       "links": {
         "get": "https://dashboard.cohere.com/welcome/register",
@@ -15810,7 +15811,8 @@
         "cohere-trial-keys-and-input-type",
         "pinecone",
         "qdrant-cloud",
-        "mem0"
+        "mem0",
+        "llama-cpp"
       ]
     },
     {
@@ -15825,7 +15827,7 @@
       ],
       "kind": "knowledge",
       "status": "active",
-      "updated": "2026-11-19",
+      "updated": "2026-12-19",
       "when_to_use": "Cohere calls start failing after a quiet month of testing, or semantic search ranks the wrong passages",
       "related": [
         "cohere",
@@ -22801,7 +22803,7 @@
       "category": "secrets-security",
       "status": "active",
       "updated": "2026-12-07",
-      "when_to_use": "Letting a script or CI job read 1Password vault items with a service-account token, instead of a person's sign-in or a self-hosted Connect server",
+      "when_to_use": "Reading 1Password vaults from CI with a service-account token whose vault list is fixed at creation, instead of Bitwarden Secrets Manager",
       "links": {
         "get": "https://1password.com/sign-up/",
         "docs": "https://developer.1password.com/docs/service-accounts/get-started/",
@@ -27480,7 +27482,7 @@
       "category": "app-observability",
       "status": "active",
       "updated": "2026-12-15",
-      "when_to_use": "Storing metrics on single-node VictoriaMetrics, where the process listens on every interface with no password and keeps samples for a month, instead of Prometheus dropping them at 15 days",
+      "when_to_use": "Storing Prometheus-style metrics on VictoriaMetrics you run, where port 8428 has no password and retention defaults to 31 days, instead of VictoriaLogs",
       "links": {
         "get": "https://docs.victoriametrics.com/victoriametrics/quick-start/",
         "docs": "https://docs.victoriametrics.com/victoriametrics/single-server-victoriametrics/",
@@ -27592,7 +27594,7 @@
       "category": "hosting",
       "status": "active",
       "updated": "2026-12-15",
-      "when_to_use": "Hosting git on Gitea you run, where the installer stays open on every interface, instead of a hosted forge",
+      "when_to_use": "Hosting git on Gitea you run, where HTTP binds 0.0.0.0:3000 and INSTALL_LOCK stays false, instead of Forgejo or a hosted forge",
       "links": {
         "get": "https://docs.gitea.com/installation/install-from-binary",
         "docs": "https://docs.gitea.com/administration/config-cheat-sheet",
@@ -28400,6 +28402,90 @@
       "updated": "2026-12-18",
       "when_to_use": "A stranger created the first SigNoz admin, or a self-hosted collector accepted OTLP with no ingestion key",
       "related": ["signoz", "grafana", "opentelemetry-collector"]
+    },
+    {
+      "id": "llama-cpp",
+      "path": "practices/llama-cpp.md",
+      "title": "llama.cpp — local GGUF inference with an OpenAI-compatible server",
+      "tags": ["llama-cpp", "models", "local", "gguf"],
+      "kind": "tool",
+      "category": "models-inference",
+      "status": "active",
+      "updated": "2026-12-19",
+      "when_to_use": "Serving a local GGUF model with llama.cpp, where the default server stays on 127.0.0.1:9931 with no API key and CORS allows every origin, instead of Ollama or vLLM",
+      "links": {
+        "get": "https://llama.app/",
+        "docs": "https://llama.app/docs/serve",
+        "home": "https://llama.app/"
+      },
+      "related": ["llama-cpp-no-key-and-cors", "ollama", "vllm", "lm-studio", "cohere"]
+    },
+    {
+      "id": "llama-cpp-no-key-and-cors",
+      "path": "failure-modes/llama-cpp-no-key-and-cors.md",
+      "title": "A llama.cpp server answered with no API key, or CORS allowed every origin",
+      "tags": ["llama-cpp", "models", "auth", "cors"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-19",
+      "when_to_use": "A local llama.cpp port accepted a chat request with no key, or a browser origin reached the model after the bind moved off localhost",
+      "related": ["llama-cpp", "ollama", "vllm"]
+    },
+    {
+      "id": "mailpit",
+      "path": "practices/mailpit.md",
+      "title": "Mailpit — a mail catcher you run for app email tests",
+      "tags": ["mailpit", "email", "smtp", "testing"],
+      "kind": "tool",
+      "category": "messaging",
+      "status": "active",
+      "updated": "2026-12-19",
+      "when_to_use": "Catching app email on Mailpit you run, where SMTP on 1025 and the UI on 8025 bind every interface with no login, instead of sending through Resend or Postmark",
+      "links": {
+        "get": "https://mailpit.axllent.org/docs/install/",
+        "docs": "https://mailpit.axllent.org/docs/configuration/",
+        "home": "https://mailpit.axllent.org/"
+      },
+      "related": ["mailpit-open-bind-and-no-auth", "resend", "postmark", "mailgun", "amazon-ses"]
+    },
+    {
+      "id": "mailpit-open-bind-and-no-auth",
+      "path": "failure-modes/mailpit-open-bind-and-no-auth.md",
+      "title": "Mailpit accepted mail and showed the inbox with no login",
+      "tags": ["mailpit", "email", "auth", "bind"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-19",
+      "when_to_use": "A Mailpit inbox or SMTP port was reachable off the machine, or captured mail included secrets from a test send",
+      "related": ["mailpit", "resend", "postmark"]
+    },
+    {
+      "id": "apache-airflow",
+      "path": "practices/apache-airflow.md",
+      "title": "Apache Airflow — DAG scheduler you run",
+      "tags": ["airflow", "workflows", "python", "scheduling"],
+      "kind": "tool",
+      "category": "workflows-queues",
+      "status": "active",
+      "updated": "2026-12-19",
+      "when_to_use": "Scheduling Python DAGs on Apache Airflow you run, where standalone binds the API on every interface and stores the generated admin password in a file, instead of Prefect Cloud",
+      "links": {
+        "get": "https://airflow.apache.org/docs/apache-airflow/stable/installation/index.html",
+        "docs": "https://airflow.apache.org/docs/apache-airflow/stable/start.html",
+        "home": "https://airflow.apache.org/"
+      },
+      "related": ["airflow-standalone-open-api", "prefect", "dagster-plus", "windmill", "cloudflare-workflows"]
+    },
+    {
+      "id": "airflow-standalone-open-api",
+      "path": "failure-modes/airflow-standalone-open-api.md",
+      "title": "Airflow standalone listened on every interface and left the admin password in a file",
+      "tags": ["airflow", "auth", "bind", "workflows"],
+      "kind": "knowledge",
+      "status": "active",
+      "updated": "2026-12-19",
+      "when_to_use": "An Airflow UI on port 8080 was reachable off localhost, or the generated admin password was sitting in AIRFLOW_HOME",
+      "related": ["apache-airflow", "prefect", "dagster-plus"]
     }
   ]
 }
